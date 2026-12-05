@@ -2,7 +2,7 @@
 
 **設計案・実機未実行。** 新リポジトリの最初の開発単位。00の発注を受けたCodexが独立した `main` から00用の作業ブランチを切る。成果は、テスト世界を起動し、保存して同じ地点へ戻れるLifeRPの配布用JAR一個。
 
-## 00で最初に試す環境
+## 採用した開発環境
 
 Minecraft Java Edition **26.1.2**、NeoForge **26.1.2.130**、JDK **25**。公式の26.1.2用テンプレートと同じGradle Wrapper 9.2.1・ModDevGradle 2.0.149を使う。版を選んだ理由、テンプレートの固定コミットと配布物は[版選定と比較](minecraft-version.md)を参照する。00の実行結果を採用記録に残す。
 
@@ -17,7 +17,7 @@ Minecraft Java Edition **26.1.2**、NeoForge **26.1.2.130**、JDK **25**。公�
 | Java | JDK 21 | [ツールチェーン指定](https://github.com/mereep11001zzz-sketch/minecraft-rp-ecosystem-v2/blob/b163913e05f4edccda5716bb23ccce633d124ce0/build.gradle) |
 | Gradle・開発プラグイン | Wrapper 9.3.0、NeoGradle UserDev 7.1.38 | [Wrapperと配布物のSHA-256](https://github.com/mereep11001zzz-sketch/minecraft-rp-ecosystem-v2/blob/b163913e05f4edccda5716bb23ccce633d124ce0/gradle/wrapper/gradle-wrapper.properties)／[プラグイン指定](https://github.com/mereep11001zzz-sketch/minecraft-rp-ecosystem-v2/blob/b163913e05f4edccda5716bb23ccce633d124ce0/build.gradle) |
 
-00は冒頭の26.1.2候補で、クリーンな作業ディレクトリから依存解決・ビルド・実配布JAR導入を検証する。Windowsは `gradlew.bat`、その他は `./gradlew` を使用する。旧チェックポイントには当時の製品版に対する専用サーバー再起動試験がある。新JARの互換性と起動結果は00で別途記録する。[旧製品の試験条件](https://github.com/mereep11001zzz-sketch/minecraft-rp-ecosystem-v2/blob/b163913e05f4edccda5716bb23ccce633d124ce0/qa/checkpoints/2026-11-26-legacy-census-wardrobe.md)
+00は採用した26.1.2の環境で、クリーンな作業ディレクトリから依存解決・ビルド・実配布JAR導入を検証する。Windowsは `gradlew.bat`、その他は `./gradlew` を使用する。旧チェックポイントには当時の製品版に対する専用サーバー再起動試験がある。新JARの互換性と起動結果は00で別途記録する。[旧製品の試験条件](https://github.com/mereep11001zzz-sketch/minecraft-rp-ecosystem-v2/blob/b163913e05f4edccda5716bb23ccce633d124ce0/qa/checkpoints/2026-11-26-legacy-census-wardrobe.md)
 
 ## 00の採用と合格
 

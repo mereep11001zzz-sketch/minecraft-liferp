@@ -2,10 +2,10 @@
 
 [要素の種類から探す](README.md) · [開発の全体図](../plan.md) · [発注順と直接前提](../development-order.md)
 
-331要素を主担当の発注順に掲載する。要素名を開くと、確認方法・組み合わせて再確認する仕様・追加設計案の記載を読める。
+334要素を主担当の発注順に掲載する。要素名を開くと、確認方法・組み合わせて再確認する仕様・追加設計案の記載を読める。
 
 - [準備00　LifeRPを単体で起動する](#phase-00)（2要素）
-- [P1　一人の身体と持ち物](#phase-1)（36要素）
+- [P1　一人の身体と持ち物](#phase-1)（39要素）
 - [P2　家と店を歩いて往復する](#phase-2)（43要素）
 - [P3　人物を選び、家庭で暮らす](#phase-3)（42要素）
 - [P4　学び、働き、資源を育てる](#phase-4)（53要素）
@@ -24,7 +24,8 @@
 <a id="phase-1"></a>
 ## P1　一人の身体と持ち物
 
-- **[01.1　一人・一着を実機で着替える](../development-order.md#u01-1)**　[素体の輪郭](person.md#e-1a3cd6e990)、[肩の回転支点](person.md#e-623291b641)、[肘の回転支点](person.md#e-ce867f1660)、[基礎服](person.md#e-35b86ad1c6)、[上着の袖](person.md#e-82139ef0fe)、[袖口](person.md#e-01b82eeca2)、[襟](person.md#e-156bcfbd4c)、[生地のUV](person.md#e-e607dcac9f)、[生地の画素密度](person.md#e-d0b73f4e55)、[着用スロット](person.md#e-85a2205492)、[試着プレビュー](person.md#e-077e4a9d68)、[衣服の個体ID](person.md#e-5bfac3abeb)、[衣服の所有者](person.md#e-b144ea04d6)、[試着画面の入力復帰](runtime.md#e-86c7e332fd)、[既存テクスチャの素材参照](runtime.md#e-3ff413e258)、[LOW設定での衣服の輪郭](runtime.md#e-4655d11738)、[操作の割り当て変更](experience.md#e-a3597bdbf2)、[シルエットと用途の読みやすさ](experience.md#e-9e732bb80a)、[造形の比率と部品数](experience.md#e-872caa564e)、[色の段階と陰影の統一](experience.md#e-b83e326ff6)
+- **[01.0　一人の自然な素体を実機で確かめる](../development-order.md#u01-0)**　[素体の輪郭](person.md#e-1a3cd6e990)、[肩の回転支点](person.md#e-623291b641)、[肘の回転支点](person.md#e-ce867f1660)、[胸郭と背中の厚み](person.md#e-bc982aed8f)、[腰と骨盤の輪郭](person.md#e-e24d0b92b2)、[股関節と膝の位置](person.md#e-bf49083987)
+- **[01.1　一人・一着を実機で着替える](../development-order.md#u01-1)**　[基礎服](person.md#e-35b86ad1c6)、[上着の袖](person.md#e-82139ef0fe)、[袖口](person.md#e-01b82eeca2)、[襟](person.md#e-156bcfbd4c)、[生地のUV](person.md#e-e607dcac9f)、[生地の画素密度](person.md#e-d0b73f4e55)、[着用スロット](person.md#e-85a2205492)、[試着プレビュー](person.md#e-077e4a9d68)、[衣服の個体ID](person.md#e-5bfac3abeb)、[衣服の所有者](person.md#e-b144ea04d6)、[試着画面の入力復帰](runtime.md#e-86c7e332fd)、[既存テクスチャの素材参照](runtime.md#e-3ff413e258)、[LOW設定での衣服の輪郭](runtime.md#e-4655d11738)、[操作の割り当て変更](experience.md#e-a3597bdbf2)、[シルエットと用途の読みやすさ](experience.md#e-9e732bb80a)、[造形の比率と部品数](experience.md#e-872caa564e)、[色の段階と陰影の統一](experience.md#e-b83e326ff6)
 - **[01.2　別体型にも同じ上着を着せる](../development-order.md#u01-2)**　[肩幅](person.md#e-b30913fc40)、[腕の長さ](person.md#e-26fde382b4)、[胴回り](person.md#e-4be0f2ca90)
 - **[02.1　歩いて止まり、振り向く](../development-order.md#u02-1)**　[足裏の接地](person.md#e-835a08b67c)、[歩幅](person.md#e-fd1bfbe7d8)、[視線](person.md#e-bb8d96e13e)、[まばたき](person.md#e-3b4614b6e4)、[呼吸](person.md#e-d4681055d6)、[疲労と足運び](daily.md#e-5a0791e123)、[材質と荷重で変わる足音](experience.md#e-98c1d91b8f)
 - **[02.2　品物を手に取り、収納する](../development-order.md#u02-2)**　[品物の所在](person.md#e-b272373db2)、[重力による落下と着地](person.md#e-72de0779d9)、[手元を隠さない操作表示](experience.md#e-35fe3be1fc)

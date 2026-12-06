@@ -1,6 +1,6 @@
 # 身体・顔・衣服・動作の制作要素
 
-[制作要素の目次へ](README.md) · [発注順と依存関係](../development-order.md)
+[制作要素の目次へ](README.md) · [01.0 自然な素体の仕様](../specs/01.0-natural-body.md) · [発注順と依存関係](../development-order.md)
 
 [素体・顔・髪](#g-e8095e172d) · [衣服・型紙・試着](#g-074baa6951) · [身体の動き・接触](#g-44f90316c0)
 
@@ -9,9 +9,12 @@
 
 | 要素 | 何を変えて、どこを見るか | 担当仕様／組み合わせ先 |
 |---|---|---|
-| <a id="e-1a3cd6e990"></a>**素体の輪郭** | 基礎服で立ち、採用原本と正面・側面の輪郭を重ねる。 | [01.1](../development-order.md#u01-1) ／ [01.2](../development-order.md#u01-2)・[04.4](../development-order.md#u04-4) |
-| <a id="e-623291b641"></a>**肩の回転支点** | 身体を横に向けて腕を上げ、袖の付け根が肩から浮かない位置を確かめる。 | [01.1](../development-order.md#u01-1) ／ [01.2](../development-order.md#u01-2)・[02.6](../development-order.md#u02-6) |
-| <a id="e-ce867f1660"></a>**肘の回転支点** | 肘を止めた横姿で、袖の曲がる位置が上腕と前腕の境に合うか見る。 | [01.1](../development-order.md#u01-1) ／ [01.2](../development-order.md#u01-2)・[02.6](../development-order.md#u02-6) |
+| <a id="e-1a3cd6e990"></a>**素体の輪郭** | 既決の人物を無地の素体表示で立たせ、同じ縮尺の正面・側面・背面を原本と照合する。肩から腰への幅の変化と、腕・脚の筋肉の量感を通常のプレイ距離でも読み取れるかを見る。 | [01.0](../development-order.md#u01-0) ／ [01.1](../development-order.md#u01-1)・[01.2](../development-order.md#u01-2)・[04.4](../development-order.md#u04-4) |
+| <a id="e-623291b641"></a>**肩の回転支点** | 上着を外した素体で腕を上げて戻し、肩から上腕へのつながりと、静止時の肩の線へ戻る位置を比べる。 | [01.0](../development-order.md#u01-0) ／ [01.1](../development-order.md#u01-1)・[01.2](../development-order.md#u01-2)・[02.6](../development-order.md#u02-6) |
+| <a id="e-ce867f1660"></a>**肘の回転支点** | 真横から前腕を曲げて戻し、肘の曲がり目が上腕と前腕の境に残るかを見る。上着を合わせるときは同じ姿勢を使う。 | [01.0](../development-order.md#u01-0) ／ [01.1](../development-order.md#u01-1)・[01.2](../development-order.md#u01-2)・[02.6](../development-order.md#u02-6) |
+| <a id="e-bc982aed8f"></a>**胸郭と背中の厚み** | 素体を真横と斜めから見て、胸元・背中・腹部の奥行きを原本と照合する。輪郭が分かる無地の状態で立ち姿を並べる。 | [01.0](../development-order.md#u01-0) ／ [01.1](../development-order.md#u01-1)・[01.2](../development-order.md#u01-2) |
+| <a id="e-e24d0b92b2"></a>**腰と骨盤の輪郭** | 正面と背面で、胴から腰、骨盤、太腿へ幅がどう移るかを比べる。くびれや骨盤幅は選んだ人物の原本に合わせる。 | [01.0](../development-order.md#u01-0) ／ [01.1](../development-order.md#u01-1)・[01.2](../development-order.md#u01-2) |
+| <a id="e-bf49083987"></a>**股関節と膝の位置** | 同じ床に立った側面像で股関節・膝・足首の高さを追い、素体の輪郭と関節の支点を照合する。後の歩行と着座では同じ支点を使う。 | [01.0](../development-order.md#u01-0) ／ [02.1](../development-order.md#u02-1)・[02.3](../development-order.md#u02-3) |
 | <a id="e-b30913fc40"></a>**肩幅** | 肩幅だけを変え、同じ上着の袖付けが肩に残るか見る。 | [01.2](../development-order.md#u01-2) ／ [01.4](../development-order.md#u01-4)・[08.3](../development-order.md#u08-3) |
 | <a id="e-26fde382b4"></a>**腕の長さ** | 腕長が異なる二人で、同じ袖口と取手への届き方を比べる。 | [01.2](../development-order.md#u01-2) ／ [02.6](../development-order.md#u02-6)・[08.3](../development-order.md#u08-3) |
 | <a id="e-4be0f2ca90"></a>**胴回り** | 胴回りを変え、正面と横で身頃の余裕を見る。 | [01.2](../development-order.md#u01-2) ／ [01.4](../development-order.md#u01-4)・[08.3](../development-order.md#u08-3) |

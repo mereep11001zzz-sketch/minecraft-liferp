@@ -2,6 +2,8 @@
 
 [制作要素の目次へ](README.md) · [発注順と依存関係](../development-order.md)
 
+[P0で最初に歩く一流域と採用条件](../specs/09.1-natural-environment.md)
+
 [土地・作物・動物](#g-9e699b8aea) · [地形・水文・土壌](#g-92b33699b9) · [気候・天候・季節と外気温](#g-5244338b0f)
 
 <a id="g-9e699b8aea"></a>
@@ -29,7 +31,7 @@
 | <a id="e-5a502058d0"></a>**標高と高低差** | 同じ川沿いの高台と低地を断面で読み、水の流れる先・橋の位置・避難先に重ねる。〔追加設計案（L-REG-001の地形を細分）〕 | [09.1](../development-order.md#u09-1) ／ [06.1](../development-order.md#u06-1)・[15.4](../development-order.md#u15-4)・[17.1](../development-order.md#u17-1) |
 | <a id="e-21f58988cf"></a>**斜面の傾斜** | 同じ高低差に緩い道と急な道を置き、街路の取り回し・造成する床の高さを比べる。〔追加設計案（PLAY-06の地勢を細分）〕 | [09.1](../development-order.md#u09-1) ／ [06.1](../development-order.md#u06-1)・[10.2](../development-order.md#u10-2)・[17.1](../development-order.md#u17-1) |
 | <a id="e-275ec75601"></a>**地形の起伏と谷筋** | 稜線・谷・平地を同じ地図に示し、谷筋の流路をまたぐ道路の位置を追う。〔追加設計案（L-REG-001の地形を細分）〕 | [09.1](../development-order.md#u09-1) ／ [15.1](../development-order.md#u15-1)・[17.1](../development-order.md#u17-1) |
-| <a id="e-bb0b6fcd3a"></a>**河川の水位** | 降雨の前後に同じ橋脚で水位を読み、通れる経路と退避先の変化を確認する。〔関連する既存設計 EC-001・EC-003〕 | [09.1](../development-order.md#u09-1) ／ [06.3](../development-order.md#u06-3)・[15.4](../development-order.md#u15-4) |
+| <a id="e-bb0b6fcd3a"></a>**河川の水位** | 降雨の前後に同じ岸の目印で水位を読む。後に橋と道を置き、通れる経路と退避先の変化を確認する。〔関連する既存設計 EC-001・EC-003〕 | [09.1](../development-order.md#u09-1) ／ [06.3](../development-order.md#u06-3)・[15.4](../development-order.md#u15-4) |
 | <a id="e-e493d31225"></a>**海岸の潮位** | 同じ岸を満潮・干潮で比較し、陸と水域の境界と船着場の接岸位置を確かめる。〔関連する既存設計 ECO-R-004〕 | [09.1](../development-order.md#u09-1) ／ [09.3](../development-order.md#u09-3)・[11.8](../development-order.md#u11-8) |
 | <a id="e-975e6faa7f"></a>**地下水位** | 上流の水収支と井戸の水頭を別々に記録し、汲み上げた量が同じ水源から一度だけ減るか照合する。〔関連する既存設計 EC-001・EC-002・ECO-R-002〕 | [15.1](../development-order.md#u15-1) ／ [09.1](../development-order.md#u09-1) |
 | <a id="e-f91bd47089"></a>**土壌の保水と根域** | 同じ種と給水量で土の条件を変え、根域の水分とその後の発芽・生育を見比べる。〔関連する既存設計 EC-007・ECO-R-007〕 | [09.2](../development-order.md#u09-2) ／ [09.6](../development-order.md#u09-6)・[09.7](../development-order.md#u09-7) |
@@ -41,10 +43,10 @@
 
 | 要素 | 何を変えて、どこを見るか | 担当仕様／組み合わせ先 |
 |---|---|---|
-| <a id="e-8ce623e119"></a>**地域の気候** | 同じ季節に乾燥地と雪の多い地区を比べ、降水傾向・水の得方・建物の工夫を照合する。文化と所得は個別の条件にする。〔関連する既存設計 L-REG-003・LIFE-N035〕 | [09.1](../development-order.md#u09-1) ／ [17.1](../development-order.md#u17-1)・[17.2](../development-order.md#u17-2)・[17.3](../development-order.md#u17-3) |
-| <a id="e-1efa3da639"></a>**季節と生物季節** | 同じ木と農地を季節をまたいで再訪し、芽・花・葉・収穫可能時期が生活暦とつながるか見る。季節換算は未確定。〔関連する既存設計 EC-006・ECO-R-006〕 | [09.1](../development-order.md#u09-1) ／ [09.6](../development-order.md#u09-6)・[09.7](../development-order.md#u09-7)・[18.1](../development-order.md#u18-1) |
+| <a id="e-8ce623e119"></a>**地域の気候** | 一地域の季節別の気温・降水傾向と、その日の観測を記録する。地区生成後、同じ季節の乾燥地と雪の多い地区で、水の得方・建物の工夫を比べる。文化と所得は個別の条件にする。〔関連する既存設計 L-REG-003・LIFE-N035〕 | [09.1](../development-order.md#u09-1) ／ [17.1](../development-order.md#u17-1)・[17.2](../development-order.md#u17-2)・[17.3](../development-order.md#u17-3) |
+| <a id="e-1efa3da639"></a>**季節と生物季節** | 最初の流域では同じ地点を季節別の比較条件で観測する。作物・果樹の導入後、芽・花・葉・収穫可能時期を同じ生活暦で追う。季節換算は未確定。〔関連する既存設計 EC-006・ECO-R-006〕 | [09.1](../development-order.md#u09-1) ／ [09.6](../development-order.md#u09-6)・[09.7](../development-order.md#u09-7)・[18.1](../development-order.md#u18-1) |
 | <a id="e-95a6109d1d"></a>**天候の観測と予報** | ある時点の予報と後の現地観測を分けて記録し、予報を聞いた住民だけが外出・大会準備を見直す。〔関連する既存設計 EC-005〕 | [09.1](../development-order.md#u09-1) ／ [03.1](../development-order.md#u03-1)・[13.7](../development-order.md#u13-7)・[15.4](../development-order.md#u15-4) |
-| <a id="e-216d0985b5"></a>**降雨と雨よけ** | 同じ通りの軒下と屋外に雨を降らせ、衣服・葉・路面の濡れと排水先を照合する。〔関連する既存設計 ECO-R-005・LIFE-R-011〕 | [09.1](../development-order.md#u09-1) ／ [04.6](../development-order.md#u04-6)・[06.2](../development-order.md#u06-2)・[15.3](../development-order.md#u15-3) |
+| <a id="e-216d0985b5"></a>**降雨と雨よけ** | 最初の流域で草地・岸に雨を降らせ、水の集まる先を追う。街区では軒下と屋外を比べ、衣服・葉・路面の濡れと排水先を照合する。〔関連する既存設計 ECO-R-005・LIFE-R-011〕 | [09.1](../development-order.md#u09-1) ／ [04.6](../development-order.md#u04-6)・[06.2](../development-order.md#u06-2)・[15.3](../development-order.md#u15-3) |
 | <a id="e-02c5e99301"></a>**降雪と積雪** | 同じ道を降雪前・積雪時・除雪後に通り、歩ける幅と使える経路が戻るか確かめる。〔関連する既存設計 L-REG-011・LIFE-N035〕 | [09.1](../development-order.md#u09-1) ／ [06.3](../development-order.md#u06-3)・[11.1](../development-order.md#u11-1)・[15.3](../development-order.md#u15-3) |
 | <a id="e-96e89d7748"></a>**外気温** | 屋外の空気の温度を同じ時刻・位置・天候で記録し、住民・植物・建物が同じ観測値を参照できるか確かめる。〔関連する既存設計 LIFE-N035・EC-005〕 | [09.1](../development-order.md#u09-1) ／ [04.6](../development-order.md#u04-6)・[09.2](../development-order.md#u09-2)・[15.2](../development-order.md#u15-2) |
 | <a id="e-366d06c833"></a>**風向・風の強さ** | 同じ時刻に開けた道と建物の風下で風を比較し、衣服の乾き方や花粉の運ばれ方を追う。〔追加設計案〕 | [09.1](../development-order.md#u09-1) ／ [04.6](../development-order.md#u04-6)・[09.6](../development-order.md#u09-6)・[17.2](../development-order.md#u17-2) |

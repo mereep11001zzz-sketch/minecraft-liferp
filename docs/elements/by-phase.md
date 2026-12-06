@@ -5,10 +5,11 @@
 334要素を主担当の発注順に掲載する。要素名を開くと、確認方法・組み合わせて再確認する仕様・追加設計案の記載を読める。
 
 - [準備00　LifeRPを単体で起動する](#phase-00)（2要素）
+- [P0　自然環境を歩いて確かめる](#phase-0)（21要素）
 - [P1　一人の身体と持ち物](#phase-1)（39要素）
 - [P2　家と店を歩いて往復する](#phase-2)（43要素）
 - [P3　人物を選び、家庭で暮らす](#phase-3)（42要素）
-- [P4　学び、働き、資源を育てる](#phase-4)（53要素）
+- [P4　学び、働き、資源を育てる](#phase-4)（32要素）
 - [P5　図面から家具・建物・車を作る](#phase-5)（52要素）
 - [P6　店・企業と交通を運営する](#phase-6)（29要素）
 - [P7　競技・公演・作品を共有する](#phase-7)（24要素）
@@ -20,6 +21,11 @@
 ## 準備00　LifeRPを単体で起動する
 
 - **[00　LifeRPを単体で起動する](../bootstrap.md)**　[LifeRPの配布JAR](runtime.md#e-8868ef1715)、[保存地点の目印](runtime.md#e-f8149a9bf5)
+
+<a id="phase-0"></a>
+## P0　自然環境を歩いて確かめる
+
+- **[09.1　一つの流域の自然環境を歩く](../development-order.md#u09-1)**　[流域](nature.md#e-3d1e816c4f)、[地質](nature.md#e-b902247830)、[標高と高低差](nature.md#e-5a502058d0)、[斜面の傾斜](nature.md#e-21f58988cf)、[地形の起伏と谷筋](nature.md#e-275ec75601)、[河川の水位](nature.md#e-bb0b6fcd3a)、[海岸の潮位](nature.md#e-e493d31225)、[湿地と岸辺](nature.md#e-7f50d497e5)、[資源・鉱床の分布](nature.md#e-76cb58804e)、[地域の気候](nature.md#e-8ce623e119)、[季節と生物季節](nature.md#e-1efa3da639)、[天候の観測と予報](nature.md#e-95a6109d1d)、[降雨と雨よけ](nature.md#e-216d0985b5)、[降雪と積雪](nature.md#e-02c5e99301)、[外気温](nature.md#e-96e89d7748)、[風向・風の強さ](nature.md#e-366d06c833)、[空気の湿度](nature.md#e-f530f46a3c)、[日照と日陰](nature.md#e-3c5ecf67dc)、[微気候](nature.md#e-c04cfcc461)、[凍結と融解](nature.md#e-fb8b277984)、[蒸発](nature.md#e-95fc09273e)
 
 <a id="phase-1"></a>
 ## P1　一人の身体と持ち物
@@ -74,7 +80,6 @@
 - **[07.5　次の進路を選ぶ](../development-order.md#u07-5)**　[進路希望](daily.md#e-631b1b49c8)、[補習日程](daily.md#e-0f18225b47)
 - **[08.1　一勤務を終えて賃金を受け取る](../development-order.md#u08-1)**　[勤務記録](craft.md#e-80046a44a2)、[役割を選び直す自由](experience.md#e-7d06a2c539)
 - **[08.2　受注した部材を加工する](../development-order.md#u08-2)**　[素材の加工面](craft.md#e-30c803eb18)、[端材](craft.md#e-d0fb7623a0)、[製造ロット](craft.md#e-1146fcb28e)、[部材と完成品の質量](craft.md#e-fdc2b96e27)、[製品一個の製造原価](craft.md#e-6dc24c2e2e)、[加工中の素材温度](craft.md#e-7d09a1a25e)、[熱の受け渡し量](craft.md#e-70bd90b0d1)、[素材の組成](craft.md#e-d3fbb2d554)、[摩耗の進み](craft.md#e-e8f835464c)、[工程途中での職人の引き継ぎ](craft.md#e-54a87ddfcb)、[中断した作業の再開点](runtime.md#e-1fb5242ea8)
-- **[09.1　一つの流域を観察する](../development-order.md#u09-1)**　[流域](nature.md#e-3d1e816c4f)、[地質](nature.md#e-b902247830)、[標高と高低差](nature.md#e-5a502058d0)、[斜面の傾斜](nature.md#e-21f58988cf)、[地形の起伏と谷筋](nature.md#e-275ec75601)、[河川の水位](nature.md#e-bb0b6fcd3a)、[海岸の潮位](nature.md#e-e493d31225)、[湿地と岸辺](nature.md#e-7f50d497e5)、[資源・鉱床の分布](nature.md#e-76cb58804e)、[地域の気候](nature.md#e-8ce623e119)、[季節と生物季節](nature.md#e-1efa3da639)、[天候の観測と予報](nature.md#e-95a6109d1d)、[降雨と雨よけ](nature.md#e-216d0985b5)、[降雪と積雪](nature.md#e-02c5e99301)、[外気温](nature.md#e-96e89d7748)、[風向・風の強さ](nature.md#e-366d06c833)、[空気の湿度](nature.md#e-f530f46a3c)、[日照と日陰](nature.md#e-3c5ecf67dc)、[微気候](nature.md#e-c04cfcc461)、[凍結と融解](nature.md#e-fb8b277984)、[蒸発](nature.md#e-95fc09273e)
 - **[09.2　一つの一次産品を収穫する](../development-order.md#u09-2)**　[作物の生育](nature.md#e-856853eb6a)、[土壌の保水と根域](nature.md#e-f91bd47089)
 - **[09.3　一種の野生動物を生息地で観察する](../development-order.md#u09-3)**　[動物の骨格](nature.md#e-c147afc51b)、[生息場所](nature.md#e-b674bdf45b)
 - **[09.4　一頭の飼育を引き受ける](../development-order.md#u09-4)**　[飼育当番](nature.md#e-bded2f78df)

@@ -4,7 +4,9 @@ Minecraft RP Ecosystem V2 の生活RPを、単体で導入して遊べるMODと�
 
 **[世界・人物・ものづくり・ゲーム体験の要素を探す](docs/elements/README.md)**　地形、気候、温度、住民の感情、製品の品質、遊びやすさを個別に引ける。袖口や座板などの部品も、同じ目次から担当仕様と確認方法を開ける。
 
-[開発順の全体図（準備00とP1〜P10）](docs/plan.md)　最初に[00の起動・保存の仕様](docs/bootstrap.md)を読み、並行して[01.1の試着画面と肩・肘・袖口の図](docs/specs/01.1-character-jacket.md)で最初の見本を検討する。
+**[準備00と5段階の制作計画](docs/plan.md)**　各フェーズで遊べる場面、採用条件、次に渡す現物を確認できる。[全331要素のフェーズ別対応](docs/elements/by-phase.md)
+
+最初に[00の起動・保存の仕様](docs/bootstrap.md)を読み、並行して[01.1の試着画面と肩・肘・袖口の図](docs/specs/01.1-character-jacket.md)で最初の見本を検討する。
 
 ## 今どこにいるか
 

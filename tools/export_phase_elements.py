@@ -87,7 +87,9 @@ def render():
         for spec in specs:
             target, unit_title = units[spec]
             links = "、".join(elements[spec]) or "個別の制作要素は未登録"
-            body.append(f"- **[{spec}　{unit_title}]({target})**　{links}")
+            stage_page = spec.split(".")[0]
+            stages = f"../element-phases/{stage_page}.md#unit-{spec.replace('.', '-')}"
+            body.append(f"- **[{spec}　{unit_title}]({target})** · [実装する順番]({stages})　{links}")
     return "\n".join(head + body) + "\n"
 
 

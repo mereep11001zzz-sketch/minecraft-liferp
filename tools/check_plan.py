@@ -3,6 +3,8 @@ from collections import Counter
 from pathlib import Path
 import re
 
+from check_element_phases import check_element_phases
+
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 
@@ -59,3 +61,4 @@ def check():
 
 if __name__ == "__main__":
     check()
+    check_element_phases()

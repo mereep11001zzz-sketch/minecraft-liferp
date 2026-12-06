@@ -13,7 +13,7 @@ SPEC = re.compile(r'\[([\d.]+)\]\(\.\./(bootstrap\.md|development-order\.md#u[\d
 
 
 def read_phases():
-    phase_by_spec = {"00": "準備00"}
+    phase_by_spec = {"00": "P0"}
     for line in (DOCS.parent / "development-order.md").read_text(encoding="utf-8").splitlines():
         if match := re.match(r"^## (P\d+)　", line):
             phase = match[1]

@@ -9,7 +9,9 @@ from export_elements import read_phases
 
 DOCS = DIRECTORY.parent
 OUT = DOCS / "phase-register"
-PLAN_ROW = re.compile(r"^\| \[(00|P\d+)　([^\]]+)\]\([^)]+\)(?:（[\d–]+）)? \| ([^|]+) \| ([^|]+) \|$")
+PLAN_ROW = re.compile(r"^\| \[(P\d+)　([^\]]+)\]\([^)]+\)(?:（[\d–]+）)? \| ([^|]+) \| ([^|]+) \|$")
+# Ownership stays in technical specification 00; execution belongs to these two terrain steps.
+TERRAIN_CHECKS = {"00-01": "09.1-01", "00-02": "09.1-07"}
 ADDON_GUIDES = {
     "Robot RP": "一機を立たせ、一品をつかんで置く。操縦を交代しても同じ機体と品物が残るところを確かめる。",
     "SF RP": "一つの港で一隻に乗降する。旅客と一荷の所在を保存・再開してから船内生活へ進む。",
@@ -41,7 +43,6 @@ def read_register():
     phases["ADD"] = dict(name="任意の追加Mod", acceptance="選んだ追加Modで最初の一場面を通し、保存・再開できる。",
                          handoff="対応するLifeRP版、追加Modの版、選んだ機能の実機記録。", steps=[], sources=[])
     owners = read_phases()
-    owners["00"] = "00"
     if list(phases) != list(dict.fromkeys(owners.values())) + ["ADD"]:
         raise ValueError("Phase overview and development order disagree")
 
@@ -59,7 +60,14 @@ def read_register():
                 by_spec[spec].append(uid)
     if set(by_spec) != set(owners):
         raise ValueError("Missing or extra specifications in step tables")
-    order = [uid for spec in owners for uid in by_spec[spec]]
+    if set(by_spec.pop("00")) != set(TERRAIN_CHECKS):
+        raise ValueError("Assign each technical check to a terrain step")
+    for check, uid in TERRAIN_CHECKS.items():
+        technical = steps.pop(check)
+        terrain = steps[uid]
+        terrain["elements"].extend(technical["elements"])
+        terrain["element_md"] = "、".join(f"[{name}](../elements/{target})" for name, target in terrain["elements"])
+    order = [uid for spec in owners if spec != "00" for uid in by_spec[spec]]
     rank = {uid: i for i, uid in enumerate(order)}
     insertions = defaultdict(list)
     moved = set()
@@ -137,7 +145,7 @@ def overview(phases):
     source_count = sum(len(data["sources"]) for data in phases.values())
     addons = len(phases["ADD"]["sources"])
     lines = ["# LifeRP　全要素のフェーズ別開発順", "",
-             "最初のゲーム内容は一つの自然な流域。次に、同じ土地で一人の身体と一着の上着を仕上げる。"
+             "最初のゲーム内容は一つの自然な流域。その地形を初めて歩くときに起動を、雨の途中で流域に戻るときに保存・再開を開発側で確認する。次に、同じ土地で一人の身体と一着の上着を仕上げる。"
              "各リンクを開くと、そのフェーズで作る全工程、対象の要素名、実機の合格条件、照合する元の設計記録を順に読める。", "",
              f"**{n}の制作要素を{len(all_steps)}工程に配置。** 基本{modes['基本']}工程、条件付き{modes['条件付き']}工程。"
              f"元の設計記録は{source_count}件で、本体が主担当の{source_count-addons}件と追加Modが主担当の{addons}件を主担当の表に一度ずつ掲載した。両者が分担する記録は関係するフェーズからも参照できる。"
@@ -150,7 +158,7 @@ def overview(phases):
         lines.append(f"| [{key}　{data['name']}]({filename(key)}) | {span} | {modes['基本'] or '—'} | "
                      f"{modes['条件付き'] or '—'} | {elements or '—'} | {len(data['sources'])} |")
     lines.extend(["", "## Codexに渡す一件", "",
-                  "この表は実際に着手する順番を示す。[主担当別の索引](../elements/by-phase.md)は仕様を管理する分野で引ける。たとえば、自然環境の担当21要素のうち、最初の流域で扱うのは8要素。残りは街路・栽培・航路・給水など対応する遊びで扱う。", "",
+                  "この表は実際に着手する順番を示す。[主担当別の索引](../elements/by-phase.md)は仕様を管理する分野で引ける。P0の7工程には自然環境8要素と、同じ試験で使う技術確認2要素が含まれる。自然環境の残りは街路・栽培・航路・給水など対応する遊びで扱う。", "",
                   "1. 現在のフェーズを開き、上から一行を選ぶ。通番はこの計画での順番、枝番号は仕様・受入記録に残す固定ID。条件付きの行は、その地形・設備・遊びを今回採用した場合に開く。",
                   "2. 枝番号から担当仕様を開き、プレイヤーの操作、見比べる現物と条件、失敗・取消・再開の結果を決める。モデル・テクスチャはMinecraftのスタイルガイドに沿って通常の距離と同じ光でバニラ素材の隣に置く。動作は接触する瞬間と元に戻るまでを見る。",
                   "3. 設計と見本を採用した一行をCodexが実装する。同じ場面で今回の変化と直前の合格例を確かめ、ビルド・セーブ・比較記録を残す。けーくんがその版を遊んで採用したら次へ進む。",
@@ -201,7 +209,7 @@ def phase_page(key, data, phases):
 def addon_page(phases):
     data = phases["ADD"]
     lines = ["# ADD　任意の追加Mod", "", "[全フェーズ](README.md) · [LifeRP単体の配布条件](p10.md)", "",
-             "LifeRPだけで起動・保存し、単体で暮らせることを00からP10まで通す。Robot RP・SF RP・Fantasy RPは遊びたいものだけを追加する。"
+             "LifeRPだけで起動・保存し、単体で暮らせることをP0からP10まで通す。Robot RP・SF RP・Fantasy RPは遊びたいものだけを追加する。"
              "各追加Modの設計では使う本体機能と対応版を確定し、配布時に18.4の接続条件と合わせる。"
              "各グループの最初の場面は開発順の案。共通・複合の項目は扱う追加Modを選び、組み合わせが必要な場面で併用して試す。", "",
              f"**追加Mod主担当の元記録は{len(data['sources'])}件。** 本体側を共有する項目には、原文の分担と本体の代表仕様を示す。"]
@@ -217,7 +225,14 @@ def addon_page(phases):
 
 def export(check=False):
     phases = read_register()
-    pages = {"README.md": overview(phases), "addons.md": addon_page(phases)}
+    pages = {
+        "README.md": overview(phases),
+        "addons.md": addon_page(phases),
+        "00.md": ["# 起動・保存を確認する場面", "",
+                  "最初の制作フェーズは[P0・自然環境](p0.md)。高台から川岸まで歩く工程で起動を、"
+                  "同じ流域に戻って雨の観測を再開する工程で保存を確認する。", "",
+                  "[フェーズ別の開発順](README.md) · [開発側の確認手順](../bootstrap.md)"],
+    }
     pages.update({filename(k): phase_page(k, data, phases) for k, data in phases.items() if k != "ADD"})
     for name, lines in pages.items():
         path = OUT / name
@@ -227,7 +242,7 @@ def export(check=False):
                 raise ValueError(f"Outdated {path}; run tools/export_phase_register.py")
         else:
             path.write_text(content)
-    print(f"{len(pages)} chronological phase pages {'verified' if check else 'generated'}")
+    print(f"{len(pages)} phase register files {'verified' if check else 'generated'}")
 
 
 if __name__ == "__main__":

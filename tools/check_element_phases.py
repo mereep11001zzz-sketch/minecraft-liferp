@@ -7,7 +7,7 @@ from export_phase_elements import collect_elements
 
 DIRECTORY = DOCS.parent / "element-phases"
 OWNER = re.compile(r'^<a id="unit-([\d-]+)"></a>$')
-STEP = re.compile(r'^\| <a id="step-([\d-]+)"></a>\*\*([\d.]+)-(\d+)　([^*|]+)\*\*（(基本|条件付き)） \| ([^|]+) \| ([^|]+) \|$')
+STEP = re.compile(r'^\| <a id="step-([\d-]+)"></a>\*\*([\d.]+)-(\d+)　([^*|]+)\*\*（(基本|条件付き|内部確認)） \| ([^|]+) \| ([^|]+) \|$')
 LINK = re.compile(r'\[([^\]]+)\]\(\.\./elements/([\w-]+\.md#e-[\w-]+)\)')
 
 def check_element_phases():
@@ -38,6 +38,8 @@ def check_element_phases():
                 raise ValueError(f"Step out of order: {anchor}")
             last_number = int(number)
             seen_steps.add(anchor)
+            if (mode == "内部確認") != (spec == "00"):
+                raise ValueError(f"Misclassified internal check: {anchor}")
             counts[mode] += 1
             owners_with_steps.add(spec)
             if not criterion.strip():
@@ -54,7 +56,8 @@ def check_element_phases():
     for expected_text in [f"全{sum(assigned.values())}要素", f"基本{counts['基本']}段階", f"条件付き{counts['条件付き']}段階"]:
         if expected_text not in index:
             raise ValueError(f"Update element-phases/README.md to include {expected_text}")
-    print(f"{len(seen_steps)} implementation steps; {sum(assigned.values())} elements verified")
+    print(f"{counts['基本'] + counts['条件付き']} implementation steps, {counts['内部確認']} embedded checks; "
+          f"{sum(assigned.values())} elements verified")
 
 if __name__ == "__main__":
     check_element_phases()

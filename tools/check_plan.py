@@ -18,7 +18,7 @@ def check():
     order = read("development-order.md")
     index = read("liferp-design.md")
     plan = read("plan.md")
-    seen = {"00"}
+    seen = set()
     units = {}
     ranges = {}
     edges = 0
@@ -40,7 +40,10 @@ def check():
         if f'id="u{unit.replace(".", "-")}"' not in line:
             raise ValueError(f"Missing anchor for {unit}")
         required = re.findall(r"\[([\d.]+)\]", direct)
-        if not required or set(required) - seen or len(set(required)) != len(required):
+        first = not units
+        if first and (unit != "09.1" or phase != "P0" or required):
+            raise ValueError("The first specification must be terrain, with no prerequisite")
+        if (not first and not required) or set(required) - seen or len(set(required)) != len(required):
             raise ValueError(f"Missing, repeated or later prerequisite of {unit}: {required}")
         seen.add(unit)
         units[unit] = phase
@@ -57,7 +60,7 @@ def check():
         r"^\| \[(P\d+)　[^\]]+\]\(development-order.md#p\d+\)（(\d+)–(\d+)）", plan, re.M)]
     if expected != shown:
         raise ValueError("The overview's phase ranges differ from the development order")
-    print(f"{len(units)} items, {len(ranges)} phases plus 00, {edges} dependencies verified")
+    print(f"{len(units)} items, {len(ranges)} phases, {edges} dependencies verified")
 
 
 if __name__ == "__main__":

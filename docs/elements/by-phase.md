@@ -4,8 +4,7 @@
 
 334要素を、各要素を受け持つ親仕様の発注順に並べた。たとえば海岸の潮位は自然環境09.1に属するのでP0欄に載る。実際にどのフェーズで扱うか、どの場面で試すかは開発台帳で確認する。各要素名からは確認方法・組み合わせる仕様・追加設計案を引ける。
 
-- [準備00　LifeRPを単体で起動する](#phase-00)（2要素）
-- [P0　自然環境を歩いて確かめる](#phase-0)（21要素）
+- [P0　自然環境を歩いて確かめる](#phase-0)（23要素）
 - [P1　一人の身体と持ち物](#phase-1)（39要素）
 - [P2　家と店を歩いて往復する](#phase-2)（43要素）
 - [P3　人物を選び、家庭で暮らす](#phase-3)（42要素）
@@ -17,15 +16,12 @@
 - [P9　成熟した二地区を生成する](#phase-9)（8要素）
 - [P10　長期生活・更新・単体配布](#phase-10)（14要素）
 
-<a id="phase-00"></a>
-## 準備00　LifeRPを単体で起動する
-
-- **[00　LifeRPを単体で起動する](../bootstrap.md)** · [実装する順番](../element-phases/00.md#unit-00)　[LifeRPの配布JAR](runtime.md#e-8868ef1715)、[保存地点の目印](runtime.md#e-f8149a9bf5)
-
 <a id="phase-0"></a>
 ## P0　自然環境を歩いて確かめる
 
 - **[09.1　一つの流域の自然環境を歩く](../development-order.md#u09-1)** · [実装する順番](../element-phases/09.md#unit-09-1)　[流域](nature.md#e-3d1e816c4f)、[地質](nature.md#e-b902247830)、[標高と高低差](nature.md#e-5a502058d0)、[斜面の傾斜](nature.md#e-21f58988cf)、[地形の起伏と谷筋](nature.md#e-275ec75601)、[河川の水位](nature.md#e-bb0b6fcd3a)、[海岸の潮位](nature.md#e-e493d31225)、[湿地と岸辺](nature.md#e-7f50d497e5)、[資源・鉱床の分布](nature.md#e-76cb58804e)、[地域の気候](nature.md#e-8ce623e119)、[季節と生物季節](nature.md#e-1efa3da639)、[天候の観測と予報](nature.md#e-95a6109d1d)、[降雨と雨よけ](nature.md#e-216d0985b5)、[降雪と積雪](nature.md#e-02c5e99301)、[外気温](nature.md#e-96e89d7748)、[風向・風の強さ](nature.md#e-366d06c833)、[空気の湿度](nature.md#e-f530f46a3c)、[日照と日陰](nature.md#e-3c5ecf67dc)、[微気候](nature.md#e-c04cfcc461)、[凍結と融解](nature.md#e-fb8b277984)、[蒸発](nature.md#e-95fc09273e)
+<a id="phase-00"></a>
+- **[00　P0で使う開発環境と再参加の確認手順](../bootstrap.md)** · [P0の内部確認](../element-phases/00.md#unit-00)　[LifeRPの配布JAR](runtime.md#e-8868ef1715)、[保存地点の目印](runtime.md#e-f8149a9bf5)
 
 <a id="phase-1"></a>
 ## P1　一人の身体と持ち物

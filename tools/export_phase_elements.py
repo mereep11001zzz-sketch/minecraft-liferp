@@ -54,7 +54,7 @@ def render():
     phase_by_spec = read_phases()
     elements = collect_elements(phase_by_spec)
     bootstrap_title = bootstrap.splitlines()[0].removeprefix("# 00　")
-    phases = {"準備00": ("phase-00", bootstrap_title)}
+    phases = {}
     for anchor, phase, title in re.findall(r'<a id="(p\d+)"></a>\n## (P\d+)　(.+)', order):
         if anchor != phase.lower():
             raise ValueError(f"Incorrect phase anchor for {phase}")
@@ -81,6 +81,9 @@ def render():
     body = []
     for phase, (anchor, title) in phases.items():
         specs = [spec for spec, owner_phase in phase_by_spec.items() if owner_phase == phase]
+        if "00" in specs:
+            specs.remove("00")
+            specs.append("00")
         phase_count = sum(len(elements[spec]) for spec in specs)
         head.append(f"- [{phase}　{title}](#{anchor})（{phase_count}要素）")
         body.extend(["", f'<a id="{anchor}"></a>', f"## {phase}　{title}", ""])
@@ -89,7 +92,10 @@ def render():
             links = "、".join(elements[spec]) or "個別の制作要素は未登録"
             stage_page = spec.split(".")[0]
             stages = f"../element-phases/{stage_page}.md#unit-{spec.replace('.', '-')}"
-            body.append(f"- **[{spec}　{unit_title}]({target})** · [実装する順番]({stages})　{links}")
+            label = "P0の内部確認" if spec == "00" else "実装する順番"
+            if spec == "00":
+                body.append('<a id="phase-00"></a>')
+            body.append(f"- **[{spec}　{unit_title}]({target})** · [{label}]({stages})　{links}")
     return "\n".join(head + body) + "\n"
 
 

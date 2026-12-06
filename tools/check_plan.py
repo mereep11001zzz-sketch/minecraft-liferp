@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 
 from check_element_phases import check_element_phases
+from export_phase_register import export as export_phase_register
 
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
@@ -62,3 +63,4 @@ def check():
 if __name__ == "__main__":
     check()
     check_element_phases()
+    export_phase_register(check=True)

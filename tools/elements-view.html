@@ -1,0 +1,115 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LifeRP 制作要素索引</title><style>
+:root{--ink:#172c29;--tint:#295d52;--paper:#faf7ef;--line:#d1d6c7;--muted:#506058;--head:#214c42;--accent:#becc92;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+main,.head{max-width:58rem;margin:auto}
+.head{padding:1.8rem 1.2rem 1.7rem}
+header{background:var(--head);color:#faf8e9}
+.title-top{margin:0 0 .1rem;font-size:.85rem;letter-spacing:.08em;color:#e0edca}
+h1{font-size:clamp(1.9rem,5vw,3.05rem);margin:0;line-height:1.3}
+header p{margin:.48rem 0 0}
+main{padding:.9rem 1.2rem 2rem}
+a{color:#146157;text-underline-offset:.18em}
+label{font-weight:700;font-size:.88rem;display:block;margin-bottom:.2rem}
+.controls{display:grid;gap:.7rem;grid-template-columns:minmax(9rem,1.6fr) minmax(7rem,1fr)}
+input,select,button{font:inherit;color:var(--ink)}
+input,select{background:#fffef9;border:1px solid #869589;border-radius:.42rem;padding:.55rem;width:100%;min-height:44px}
+.example{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.example button{border:1px solid #8c9b89;background:#f4f0df;border-radius:1rem;padding:.3rem .8rem;cursor:pointer}
+.example button:hover,button:focus-visible{background:#dee9cd}
+.result{margin:.8rem 0;color:var(--muted);font-size:.92rem}
+.entry{border-bottom:1px solid var(--line);padding:.6rem 0 .72rem}
+.entry strong{display:block;font-size:1.07rem}
+.entry p{margin:.1rem 0}
+.entry footer{font-size:.86rem;color:var(--muted)}
+.entry footer a{display:inline-block;padding:.08rem .13rem}
+h2{margin:1.3rem 0 .2rem;color:var(--tint);font-size:1.4rem;border-bottom:3px solid var(--tint);padding-bottom:.2rem}
+.group{margin-top:1rem}
+.group h3{padding:.25rem .5rem;margin:0;background:#e9eddd;color:#344c40;font-size:1.04rem}
+.foot{border-top:1px solid var(--line);margin-top:1.5rem;padding:.8rem 0;color:var(--muted)}
+[hidden]{display:none!important}
+.nojs{background:#f6efd6;padding:.5rem}
+.onlyjs{display:none}
+body.ready .onlyjs{display:block}
+.controls.onlyjs{display:none}
+body.ready .controls.onlyjs{display:grid}
+.example.onlyjs{display:none}
+body.ready .example.onlyjs{display:flex}
+@media(max-width:480px){.head{padding:1.2rem 1rem 1.25rem}
+main{padding:.85rem .95rem}
+.controls{grid-template-columns:1fr}
+.entry{padding:.7rem 0}
+.example button{min-height:40px}
+h1{font-size:1.9rem}}:focus-visible{outline:3px solid #ac672a;outline-offset:2px}
+@media print{.onlyjs,.nojs,.foot{display:none!important}
+.entry{break-inside:avoid}
+header{background:none;color:#141414}
+.title-top{color:#141414}}
+</style>
+</head>
+<body>
+<header><div class="head"><p class="title-top">Minecraft LifeRP</p><h1>制作要素を探す</h1><p>部品・動作・状態を選ぶと、見比べる箇所と担当する仕様が分かる。</p></div></header>
+<main>
+<div class="controls onlyjs"><div><label for="q">要素名・キーワード・仕様番号</label><input id="q" type="search" placeholder="例　袖口、座板、11.3"></div><div><label for="s">対象を選ぶ</label><select id="s"><option value="">すべての対象</option>
+{{OPTIONS}}
+</select></div></div><div class="example onlyjs"><button type="button" data-q="袖">袖</button><button type="button" data-q="座板">座板</button><button type="button" data-q="蝶番">蝶番</button><button type="button" data-q="前輪">前輪</button><button type="button" data-q="記憶">記憶</button><button type="button" id="reset">すべて表示</button></div><noscript><p class="nojs">このページの検索で要素名や仕様番号を探せます。</p></noscript><p class="result" role="status" aria-live="polite" id="status"></p>
+{{SECTIONS}}
+<p class="foot">採用する造形・寸法・性能値は、各仕様の原本と実機結果に結び付ける。<a href="https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/main/docs/elements/README.md">GitHubの要素索引</a></p></main>
+<script>
+const query = document.querySelector('#q');
+const category = document.querySelector('#s');
+const status = document.querySelector('#status');
+const normalize = text => text.normalize('NFKC').toLowerCase().trim();
+
+const shelves = Array.from(document.querySelectorAll('.shelf'), element => {
+  const shelfTitle = element.querySelector('h2').textContent;
+  const groups = Array.from(element.querySelectorAll('.group'), group => {
+    const groupTitle = group.querySelector('h3').textContent;
+    const entries = Array.from(group.querySelectorAll('.entry'), entry => ({
+      element: entry,
+      terms: normalize([shelfTitle, groupTitle, entry.textContent].join(' '))
+    }));
+    return { element: group, entries };
+  });
+  return { element, groups };
+});
+
+function filter() {
+  const terms = normalize(query.value).split(/\s+/).filter(Boolean);
+  let total = 0;
+  for (const shelf of shelves) {
+    const matchesCategory = !category.value || category.value === shelf.element.dataset.s;
+    let shelfCount = 0;
+    for (const group of shelf.groups) {
+      let groupCount = 0;
+      for (const entry of group.entries) {
+        const show = matchesCategory && terms.every(word => entry.terms.includes(word));
+        entry.element.hidden = !show;
+        if (show) groupCount++;
+      }
+      group.element.hidden = groupCount === 0;
+      shelfCount += groupCount;
+    }
+    shelf.element.hidden = shelfCount === 0;
+    total += shelfCount;
+  }
+  status.textContent = total ? total + '件の制作要素'
+    : '該当する要素がありません。言葉を短くするか、対象を広げてください。';
+}
+
+function searchAll(value) {
+  query.value = value;
+  category.value = '';
+  filter();
+}
+query.addEventListener('input', filter);
+category.addEventListener('change', filter);
+for (const button of document.querySelectorAll('[data-q]')) {
+  button.addEventListener('click', () => searchAll(button.dataset.q));
+}
+document.querySelector('#reset').addEventListener('click', () => searchAll(''));
+document.body.classList.add('ready');
+filter();
+</script>
+</body>
+</html>

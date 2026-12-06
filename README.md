@@ -2,7 +2,9 @@
 
 Minecraft RP Ecosystem V2 の生活RPを、単体で導入して遊べるMODとして開発する。最初のプレイ体験は、既決の人物一人が上着一着を試し、着替え、保存して再参加できるところまで。将来のRobot RP・SF RP・Fantasy RPはLifeRPに追加できる構成にする。
 
-**[開発順の全体図（準備00とP1〜P10）](docs/plan.md)**　最初に[00の起動・保存の仕様](docs/bootstrap.md)を読み、並行して[01.1の試着画面と肩・肘・袖口の図](docs/specs/01.1-character-jacket.md)で最初の見本を検討する。
+**[部品・動作・状態から探す](docs/elements/README.md)**　上着の袖口、椅子の座板、扉の蝶番、住民の記憶など、直したい対象から設計と確認方法を開く。
+
+[開発順の全体図（準備00とP1〜P10）](docs/plan.md)　最初に[00の起動・保存の仕様](docs/bootstrap.md)を読み、並行して[01.1の試着画面と肩・肘・袖口の図](docs/specs/01.1-character-jacket.md)で最初の見本を検討する。
 
 ## 今どこにいるか
 

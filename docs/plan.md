@@ -2,7 +2,7 @@
 
 **Minecraft Java Edition 26.1.2／NeoForge 26.1.2.130／JDK 25。** 最初に遊ぶのは「一人が上着に袖を通し、その姿でワールドに戻る」場面。最初の生活圏は「家から店へ歩き、買った一品を持って帰る」小街区。LifeRPは単体で遊べる構成とし、Robot RP・SF RP・Fantasy RPは任意で追加する。
 
-[最初の技術仕様（00）](bootstrap.md) · [最初の図入り仕様（01.1）](specs/01.1-character-jacket.md) · [Codexへの渡し方](workflow.md)
+[要素名から設計を探す](elements/README.md) · [最初の技術仕様（00）](bootstrap.md) · [最初の図入り仕様（01.1）](specs/01.1-character-jacket.md) · [Codexへの渡し方](workflow.md)
 
 **開発順**は準備00の後に進むP1〜P10、**種類**は人物・家具・建築・交通などを探すための01〜18の分類。たとえば同じ交通の種類「11」でも、積荷の工房搬入はP5、宿への欠航振替はP6で扱う。
 

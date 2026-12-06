@@ -48,11 +48,11 @@ header{background:none;color:#141414}
 </style>
 </head>
 <body>
-<header><div class="head"><p class="title-top">Minecraft LifeRP</p><h1>制作要素を探す</h1><p>部品・動作・状態を選ぶと、見比べる箇所と担当する仕様が分かる。</p></div></header>
+<header><div class="head"><p class="title-top">Minecraft LifeRP</p><h1>制作要素を探す</h1><p>世界・住民・遊びの要素と元の設計記録を、名前・元ID・担当フェーズで探す。</p></div></header>
 <main>
-<div class="controls onlyjs"><div><label for="q">要素名・キーワード・仕様番号</label><input id="q" type="search" placeholder="例　袖口、座板、11.3"></div><div><label for="s">対象を選ぶ</label><select id="s"><option value="">すべての対象</option>
+<div class="controls onlyjs"><div><label for="q">要素名・元ID・担当フェーズ</label><input id="q" type="search" placeholder="例　外気温、PLAY-06、P4"></div><div><label for="s">対象を選ぶ</label><select id="s"><option value="">制作要素と元資料</option><option value="@elements">制作要素のみ</option><option value="@source">元資料のみ</option>
 {{OPTIONS}}
-</select></div></div><div class="example onlyjs"><button type="button" data-q="袖">袖</button><button type="button" data-q="座板">座板</button><button type="button" data-q="蝶番">蝶番</button><button type="button" data-q="前輪">前輪</button><button type="button" data-q="記憶">記憶</button><button type="button" id="reset">すべて表示</button></div><noscript><p class="nojs">このページの検索で要素名や仕様番号を探せます。</p></noscript><p class="result" role="status" aria-live="polite" id="status"></p>
+</select></div></div><div class="example onlyjs"><button type="button" data-q="地形">地形</button><button type="button" data-q="気候">気候</button><button type="button" data-q="温度">温度</button><button type="button" data-q="感情">感情</button><button type="button" data-q="品質">品質</button><button type="button" data-q="ゲーム体験">ゲーム体験</button><button type="button" id="reset">すべて表示</button></div><noscript><p class="nojs">このページの検索で要素名や仕様番号を探せます。</p></noscript><p class="result" role="status" aria-live="polite" id="status"></p>
 {{SECTIONS}}
 <p class="foot">採用する造形・寸法・性能値は、各仕様の原本と実機結果に結び付ける。<a href="https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/main/docs/elements/README.md">GitHubの要素索引</a></p></main>
 <script>
@@ -62,28 +62,34 @@ const status = document.querySelector('#status');
 const normalize = text => text.normalize('NFKC').toLowerCase().trim();
 
 const shelves = Array.from(document.querySelectorAll('.shelf'), element => {
-  const shelfTitle = element.querySelector('h2').textContent;
+  const shelfTitle = normalize(element.querySelector('h2').textContent);
   const groups = Array.from(element.querySelectorAll('.group'), group => {
     const groupTitle = group.querySelector('h3').textContent;
     const entries = Array.from(group.querySelectorAll('.entry'), entry => ({
       element: entry,
-      terms: normalize([shelfTitle, groupTitle, entry.textContent].join(' '))
+      terms: normalize([groupTitle, entry.textContent].join(' '))
     }));
     return { element: group, entries };
   });
-  return { element, groups };
+  return { element, groups, title: shelfTitle };
 });
 
 function filter() {
   const terms = normalize(query.value).split(/\s+/).filter(Boolean);
-  let total = 0;
+  let elements = 0;
+  let sources = 0;
   for (const shelf of shelves) {
-    const matchesCategory = !category.value || category.value === shelf.element.dataset.s;
+    const source = shelf.element.dataset.kind === 'source';
+    const matchesCategory = !category.value || category.value === shelf.element.dataset.s
+      || category.value === (source ? '@source' : '@elements');
     let shelfCount = 0;
     for (const group of shelf.groups) {
       let groupCount = 0;
       for (const entry of group.entries) {
-        const show = matchesCategory && terms.every(word => entry.terms.includes(word));
+        const show = matchesCategory && terms.every(word => {
+          if (/^p\d+$/.test(word)) return entry.terms.includes('担当 ' + word + ' ·');
+          return shelf.title === word || entry.terms.includes(word);
+        });
         entry.element.hidden = !show;
         if (show) groupCount++;
       }
@@ -91,9 +97,10 @@ function filter() {
       shelfCount += groupCount;
     }
     shelf.element.hidden = shelfCount === 0;
-    total += shelfCount;
+    if (source) sources += shelfCount;
+    else elements += shelfCount;
   }
-  status.textContent = total ? total + '件の制作要素'
+  status.textContent = elements || sources ? '制作要素 ' + elements + '件 ／ 元資料 ' + sources + '件'
     : '該当する要素がありません。言葉を短くするか、対象を広げてください。';
 }
 

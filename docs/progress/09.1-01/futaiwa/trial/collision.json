@@ -1,0 +1,75 @@
+{
+  "width": 112,
+  "length": 128,
+  "subcolumns_per_m": 32,
+  "y_units_per_m": 256,
+  "route_m": 75.6942827,
+  "support_drop_m": 20.64551259999999,
+  "pointwise_extrema": {
+    "basin": {
+      "cell_x": 111,
+      "cell_z": 119,
+      "subcolumn": [
+        1,
+        0
+      ],
+      "limit_x": 111.0625,
+      "limit_z": 119.03125,
+      "visual_y": 49.177734375,
+      "collision_y": 49.234375,
+      "collision_minus_surface_m": 0.056640625
+    },
+    "path_distance_le_1_5m": {
+      "cell_x": 44,
+      "cell_z": 73,
+      "subcolumn": [
+        14,
+        29
+      ],
+      "limit_x": 44.46875,
+      "limit_z": 73.9375,
+      "visual_y": 70.87315797805786,
+      "collision_y": 70.890625,
+      "collision_minus_surface_m": 0.017467021942138672
+    },
+    "shoulder_overlapping_cells": {
+      "cell_x": 37,
+      "cell_z": 76,
+      "subcolumn": [
+        30,
+        21
+      ],
+      "limit_x": 37.9375,
+      "limit_z": 76.65625,
+      "visual_y": 72.08168458938599,
+      "collision_y": 72.06640625,
+      "collision_minus_surface_m": -0.015278339385986328
+    },
+    "gravel_overlapping_cells": {
+      "cell_x": 65,
+      "cell_z": 85,
+      "subcolumn": [
+        31,
+        0
+      ],
+      "limit_x": 66.0,
+      "limit_z": 85.0,
+      "visual_y": 65.0,
+      "collision_y": 64.99609375,
+      "collision_minus_surface_m": -0.00390625
+    },
+    "shelf_overlapping_cells": {
+      "cell_x": 67,
+      "cell_z": 86,
+      "subcolumn": [
+        0,
+        1
+      ],
+      "limit_x": 67.03125,
+      "limit_z": 86.0625,
+      "visual_y": 64.802734375,
+      "collision_y": 64.80859375,
+      "collision_minus_surface_m": 0.005859375
+    }
+  }
+}

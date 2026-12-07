@@ -1,0 +1,3 @@
+# Preserve the bytes of packaged mod resources across Git checkout settings.
+src/main/resources/** -text whitespace=cr-at-eol
+gradlew text eol=lf

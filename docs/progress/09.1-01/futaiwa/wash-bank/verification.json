@@ -1,0 +1,376 @@
+{
+  "start_progress": "023ee504987ffcd4a16b237c4a1ff3ad2507698f",
+  "visual_source": "537785b08d213e50da8cfbaa98aa46595364e335",
+  "photos_from_clean_replay": {
+    "wash-bank.png": "8591d229e163f27b5ec953f07d1147a1b3e7516ae6b2cd2f6f63277a06abd2fe",
+    "materials.png": "e5494bdef168e3ac15e5a78ed55291515a0ce16045ab9a3991aca4e03703e3ca"
+  },
+  "bank_camera": {
+    "cam": [
+      62.7,
+      66.6887484741211,
+      91.25,
+      -147,
+      8
+    ],
+    "vfov": 70
+  },
+  "scene": {
+    "source": "537785b08d213e50da8cfbaa98aa46595364e335",
+    "world_m_per_block": 1,
+    "fixed": {
+      "terrain_tree_and_nonrush_visual_vertices": "c24923832f81a67ba88b2fa3762281fa4247ed1a417124f674c6d0653a56f886",
+      "water_all_attributes": "e5a7d35eb6fc2db79992cf0227e19564245b0789e3cc5cf240ccb6ce778729a4",
+      "sun_vector": "fefc415a3ce0f7dc5e70f2bf30e68cfd381fc20dab02c4647404b0cd1d746083",
+      "basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+      "route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+      "water_shader": "f86dad039b27bc86f2f8db30ae945f4cd1a6b92ae33958ce2f334dbe7072008b",
+      "sky_shader": "05939a7402442f835b92a018af6678384af4e53872ff26c455369f68e03eb406"
+    },
+    "photos": {
+      "bank": {
+        "before": "e207932eee2b79a3b385905bffbb6c563e583fd6569d4b788c5dfa9c36ca6fda",
+        "after": "53d5c731e9fb9f3bd86d8a47f07779f02ab0b8a31ff5014b705b94f946f93f43"
+      },
+      "saved-bank": {
+        "before": "a41151917f9ccb292ef286c0e18acaef298d91dec4660a1786330f6aaad0cf76",
+        "after": "2bb81cc80205d47143275eb8af8414374d134314c11b4fa6f07f723784316904"
+      },
+      "split": {
+        "before": "0bf07f7c5a91f247da9328dad828d10ccb30523c3e124f66fdead66660518db0",
+        "after": "0cf6a90e2129c30d0dc9aa8a11161eb7a3c11f599c4db710b656279f1babb578"
+      }
+    },
+    "survey_rows_before": 2927,
+    "survey_rows_after": 2925,
+    "local_rush_edits": {
+      "786": [
+        [
+          63.8845,
+          90.2828
+        ],
+        [
+          66.64,
+          89.38
+        ]
+      ],
+      "792": [
+        [
+          63.2416,
+          82.6995
+        ],
+        [
+          64.28,
+          81.54
+        ]
+      ],
+      "1147": [
+        [
+          65.4235,
+          83.3543
+        ],
+        null
+      ],
+      "2278": [
+        [
+          63.923,
+          88.9806
+        ],
+        null
+      ]
+    }
+  },
+  "footprint_and_rushes": {
+    "baseline": "537785b08d213e50da8cfbaa98aa46595364e335",
+    "units": "m",
+    "apron_plan_polygon_xz_m": [
+      [
+        63.35,
+        84.08
+      ],
+      [
+        65.5,
+        83.0
+      ],
+      [
+        66.32,
+        83.87
+      ],
+      [
+        67.38,
+        85.27
+      ],
+      [
+        67.46,
+        86.68
+      ],
+      [
+        66.67,
+        87.91
+      ],
+      [
+        65.22,
+        88.6
+      ],
+      [
+        63.67,
+        89.26
+      ],
+      [
+        63.08,
+        87.3
+      ],
+      [
+        63.1,
+        85.95
+      ]
+    ],
+    "apron_sample_pitch_m": 0.0625,
+    "apron_sampled_dry_freeboard_min_m": 0.0781,
+    "apron_sampled_points": 4938,
+    "approach_camera_xz": [
+      62.7,
+      91.25
+    ],
+    "work_stance_xz": [
+      67.35,
+      86.5
+    ],
+    "foot_side_m": 0.6,
+    "ingress_checked_first_and_last_xz": [
+      [
+        62.5081528,
+        86.3755095
+      ],
+      [
+        67.35,
+        86.5
+      ]
+    ],
+    "variants": {
+      "before": {
+        "grass_clumps": 2788,
+        "gravel_apron_roots": 2,
+        "plant_rectangles_entering_apron": 2,
+        "grass_to_camera_footprint_m_lower_bound": 0.5818,
+        "grass_to_work_stance_m_lower_bound": 1.1864,
+        "grass_to_swept_ingress_m_lower_bound": 1.1864,
+        "pockets": {
+          "upstream": [
+            {
+              "x": 63.6402,
+              "z": 81.2113,
+              "form": "rush",
+              "moisture": 0.4759,
+              "cell_slope": 0.1335,
+              "root_above_water_m": 0.0982
+            }
+          ],
+          "downstream": [
+            {
+              "x": 67.5809,
+              "z": 88.2958,
+              "form": "rush",
+              "moisture": 0.792,
+              "cell_slope": 0.2688,
+              "root_above_water_m": -0.0024
+            }
+          ]
+        }
+      },
+      "after": {
+        "grass_clumps": 2786,
+        "gravel_apron_roots": 0,
+        "plant_rectangles_entering_apron": 0,
+        "grass_to_camera_footprint_m_lower_bound": 0.5818,
+        "grass_to_work_stance_m_lower_bound": 1.1864,
+        "grass_to_swept_ingress_m_lower_bound": 1.1864,
+        "pockets": {
+          "upstream": [
+            {
+              "x": 63.6402,
+              "z": 81.2113,
+              "form": "rush",
+              "moisture": 0.4759,
+              "cell_slope": 0.1335,
+              "root_above_water_m": 0.0982
+            },
+            {
+              "x": 64.28,
+              "z": 81.54,
+              "form": "rush",
+              "moisture": 0.4803,
+              "cell_slope": 0.0563,
+              "root_above_water_m": 0.1138
+            }
+          ],
+          "downstream": [
+            {
+              "x": 67.5809,
+              "z": 88.2958,
+              "form": "rush",
+              "moisture": 0.792,
+              "cell_slope": 0.2688,
+              "root_above_water_m": -0.0024
+            },
+            {
+              "x": 66.64,
+              "z": 89.38,
+              "form": "rush",
+              "moisture": 0.6455,
+              "cell_slope": 0.2688,
+              "root_above_water_m": 0.0588
+            }
+          ]
+        }
+      }
+    },
+    "comments": [
+      "Plant distances use the projected bounding rectangle of both visible plant sprites, including transparent texels. Foot and camera widths are 0.60m squares.",
+      "The yellow/grey gravel bench was already free at the exact stance and along the narrow final recorded ingress before the revision.",
+      "Two dry brush clusters disappear and two move into the silty pockets. Other plants retain their original meshes. Root moisture and slope use the source cell values."
+    ]
+  },
+  "split_rock_only": {
+    "selection": "mat=5, 61<=x<=71,71<=z<=81, y > 70 - z/16; dry surface only.",
+    "views": {
+      "water-split": {
+        "wall_pixels": 10556,
+        "top_pixels": 72062,
+        "changed_rgb_pixels": 81551,
+        "changed_pixels_outside_local_dry_rock_projection": 0,
+        "adjacent_wall_top_pairs": 2020,
+        "mean_abs_Y_prime_jump": [
+          43.951,
+          18.74
+        ],
+        "median_abs_Y_prime_jump": [
+          47.124,
+          20.136
+        ],
+        "scale": "8-bit encoded-RGB luma; absolute differences across horizontal or vertical one-pixel pairs where a real vertical rock lip touches an upper face in the image; this is a picture comparison, not a physical step measurement."
+      },
+      "bank-study": {
+        "wall_pixels": 9153,
+        "top_pixels": 54150,
+        "changed_rgb_pixels": 63274,
+        "changed_pixels_outside_local_dry_rock_projection": 0,
+        "adjacent_wall_top_pairs": 1363,
+        "mean_abs_Y_prime_jump": [
+          20.566,
+          14.497
+        ],
+        "median_abs_Y_prime_jump": [
+          19.567,
+          13.996
+        ],
+        "scale": "8-bit encoded-RGB luma; absolute differences across horizontal or vertical one-pixel pairs where a real vertical rock lip touches an upper face in the image; this is a picture comparison, not a physical step measurement."
+      },
+      "water-shallow": {
+        "wall_pixels": 4230,
+        "top_pixels": 38346,
+        "changed_rgb_pixels": 42576,
+        "changed_pixels_outside_local_dry_rock_projection": 0,
+        "adjacent_wall_top_pairs": 483,
+        "mean_abs_Y_prime_jump": [
+          12.215,
+          13.529
+        ],
+        "median_abs_Y_prime_jump": [
+          9.771,
+          13.14
+        ],
+        "scale": "8-bit encoded-RGB luma; absolute differences across horizontal or vertical one-pixel pairs where a real vertical rock lip touches an upper face in the image; this is a picture comparison, not a physical step measurement."
+      },
+      "rock-wall": {
+        "wall_pixels": 0,
+        "top_pixels": 0,
+        "changed_rgb_pixels": 0,
+        "changed_pixels_outside_local_dry_rock_projection": 0,
+        "adjacent_wall_top_pairs": 0
+      }
+    },
+    "east_arm_physical_lip_samples": [
+      {
+        "x": 67,
+        "z": 74.5,
+        "low_y": 65.28125,
+        "high_y": 65.78125,
+        "rise_m": 0.5,
+        "water_y": 65.34375,
+        "exposed_lip_m": 0.4375
+      },
+      {
+        "x": 67,
+        "z": 75.5,
+        "low_y": 65.84375,
+        "high_y": 66.34375,
+        "rise_m": 0.5,
+        "water_y": 65.28125,
+        "exposed_lip_m": 0.5
+      },
+      {
+        "x": 68,
+        "z": 76.5,
+        "low_y": 65.375,
+        "high_y": 65.875,
+        "rise_m": 0.5,
+        "water_y": 65.21875,
+        "exposed_lip_m": 0.5
+      },
+      {
+        "x": 69,
+        "z": 78.5,
+        "low_y": 65.84375,
+        "high_y": 66.15625,
+        "rise_m": 0.3125,
+        "water_y": 65.09375,
+        "exposed_lip_m": 0.3125
+      }
+    ]
+  },
+  "material_test": {
+    "reference": "537785b08d213e50da8cfbaa98aa46595364e335",
+    "camera_file_sha256": "bcab6e6e68ae4ff0b6bc79abb2737a9bcebe2fb1cd9453ed957d3eed8fa83b46",
+    "pixels_per_m": 16,
+    "image_wh": [
+      1280,
+      720
+    ],
+    "atlas_wh": [
+      64,
+      64
+    ],
+    "physical_m_per_tile": 4,
+    "comparison": {
+      "stone": {
+        "block_texture": "assets/minecraft/textures/block/stone.png",
+        "png_size_px": [
+          16,
+          16
+        ],
+        "png_file_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+        "rgba_sha256": "057ffefa8bfcd516c6f7828cdf33271f15a5fd429b127e8caa348d50a0787304",
+        "only_changed_atlas_layer": 5,
+        "scene_hashes": {
+          "current": "53164a99bb52d403250dee4c2a8ffa15c18bd8892d37508d0c4e016e71f51efe",
+          "vanilla": "d7dd18e36bea330d48b316a0229ee1f37f6c41d9411fcf9f87c0b3fb77ca46c9"
+        }
+      },
+      "bark": {
+        "block_texture": "assets/minecraft/textures/block/oak_log.png",
+        "png_size_px": [
+          16,
+          16
+        ],
+        "png_file_sha256": "61735859c9c9ea82601191a77c6f256d93619cbaf7cad998a3ed5762877a34e6",
+        "rgba_sha256": "8e54912e87d9df3e55c7a57268e6c0ea4022dc8a38781141eefbef1f4cf0fc26",
+        "only_changed_atlas_layer": 8,
+        "scene_hashes": {
+          "current": "297c68780d1e1f320514ce67ebda779045b417b03e332076042c33ccc34068e0",
+          "vanilla": "c3d6b6daf2dd679fc2db1b684a004c8e560985b95898638039dbe14958d7b667"
+        }
+      }
+    }
+  }
+}

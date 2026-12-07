@@ -1,0 +1,328 @@
+{
+  "start_progress": "7e7ab7eab9c9c3b93940cf59c3c09d8122022d46",
+  "visual_baseline": "0a7a89ca32efb9a87aba6f295c6f211b5d9998cb",
+  "status": "design preview only; appearance pending owner selection; no in-game test",
+  "coordinates": [
+    "x",
+    "eye_y",
+    "z",
+    "yaw_degrees",
+    "pitch_down_degrees"
+  ],
+  "eye_over_support_m": 1.62,
+  "scale_m_per_block": 1,
+  "resolution_px_per_still": [
+    1280,
+    720
+  ],
+  "poses": {
+    "ridge": {
+      "cam": [
+        16.5,
+        87.05613761949981,
+        43.5,
+        -57.08596954999127,
+        12
+      ],
+      "vfov": 70,
+      "cut": false
+    },
+    "bend": {
+      "cam": [
+        37.79566037099261,
+        74.29566487775638,
+        74.93930511496194,
+        -89.06875869083329,
+        13
+      ],
+      "vfov": 70,
+      "cut": false
+    },
+    "bank": {
+      "cam": [
+        62.7,
+        66.6887484741211,
+        91.25,
+        -147,
+        8
+      ],
+      "vfov": 70,
+      "cut": false
+    },
+    "overview": {
+      "cam": [
+        -38.08466722364072,
+        221.80160189456214,
+        -88.5117309886619,
+        -35,
+        43
+      ],
+      "vfov": 35,
+      "cut": true
+    },
+    "rough": {
+      "cam": [
+        34.2,
+        75.88414489746094,
+        75.0,
+        161.22196677755443,
+        -17.4084815592105
+      ],
+      "vfov": 63,
+      "cut": false
+    },
+    "side": {
+      "cam": [
+        66.25,
+        66.14062805175782,
+        89.3,
+        135.37943670141897,
+        7.74338393249517
+      ],
+      "vfov": 70,
+      "cut": false
+    }
+  },
+  "sun_direction_xyz": [
+    -0.49386328088622466,
+    0.783909969660674,
+    -0.37627678543712356
+  ],
+  "shared_files_sha256": {
+    "terrain.npy": "cbfc125466ec97467d6fa32e323f591318fde87f868d09a46667555780334365",
+    "cutedge.npy": "67c942a59bde3484710da9ba778a5a83b3e6feef677427e5287289359431ed77",
+    "flora.csv": "82a94d2af2938346e42c21e64901e85cedb3240c556e52805b098ddacf1d9812",
+    "watermesh.npy": "56f7244a14b5510f328c3d21f2b10d70e8a9847b1c0788ff8ece4f0687627799",
+    "mesh-digest.txt": "4c76d98866e476de0fea99d60237fd278ceb65d8ab46ac39b6da83966fc7eaf5",
+    "basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "cameras.json": "48d38de4af387c03a98e4460fa68bce359364ef496b7a62b62301e913ded057d"
+  },
+  "camera_track_sha256": "4890aeeec2b90fa70ec7cc7aaa58727189aed384772413d46955e748bb986e38",
+  "shared_atlas_alpha_sha256": "ececa4db0e65e8bd191ebae5ffb159e0d89f77a5fe425ea5a8cc41369b4e2bfd",
+  "shared_shader_sha256": {
+    "VERT": "ab1af6fa93a85f037d8202b66c89831cf850901091daaf5c221aa6fbd3064c4b",
+    "DEPTH": "7819bc866bad7c78ad3f8c19762013210633de8ca55d010a05133f77b51d8881",
+    "SKY": "05939a7402442f835b92a018af6678384af4e53872ff26c455369f68e03eb406",
+    "SKYV": "1a127f1a86b232e6036e0aa0d49743e3c32a7b8e834017e8dcdda524300c6779",
+    "WATER": "f86dad039b27bc86f2f8db30ae945f4cd1a6b92ae33958ce2f334dbe7072008b"
+  },
+  "changed_rgb_layer_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "opaque_surface_shader_sha256_by_side": {
+    "current": "098ba414029c094b290c476878d5641d105336a93e86e26b6302b32d6a9c996e",
+    "study": "72c4fb33962538fdeed0c604a57d74c7967027e27dd698dbfeb618d5df803180"
+  },
+  "original_bank_crop_xywh": [
+    1328,
+    149,
+    1280,
+    720
+  ],
+  "original_bank_crop_rgb_sha256": "7996219cb22e217d109cb6f54c68e73bbedd58cafe17f04b08fbd0df6d0f48c4",
+  "frame_png_sha256_by_side": {
+    "current": {
+      "ridge": "6431584f8bbb5a44268e8814812cfd36b8b1c66e8a19b843d264d0403f8d062d",
+      "bend": "16a86dd362f52088a1b8f1fb13e80de83953c4dbfcdbd5deb1bc58fdf6ab8a27",
+      "bank": "53d5c731e9fb9f3bd86d8a47f07779f02ab0b8a31ff5014b705b94f946f93f43",
+      "overview": "b423f7682566811492f19ebdb10ad2251b265f8d2cb91f34a063be1502d9087e",
+      "rough": "0cdfd4d1c8e89ad05b0a7a8da8be4ea05d09152125843d31143c8762d1976a8e",
+      "side": "4afc304106153e9669a735f0af25e7069684c2dd8393feefa255e31dee16fa57"
+    },
+    "study": {
+      "ridge": "903f0b3ee8ec22439c65fc55ea6381e82bdcda79cb8cc0601c32f5ec390c08be",
+      "bend": "0d7ce8a63c2cf42d53ee79d9400dca7fccc750c37e4f63d66145d00668d824d6",
+      "bank": "869af48096a6c23ee36a714cdf87f2e04779f8bbeeba61c940fc4d4bf3b77737",
+      "overview": "e1e7e5f22be1d4ec7f77db84d06b444d82508315e79a022d128cf4a1d73eec5a",
+      "rough": "f5316fa6ed0cc8d250212ed5a30cb6ae864e0995c5e8977d47263c4c118c911e",
+      "side": "a4e032cda774aec2e3fbede62f2e4f7a1c006e31149a1c48683a6d45189db1e7"
+    }
+  },
+  "clean_replay_verified": {
+    "all_12_frame_png_files": true,
+    "all_5_boards_png_sha256": {
+      "bank.png": "5b23b8c3262cf7ca2f0287fdbc8d139ddcec9a466c5bd9475a245267fcc3c239",
+      "bend.png": "70a710fe09b38cab31934ab72ec508b2c35581af84b2215c9f4e6108fc8a57bd",
+      "junctions.png": "0dc964c536d6944349b64b77c65fa93f701383a7621be01ea727f327d1a36bf3",
+      "overview.png": "1eb2c25c320f7f53206847455e13bd9c6eb1db72f122919f68653add35aeb27c",
+      "ridge.png": "267289689c009e46f755b113d14e3592536c6b0b5e67321db5eacb8ad540913e"
+    },
+    "identical_fixed_pair_measurements": true
+  },
+  "boundary_test": {
+    "method": "CIE76 between same pixel pairs selected from pure baseline-material samples, D65 sRGB. Mixtures excluded. Coordinates in left or right 1280x720 source, not composed sheets. box left/top inclusive, right/bottom exclusive. Median order current, study.",
+    "results": [
+      {
+        "pose": "ridge",
+        "boundary": "track / turf",
+        "box": [
+          0,
+          365,
+          1280,
+          720
+        ],
+        "ids": [
+          [
+            2
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 6877,
+        "median_cie76": [
+          30.5,
+          31.65
+        ]
+      },
+      {
+        "pose": "bend",
+        "boundary": "track / turf",
+        "box": [
+          0,
+          360,
+          880,
+          720
+        ],
+        "ids": [
+          [
+            2
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 5297,
+        "median_cie76": [
+          27.88,
+          28.88
+        ]
+      },
+      {
+        "pose": "bend",
+        "boundary": "rock / exposed earth",
+        "box": [
+          0,
+          100,
+          570,
+          600
+        ],
+        "ids": [
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 7336,
+        "median_cie76": [
+          15.92,
+          16.83
+        ]
+      },
+      {
+        "pose": "bend",
+        "boundary": "soil / turf",
+        "box": [
+          0,
+          230,
+          620,
+          680
+        ],
+        "ids": [
+          [
+            3
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 11879,
+        "median_cie76": [
+          26.96,
+          27.03
+        ]
+      },
+      {
+        "pose": "bank",
+        "boundary": "track / gravel",
+        "box": [
+          0,
+          300,
+          1060,
+          720
+        ],
+        "ids": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 3112,
+        "median_cie76": [
+          19.57,
+          24.24
+        ]
+      },
+      {
+        "pose": "bank",
+        "boundary": "gravel / water",
+        "box": [
+          310,
+          330,
+          1280,
+          720
+        ],
+        "ids": [
+          [
+            4
+          ],
+          [
+            19
+          ]
+        ],
+        "screen_px_step": 8,
+        "pairs": 11847,
+        "median_cie76": [
+          12.43,
+          12.53
+        ]
+      }
+    ]
+  },
+  "movie": {
+    "codec_name": "h264",
+    "width": 1032,
+    "height": 326,
+    "r_frame_rate": "24/1",
+    "duration": "37.875000",
+    "nb_frames": "909",
+    "sha256": "d52d99d8c759dcf5c49bbee57dd3bc4e0b47e17c7d2a5beccc1811f74c441d65"
+  },
+  "replay_source_zip_sha256": "4102b9b3ed7b514d6db76172c8f57993baaf6e8f9325ab7de459f5e235fdeae7"
+}

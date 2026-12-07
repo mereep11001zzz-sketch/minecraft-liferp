@@ -997,3 +997,5 @@ P0の09.1で一つの流域の地形・水・外気・土壌・植生を観測�
 - PLAY-01〜46とU-01〜13。旧台帳の世界区分と今回のMOD導入単位を区別して再配置した。 [v0.3 体験・決定の対応台帳](https://chatgpt.com/library?file_id=libfile_9f8b93e52c548191ad68b930820136a6&account_id=personal)
 - E02-01〜30。利用・運営・供給をLifeRP側に割り当て、追加世界固有の施設には追加側の担当を残した。 [v0.3 施設と街の基盤](https://chatgpt.com/library?file_id=libfile_a4a7d6d2446c8191b8736c151f7fa87a&account_id=personal)
 - 全48分類の元IDを保持。主担当のほか複数分野にまたがる条件は各種類の受入例に記載した。 [V2 全48分類対応](https://chatgpt.com/library?file_id=libfile_37d55748e0088191ba2fad80cb2ea382&account_id=personal)
+
+> このページの順序は改訂前の比較記録。元ID・当時の仕様を照合できる。[現行の設計と採用条件](experience-design/README.md)

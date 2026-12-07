@@ -1,33 +1,24 @@
 # Minecraft LifeRP
 
-Minecraft RP Ecosystem V2 の生活RPを、単体で導入して遊べるMODとして開発する。最初に作るゲーム内容はP0の自然環境。一つの流域で高低差、雨水の流れ、天候・外気温と植生を確かめる。その後、人物制作の最初は01.0。既決の人物一人を無地の素体で立たせ、体の輪郭と関節の動きを本人の原本と見比べる。採用した素体に01.1で初めて上着を合わせる。将来のRobot RP・SF RP・Fantasy RPはLifeRPに追加できる構成にする。
+NPCの暮らしが続く街に住民の一人として入り、学校へ通う、友達と遊ぶ、店や工房を営む、家で過ごす。仕事を自分で担う範囲と、人に任せる範囲を工程ごとに選べる。Minecraft Java版向けの単体MODとして設計している。
 
-**[全要素を開発順に見るフェーズ台帳](docs/phase-register/README.md)**　P0からP10まで、その回に作る要素、条件がそろった時に扱う要素、照合する元資料をたどれる。[P0・自然環境](docs/phase-register/p0.md)では高台から川岸まで歩ける地形を先に採用し、地表と草木、水、気候を順に加える。
+## 現在の設計
 
-**[世界・人物・ものづくり・ゲーム体験の要素を探す](docs/elements/README.md)**　地形、気候、温度、住民の感情、製品の品質、遊びやすさを個別に引ける。袖口や座板などの部品も、同じ目次から担当仕様と確認方法を開ける。
+| 読みたいもの | 開く文書 |
+|---|---|
+| 今回見つけた重要な要素・設計方針・原本の状態 | [体験から組み直した設計](docs/experience-design/README.md) ／ [確認した原本と未決](docs/experience-design/sources.md) |
+| 普通の日・予定が崩れた日・不在や再参加 | [一日を前後まで追う](docs/experience-design/journeys.md) |
+| 既存要素・新規要素・親仕様・作業番号 | [全要素台帳](docs/experience-design/inventory.md) |
+| 人の作り方・会話・学校・競技・創作 | [人物と暮らし](docs/experience-design/people.md) |
+| 地区・家庭・ものづくり・移動、仕事・公共サービス | [土地と生活](docs/experience-design/world.md) ／ [仕事と社会](docs/experience-design/society.md) ／ [交通・創作・地域の継続](docs/experience-design/expanded.md) |
+| 入力と物の確定・同期・保存 | [操作と状態の詳細設計](docs/experience-design/interaction.md) |
+| 見本・実機・単体配布の合格条件 | [採用と計測](docs/experience-design/acceptance.md) |
+| 前提を外した理由・並行して作れる範囲・開発順 | [依存と抜けの監査](docs/experience-design/audit.md) ／ [最終フェーズ表](docs/experience-design/phases.md) |
 
-**[制作計画と各フェーズの出口](docs/plan.md)**　遊べる場面と次に渡す現物を確認できる。個別の合格条件は[18分野の仕様](docs/element-phases/README.md)、部品・状態を受け持つ仕様は[334要素の主担当索引](docs/elements/by-phase.md)で引ける。
+**現在地は詳細設計。** 既決人物の原本・見本を照合して立ち姿を比べる作業と、標準プレイヤーで土地を歩く作業は独立して始められる。人物設計全体の採用には、異なる年代・体格・所作のNPCが生成され、同じ仕組みをキャラメイクから実際に操作できることが要る。実機の採用記録は今後の工程で追加する。
 
-最初の発注は[P0の地形を歩く09.1-01](docs/specs/09.1-natural-environment.md)。採用した土地の上で[P1の人物](docs/specs/01.0-natural-body.md)を試す。
+対象環境はMinecraft Java版26.1.2・NeoForge 26.1.2.130・JDK 25。LifeRPだけで初日から翌日、不在後の再参加まで通す。Robot RP・SF RP・Fantasy RPは任意の拡張。[環境の採用記録](docs/minecraft-version.md)
 
-## 今どこにいるか
+## 以前の設計を照合する
 
-| 作業 | 状況 | 次に見るもの |
-|---|---|---|
-| 開発順と進め方 | 107件の親仕様に、要素ごとの実装順と実機での採用条件を設定 | 発注番号・固定IDから仕様に入り、受入結果・見本を照合する |
-| P0 自然環境（09.1） | 最初の制作フェーズ。Minecraft 26.1.2・NeoForge 26.1.2.130・JDK 25で設計済み、実機採用待ち | 尾根から川辺へ歩き、同じ流域を降雨の前後と再参加後に比較する |
-| 01.0 自然な素体 | 人物の最初の発注。採用原本の照合・モデルの実機採用待ち | 無地での全身三面、立位から腕を上げて戻す動作、通常の視点での輪郭 |
-| 01.1 一人・一着 | 01.0の素体の実機採用と、上着の原本・見本の採用後 | 同じ人物の基礎服／上着、通常距離と側面の腕上げ、決定・取消・再参加 |
-| 以降 | 構成と依存を整理済み | 次の小単位を発注する時点で仕様と見本を採用する |
-
-## 設計を開く
-
-1. [開発順と各フェーズの出口](docs/development-order.md)
-2. [設計・採用・Codex実装・引き渡し](docs/workflow.md)
-3. [Minecraftの版選定とMODの対応比較](docs/minecraft-version.md)
-4. [P0 自然環境の詳細設計](docs/specs/09.1-natural-environment.md) · [開発環境の技術メモ](docs/bootstrap.md)
-5. [01.0 自然な素体の詳細設計と採用票](docs/specs/01.0-natural-body.md) → [01.1 一人・一着の詳細設計と採用票](docs/specs/01.1-character-jacket.md)
-6. [18種類の設計と元資料の逆引き](docs/liferp-design.md)
-7. [所有・所在・予約など、同じ状態を扱う機能の分担](docs/ownership.md)
-
-現在は設計段階。最初に一つの流域の地形断面と観測地点を決め、09.1-01で高台から川岸まで歩ける土地を作る。
+[334制作要素の原本索引](docs/elements/README.md) ／ [107親仕様の旧発注表](docs/development-order.md) ／ [以前のフェーズ台帳](docs/phase-register/README.md) ／ [要素別の枝番号](docs/element-phases/README.md) ／ [元要求・状態の担当](docs/liferp-design.md) ／ [改訂前のREADME](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/fb1375944d1f74e96ace93e2701ef9636643009a/README.md)

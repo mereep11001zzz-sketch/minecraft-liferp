@@ -1,0 +1,417 @@
+{
+  "source_sha256": {
+    "wood": "2695d9bc18de41a97b62eb9ae2d2da436f68a056f15125a07626bd25079b2890",
+    "leaves": "2967c950b784382e08d63fddd814a00196e02d4cacbb852c58d385533bb72b8a",
+    "floor": "f0d18b3ca72608f2f839df237828b5fcc85e46770b750567df4a8138cb1fd21c",
+    "herbs": "59f59c2226302be9b0217ba73b0bbd7e8d361f608b0091bec768c6a09db57918",
+    "approved_grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "approved_flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "corrected_foot": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b"
+  },
+  "phase": "R",
+  "geo": {
+    "ranges": {
+      "retained": [
+        0,
+        347388
+      ],
+      "wood": [
+        347388,
+        1807782
+      ],
+      "herbs": [
+        1807782,
+        1943766
+      ],
+      "shrubs": [
+        1943766,
+        1947414
+      ],
+      "leaves": [
+        1947414,
+        3929694
+      ],
+      "floor": [
+        3929694,
+        4186311
+      ],
+      "grass": [
+        4186311,
+        5631663
+      ],
+      "flowers": [
+        5631663,
+        5725524
+      ]
+    },
+    "sha256": {
+      "retained": "7985fa71384232619df5d974db2b36b39f32f8423d8749d906d72fdf9d2f02b3",
+      "wood": "7e9fcf9003f8f331b743589aa92618bac74e7fa6999a76880e7da9f566473d4a",
+      "herbs": "185c437c5d8ca6e8b006b585b5fe2ab9e2f15f884d4cb35c2ffadf5fdc60372c",
+      "shrubs": "5988bfaa5ac0aaa3270fa75d7a2a3924f08760ae0ea2a1949f40619180365e4b",
+      "leaves": "3a971b12162acfe317dd4f020bcd58196f0189450d6597b1f418c571a5603b5f",
+      "floor": "bed2835e616ec188bdd55d14796ca38e385c8e7079547d4f874567b74ebcdbe1",
+      "grass": "93c9ba2d69bf730b91eec3d658f6b1b658c1ee0f937d96df56bc99fd12d9424b",
+      "flowers": "7e3ab465e0097459cb62eec8de8ad25355d672b1cd44de6b507ff48209c7d83c"
+    },
+    "removed_F7_slope_grass_vertices": 331350,
+    "terrain": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "route": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "water_mesh": "56f7244a14b5510f328c3d21f2b10d70e8a9847b1c0788ff8ece4f0687627799"
+  },
+  "size": [
+    1280,
+    720
+  ],
+  "eye_m": 1.62,
+  "vfov_deg": 70,
+  "sun": [
+    -0.49386328088622466,
+    0.783909969660674,
+    -0.37627678543712356
+  ],
+  "stations": {
+    "downhill": {
+      "target": [
+        76.5,
+        77.48,
+        121.5
+      ],
+      "camera": [
+        74.47444094273688,
+        77.51036560058594,
+        120.64143092949287,
+        -67.02948066676845,
+        0.7907749233478929
+      ],
+      "subject": "前回の単色映像・斜面下の30番フレーム",
+      "support_local_gradient_m_per_m": 1.2835187829474985,
+      "xz_distance_to_tree_m": 2.200006896191953,
+      "beauty_rgb": "b31c31fcdacd8198d1a7e98d07092488f7cbfc6c8aa18dd0af4f011da971c910",
+      "clay_rgb": "a9b627c8cf69e10a48a2d12c4e96dfcd297da3b4baf15d8a21e88f8e9f500b10",
+      "mask_rgb": "9fecb396be254b94c5f54d2dff83df5cb32850fe63692a9c4115abf8118f5e48",
+      "flat_rgb": "394e0b4a15606db03408dff2ddd50187633215949bef3f437a60f38cc9ee9a1f"
+    },
+    "walking": {
+      "target": [
+        76.5,
+        78.15,
+        121.5
+      ],
+      "camera": [
+        79.4307920558518,
+        79.7690478515625,
+        118.24502566440901,
+        41.99999999999998,
+        20.286612553162296
+      ],
+      "subject": "幹から水平4.38 mの比較的平らな場所から、斜面上の木を見る。",
+      "support_local_gradient_m_per_m": 0.05258281715610714,
+      "xz_distance_to_tree_m": 4.379999999999998,
+      "beauty_rgb": "5cb18275a75d580cebf76904f9b7b9e70c3875d1b6caeee0c90e66fe0e431c3a",
+      "clay_rgb": "7e5e76b7ebf23b1fc39a0561021613856308ce0bc0c0c1b5041498413ef1846a",
+      "mask_rgb": "6b7c6dd7c226642efa94204cae9430e8b42d566470f08ad365b250ee07e5fba1",
+      "flat_rgb": "0696a50ea1568dc1535eb0921b31d7a37588a10f75b0a387bb9972fedfffdae1"
+    },
+    "close": {
+      "target": [
+        76.5,
+        77.81,
+        121.5
+      ],
+      "camera": [
+        75.14795272268896,
+        78.36684143066407,
+        120.89802976824781,
+        -65.9999999999997,
+        20.61851868765889
+      ],
+      "subject": "低い側から幹底と根の取付けを近めに見る。",
+      "support_local_gradient_m_per_m": 1.147322964109074,
+      "xz_distance_to_tree_m": 1.4799999999999978,
+      "beauty_rgb": "25ce9d162186d3d5ccf1d41247b982a6872809383eca6b8b1330567cf9ac5a22",
+      "clay_rgb": "bc9a7bb102a1024144a4b0a48a863e38a4a79d3d6a1ed59978126d17e9f4dbb8",
+      "mask_rgb": "66db31fd382900858a7d4680be350aa53d0db4ac85d349e3c9687bad14f9e7f2",
+      "flat_rgb": "733c5e928e84b6f8dd7d29acadd4ecc7d2fd18fa8c8666f4e8162453e414734b"
+    },
+    "side": {
+      "target": [
+        76.5,
+        77.87,
+        121.5
+      ],
+      "camera": [
+        75.27256078899059,
+        79.50720703125,
+        124.01662332963767,
+        -154.0000000000001,
+        30.315543488526032
+      ],
+      "subject": "斜面を横に見て、裏側の根が細く土へ入る位置を追う。",
+      "support_local_gradient_m_per_m": 1.1891580352253657,
+      "xz_distance_to_tree_m": 2.7999999999999976,
+      "beauty_rgb": "5238ca37c28da1fde19ca01f46a1b8e40d94bdb75313353234f727383cebeb8b",
+      "clay_rgb": "71ab7ad3117e7262b1f91b0b4b915489eedbb9d52528fbbe45514227e3b7942d",
+      "mask_rgb": "ed2957be0397facb6565a1ae7e572776aa1114b293d3f5b42e99afa3946daae0",
+      "flat_rgb": "f508f5b42c0ac2f5325bb7ae59a219f0390386d8c9b8b16007bed8cd549922cf"
+    },
+    "high": {
+      "target": [
+        76.5,
+        77.85,
+        121.5
+      ],
+      "camera": [
+        76.5,
+        80.14500152587891,
+        123.7,
+        180.0,
+        46.21076182122004
+      ],
+      "subject": "斜面の高い側から、上側の土と幹元の輪郭を見る。",
+      "support_local_gradient_m_per_m": 0.380155098644266,
+      "xz_distance_to_tree_m": 2.200000000000003,
+      "beauty_rgb": "c567bc18147ecd3c04dd6377cb6a0230f53beadf876c87680c7ddc5bf5c4d58c",
+      "clay_rgb": "28cb62540c6d0df2760230cbfec54d06f58bcd0a8274567c13ff815c0ab3a218",
+      "mask_rgb": "f35c5f3b0b5531967b7337f6a9c6f8f03f2ae45aaf4b6c806a42d8310ccb7ead",
+      "flat_rgb": "0d0871d1cbeeb52cfa56dd75f18eb1e8ba0f80f2ac5f2e4b77868e96665b37a1"
+    },
+    "walking-valley": {
+      "target": [
+        76.5,
+        78.55,
+        121.5
+      ],
+      "camera": [
+        75.85547375846495,
+        80.06644927978516,
+        124.5322575622748,
+        -168.0000000000001,
+        26.066825595289828
+      ],
+      "subject": "尾根側の比較的平らな場所から、木の向こうに同じ流域を見下ろす。",
+      "support_local_gradient_m_per_m": 0.13975424963498714,
+      "xz_distance_to_tree_m": 3.0999999999999948,
+      "beauty_rgb": "eda45921ec5bd0c3f4594cd3aa65b87349394f035407171e3ef1fc1e6fdcd836",
+      "clay_rgb": "db62d059331f850fe7c76cf41c6615f0674ba880accb8775ba5d68f4986d8ef8",
+      "mask_rgb": "9d24e2f2ee4a43be793bd820c3f63b3be563d86b363bfe07ee6b4d0d9861d441",
+      "flat_rgb": "7d7a4c6efe61a014287e67ce6a558e7149de2f7997539ad81a9e86b7ea6b77cb"
+    },
+    "footprint": {
+      "target": [
+        76.22,
+        77.45,
+        121.21
+      ],
+      "camera": [
+        73.41179643591559,
+        76.71918212890625,
+        121.77018280251774,
+        -101.28132794269898,
+        -14.317149800206046
+      ],
+      "subject": "斜面下から少し引き、幹元と下側の根が土に入る先までを一緒に見る。",
+      "support_local_gradient_m_per_m": 1.2907690936256362,
+      "xz_distance_to_tree_m": 3.099999999999998,
+      "beauty_rgb": "d23c049f1a64925698786f17ac9b9ef70b2cfb18acc725bbf92fb51845ba7683",
+      "clay_rgb": "199093d8a815858aaf103cfdfa38b58c2fb3909d0a5a89c2e3fb9f0c86388f98",
+      "mask_rgb": "c43d9d0df44b8c84301fa8960db1d9b2b7ba51fe5a5c34296d87e680d9c991cb",
+      "flat_rgb": "7be97812525dd9fcab89a51381edb8f0e260868b6f09874a2eff2e13e7dcbc44"
+    },
+    "footprint-oblique": {
+      "target": [
+        76.22,
+        77.45,
+        121.21
+      ],
+      "camera": [
+        75.175,
+        77.44157897949219,
+        119.20503267997124,
+        -27.5287736706601,
+        -0.21339948613715476
+      ],
+      "subject": "斜面下を回り込んだ逆の斜めから、接地する根の線を確認する。",
+      "support_local_gradient_m_per_m": 1.1393962690321113,
+      "xz_distance_to_tree_m": 2.65,
+      "beauty_rgb": "4c93424580fe18b6f7b45202b33601671aac1e6ff82ef11662f4bf1b79e5e679",
+      "clay_rgb": "f9b89fce866f647cef3e10393a1ed4fcb4bc1a2109360b4fdb5f4804f4d25b4a",
+      "mask_rgb": "accd5465740afb61d9570c200860bad09c7e6d48a9ec1e922e20590793b54ecf",
+      "flat_rgb": "f818c19817f5540884ff960cc7b46a0ba68677268923c91502001a22efdf8f56"
+    },
+    "angle-000": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        78.7,
+        79.38250457763672,
+        121.5,
+        90.0,
+        34.3313814258608
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.2310971548111826,
+      "xz_distance_to_tree_m": 2.200000000000003,
+      "beauty_rgb": "0dc0566b91c789ddf0e99cfb34b2060ba3bd33278911efe83e51cb17e86d0fc8",
+      "clay_rgb": "2a63a20c51b7cb3c7c34f1a6c5d5cd2a6d57b02f6f5c4da0e798002e1ee0bf79",
+      "mask_rgb": "cb47b1d4507f1116b57287ae22e8cc60ce4ea885f946e0692a3745db433cfd6e",
+      "flat_rgb": "f2c73bc2ed03a2a3ef5723c495b9ead9173517553b0e4e41f2027774956b7c1b"
+    },
+    "angle-045": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        78.05563491861041,
+        79.4101840209961,
+        123.05563491861041,
+        135.0,
+        34.820087965850306
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.0174473774728179,
+      "xz_distance_to_tree_m": 2.2000000000000055,
+      "beauty_rgb": "114756bfbfe1f0a9c50baa08dbec43298beaa5e7097125a5facec0d978a61f75",
+      "clay_rgb": "983e237a75354dd069060874931ec027fb4fed530314ddb670f12d376ceb3cfb",
+      "mask_rgb": "7da3eb7b34708155eb446c9b369c2ab2f9bf26178f4d4c6110ed13c24bbb4916",
+      "flat_rgb": "bb010a12920cd7874caf96646d7a9684a3205f21d00678663adc7ac10ef7f2bd"
+    },
+    "angle-090": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        76.5,
+        80.14500152587891,
+        123.7,
+        180.0,
+        45.83405347160945
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 0.380155098644266,
+      "xz_distance_to_tree_m": 2.200000000000003,
+      "beauty_rgb": "aa0e3c14a3b5e126dde392343a9ed7da75aee764e777de08c2fc6248ecd739ff",
+      "clay_rgb": "01b12c41e32ea1da1a80fe53286746a3b952873124a4ee0d93e636d1c5043e25",
+      "mask_rgb": "f68ea8681ca30827a94d67c1ab46bc36caf90cb8d66494184642379f194e264c",
+      "flat_rgb": "9346803c0664fbe51013c6e84a561f584ce80d1f0fcc151f86bd6ca6ae6c1b4c"
+    },
+    "angle-135": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        74.94436508138959,
+        78.97686492919922,
+        123.05563491861041,
+        -135.0,
+        26.499695287942508
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.2022313358418062,
+      "xz_distance_to_tree_m": 2.2000000000000055,
+      "beauty_rgb": "617926e0e824cb2ec1b31e712c0fb22d6696e857b521a46f4079967030af57c8",
+      "clay_rgb": "fd25bbbf8701640e9c4290349cddd407bdefa97e5976a1a0da8a424ab526964a",
+      "mask_rgb": "82a0f7b50c3f6c11985e7cfa8b2d8fc649553728b2552656e864313ac1baf7e2",
+      "flat_rgb": "ed37e3af33c80db474632fd95c6898e27188224dd829899951bcee293eeb519f"
+    },
+    "angle-180": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        74.3,
+        77.6825,
+        121.5,
+        -90.0,
+        -5.129847156762981
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.2655455012109507,
+      "xz_distance_to_tree_m": 2.200000000000003,
+      "beauty_rgb": "fe5dbbe7ac3e71d9138bbbea11deae8e3ff0912e151496416cb652b36c0f3aab",
+      "clay_rgb": "a12933076764a0017f5ae5edc3d2278b83c718cab83f424402268d7018fa0a27",
+      "mask_rgb": "21f318007191d8f9ee06cd414e0fced86b65420821ea48c4f68dc963dc37c4eb",
+      "flat_rgb": "3178532026a87b9a395f5627acfbdc9bcccdd4fbd5fa3eb4d5e79641fca51bed"
+    },
+    "angle-225": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        74.94436508138959,
+        77.62682067871094,
+        119.94436508138959,
+        -45.0,
+        -6.564805561673696
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.1473562124329055,
+      "xz_distance_to_tree_m": 2.2000000000000055,
+      "beauty_rgb": "d1e51df64c96c291dc207fa3477c8167ed25f89234d9e0130bc724bfbb37643a",
+      "clay_rgb": "3ff6fb97e15e2bae86e24c74b30a052cab20f570dd264fc3e5016433e76e4d3b",
+      "mask_rgb": "f020053359c386192d4372e253538a631425a4839312d70c108a266fbd8e6d4f",
+      "flat_rgb": "be427a17a152262e045c8b2cdd1c686c9a4f2c78a40a697172050da88aa5efaf"
+    },
+    "angle-270": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        76.5,
+        78.745,
+        119.3,
+        0.0,
+        21.463849883458625
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 1.1267347735824966,
+      "xz_distance_to_tree_m": 2.200000000000003,
+      "beauty_rgb": "335e0908fa7c6dde6fdb35594e63751d9e97d28db5ef44ab89bb43c7a1d1caae",
+      "clay_rgb": "c04197c696fe6eaeb103deccb56e9c2814a6d11fa4704aec04fecb5844f0d343",
+      "mask_rgb": "46741fe48a7c4900e827cd2a80940ea1e2f0466b7c75793a7e8057ece7a5086c",
+      "flat_rgb": "513b2fd9c295194741e008e5960efa57abacbac7d3cd8c5d7ace2adcbec3d446"
+    },
+    "angle-315": {
+      "target": [
+        76.5,
+        77.88,
+        121.5
+      ],
+      "camera": [
+        78.05563491861041,
+        80.0575,
+        119.94436508138959,
+        45.0,
+        44.70550686771206
+      ],
+      "subject": "同じ2.20 m半径で45°ずつ回り込む。",
+      "support_local_gradient_m_per_m": 0.0,
+      "xz_distance_to_tree_m": 2.2000000000000055,
+      "beauty_rgb": "dfca41f960ba1807019c2a559c31d13668a9d7d0730cbb8c74e249c16f7d0696",
+      "clay_rgb": "361b61dd4a0302d276a65573c1f805d7118fe6e0cb5b33f56eefbb4b10b9d576",
+      "mask_rgb": "8319d1bc970af50aed4f2e6f0b04dd9e27407734b1e8a4be20783dfb898ec90f",
+      "flat_rgb": "053e547fa86b9c704728e74b1ef533b45c745519e9b146f12c0f8bd1ebbf72ba"
+    }
+  },
+  "render_modes": {
+    "beauty": "C + J; complete scene including cast shadows",
+    "clay": "only tree and fixed soil; stored surface normals; same sun direction, no cast shadows",
+    "flat": "as clay, replacing each triangle corner normal with its true cross product",
+    "mask": "separate body/earth/background, no shadow or texture"
+  }
+}

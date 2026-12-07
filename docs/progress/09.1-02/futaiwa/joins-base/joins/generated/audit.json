@@ -1,0 +1,106 @@
+{
+  "input_sha256": {
+    "wood": "29893eac0e76f9017c33e8deedf5092070bfbd2b5f94056c8aa9c2f91a405822",
+    "leaves": "e47f3568c87b7af0bb1e3c72c2b27aaf3fb239cdb32fa33506a21f948a63f6b7",
+    "floor": "ee1c16d52f8ad38de3934547e93e1820e1ecb3ac74647bdec80cf90f67d865cc",
+    "herbs": "c64329a973106914408c838e962cbb5612c195783e2fdd65f39e06ec0e36ce37",
+    "trees": "028cb0d281553d29732ee4ab4ce5f3a29497b542cb65a3292e30b18d97b104b1",
+    "basin": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "seats": "e4395e9b714d2752fd81c6b1c40949f6f2c0527f19b4419affa5895125a52565",
+    "herb_index": "d244c3806186e990a16ef8c5fcc0c46f9c87aa1917a1432bc912b11bfa9b2076",
+    "plants": "c33f2b722805334c5a5a57426794e8244a0bdee52cfbe708170ca4a8d7e2926c"
+  },
+  "outputs": {
+    "wood": {
+      "moved_vertices": 406389,
+      "modified_triangles": 237506,
+      "material_uv_aux_equal": true,
+      "same_shape": true,
+      "sha256": "2695d9bc18de41a97b62eb9ae2d2da436f68a056f15125a07626bd25079b2890"
+    },
+    "leaves": {
+      "moved_vertices": 53820,
+      "modified_triangles": 23920,
+      "material_uv_aux_equal": true,
+      "same_shape": true,
+      "sha256": "2967c950b784382e08d63fddd814a00196e02d4cacbb852c58d385533bb72b8a"
+    },
+    "floor": {
+      "moved_vertices": 24860,
+      "modified_triangles": 20283,
+      "material_uv_aux_equal": true,
+      "same_shape": true,
+      "sha256": "f0d18b3ca72608f2f839df237828b5fcc85e46770b750567df4a8138cb1fd21c"
+    },
+    "herbs": {
+      "moved_vertices": 9425,
+      "modified_triangles": 8818,
+      "material_uv_aux_equal": true,
+      "same_shape": true,
+      "sha256": "59f59c2226302be9b0217ba73b0bbd7e8d361f608b0091bec768c6a09db57918"
+    }
+  },
+  "types": {
+    "grass_foot": {
+      "count": 24,
+      "positive_before": 24,
+      "positive_after": 0,
+      "max_before_m": 0.0529357,
+      "max_after_m": -0.0089962
+    },
+    "herb_foot": {
+      "count": 980,
+      "positive_before": 961,
+      "positive_after": 0,
+      "max_before_m": 0.0363505,
+      "max_after_m": -0.0089962
+    },
+    "root_tip": {
+      "count": 732,
+      "positive_before": 0,
+      "positive_after": 0,
+      "max_before_m": -0.0329678,
+      "max_after_m": -0.0329678
+    },
+    "shared_ring": {
+      "count": 6746,
+      "positive_before": 6746,
+      "positive_after": 0,
+      "max_before_m": 0.1654605,
+      "max_after_m": 0.0
+    },
+    "shoot_bend": {
+      "count": 1495,
+      "positive_before": 1495,
+      "positive_after": 0,
+      "max_before_m": 0.0199744,
+      "max_after_m": 0.0
+    },
+    "shoot_socket": {
+      "count": 1495,
+      "positive_before": 1495,
+      "positive_after": 0,
+      "max_before_m": 0.060873,
+      "max_after_m": -0.0015014
+    },
+    "socket": {
+      "count": 22636,
+      "positive_before": 20293,
+      "positive_after": 0,
+      "max_before_m": 0.1154685,
+      "max_after_m": -0.0011236
+    },
+    "stem_soil": {
+      "count": 314,
+      "positive_before": 177,
+      "positive_after": 0,
+      "max_before_m": 0.7861447,
+      "max_after_m": -0.0119941
+    }
+  },
+  "tree_count_by_kind": {
+    "standing": 267,
+    "log": 4,
+    "sapling": 43
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "max_actual_after_contact_m": {
+    "socket": {
+      "count": 22636,
+      "max_m": -0.0011235859838336637,
+      "above_20_microns": 0
+    },
+    "shoot_socket": {
+      "count": 1495,
+      "max_m": -0.0015014201053080711,
+      "above_20_microns": 0
+    },
+    "shared_ring": {
+      "count": 6746,
+      "max_m": 0.0,
+      "above_20_microns": 0
+    },
+    "shoot_bend": {
+      "count": 1495,
+      "max_m": 0.0,
+      "above_20_microns": 0
+    },
+    "stem_soil": {
+      "count": 314,
+      "max_m": -0.011994123458862305,
+      "above_20_microns": 0
+    },
+    "root_tip": {
+      "count": 732,
+      "max_m": -0.032967805862426744,
+      "above_20_microns": 0
+    }
+  },
+  "new_violations": [],
+  "edited_buffers": {
+    "wood": {
+      "modified_triangles": 237506,
+      "inverted": 0,
+      "degenerate": 0,
+      "min_normal_dot": 0.741185
+    },
+    "leaves": {
+      "modified_triangles": 23920,
+      "inverted": 0,
+      "degenerate": 0,
+      "min_normal_dot": 0.988378
+    },
+    "floor": {
+      "modified_triangles": 20283,
+      "inverted": 0,
+      "degenerate": 0,
+      "min_normal_dot": 0.965819
+    },
+    "herbs": {
+      "modified_triangles": 8818,
+      "inverted": 0,
+      "degenerate": 0,
+      "min_normal_dot": 0.971398
+    }
+  },
+  "coincident_faces": {
+    "fields": [
+      "segment_pairs",
+      "coplanar_candidates",
+      "overlapping_interiors_gt_0.02_mm_projected"
+    ],
+    "tests": {
+      "parent_child": [
+        29382,
+        1,
+        0
+      ],
+      "sibling_same_parent": [
+        48634,
+        0,
+        0
+      ],
+      "extended_shoot": [
+        2990,
+        0,
+        0
+      ]
+    },
+    "note": "Local interfaces including siblings sharing a parent, and the two segments of each added shoot plus its parent. Near-parallel 2e-8 angular dot tolerance. Unrelated remote parts were not paired."
+  },
+  "same_tree_duplicate_triangles_before_after": [
+    0,
+    0
+  ],
+  "source_metric": "full triangle coordinates; material/alpha/UV excluded",
+  "root_contact_hard_example": {
+    "T076-121": {
+      "max_XZ_foot_change_m": 0.643718,
+      "max_Y_foot_change_m": 0.105499
+    },
+    "T057-066": {
+      "max_XZ_foot_change_m": 0.0,
+      "max_Y_foot_change_m": 0.100342
+    },
+    "T034-027": {
+      "max_XZ_foot_change_m": 0.0,
+      "max_Y_foot_change_m": 0.0
+    },
+    "T036-114": {
+      "max_XZ_foot_change_m": 0.0,
+      "max_Y_foot_change_m": 0.080772
+    }
+  },
+  "base_adaptation_count": {
+    "trunks_retracted_above_tenth_metre": 96
+  }
+}

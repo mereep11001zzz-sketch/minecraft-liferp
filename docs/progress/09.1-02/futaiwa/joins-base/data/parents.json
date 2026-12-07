@@ -1,0 +1,63 @@
+{
+  "source_zip": "Futaiwa-Forest-Study.zip",
+  "source_sha256": "f0212777ffba76b539d5389f22fdd20145e6a01061856d94a36c4f8ed5a192ee",
+  "source_id": "libfile_ac7d6aaaa42881918f93e48e616d26b5",
+  "after_sha256_png": {
+    "photos/after/alder-bark.png": "5d6e6391f9cd89ea6a7055629f9da28e3b288c34830675a55048f8894fa3ecf2",
+    "photos/after/alder.png": "d50dbe21b0fb5ee25288cf8205c9880ae1738fb252b2f9cc2fd7d2144e755c6e",
+    "photos/after/bank.png": "e40ec1ef0f527caa3f050d0555d8572aac344a76bb8c3f91581c73a48c9defea",
+    "photos/after/broad-litter.png": "e8c6536072665e078463ffa3d4e3446f5f302bd95e2a25e1c9c8d9f07b5e762b",
+    "photos/after/crown-other.png": "531f810d785e3b2b63cd5cc02a917a73d15110cf33d82113be15af658d3ea9a0",
+    "photos/after/crown-pair.png": "300094e850ef8bfa4a21ebd20cbb90eb99aa152eee5c9269a7769a877a781b94",
+    "photos/after/crown-reverse.png": "4b3598486f96769caee64a568d0c2a403028eee59d5ce1ffc97af073e0f38ef4",
+    "photos/after/floor.png": "3a8e43d0bd9bb10ecaf5dfdc51c6f393ec6ed0945c2ba768dff5ab89130d39e4",
+    "photos/after/needle-litter.png": "cc8078defda2bd13e388c256b41ec3e6cf14c236cc959a7a4b737501b4ebb30c",
+    "photos/after/needle-other.png": "b84be58d18214f9c82f16d22280da690976870495a963ab7ec2c978da66b7cf3",
+    "photos/after/oak-shade.png": "5eb8cb105720b0e650ca3dcef4b5fd4ae545a5c2ebdd75b3f63ad55f5e8b9c30",
+    "photos/after/oak.png": "dfc5895ef939d63fefee7825e5a6f763c909052adb5e81b1c3cfa819a8b3f3f7",
+    "photos/after/path.png": "1af16f914fd30aad8ea4503e6ec1a1a666103c9f79add83b6f7f38c6fa46d9f5",
+    "photos/after/pine-bark.png": "d2ef374e6786449947200c566321ec301772263e4f6b2689e146ba1654808837",
+    "photos/after/pine.png": "ee424cc52a0fa5a02d9ea17d18b0b3aa27a326e66891d12d13b794e262584804",
+    "photos/after/ridge-open.png": "6ece841e1e77265522ca7693b19d295afff15098a124e9524599764de40cd8e8",
+    "photos/after/ridge.png": "e6e62fe086a9d6e0093d2958c45591e2467edbf8b48baf27de94340ddbfed59b",
+    "photos/after/root-near.png": "61ba7eb9a4c5ff67002bef1d6d9aa5fc217a397f0bf38b7180a79a769039f553",
+    "photos/after/root.png": "e2894b7202408e29480f921794982fa370090384843427ac166b1335f34a8d96",
+    "photos/after/slope.png": "d84963f4c342db275c7d5de408c034094fde82f9fb969dc4cdd0e85522de68e7",
+    "photos/after/thicket.png": "3627fb626574eb639c6f740297dba6cddcc2f7baadd96e0a310e6b15a035270c"
+  },
+  "input_hashes": {
+    "woody_source": "12c0b2efabb905638a75f4dab6cf9fa7d4e58f3ded27e086ac3cafb84ae2912d",
+    "saved_extra_leaf": "62d01a25a1a1e6007e055a9b3ff19157514d482c08f34dbe19264bdd7a4c22a8",
+    "terrain": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "route": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "water_mesh": "56f7244a14b5510f328c3d21f2b10d70e8a9847b1c0788ff8ece4f0687627799",
+    "ground_boundary_field": "dab254dc6bc5beebc513e88a0f3310b57d83921526051e8a4ff54cd3e82a2f5e",
+    "herbs": "c64329a973106914408c838e962cbb5612c195783e2fdd65f39e06ec0e36ce37",
+    "shrubs": "c7ee4b8112ba8265ccb75ccf6767808394d296b227a26d0e9011c278bfa5d855",
+    "original_ground_atlas": "7e1dee216d654c5d4c280e135b77fada68d5bc6b121ee1535b05b8d7a4497a07",
+    "original_wood_body_xyz": "f682a2d460814d5c3d27dfe185a1211417c0aad8f7c7c5cab235b21294951ca0",
+    "original_ground_shader": "40b631b0d41bc90bda4d842e026016c27b21b6d8b35e8150c9e20821ef9bfb26"
+  },
+  "source_geometry": {
+    "retained_terrain_vertices": 347388,
+    "retained_terrain_xyz": "2227fb9e065a3aa5f31a775d652980fcfa398a7460834a056222af328ebad0b2",
+    "wood_and_old_leaf_vertices": 1459236,
+    "extra_canopy_vertices": 1982280,
+    "extra_ground_vertices": 587967,
+    "extra_ground_materials": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191
+    ],
+    "base_tree_trunk_root_branch_material_XYZ": "1217180207d80d4b12e2f6d233061922967c74416ba872944cdeac3977514761",
+    "source_tree_trunk_root_branch_material_XYZ": "1217180207d80d4b12e2f6d233061922967c74416ba872944cdeac3977514761",
+    "wood_xyz": "f682a2d460814d5c3d27dfe185a1211417c0aad8f7c7c5cab235b21294951ca0",
+    "extra_canopy_xyz": "e993d70001cc2255943043482e085e2c61e7d349d35a61370711452bd2b15dc4",
+    "all_woody_cutout_alpha": "81331f7eb426c1f7f615de986f016a24240975e2e4c4a8f23ab8b8a737bb567d"
+  },
+  "source_public_review_page": 4
+}

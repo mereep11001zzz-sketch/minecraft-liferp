@@ -1,0 +1,17 @@
+{
+  "full_file_sha256": {
+    "grass.npy": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "flowers.npy": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "grass-owners.npy": "07da53d470db5aaa3c5205f7d38badd912d2e38713fbc503d7d4c47a3a6bfacf",
+    "flowers-owners.npy": "416b202a79781b2fd7f01e1bdc63f27bcd17674425d417967a4f272572575688"
+  },
+  "array_keys_reproduced": [
+    "grass",
+    "flowers",
+    "grass_patches",
+    "flower_patches",
+    "grass_columns",
+    "flower_columns"
+  ],
+  "independent_generation": true
+}

@@ -1,0 +1,13 @@
+{
+  "world_vertex_offset": 135588,
+  "full_parent_sha256": "2695d9bc18de41a97b62eb9ae2d2da436f68a056f15125a07626bd25079b2890",
+  "inputs": {
+    "J-tree.npy": "86255677cdb509ef8f8886af2dc1dc009dbb79d66cd127bc5314a4c93230f4fa",
+    "T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6",
+    "basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a"
+  },
+  "expected_result": {
+    "foot.npy": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b",
+    "body.npy": "ecb4ef096156a9db129bc67122eb78ea61558ac8a30cd13e8de7aa9195e0d2e9"
+  }
+}

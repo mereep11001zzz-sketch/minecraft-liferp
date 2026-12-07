@@ -1,0 +1,170 @@
+{
+  "asset_role": "single root transition of T076-121 only",
+  "current_mesh": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b",
+  "original_rows": [
+    135588,
+    135828
+  ],
+  "all_face_materials": [
+    9.0
+  ],
+  "all_bark_atlas_indices": [
+    181.0
+  ],
+  "upper_interface_extents_m": [
+    0.89276123046875,
+    0.03759002685546875,
+    0.892242431640625
+  ],
+  "root_dimensions": [
+    {
+      "direction_from_Zplus_to_X_note": "angles measured from X+ toward Z+",
+      "old_segments": [
+        0,
+        1,
+        2
+      ],
+      "socket_sector_deg": 235.0,
+      "tip_bearing_deg": 263.0,
+      "radial_reach_m": 1.1,
+      "stations_measured_from_socket_pct": [
+        23,
+        51,
+        76,
+        91,
+        100
+      ],
+      "crown_width_m": [
+        0.36999999999998545,
+        0.2660000000000088,
+        0.16200000000000211,
+        0.06599999999999627,
+        0.028000000000009993
+      ],
+      "crest_elevation_above_soil_m": [
+        0.3649999999999949,
+        0.24500000000000455,
+        0.14000000000000057,
+        0.05200000000000671,
+        -0.025000000000005684
+      ],
+      "actual_crown_axis_U": [
+        0.9221518635749817,
+        0.9221518635749817,
+        0.9221518635749817,
+        0.9221518635749817,
+        0.9221518635749817
+      ],
+      "root_visible_axial_U_changes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "direction_from_Zplus_to_X_note": "angles measured from X+ toward Z+",
+      "old_segments": [
+        3,
+        4,
+        5
+      ],
+      "socket_sector_deg": 357.0,
+      "tip_bearing_deg": 354.0,
+      "radial_reach_m": 0.72,
+      "stations_measured_from_socket_pct": [
+        23,
+        51,
+        76,
+        91,
+        100
+      ],
+      "crown_width_m": [
+        0.3400000000000042,
+        0.2639999999999998,
+        0.1639999999999913,
+        0.09400000000001095,
+        0.04399999999999234
+      ],
+      "crest_elevation_above_soil_m": [
+        0.23000000000000398,
+        0.14000000000000057,
+        0.07099999999999795,
+        0.03499999999999659,
+        -0.025000000000005684
+      ],
+      "actual_crown_axis_U": [
+        1.2096874713897705,
+        1.2096874713897705,
+        1.2096874713897705,
+        1.2096874713897705,
+        1.2096874713897705
+      ],
+      "root_visible_axial_U_changes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "direction_from_Zplus_to_X_note": "angles measured from X+ toward Z+",
+      "old_segments": [
+        6,
+        7,
+        8
+      ],
+      "socket_sector_deg": 108.0,
+      "tip_bearing_deg": 148.0,
+      "radial_reach_m": 1.06,
+      "stations_measured_from_socket_pct": [
+        23,
+        51,
+        76,
+        91,
+        100
+      ],
+      "crown_width_m": [
+        0.4140000000000132,
+        0.31999999999998496,
+        0.1959999999999942,
+        0.10799999999999323,
+        0.04400000000000108
+      ],
+      "crest_elevation_above_soil_m": [
+        0.29000000000000625,
+        0.20000000000000284,
+        0.11499999999999488,
+        0.04800000000000182,
+        -0.025000000000005684
+      ],
+      "actual_crown_axis_U": [
+        1.4627054929733276,
+        1.4627054929733276,
+        1.4627054929733276,
+        1.4627054929733276,
+        1.4627054929733276
+      ],
+      "root_visible_axial_U_changes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "texture_px_per_m": {
+    "reference": 16,
+    "visible_centroid_above_soil_m": 0.02,
+    "triangles_sampled": 181,
+    "area_equivalent_linear_scale_p10_p50_p90": [
+      12.018134509897578,
+      16.05818704610941,
+      18.162857641001796
+    ],
+    "median_principal_values": [
+      20.050151831530453,
+      13.322593158836636
+    ]
+  }
+}

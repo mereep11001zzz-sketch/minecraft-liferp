@@ -1,0 +1,7 @@
+﻿name,x_m,surface_y_m,z_m,surface
+ridge,15.5,90,17.5,ground
+slope,39.5,81,36.5,ground
+valley,69.5,69,47.5,water
+bank,62.5,68,68.5,ground
+outlet,76.5,64,95.5,water
+head,65.5,72,13.5,water

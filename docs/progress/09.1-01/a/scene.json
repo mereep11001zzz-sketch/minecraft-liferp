@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "source": "frozen scene used to render the A views",
+  "origin_xyz": [
+    -60,
+    46,
+    -42
+  ],
+  "size_xyz": [
+    244,
+    88,
+    230
+  ],
+  "linear_index": "((Y-originY)*sizeZ + (Z-originZ))*sizeX + (X-originX)",
+  "cell": "solid voxel spans [X,X+1] × [Y,Y+1] × [Z,Z+1]; height is its top",
+  "encoding": "gzip over uint8",
+  "sha256_uncompressed": "cea9025c3669b9b57e50fbbea5496de316be8c52c509122650cbf3aa7c119916",
+  "material_ids": {
+    "0": "air",
+    "1": "grass_block",
+    "2": "dirt",
+    "3": "coarse_dirt",
+    "4": "gravel",
+    "5": "stone",
+    "6": "andesite",
+    "7": "water",
+    "8": "oak_log",
+    "9": "birch_log",
+    "10": "oak_leaves",
+    "11": "birch_leaves",
+    "12": "short_grass",
+    "13": "fern",
+    "14": "oxeye_daisy",
+    "15": "poppy",
+    "16": "sugar_cane",
+    "17": "sand"
+  },
+  "source_zip_sha256": "cf2724e693c58d6a2a682cd3674934eee745b6ac5bf972745831fc069fe7f61b",
+  "source_textures_commit": "bb6d6451fb5fff54d3930fd8bf19d81200f00e6d",
+  "image_size_px": [
+    1408,
+    792
+  ],
+  "eye_offset_m": 1.62,
+  "vertical_fov_degrees": 70
+}

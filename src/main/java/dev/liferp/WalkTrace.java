@@ -6,6 +6,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Locale;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.Screenshot;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -14,6 +15,7 @@ import net.neoforged.neoforge.client.event.ClientTickEvent;
 @EventBusSubscriber(modid="liferp", value=Dist.CLIENT)
 public final class WalkTrace {
     private static BufferedWriter writer;
+    private static final boolean EXPORT_FRAME = Boolean.getBoolean("liferp.traceFrames");
 
     @SubscribeEvent
     public static void tick(ClientTickEvent.Post event) throws IOException {
@@ -40,5 +42,20 @@ public final class WalkTrace {
                 p.isSprinting(), mc.options.autoJump().get(), Basin.water(p.getX(),p.getZ()),
                 mc.screen == null ? "world" : mc.screen.getClass().getSimpleName()));
         writer.flush();
+        // Test-only GPU readback. A request consumes one rendered frame, without taking input
+        // or changing the camera, player, world, or desktop. The tick names its trace sample.
+        if (EXPORT_FRAME && p.tickCount % 10 == 0) {
+            Path folder = mc.gameDirectory.toPath().resolve("futaiwa-traces");
+            if (Files.deleteIfExists(folder.resolve("frame.request"))) {
+                Path output = folder.resolve("frame-" + mc.level.getGameTime() + ".png");
+                Screenshot.takeScreenshot(mc.getMainRenderTarget(), image -> {
+                    try (image) {
+                        image.writeToFile(output);
+                    } catch (IOException ex) {
+                        com.mojang.logging.LogUtils.getLogger().error("Could not save trial frame", ex);
+                    }
+                });
+            }
+        }
     }
 }

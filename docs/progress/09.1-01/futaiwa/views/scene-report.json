@@ -1,0 +1,62 @@
+{
+  "basin_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+  "tree_and_grass_counts": {
+    "wind_oak": 53,
+    "ridge_pine": 53,
+    "water_alder": 33,
+    "dry_grass": 1429,
+    "sprout": 995,
+    "whorl_fern": 199,
+    "rush": 165
+  },
+  "stills_px": [
+    1280,
+    720
+  ],
+  "filmpx": [
+    854,
+    480
+  ],
+  "frames": 909,
+  "fps": 24,
+  "duration_s": 37.875,
+  "horizontal_distance_m": 75.6942827,
+  "max_downward_camera_delta_per_movie_frame_m": 0.1395874,
+  "downward_pair": [
+    492,
+    493
+  ],
+  "sha256": {
+    "bank.png": "510edf1082116ccb8b7090668935c1e16c1be2c1b6db808eed698224d49a25f5",
+    "bend.png": "d57421b2ff29feb79428456a7bfd05d0f5884e69a43c468b7af7f0c6d7951863",
+    "cliff.png": "8beb1d327d209b17b9640369db3de9cc45032719f9b956786c299fcdc732ddde",
+    "overview.png": "39b1236c99bfb7f44ce55963a955d8e77e8c636e629ce26bc159129835ffeca5",
+    "ridge.png": "27a22f24ce78ddc40582263068e65113680c3181e7eb62cf0a426bc5fc92d431",
+    "rough.png": "fa4b6d8eb1c41ca8656bdd35f8cef7b67378cf2bf56d11525075ba951d2fcbf6",
+    "side.png": "45098221ccb0bbc3f5496351f831ea845dc518120f127e128ff88b1bd31eb37c",
+    "slope.png": "28802688021b9439b83b3b98e7024ab72029670ede96225461275b1533f1dfde",
+    "water-riffle.png": "6495a40fcb4e5f0e3261031589551ff49c2755c5a25c344a3af29e1339415c38",
+    "water-shallow.png": "173e7624e6b4171cca8b07c986e6e731045e664bd8e72d54fab42ee210e47871",
+    "water-split.png": "2a7c3526d63fafacc653d4693008cf3094e3b8423f25e20ab014b0598011d8de",
+    "flora.csv": "3557afe3ae17413dc4cd2716f8097e746c81054f5691f945dfa75d3a1dfff008",
+    "render-cameras.json": "bb9f0677cfefeeb6c5d923eef2ab7a9053ebe868b4d32372c70fb754cdc60c21",
+    "walk-frames.csv": "4890aeeec2b90fa70ec7cc7aaa58727189aed384772413d46955e748bb986e38",
+    "new-walk.mp4": "eff5da455f7f1ae1699f8a69e91e383a4fb36c23d903fb154344464dd80dc082",
+    "render-source.zip": "efcc769e3de25806d9a3a111d67b4c5ae107a3081556519f8c4b21ce0c8a1224"
+  },
+  "cold_rebuild_identical": [
+    "bank.png",
+    "bend.png",
+    "cliff.png",
+    "overview.png",
+    "ridge.png",
+    "rough.png",
+    "side.png",
+    "slope.png",
+    "water-riffle.png",
+    "water-shallow.png",
+    "water-split.png",
+    "flora.csv",
+    "render-cameras.json"
+  ]
+}

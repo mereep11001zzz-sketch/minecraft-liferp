@@ -1,0 +1,132 @@
+{
+  "water": {
+    "イ": {
+      "z": 56.5,
+      "water_y": 67.15625,
+      "wet_spans": [
+        [
+          60.077,
+          64.208
+        ]
+      ],
+      "wet_width": 4.131,
+      "max_depth": 1.219
+    },
+    "ロ": {
+      "z": 75.5,
+      "water_y": 65.28125,
+      "wet_spans": [
+        [
+          59.9,
+          63.382
+        ],
+        [
+          67.429,
+          71.643
+        ]
+      ],
+      "wet_width": 7.697,
+      "max_depth": 0.656
+    },
+    "ハ": {
+      "z": 86.5,
+      "water_y": 64.59375,
+      "wet_spans": [
+        [
+          68.0,
+          74.222
+        ]
+      ],
+      "wet_width": 6.222,
+      "max_depth": 0.625
+    }
+  },
+  "walk": {
+    "down": {
+      "length": 75.68801376051114,
+      "end_minus_start": -20.64551239013673,
+      "max_center_gap": 0.2492973390408082,
+      "largest_vertical_rise": 2.494812179065775e-08,
+      "largest_vertical_drop": 0.1075871960241983,
+      "rises": 0,
+      "drops": 2
+    },
+    "up": {
+      "length": 75.68801376051123,
+      "end_minus_start": 20.64551239013673,
+      "max_center_gap": 0.2492973390408082,
+      "largest_vertical_rise": 0.1075871960241983,
+      "largest_vertical_drop": 2.494812179065775e-08,
+      "rises": 2,
+      "drops": 0
+    },
+    "diagonal": {
+      "length": 2.0463626267111077,
+      "end_minus_start": -0.8589792212454483,
+      "max_center_gap": 0.25741786664998756,
+      "largest_vertical_rise": 0.0,
+      "largest_vertical_drop": 0.1122952708075644,
+      "rises": 0,
+      "drops": 1
+    },
+    "edge": {
+      "length": 1.6499999999999986,
+      "end_minus_start": -0.2008833111410695,
+      "max_center_gap": 0.2558944702148551,
+      "largest_vertical_rise": 0.0,
+      "largest_vertical_drop": 5.836713683038397e-06,
+      "rises": 0,
+      "drops": 0
+    },
+    "edge_stop": {
+      "x": 37.586650877372044,
+      "z": 75.86302418361628,
+      "support": 72.68673260733424,
+      "center": 72.56219342276393,
+      "highest_to_low": 0.320458663160224,
+      "stop_inside_material_edge_m": 0.16
+    }
+  },
+  "shore_work": {
+    "landing": [
+      67.35000000000005,
+      86.5
+    ],
+    "support": 64.7906265258789,
+    "water_y": 64.59375,
+    "front_x": 67.65000000000005,
+    "shore_x": 67.99999619734375,
+    "water_gap": 0.3499961973436996,
+    "support_to_water": 0.19687652587890625,
+    "reach_to_5cm": 0.549996944055124,
+    "rim_y": 64.56375,
+    "rim_to_bed": 0.020003051757811363,
+    "reach_to_10cm": 0.7500091379831417
+  },
+  "off_trail": {
+    "rough": {
+      "from_xz": [
+        32.5,
+        74.5
+      ],
+      "to_xz": [
+        32.5,
+        69.5
+      ],
+      "highest_one_m_change": 0.9415,
+      "vertical_ground_face_m": 0.01876
+    },
+    "cliff": {
+      "from_xz": [
+        73.6,
+        75.5
+      ],
+      "to_xz": [
+        78.6,
+        75.5
+      ],
+      "highest_one_m_change": 3.28125,
+      "vertical_ground_face_m": 2.00001
+    }
+  }
+}

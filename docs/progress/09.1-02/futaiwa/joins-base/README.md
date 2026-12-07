@@ -2,13 +2,29 @@
 
 採用景の木・葉・既存草本には、草花の比較列Jで直した接合・接地が入る。まずF7の林を基礎Jにし、旧斜面草をCの群落に替え、最後にマツ `T076-121` の幹元だけを差し替える。対象は設計モデル。Minecraftの歩行・描画は未検証。
 
-## 親の所在
+## GitHubの作業ブランチだけで再現する
+
+現在の作業ブランチから、次の3手順で採用形状を復元できる。個人ライブラリ、旧チャット、手元の過去フォルダは不要。実行場所はリポジトリのルート。草花の検算には Python 3.12、NumPy 2.3.5、SciPy 1.17.0 を使う。
+
+```sh
+python docs/progress/09.1-02/futaiwa/joins-base/github-geometry/restore_f7.py --out build/f7-parents
+python tools/futaiwa/prepare_meadow.py --out build/adopted-meadow
+python docs/progress/09.1-02/futaiwa/joins-base/assemble_adopted.py build/f7-parents/F7_SCENE build/f7-parents/BASE_RUN build/adopted-meadow build/adopted-geometry
+```
+
+1. 最初の処理は GitHub にある18分割の形状データだけを読み、連結ZIPと5つのNPYをSHA-256で照合する。既存の出力フォルダは上書きしない。
+2. 次に草花C・所有株ID・材205〜215・局所Rを、保存済み入力から照合する。
+3. 最後に、基礎J・草花C・局所Rを組み合わせ、採用景の7配列を照合する。ここまでの成功は**設計データの再現**で、JARへの統合とMinecraft実機は別の合格条件。
+
+保存内容は geometry-only の親5配列。比較画像、動画、原本ZIP、Minecraftの元テクスチャは同梱しない。以下の原本欄は設計の出典と旧手順の記録であり、上記の復元には使用しない。
+
+## 親の所在（出典・旧手順）
 
 全域のF7森林は、過去に保存した次の原本から読む。リンク先は原本へのアクセス権を持つアカウントで開く。表のSHA-256は各ZIPファイル全体に対する値。数値形状の再現には画像やMinecraftのテクスチャを使わない。
 
 | 原本 | 用途 | ZIPのSHA-256 |
 |---|---|---|
-| [Futaiwa-Forest-Study.zip](https://chatgpt.com/library?file_id=libfile_ac7d6aaaa42881918f93e48e616d26b5&account_id=personal) | F7の木・葉・林床の生成器 | `f0212777ffba76b539d5389f22fdd20145e6a01061856d94a36c4f8ed5a192ee` |
+| [Futaiwa-Forest-Study.zip](https://chatgpt.com/library?file_id=libfile_ac7d6aaaa4288191afac4c876b34c519&account_id=personal) | F7の木・葉・林床の生成器 | `f0212777ffba76b539d5389f22fdd20145e6a01061856d94a36c4f8ed5a192ee` |
 | [Futaiwa-Canopy-Study.zip](https://chatgpt.com/library?file_id=libfile_75e13ab63aa88191ac3fc7a1e25e8c17&account_id=personal) | 樹冠と葉の取付記録 | `2c51d75e5ec4250fd077c9d9e6a4a7baea3b5c2f3d2a4400bc2837d0e74ee11f` |
 | [Futaiwa-Form-Study.zip](https://chatgpt.com/library?file_id=libfile_1e1c85c1c4688191b546a954b67b90b9&account_id=personal) | 親木の形、既存草本・低木 | `8417b770fb344b2c324eae8627c609b0b9ee42609ec34406efdb98c5b8d62a4c` |
 | [Futaiwa-Study.zip](https://chatgpt.com/library?file_id=libfile_22e6f9befe308191957a6e187696905a&account_id=personal) | 流域と植生の入力 | `5f645ab2f5d73b34178309fb9ad9c2024f1c606236777d84ef3af94b7561323a` |

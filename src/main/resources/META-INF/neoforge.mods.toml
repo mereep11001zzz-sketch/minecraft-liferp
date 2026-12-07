@@ -1,0 +1,19 @@
+license="All Rights Reserved"
+[[mods]]
+modId="liferp"
+version="0.9.1-01"
+displayName="LifeRP 双岩沢"
+description="09.1-01 尾根と川岸の歩行試験"
+[[dependencies.liferp]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.130]"
+side="BOTH"
+[[dependencies.liferp]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+side="BOTH"
+
+[[mixins]]
+config="liferp.mixins.json"

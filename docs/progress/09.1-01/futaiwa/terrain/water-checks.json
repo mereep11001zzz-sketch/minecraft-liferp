@@ -1,0 +1,170 @@
+{
+  "catchment_area_m2": 9992,
+  "wet_cells": 710,
+  "source_row": 14,
+  "outlet_cells_x": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "depression_fill_for_route_only": {
+    "count_above_1mm": 4,
+    "max_m": 0.375,
+    "cells": [
+      {
+        "x": 78,
+        "z": 71,
+        "fill_m": 0.3125
+      },
+      {
+        "x": 79,
+        "z": 74,
+        "fill_m": 0.375
+      },
+      {
+        "x": 80,
+        "z": 76,
+        "fill_m": 0.375
+      },
+      {
+        "x": 81,
+        "z": 78,
+        "fill_m": 0.34375
+      }
+    ]
+  },
+  "trail_to_channel_example": {
+    "first_crossing": [
+      22,
+      52
+    ],
+    "contributing_area_m2": 14,
+    "leaves_trail_at": [
+      24,
+      52
+    ],
+    "enters_stream_at": [
+      67,
+      89
+    ],
+    "outlet": [
+      62,
+      127
+    ]
+  },
+  "lower_shelf_runon": {
+    "crossing": [
+      60,
+      85
+    ],
+    "contributing_area_m2": 1114,
+    "enters_stream_at": [
+      67,
+      89
+    ],
+    "design_note": "Event run-on risk at lower shelf: revisit gravel scour/wet travel after rain."
+  },
+  "working_foot": {
+    "x": 67.35,
+    "z": 86.5,
+    "support_y": 64.790625,
+    "water_y": 64.59375,
+    "foot_front_to_water_m": 0.35,
+    "vertical_support_to_water_m": 0.196875,
+    "minimum_foot_margin_above_water_sampled_m": 0.065625,
+    "available_dry_width_cross_shelf_m": 3.5,
+    "shallow_probe_depth_m": 0.150002
+  },
+  "split_common_water_cells": {
+    "from": [
+      64,
+      70
+    ],
+    "to": [
+      69,
+      82
+    ],
+    "west_probe": [
+      61,
+      75
+    ],
+    "east_probe": [
+      69,
+      75
+    ]
+  },
+  "section_width_area_depths": {
+    "ordinary": {
+      "z_m": 45.5,
+      "spans": [
+        {
+          "x_start": 61.2,
+          "x_end": 68.66666,
+          "width_m": 7.46666,
+          "wet_area_m2": 3.46458,
+          "max_depth_m": 0.71875
+        }
+      ]
+    },
+    "riffle": {
+      "z_m": 56.5,
+      "spans": [
+        {
+          "x_start": 60.07692,
+          "x_end": 64.20834,
+          "width_m": 4.13141,
+          "wet_area_m2": 2.90149,
+          "max_depth_m": 1.21875
+        }
+      ]
+    },
+    "two_arms": {
+      "z_m": 75.5,
+      "spans": [
+        {
+          "x_start": 59.9,
+          "x_end": 63.38235,
+          "width_m": 3.48235,
+          "wet_area_m2": 1.11048,
+          "max_depth_m": 0.5625
+        },
+        {
+          "x_start": 67.42857,
+          "x_end": 71.64286,
+          "width_m": 4.21429,
+          "wet_area_m2": 1.65625,
+          "max_depth_m": 0.65625
+        }
+      ]
+    },
+    "washing_shelf": {
+      "z_m": 86.5,
+      "spans": [
+        {
+          "x_start": 68.0,
+          "x_end": 74.22222,
+          "width_m": 6.22222,
+          "wet_area_m2": 2.42014,
+          "max_depth_m": 0.625
+        }
+      ]
+    },
+    "outlet": {
+      "z_m": 127.5,
+      "spans": [
+        {
+          "x_start": 57.77273,
+          "x_end": 65.88889,
+          "width_m": 8.11616,
+          "wet_area_m2": 4.99779,
+          "max_depth_m": 0.9375
+        }
+      ]
+    }
+  }
+}

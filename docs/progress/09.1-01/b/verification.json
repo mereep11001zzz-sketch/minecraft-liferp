@@ -1,0 +1,111 @@
+{
+  "length_m": 74.568542495,
+  "changed_quarter_cells": 1498,
+  "changed_source_columns": 155,
+  "changed_source_materials": {
+    "coarse_dirt": 102,
+    "dirt": 52,
+    "gravel": 1
+  },
+  "original_vegetation_edit_count": 0,
+  "water_edit_count": 0,
+  "changed_delta_y_range_m": [
+    -1.0,
+    1.25
+  ],
+  "surface_grid_m": [
+    0.25,
+    0.25,
+    0.25
+  ],
+  "footprint_m": [
+    0.6,
+    0.6
+  ],
+  "tested_source_columns": 139,
+  "center_and_support_events_including_exact_crossings": {
+    "a_center": {
+      "-1.0": 22
+    },
+    "b_center": {
+      "-0.25": 88
+    },
+    "a_support": {
+      "-1.0": 22
+    },
+    "b_support": {
+      "-0.25": 88
+    }
+  },
+  "fixed_station_foot_y_m": {
+    "P1": 90.0,
+    "P2": 86.0,
+    "P3": 84.0,
+    "P4": 81.0,
+    "P5": 78.0,
+    "P6": 74.0,
+    "P7": 70.0,
+    "P8": 68.0
+  },
+  "highest_adjacent_lateral_riser_near_swept_cells_m": 1.25,
+  "preexisting_non_ground_material_intersecting_1p8m_above_route_support": [
+    {
+      "cell": [
+        62,
+        68,
+        68
+      ],
+      "material_id": 16,
+      "material": "sugar_cane"
+    },
+    {
+      "cell": [
+        62,
+        69,
+        68
+      ],
+      "material_id": 16,
+      "material": "sugar_cane"
+    }
+  ],
+  "side_edge_example": {
+    "riser_m": 1.25,
+    "first": {
+      "quarter_indices_xz": [
+        71,
+        72
+      ],
+      "lower_corner_m": [
+        17.75,
+        18.0
+      ],
+      "a_y": 88,
+      "b_y": 89.25,
+      "original_material_id": 3,
+      "edited": true,
+      "swept_by_foot": true
+    },
+    "neighbor": {
+      "quarter_indices_xz": [
+        72,
+        72
+      ],
+      "lower_corner_m": [
+        18.0,
+        18.0
+      ],
+      "a_y": 88,
+      "b_y": 88,
+      "original_material_id": 1,
+      "edited": false,
+      "swept_by_foot": false
+    },
+    "measure": "Axis-adjacent edge touching a swept subcell, may be transverse to the walk; not a centreline step."
+  },
+  "shortest_constant_height_run_m_including_end_intervals": {
+    "a_center_y": 0.70710678,
+    "b_center_y": 0.25,
+    "a_support_y": 1.0,
+    "b_support_y": 0.25
+  }
+}

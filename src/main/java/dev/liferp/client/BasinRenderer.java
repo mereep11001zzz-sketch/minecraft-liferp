@@ -38,10 +38,11 @@ public final class BasinRenderer {
     }
 
     private static final VertexFormat FORMAT = format();
-    private static final Identifier OAK = Identifier.withDefaultNamespace("textures/block/oak_log.png");
     private static final Identifier SHEET = Identifier.fromNamespaceAndPath("liferp", "textures/basin.png");
     private static final RenderPipeline LAND = pipeline("land"), WATER = pipeline("water"), SHADOW = pipeline("shadow");
-    private static GpuBuffer land, river;
+    private static final String[] LAND_PARTS = {"land", "wood", "herbs", "shrubs", "leaves", "floor", "grass", "flowers"};
+    private static GpuBuffer[] land;
+    private static GpuBuffer river;
     private static TextureTarget shadow;
     private static final Vector3f SUN = new Vector3f(-.63f, 1f, -.48f).normalize();
     private static final Vector3f CENTER = new Vector3f(56, 72, 64);
@@ -53,7 +54,7 @@ public final class BasinRenderer {
                 .withLocation(Identifier.fromNamespaceAndPath("liferp", "pipeline/" + name)).withVertexShader(Identifier.fromNamespaceAndPath("liferp", "core/basin"))
                 .withFragmentShader(Identifier.fromNamespaceAndPath("liferp", "core/" + name)).withVertexFormat(FORMAT, VertexFormat.Mode.TRIANGLES)
                 .withDepthStencilState(DepthStencilState.DEFAULT).withCull(false);
-        if (!name.equals("water")) builder.withSampler("Sheet").withSampler("Oak");
+        if (!name.equals("water")) builder.withSampler("Sheet");
         if (name.equals("shadow")) builder.withShaderDefine("SHADOW_PASS");
         else builder.withSampler("shadows");
         if (name.equals("water")) builder.withColorTargetState(new ColorTargetState(BlendFunction.TRANSLUCENT))
@@ -80,18 +81,18 @@ public final class BasinRenderer {
         var transforms = RenderSystem.getDynamicUniforms().writeTransform(event.getModelViewMatrix(),
                 new Vector4f(1f), camera.pos.toVector3f(), LIGHT);
         if (land == null) {
-            land = upload("land.mesh");
+            land = new GpuBuffer[LAND_PARTS.length];
+            for (int i = 0; i < LAND_PARTS.length; i++) land[i] = upload(LAND_PARTS[i] + ".mesh");
             river = upload("water.mesh");
             shadow = new TextureTarget("Futaiwa shadows", 2304, 2304, true);
-            render(mc, shadow, SHADOW, land, transforms);
+            render(mc, shadow, SHADOW, transforms, land);
         }
-        render(mc, mc.getMainRenderTarget(), LAND, land, transforms);
-        render(mc, mc.getMainRenderTarget(), WATER, river, transforms);
+        render(mc, mc.getMainRenderTarget(), LAND, transforms, land);
+        render(mc, mc.getMainRenderTarget(), WATER, transforms, river);
     }
 
-    private static void render(Minecraft mc, RenderTarget target, RenderPipeline pipeline, GpuBuffer mesh, GpuBufferSlice transforms) {
+    private static void render(Minecraft mc, RenderTarget target, RenderPipeline pipeline, GpuBufferSlice transforms, GpuBuffer... meshes) {
         var sheet = mc.getTextureManager().getTexture(SHEET).getTextureView();
-        var oak = mc.getTextureManager().getTexture(OAK).getTextureView();
         var encoder = RenderSystem.getDevice().createCommandEncoder();
         try (var pass = encoder.createRenderPass(() -> "Futaiwa", target.getColorTextureView(), OptionalInt.empty(),
                 target.getDepthTextureView(), pipeline == SHADOW ? OptionalDouble.of(1) : OptionalDouble.empty())) {
@@ -101,11 +102,12 @@ public final class BasinRenderer {
             var sampler = RenderSystem.getSamplerCache();
             if (pipeline != WATER) {
                 pass.bindTexture("Sheet", sheet, sampler.getClampToEdge(FilterMode.NEAREST));
-                pass.bindTexture("Oak", oak, sampler.getRepeat(FilterMode.NEAREST));
             }
             if (pipeline != SHADOW) pass.bindTexture("shadows", shadow.getDepthTextureView(), sampler.getClampToEdge(FilterMode.NEAREST));
-            pass.setVertexBuffer(0, mesh);
-            pass.draw(0, java.lang.Math.toIntExact(mesh.size() / FORMAT.getVertexSize()));
+            for (var mesh : meshes) {
+                pass.setVertexBuffer(0, mesh);
+                pass.draw(0, java.lang.Math.toIntExact(mesh.size() / FORMAT.getVertexSize()));
+            }
         }
     }
 }

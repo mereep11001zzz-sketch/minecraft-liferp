@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.149'
 }
 
-version = '0.9.1-01'
+version = '0.9.1-02'
 group = 'dev.liferp'
 base.archivesName = 'liferp-futaiwa'
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -29,7 +29,24 @@ neoForge {
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 def prepareBasin = tasks.register('prepareBasin', Exec) {
-    inputs.files(fileTree('tools/futaiwa') { include '*.py' })
+    inputs.files(fileTree('tools/futaiwa') { include '*.py', '*.json', 'requirements.txt' })
+    ['foot', 'meadow', 'joins-base', 'materials'].each { family ->
+        inputs.files(fileTree("docs/progress/09.1-02/futaiwa/${family}") {
+            include '**/*.py', '**/*.npy', '**/*.npz', '**/*.json', '**/geometry.part-*'
+        })
+    }
+    def verified = providers.gradleProperty('verifiedMeadow')
+    inputs.property('useVerifiedMeadow', verified.isPresent())
+    if (verified.isPresent()) {
+        def dir = file(verified.get())
+        inputs.files(fileTree(dir) {
+            include 'grass.npy', 'flowers.npy', '*-owners.npy', 'plants.npz', 'plant-rgba.npy'
+        })
+        environment 'FUTAIWA_VERIFIED_MEADOW', dir.absolutePath
+    }
+    def meadowPython = providers.gradleProperty('meadowPython')
+    if (meadowPython.isPresent()) environment 'FUTAIWA_MEADOW_PYTHON', meadowPython.get()
+    environment 'PYTHONUTF8', '1'
     inputs.files(fileTree('docs/progress/09.1-01/futaiwa') {
         include '**/replay.zip', 'views/render-source.zip', 'terrain/basin.npz',
                 'terrain/route.csv', 'material-family/verification.json'

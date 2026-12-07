@@ -2,6 +2,7 @@
 import hashlib
 import io
 import json
+import os
 import sys
 from pathlib import Path
 from zipfile import ZipFile
@@ -33,7 +34,7 @@ def main():
     unpack(WORK, "wash-bank/replay.zip")
     unpack(WORK, "material-family/replay.zip")
     sys.path.insert(0, str(WORK))
-    import ground_style, mesh, rock_style, shaders, split_island, surfaces, washing, wood_style
+    import mesh, rock_style, shaders, washing
 
     ref = json.loads((SOURCE / "material-family/verification.json").read_text(encoding="utf-8"))
     survey = SOURCE / "terrain"
@@ -53,20 +54,17 @@ def main():
         np.save(buf, array)
         assert digest(buf.getvalue()) == ref["shared_files_sha256"][name + ".npy"]
     styled, _ = rock_style.rock_faces(vertices)
-    np.column_stack((styled, vertices[:, 3:8])).astype("<f4").tofile(OUT / "land.mesh")
+    from vegetation import DESIGN, retained_indices, write_vegetation
+    review = json.loads((DESIGN / "foot/photos/R/camera.json").read_text(encoding="utf-8"))
+    keep = retained_indices(vertices, review["geo"]["sha256"]["retained"])
+    np.column_stack((styled[keep], vertices[keep, 3:8])).astype("<f4").tofile(OUT / "land.mesh")
     np.column_stack((water, water[:, 3:8])).astype("<f4").tofile(OUT / "water.mesh")
-
-    layers = surfaces.textures()
-    layers[5] = rock_style.bedding_tile()
-    layers = ground_style.apply_layers(layers)
-    # The client fills layer 8 from Minecraft's own oak_log at load time.
-    wood_style.oak_side = lambda _: layers[8]
-    layers = wood_style.apply_layers(layers, None)
-    assert digest(layers[..., 3].tobytes()) == ref["shared_atlas_alpha_sha256"]
-    frag = rock_style.fragment_shader(shaders.FRAG)
-    frag = ground_style.apply_fragment(washing.gravel_fragment(split_island.apply(frag)))
+    supplied = os.environ.get("FUTAIWA_VERIFIED_MEADOW")
+    atlas, vertex, land, depth = write_vegetation(
+        OUT, Path(supplied).resolve() if supplied else None,
+        os.environ.get("FUTAIWA_MEADOW_PYTHON", sys.executable))
     from shader_adapter import export
-    export(OUT.parent, layers, shaders, rock_style.vertex_shader(shaders.VERT), frag)
+    export(OUT.parent, atlas, shaders, vertex, land, depth)
 
 
 if __name__ == "__main__":

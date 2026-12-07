@@ -1,9 +1,9 @@
 license="All Rights Reserved"
 [[mods]]
 modId="liferp"
-version="0.9.1-01"
+version="0.9.1-02"
 displayName="LifeRP 双岩沢"
-description="09.1-01 尾根と川岸の歩行試験"
+description="09.1-02 双岩沢の植生と歩行試験"
 [[dependencies.liferp]]
 modId="neoforge"
 type="required"

@@ -1,0 +1,82 @@
+{
+  "watermesh_file_sha256": "56f7244a14b5510f328c3d21f2b10d70e8a9847b1c0788ff8ece4f0687627799",
+  "world_grid_m": 0.0625,
+  "wet_depth_min_m": 0.005,
+  "threshold": 0.5,
+  "connectivity": 8,
+  "area_sampling": "All wet 1/16 m square sample centres under a vertical projection. Compare only the graphic crest mask weight >=0.5; exclude reflected sky, underwater bed and flora occlusion.",
+  "regions": {
+    "shallow": {
+      "old": {
+        "wet_texels": 4009,
+        "marked_texels": 120,
+        "marked_fraction": 0.029933,
+        "connected_clusters": 55,
+        "islands_one_or_two_texels": 41,
+        "median_cluster_texels": 2.0
+      },
+      "new": {
+        "wet_texels": 4009,
+        "marked_texels": 16,
+        "marked_fraction": 0.003991,
+        "connected_clusters": 2,
+        "islands_one_or_two_texels": 0,
+        "median_cluster_texels": 8.0
+      }
+    },
+    "riffle": {
+      "old": {
+        "wet_texels": 16704,
+        "marked_texels": 2600,
+        "marked_fraction": 0.155651,
+        "connected_clusters": 241,
+        "islands_one_or_two_texels": 45,
+        "median_cluster_texels": 7.0
+      },
+      "new": {
+        "wet_texels": 16704,
+        "marked_texels": 943,
+        "marked_fraction": 0.056454,
+        "connected_clusters": 85,
+        "islands_one_or_two_texels": 3,
+        "median_cluster_texels": 11.0
+      }
+    },
+    "split": {
+      "old": {
+        "wet_texels": 22489,
+        "marked_texels": 2333,
+        "marked_fraction": 0.10374,
+        "connected_clusters": 359,
+        "islands_one_or_two_texels": 105,
+        "median_cluster_texels": 5.0
+      },
+      "new": {
+        "wet_texels": 22489,
+        "marked_texels": 450,
+        "marked_fraction": 0.02001,
+        "connected_clusters": 64,
+        "islands_one_or_two_texels": 0,
+        "median_cluster_texels": 7.0
+      }
+    },
+    "channel": {
+      "old": {
+        "wet_texels": 143597,
+        "marked_texels": 8769,
+        "marked_fraction": 0.061067,
+        "connected_clusters": 2180,
+        "islands_one_or_two_texels": 902,
+        "median_cluster_texels": 3.0
+      },
+      "new": {
+        "wet_texels": 143597,
+        "marked_texels": 1641,
+        "marked_fraction": 0.011428,
+        "connected_clusters": 216,
+        "islands_one_or_two_texels": 4,
+        "median_cluster_texels": 8.0
+      }
+    }
+  }
+}

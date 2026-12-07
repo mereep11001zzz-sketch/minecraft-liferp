@@ -1,0 +1,82 @@
+{
+  "reference": "d5201b929caddb2ebbb11f0d69870856ffe03dc4",
+  "scale_m_per_block": 1,
+  "eye_height_m": 1.62,
+  "pixels": [
+    1280,
+    720
+  ],
+  "shared_camera_sha256": "f6205742712f0b800958b5a63449ded1b7f89d77bed2f6b1e2e6d7e48f3e8676",
+  "ground_vertex_records": 275244,
+  "water_vertex_records": 5322,
+  "unchanged_sha256": {
+    "all_ground_xyz": "a0062be1bd9014a21c016b058c5e70d660b5d9d77c5e896b1fd3e8b2d6eae448",
+    "all_ground_material_ids": "223d8b614852a44d74e89fa90a28e7e938933a92d4a7bfc7ea547629c25b2692",
+    "nonrock_ground_all_attributes": "4799be4424bc6a3fa7cd89e83c49ebdceb54237a512e11b05060f14c1e8dd3c8",
+    "grasses_geometry_and_uv": "85088d33cb6260c8ae775fca6f3e08ec9f26bd6e63bad9096795b7620a0ac4bd",
+    "water_all_vertices_depth_flow_kind": "e5a7d35eb6fc2db79992cf0227e19564245b0789e3cc5cf240ccb6ce778729a4",
+    "section_boundary": "610af54f99e21be497c52d2c29c8fdd7215046dc33bdc1f5d7fe23164645b8d1",
+    "flora.csv": "3557afe3ae17413dc4cd2716f8097e746c81054f5691f945dfa75d3a1dfff008",
+    "texture-0": "cfc4ce3e97d0b399a7bed4995c525ba8e73f43a7f8922c5a7c188d2e727aae35",
+    "texture-1": "86d33a9d9ef3b68f4e20dca81a2e0a7150d162e53e333dbca28e59deb18e08f7",
+    "texture-2": "f393b0302547fb7052020bf75f2cddec71f26490f65ea22a4f83d5255248fdf5",
+    "texture-3": "638c320e38db3effe775f6ec12c30dc978e2ca2e342d4874a71452b00ce6305a",
+    "texture-4": "7c19b8ba8899e295099b8b5907178c4f1b103f87686387b769d6ab2c3079e750",
+    "texture-6": "98aa4cc500d7ebd0efce2808722dd5ea6a35a52b2134b1bf779fd838187a7968",
+    "texture-7": "329e040191f44db250910fab5ab4e2600022192d1d1c448a6242ddff51404bb6",
+    "texture-15": "a0918053d36148c0e9eddd8740400e702b663b75db713d61d9b97319790fcd3e",
+    "texture-16": "520223386b055aef316044d269d342865a7eaa34d8ecfaefa7795a92ff2541c2",
+    "texture-17": "e0fdf68b480d2388534da802f31dc6d9223e80d2f92c7c240c7a751524e4bb17",
+    "texture-18": "258504f5c16d092cb94a884cf33896fe588babf19d7f3c685e4f2d61f62ab1a9"
+  },
+  "fixed_inputs": {
+    "basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "cameras.json": "48d38de4af387c03a98e4460fa68bce359364ef496b7a62b62301e913ded057d"
+  },
+  "texture_indices_changed": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "texture_indices_unchanged": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "selected_original_pngs": {
+    "bank": "510edf1082116ccb8b7090668935c1e16c1be2c1b6db808eed698224d49a25f5",
+    "water-shallow": "173e7624e6b4171cca8b07c986e6e731045e664bd8e72d54fab42ee210e47871",
+    "water-riffle": "6495a40fcb4e5f0e3261031589551ff49c2755c5a25c344a3af29e1339415c38",
+    "water-split": "2a7c3526d63fafacc653d4693008cf3094e3b8423f25e20ab014b0598011d8de",
+    "rock-wall": "612cb7e42d3ca83f4477dfc0b8de86b1cf94b64f98554453cac3c871b7bdc2d7",
+    "bank-study": "eb99d64f59a5afabe310c9fb6c6ed735954433ddbfaae33d516cf327d6ddbdb7",
+    "tree-ridge": "b987c0cc7cd4d6f4a1a73865587c817e4c336eafacb3f5a68fade4df751a4e08",
+    "tree-slope": "92998443d792e104fdb1e175d59453c3aafc897cc3521118898be1f3a7b3e1ad",
+    "tree-bank": "d6d0ecaa6773d00881df3259d07d1f8dedcedcb1002aa7866cb4d459bd307bf2"
+  },
+  "revised_pngs": {
+    "bank": "9e37146ed4cea123bc17cb6911b47966e0824623f1a6dfea982a011271cd32b0",
+    "water-shallow": "98ada3578aa0610b49864f0ca77bfa0ff9f76538e48739db26e404660cd6ecd2",
+    "water-riffle": "59d487c7816777e4a978019f4cad2dd12d90a9f4007708a1578a8fe4c049007d",
+    "water-split": "0bf07f7c5a91f247da9328dad828d10ccb30523c3e124f66fdead66660518db0",
+    "rock-wall": "53164a99bb52d403250dee4c2a8ffa15c18bd8892d37508d0c4e016e71f51efe",
+    "bank-study": "a41151917f9ccb292ef286c0e18acaef298d91dec4660a1786330f6aaad0cf76",
+    "tree-ridge": "765345ea6c969a9557d864f62c280b9509cbc2549aa0a964afc5a8b44b2b0c3a",
+    "tree-slope": "3cf11bc86029ac160d72a83b2fc139f89cd072427bba50dc5925d69c7a0b59f3",
+    "tree-bank": "d372eed6f45c0d67ef4f4c23980f49531fb759aebe641aef2de670322af55180"
+  }
+}

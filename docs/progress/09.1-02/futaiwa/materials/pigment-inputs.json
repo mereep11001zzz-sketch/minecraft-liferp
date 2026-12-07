@@ -1,0 +1,14 @@
+{
+  "spruce_log": {
+    "asset": "assets/minecraft/textures/block/spruce_log.png",
+    "rgba_sha256": "433104bfb3dcce4c96a21466e360173985e06c0db5a8de84a1c874dc55062b52",
+    "png_sha256": "a87a55ec454cb682934666bdf864dbd7fab4a561415f76834f3c53bb75bf0ba9",
+    "git_blob_sha1": "7b3a11b8dd0a540e628407d86a3fe52c332b313c"
+  },
+  "podzol_top": {
+    "asset": "assets/minecraft/textures/block/podzol_top.png",
+    "rgba_sha256": "24e2663605d56a5b619d5899aeea82a164171becc4df3af13ba7680651afaddf",
+    "png_sha256": "598072d5a4db38ec4ea081a584a2de6b5960785bc2287e18e93427c7433c5d56",
+    "git_blob_sha1": "1ce952a8bec048de1bcaf3cf248f06aec5d20ed6"
+  }
+}

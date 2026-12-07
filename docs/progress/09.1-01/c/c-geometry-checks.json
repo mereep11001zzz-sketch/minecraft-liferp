@@ -1,0 +1,55 @@
+{
+  "source_commit": "319948634fabc6bc2667d4764feb7becb5a55337",
+  "mesh_sha256": "1e073858d35dd6028db0201c21c29650f8a900d24e7c20cee869b7b2db536e61",
+  "material_id_counts": {
+    "3": 34,
+    "2": 12
+  },
+  "roles_changed": {
+    "turn": 25,
+    "bank": 21
+  },
+  "frozen_stations": {
+    "P1": 90.0,
+    "P2": 86.0,
+    "P3": 84.0,
+    "P4": 81.0,
+    "P5": 78.0,
+    "P6": 74.0,
+    "P7": 70.0,
+    "P8": 68.0
+  },
+  "support_4m_windows": {
+    "r25_r29": {
+      "A": {
+        "drop_m": 1.0,
+        "start_s_m": 32.455844
+      },
+      "B": {
+        "drop_m": 1.25,
+        "start_s_m": 33.416566
+      },
+      "C": {
+        "drop_m": 0.8,
+        "start_s_m": 33.698485
+      }
+    },
+    "r51_r58": {
+      "A": {
+        "drop_m": 2.0,
+        "start_s_m": 67.871627
+      },
+      "B": {
+        "drop_m": 1.5,
+        "start_s_m": 69.286583
+      },
+      "C": {
+        "drop_m": 1.603482,
+        "start_s_m": 67.042653
+      }
+    }
+  },
+  "four_metre_window_method": "candidate starts at <= 0.001m spacing, both endpoints included; exact surface/foot calculation at each start and end",
+  "support_width_m": 0.6,
+  "trial_scope": "only P4 and P7 pockets; all unlisted cells A"
+}

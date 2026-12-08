@@ -33,7 +33,7 @@ class Model:
             j = (i+1)%4
             self.face([rings[0][i],rings[0][j],rings[1][j],rings[1][i]],material)
 
-    def crown(self, p, radius, form, index, settings):
+    def crown(self, p, radius, form, index, settings, direction=None):
         # Dimensions in settings are half-spans per metre of design radius.
         w,h,d = settings[form]
         r = radius*(.88+.08*(index%4))
@@ -55,15 +55,17 @@ class Model:
         return np.array(self.points,dtype='f4'),np.array(self.materials,dtype='i2')
 
 
-def revised_trees(records, config, ground, veterans):
-    mesh = Model()
+def revised_trees(records, config, ground, veterans, mesh=None):
+    mesh = Model() if mesh is None else mesh
     for key, tree in records.items():
         anchors = tree.get('anchors',[])
         radius = tree.get('design_radius_m')
         if not anchors or not radius:
             continue
         for index, anchor in enumerate(anchors):
-            mesh.crown(anchor['p'],radius,anchor['form'],index,config['crown'])
+            branch = tree['segments'][anchor['parent']]
+            direction = np.array(branch['end'])-branch['start']
+            mesh.crown(anchor['p'],radius,anchor['form'],index,config['crown'],direction)
         if not veterans or key not in config['veterans']:
             continue
         spec = config['veterans'][key]
@@ -90,13 +92,13 @@ def revised_trees(records, config, ground, veterans):
         for i,(start, end) in enumerate([(knee,knee+y*1.5+out*spec['spread']),
                 (head-y*.15,head+y*spec['leader']*.48-out*spec['spread']*.85)]):
             mesh.prism(start,end,width*.50,width*.15,bark)
-            mesh.crown(end,radius*.9,anchors[0]['form'],i+10,config['crown'])
+            mesh.crown(end,radius*.9,anchors[0]['form'],i+10,config['crown'],end-start)
         side = np.array([-out[2],0.,out[0]])
         for i,(fraction,direction) in enumerate(((.32,side-out*.34),(.62,out+side*.22),
                                                   (.78,-side-out*.18))):
             seat = head+(leader-head)*fraction
             end = seat+direction*spec['spread']*(1.15-fraction)+y*spec['leader']*.13
             mesh.prism(seat,end,width*(.41-fraction*.16),width*.12,bark)
-            mesh.crown(end,radius*(1.26-fraction*.28),anchors[0]['form'],16+i,config['crown'])
-        mesh.crown(leader,radius*1.12,anchors[0]['form'],14,config['crown'])
+            mesh.crown(end,radius*(1.26-fraction*.28),anchors[0]['form'],16+i,config['crown'],end-seat)
+        mesh.crown(leader,radius*1.12,anchors[0]['form'],14,config['crown'],leader-head)
     return mesh.arrays()

@@ -82,6 +82,10 @@ def draw(world, mats, eye, basis, sun, col, depth, focal, clay):
         if np.dot(n, eye-p[0]) < 0:
             n = -n
         shade = .77 + .23 * max(0.,np.dot(n,sun))
+        if clay==2:
+            # Opaque review clay with sky/ground fill, to distinguish facets
+            # that all face away from the shared key light.
+            shade += .16*n[1]+.07*n[0]-.04*n[2]
         axis = np.argmax(np.abs(n))
         uv = np.empty((3,2))
         uv[:,0] = p[:,2] if axis==0 else p[:,0]

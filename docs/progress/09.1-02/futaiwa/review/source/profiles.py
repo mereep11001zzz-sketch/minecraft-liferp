@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 from model import Model, revised_trees
 
-def profiles(config,out,records,wood,ground):
+def profiles(config,out,records,wood,ground,make_crowns=revised_trees):
     from render import camera,layer,board
     interval_start,interval_end = 135588,135828
     added = 1398-(interval_end-interval_start)
@@ -18,7 +18,7 @@ def profiles(config,out,records,wood,ground):
             raise ValueError('Selected tree overlaps the R root replacement')
         pts, mats = wood[0][a//3:b//3],wood[1][a//3:b//3]
         keep = np.isin(mats,(8,9,10))
-        crown, leaves = revised_trees({key:tree},config,ground,True)
+        crown, leaves = make_crowns({key:tree},config,ground,True)
         cam = camera([0,5.8,12],[0,5.8,0],config)
         screen = Model()
         screen.quad([0,-.025,0],[15,0,0],[0,0,5],7)

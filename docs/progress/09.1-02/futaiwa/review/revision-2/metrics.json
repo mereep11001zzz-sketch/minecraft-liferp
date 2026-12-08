@@ -1,0 +1,43 @@
+{
+  "leaf_triangles": {
+    "A": 885372,
+    "B": 45766,
+    "D": 89880,
+    "B5": 46210,
+    "D5": 90720
+  },
+  "mean_projected_layers": {
+    "ground": {
+      "B": 4.6488,
+      "D": 4.0552
+    },
+    "up": {
+      "B": 5.7088,
+      "D": 4.7177
+    },
+    "valley": {
+      "B": 3.4592,
+      "D": 2.7786
+    }
+  },
+  "sites": {
+    "slope": {
+      "changed_visible_pixels": 89457,
+      "frame_pixels": 416160,
+      "eye_y": 76.27625274658203,
+      "target_y": 74.57500457763672
+    },
+    "shoulder": {
+      "changed_visible_pixels": 78503,
+      "frame_pixels": 416160,
+      "eye_y": 79.37835693359375,
+      "target_y": 78.348388671875
+    },
+    "edge": {
+      "changed_visible_pixels": 158297,
+      "frame_pixels": 416160,
+      "eye_y": 73.57759857177734,
+      "target_y": 73.25273132324219
+    }
+  }
+}

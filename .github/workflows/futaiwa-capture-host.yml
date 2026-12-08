@@ -1,0 +1,41 @@
+name: Check Futaiwa capture host
+on:
+  push:
+    branches: [codex/09-1-02-futaiwa]
+    paths: [.github/workflows/futaiwa-capture-host.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  display:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Install capture and input tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends xvfb xauth x11-utils mesa-utils xdotool ffmpeg
+      - name: Exercise the display, keyboard, and video encoder
+        run: |
+          xvfb-run -a -s '-screen 0 960x540x24 +extension GLX' bash -euo pipefail <<'CHECK'
+          export LIBGL_ALWAYS_SOFTWARE=1
+          glxinfo -B
+          xev -name FutaiwaInputProbe -event keyboard > "$RUNNER_TEMP/input" &
+          input=$!
+          window=$(timeout 10 xdotool search --sync --name '^FutaiwaInputProbe$' | head -1)
+          xdotool windowfocus "$window" key w
+          timeout 5 bash -c 'until grep -q "keysym 0x77, w" "$RUNNER_TEMP/input"; do sleep 0.2; done'
+          kill "$input"
+          glxgears -geometry 960x540+0+0 > /dev/null &
+          gears=$!
+          timeout 10 xdotool search --sync --name '^glxgears$' > /dev/null
+          ffmpeg -hide_banner -loglevel error -f x11grab -video_size 960x540 -framerate 15 \
+            -i "$DISPLAY" -t 2 -c:v libx264 -pix_fmt yuv420p "$RUNNER_TEMP/probe.mp4"
+          kill "$gears"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames \
+            -of default=noprint_wrappers=1 "$RUNNER_TEMP/probe.mp4"
+          frames=$(ffmpeg -loglevel error -i "$RUNNER_TEMP/probe.mp4" -f framemd5 - | awk '!/^#/ {print $NF}' | sort -u | wc -l)
+          test "$frames" -gt 1
+          echo "Distinct captured frames: $frames"
+          CHECK

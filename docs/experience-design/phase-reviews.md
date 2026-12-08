@@ -30,6 +30,7 @@
 | D24　医療・行政・組織・治安と支援 | [設計書](phase-24.md) ／ [比較PDF](phase-24-comparison.pdf) | 架空の相談・届出を本人の同意、担当、保管品と追う。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/04c8869985138af44411adf2dd13b16cec733de7/docs/experience-design) |
 | D25　地域の成り立ち・地区差 | [設計書](phase-25.md) ／ [比較PDF](phase-25-comparison.pdf) | 同じ気候の二地区で、仕事・通学・水・住宅へのアクセスを比較。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/9620a3661a28ea6326835f144aa1c83f98f2f829/docs/experience-design) |
 | D26　季節・経年・転居・世代継承 | [設計書](phase-26.md) ／ [比較PDF](phase-26-comparison.pdf) | 同じ土地・家・人物を再訪し、旧住所と承継対象を照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/0d214cbb30262d3dd94bc4274b16bdb97b8b22fe/docs/experience-design) |
-| D27　マルチプレイ・永続化・規模 | [設計書](phase-27.md) ／ [比較PDF](phase-27-comparison.pdf) | 集中・分散時の確定と、保存・停止・再参加後の一致を判定。 | この一覧の版 |
+| D27　マルチプレイ・永続化・規模 | [設計書](phase-27.md) ／ [比較PDF](phase-27-comparison.pdf) | 集中・分散時の確定と、保存・停止・再参加後の一致を判定。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/a3c8ee43456b173da1141e50d000fc8c1726416d/docs/experience-design) |
+| D28　LifeRP単体の完成・配布 | [設計書](phase-28.md) ／ [比較PDF](phase-28-comparison.pdf) | 導入・更新・中断復旧を同じ候補版と試験用コピーで判定。 | この一覧の版 |
 
-**次の設計位置**　D28。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計レビュー**　D02の既存の岸で平水・増水の見え方を選び、採用した部位を固定する。D06・D07の人物原本の照合と、各PDF末尾の下書き・仮値の追跡を続ける。全28行は設計の確認範囲。新しい実機結果や配布版は未取得。

@@ -146,7 +146,12 @@ public final class BasinRenderer {
 
     private static void render(Minecraft mc, RenderTarget target, RenderPipeline pipeline, GpuBufferSlice transforms,
                                Frustum frustum, GpuBuffer... meshes) {
-        var sheet = mc.getTextureManager().getTexture(SHEET).getTextureView();
+        // TextureManager may upload on first access or after a resource reload.
+        var textures = mc.getTextureManager();
+        var sheet = pipeline != WATER ? textures.getTexture(SHEET).getTextureView() : null;
+        var finish = pipeline == LAND && USE_FINISH ? textures.getTexture(FINISH).getTextureView() : null;
+        var shadowDepth = pipeline != SHADOW ? shadow.getDepthTextureView() : null;
+        var nearest = RenderSystem.getSamplerCache().getClampToEdge(FilterMode.NEAREST);
         var trace = ReviewTrace.active() ? ReviewTrace.begin(pipeline == LAND ? "land" :
                 (pipeline == WATER ? "water" : "buildShadow")) : null;
         var encoder = RenderSystem.getDevice().createCommandEncoder();
@@ -155,14 +160,12 @@ public final class BasinRenderer {
             pass.setPipeline(pipeline);
             RenderSystem.bindDefaultUniforms(pass);
             pass.setUniform("DynamicTransforms", transforms);
-            var sampler = RenderSystem.getSamplerCache();
             if (pipeline != WATER) {
-                pass.bindTexture("Sheet", sheet, sampler.getClampToEdge(FilterMode.NEAREST));
+                pass.bindTexture("Sheet", sheet, nearest);
             }
             if (pipeline == LAND && USE_FINISH)
-                pass.bindTexture("Finish", mc.getTextureManager().getTexture(FINISH).getTextureView(),
-                        sampler.getClampToEdge(FilterMode.NEAREST));
-            if (pipeline != SHADOW) pass.bindTexture("shadows", shadow.getDepthTextureView(), sampler.getClampToEdge(FilterMode.NEAREST));
+                pass.bindTexture("Finish", finish, nearest);
+            if (pipeline != SHADOW) pass.bindTexture("shadows", shadowDepth, nearest);
             for (var mesh : meshes) {
                 pass.setVertexBuffer(0, mesh);
                 int count = java.lang.Math.toIntExact(mesh.size() / FORMAT.getVertexSize());

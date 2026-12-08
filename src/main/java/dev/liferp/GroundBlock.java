@@ -2,6 +2,7 @@ package dev.liferp;
 
 import com.google.common.cache.Cache;
 import com.google.common.cache.CacheBuilder;
+import it.unimi.dsi.fastutil.ints.IntArrayList;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
@@ -39,7 +40,38 @@ final class GroundBlock extends Block {
         return new ColumnShape(bits);
     }
 
-    private static final class ColumnShape extends ArrayVoxelShape {
+    static final class ColumnShape extends ArrayVoxelShape {
+        // Immutable trial shapes. Keep only the most recently outlined one per thread.
+        private record Outline(ColumnShape shape, int[] endpoints) {}
+        private static final ThreadLocal<Outline> LAST = new ThreadLocal<>();
+        private static final boolean UNCACHED = Boolean.getBoolean("liferp.uncachedEdges");
+
+        private static int point(double x, double y, double z) {
+            return ((int)(x * ACROSS) << 15) | ((int)(y * UP) << 6) | (int)(z * ACROSS);
+        }
+
+        @Override public void forAllEdges(Shapes.DoubleLineConsumer consumer) {
+            if (UNCACHED) {
+                super.forAllEdges(consumer);
+                return;
+            }
+            var outline = LAST.get();
+            if (outline == null || outline.shape() != this) {
+                var points = new IntArrayList();
+                super.forAllEdges((x, y, z, a, b, c) -> {
+                    points.add(point(x, y, z));
+                    points.add(point(a, b, c));
+                });
+                outline = new Outline(this, points.toIntArray());
+                LAST.set(outline);
+            }
+            int[] points = outline.endpoints();
+            for (int i = 0; i < points.length; i += 2) {
+                int a = points[i], b = points[i+1];
+                consumer.consume((a >>> 15)/(double)ACROSS, ((a >>> 6)&511)/(double)UP, (a&63)/(double)ACROSS,
+                        (b >>> 15)/(double)ACROSS, ((b >>> 6)&511)/(double)UP, (b&63)/(double)ACROSS);
+            }
+        }
         private static double[] grid(int n) {
             return java.util.stream.IntStream.rangeClosed(0, n).mapToDouble(i -> (double)i / n).toArray();
         }

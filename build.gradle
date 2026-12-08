@@ -29,7 +29,10 @@ neoForge {
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 def prepareBasin = tasks.register('prepareBasin', Exec) {
-    inputs.files(fileTree('tools/futaiwa') { include '*.py', '*.json', 'requirements.txt' })
+    inputs.files(fileTree('tools/futaiwa') {
+        include 'prepare.py', 'prepare_meadow.py', 'vegetation.py', 'review_geometry.py',
+                'shader_adapter.py', 'plant-arrays.json', 'requirements.txt'
+    })
     ['foot', 'meadow', 'joins-base', 'materials', 'review'].each { family ->
         inputs.files(fileTree("docs/progress/09.1-02/futaiwa/${family}") {
             include '**/*.py', '**/*.npy', '**/*.npz', '**/*.json', '**/geometry.part-*'
@@ -56,3 +59,18 @@ def prepareBasin = tasks.register('prepareBasin', Exec) {
     commandLine providers.gradleProperty('basinPython').getOrElse('python'), 'tools/futaiwa/prepare.py'
 }
 sourceSets.main.resources.srcDir(prepareBasin)
+
+sourceSets {
+    outlineRegression {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += compileClasspath
+    }
+}
+
+tasks.register('checkFutaiwaOutline', JavaExec) {
+    dependsOn outlineRegressionClasses
+    classpath = sourceSets.outlineRegression.runtimeClasspath
+    mainClass = 'dev.liferp.OutlineRegression'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
+}
+tasks.named('check') { dependsOn 'checkFutaiwaOutline' }

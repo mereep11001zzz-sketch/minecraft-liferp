@@ -4,5 +4,6 @@
   "package": "dev.liferp.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": ["BasinStep"],
+  "client": ["ReviewFrame", "ReviewPick", "ReviewOutline"],
   "injectors": {"defaultRequire": 1}
 }

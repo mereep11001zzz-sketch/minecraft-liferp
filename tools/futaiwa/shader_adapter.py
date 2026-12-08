@@ -39,6 +39,41 @@ gl_Position = ProjMat * ModelViewMat * vec4(P - ModelOffset, 1.);
 """)
     (path / "basin.vsh").write_text(vertex, encoding="utf-8")
     for name, frag in (("land", land), ("water", shaders.WATER), ("shadow", depth)):
+        if name == "land":
+            frag = frag.replace("uniform sampler2DArray atlas;", """uniform sampler2DArray atlas;
+#ifdef SITE_FINISH
+uniform sampler2D Finish;
+#endif
+""")
+            anchor = "float lit=dot(n,sunDir);"
+            assert frag.count(anchor) == 1
+            frag = frag.replace(anchor, """
+#ifdef SITE_FINISH
+ if (mat < 8 && physicalNormal.y > 0. && pos.x >= 0. && pos.x < 112. && pos.z >= 0. && pos.z < 128.) {
+     int cover = int(round(texelFetch(Finish, ivec2(floor(pos.xz * 16.)), 0).r * 255.));
+     if (cover > 0) {
+         // Short turf, tuft edge, moss contact and deposited fines use archived atlas texels.
+         int layer = cover == 1 ? 7 : (cover == 2 ? 1 : (cover == 3 ? 7 : 3));
+         float strength = cover == 3 ? .42 : .72;
+         surface.rgb = mix(surface.rgb, texture(atlas,vec3(physicalUV,float(layer))).rgb, strength);
+     }
+ }
+#endif
+""" + anchor)
+            anchor = "float direct=.66"
+            assert frag.count(anchor) == 1
+            frag = frag.replace(anchor, """
+#ifdef PROBE_GROUND
+ if (mat >= 1 && mat <= 7) surface.rgb = vec3(.5);
+#endif
+#ifdef PROBE_FOLIAGE
+ if ((mat >= 11 && mat <= 13) || (mat >= 23 && mat <= 25) || (mat >= 205 && mat <= 215))
+     surface.rgb = vec3(.5);
+#endif
+#ifdef PROBE_SHADOW
+ sh = 1.;
+#endif
+ """ + anchor)
         frag = frag.replace(shaders.HEAD, header)
         frag = frag.replace("textureGrad(atlas,", "tileGrad(").replace("texture(atlas,", "tile(")
         frag = frag.replace("texelFetch(atlas,", "tileFetch(")

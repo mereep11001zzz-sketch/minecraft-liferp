@@ -9,6 +9,7 @@
 | D03　植物・生育 | [設計書](phase-03.md) ／ [比較PDF](phase-03-comparison.pdf) | 草花Cの同じ株・母群を基準に、発根・結実・再生の見せ方を判断。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/3044818d6938cd81dd0ace1f9dc013070bdd64c4/docs/experience-design) |
 | D04　動物・生態 | [設計書](phase-04.md) ／ [比較PDF](phase-04-comparison.pdf) | 獣・鳥・魚・訪花昆虫の観察、逃避と復帰、親子・漁獲を照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/543e3227bc5ad8ee2e8b31f573b7b3fa9544aec4/docs/experience-design) |
 | D05　地質資源・発見・採掘 | [設計書](phase-05.md) ／ [比較PDF](phase-05-comparison.pdf) | 露頭の手掛かり・採跡の断面・二人で最後の一片を採った時の残量。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/ce7e0603cf518299f40cc3bc9e0dee0d86702761/docs/experience-design) |
-| D06　人物生成・キャラメイク | [設計書](phase-06.md) ／ [比較PDF](phase-06-comparison.pdf) | 生成・手動編集・取消と確定を比較。採用人物の外見は原本の対応待ち（下書き）。 | この一覧の版 |
+| D06　人物生成・キャラメイク | [設計書](phase-06.md) ／ [比較PDF](phase-06-comparison.pdf) | 生成・手動編集・取消と確定を比較。採用人物の外見は原本の対応待ち（下書き）。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/23a17434c96891d6b3238140d8b7b311cafee3a0/docs/experience-design) |
+| D07　身体の動き・服・持ち物 | [設計書](phase-07.md) ／ [比較PDF](phase-07-comparison.pdf) | 関節と袖、手・座面・荷の接点と中断後の支持。外見・動きの本採用見本は下書き。 | この一覧の版 |
 
-**次の設計位置**　D07。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D08。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

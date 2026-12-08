@@ -16,6 +16,7 @@
 | D10　生活時間・家庭・開始背景 | [設計書](phase-10.md) ／ [比較PDF](phase-10-comparison.pdf) | 同じ一日を異なる世帯・休息・不在条件で照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/52211edcae92766e480d1c7850ba176c9f303203/docs/experience-design) |
 | D11　NPCの生活・会話・関係 | [設計書](phase-11.md) ／ [比較PDF](phase-11-comparison.pdf) | 本人がいつ何を知り、約束と経路をどう選び直すか。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/5578cb3aa45718a19b8605ab47dbffb3dbb48b83/docs/experience-design) |
 | D12　学校・学び・技能 | [設計書](phase-12.md) ／ [比較PDF](phase-12-comparison.pdf) | 途中から授業に加わり、本人が試した課題と習得を再訪。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/e9da85bb03c6c5e6529beda24e1d465515d5c2e4/docs/experience-design) |
-| D13　スポーツ・競技 | [設計書](phase-13.md) ／ [比較PDF](phase-13-comparison.pdf) | 一球の得点・次担当と押し残しを比較。種目別の全身・用具の等速見本は下書き。 | この一覧の版 |
+| D13　スポーツ・競技 | [設計書](phase-13.md) ／ [比較PDF](phase-13-comparison.pdf) | 一球の得点・次担当と押し残しを比較。種目別の全身・用具の等速見本は下書き。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/f80bc7116f30cfb9015c5abc03bfaeabe886851e/docs/experience-design) |
+| D14　文化・作品・公演 | [設計書](phase-14.md) ／ [比較PDF](phase-14-comparison.pdf) | 作品版と一回の公演・遊戯・訂正を照合。 | この一覧の版 |
 
-**次の設計位置**　D14。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D15。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

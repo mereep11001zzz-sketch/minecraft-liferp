@@ -14,6 +14,7 @@
 | D08　操作・モード復帰・知覚フィードバック | [設計書](phase-08.md) ／ [比較PDF](phase-08-comparison.pdf) | 入力→接触→結果→復帰を比較。押し残し・無音・競合を実機で判定。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/d39f6f3d5785581805dceb754d45d19920d4c543/docs/experience-design) |
 | D09　街区・住居・施設利用 | [設計書](phase-09.md) ／ [比較PDF](phase-09-comparison.pdf) | 街路から二棟の使用点へ。戸と荷の干渉、入居・退去と鍵の変化。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/96f1ef0c05b15ef99f6168534f63026b50497781/docs/experience-design) |
 | D10　生活時間・家庭・開始背景 | [設計書](phase-10.md) ／ [比較PDF](phase-10-comparison.pdf) | 同じ一日を異なる世帯・休息・不在条件で照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/52211edcae92766e480d1c7850ba176c9f303203/docs/experience-design) |
-| D11　NPCの生活・会話・関係 | [設計書](phase-11.md) ／ [比較PDF](phase-11-comparison.pdf) | 本人がいつ何を知り、約束と経路をどう選び直すか。 | この一覧の版 |
+| D11　NPCの生活・会話・関係 | [設計書](phase-11.md) ／ [比較PDF](phase-11-comparison.pdf) | 本人がいつ何を知り、約束と経路をどう選び直すか。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/5578cb3aa45718a19b8605ab47dbffb3dbb48b83/docs/experience-design) |
+| D12　学校・学び・技能 | [設計書](phase-12.md) ／ [比較PDF](phase-12-comparison.pdf) | 途中から授業に加わり、本人が試した課題と習得を再訪。 | この一覧の版 |
 
-**次の設計位置**　D12。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D13。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

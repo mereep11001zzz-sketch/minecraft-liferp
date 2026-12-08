@@ -50,6 +50,15 @@ def check(jar):
                 after_n=3*stats["triangles"][1]
                 candidate=joined[j:j+after_n,:3].reshape(-1,3,3)-origin
                 np.testing.assert_array_equal(candidate,groups[1])
+                # Twelve side bands and just the terminal two triangles.
+                end=j+after_n-6
+                bands=joined[end-12*24:end].reshape(12,4,6,15)
+                original_seam=src.reshape(-1,4,6,15)[stats["segment_indices"][0]]
+                np.testing.assert_array_equal(bands[0,:,[0,5],6:8].transpose(1,0,2),
+                                              original_seam[:,[0,5],6:8])
+                np.testing.assert_array_equal(bands[:-1,:,[1,2],:3],bands[1:,:,[0,5],:3])
+                np.testing.assert_array_equal(bands[:-1,:,[1,2],6:8],bands[1:,:,[0,5],6:8])
+                assert (bands[:,:,1,7] < bands[:,:,0,7]).all()
                 for axis_name,axis in (("front",np.array([0.,0.,1.])),("oblique",np.array([.70710678,0,.70710678]))):
                     for zoom in ("whole","detail"):
                         target=np.array([0.,6.8,0.]) if zoom=="whole" else pivot+np.array([0.,-.15,0.])
@@ -62,6 +71,13 @@ def check(jar):
             if key in widths:
                 xyz,_=trunks.vary(tree,src[:,:3],widths[key],basin,repair)
                 np.testing.assert_array_equal(varied[o:o+n,:3],xyz)
+                old=src.reshape(-1,4,6,15)
+                new=varied[o:o+n].reshape(-1,4,6,15)
+                for left,right in ((0,5),(1,2)):
+                    def density(sides):
+                        width=np.linalg.norm(sides[:,:,right,:3]-sides[:,:,left,:3],axis=2)
+                        return (sides[:,:,right,6]-sides[:,:,left,6])/width
+                    np.testing.assert_allclose(density(new),density(old),atol=2e-5,rtol=2e-5)
                 for label,xyz in (("before",src[:,:3]),("after",varied[o:o+n,:3])):
                     view((xyz-origin).reshape(-1,3,3),[2,3.6,10.8],[0,3.6,0],[470,500],46,
                          f"{key}-width-{label}.png")

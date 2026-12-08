@@ -43,12 +43,14 @@ def leader_rows(rings, original):
     lower = np.vstack((first[:, 0, 6:8], first[-1, 5, 6:8]))
     v = lower[0, 1]
     coords = []
-    for bottom, top in zip(rings, rings[1:]):
+    for band, (bottom, top) in enumerate(zip(rings, rings[1:])):
         v -= np.linalg.norm(top.mean(0) - bottom.mean(0)) / 4
         upper = map_section(top, v, lower[0, 0])
         for j in range(4):
             k = j + 1
-            coords.extend((lower[j], upper[j], upper[k], lower[j], upper[k], lower[k]))
+            # Original faces can differ by one float ULP at a common chart boundary.
+            left, right = (first[j,0,6:8], first[j,5,6:8]) if band == 0 else (lower[j], lower[k])
+            coords.extend((left, upper[j], upper[k], left, upper[k], right))
         lower = upper
     coords.extend(rings[-1][[0,1,2,0,2,3]][:, [0,2]] / 4)
     return bark_rows(trunks.profile_strip(rings), coords, original[0])
@@ -80,6 +82,30 @@ def close_metrics(actual, reference):
             close_metrics(actual[key], value)
     else:
         np.testing.assert_allclose(actual, reference, rtol=1e-5, atol=1e-5)
+
+
+def width_uvs(original, resized, segments):
+    """Carry the authored side charts over the new widths and lengths at the same texel density."""
+    previous = original.reshape(-1,4,6,15)
+    current = resized.reshape(-1,4,6,15)
+    for i, (old, new) in enumerate(zip(previous, current)):
+        old_rings = old[:,[0,1],:3].transpose(1,0,2)
+        new_rings = new[:,[0,1],:3].transpose(1,0,2)
+        base_v = old[0,0,7]
+        parent = segments[i]["parent"]
+        if parent is not None and np.isclose(base_v, previous[parent,0,1,7], atol=1e-5):
+            base_v += current[parent,0,1,7] - previous[parent,0,1,7]
+        old_length = np.linalg.norm(old_rings[1].mean(0)-old_rings[0].mean(0))
+        new_length = np.linalg.norm(new_rings[1].mean(0)-new_rings[0].mean(0))
+        top_v = base_v + (old[0,1,7]-old[0,0,7])*new_length/old_length
+        for left,right,v in ((0,5,base_v),(1,2,top_v)):
+            widths = np.linalg.norm(old[:,right,:3]-old[:,left,:3],axis=1)
+            changed_widths = np.linalg.norm(new[:,right,:3]-new[:,left,:3],axis=1)
+            spans = (old[:,right,6]-old[:,left,6])*changed_widths/widths
+            edges = old[0,left,6]+np.r_[0,np.cumsum(spans)]
+            new[:,left,6], new[:,right,6] = edges[:-1],edges[1:]
+            new[:,left,7], new[:,right,7] = v,v
+        new[:,[3,4],6:8] = new[:,[0,2],6:8]
 
 
 def write_wood(out, wood, trees, basin, interval):
@@ -114,6 +140,7 @@ def write_wood(out, wood, trees, basin, interval):
             rows[:,:3] = xyz
             if changed.any():
                 repair.recompute(rows, changed)
+                width_uvs(original, rows, tree["segments"])
         varied.append(rows)
     idx = np.concatenate(indices)
     common = np.ones(len(wood), dtype=bool)

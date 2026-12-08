@@ -18,6 +18,7 @@
 | D12　学校・学び・技能 | [設計書](phase-12.md) ／ [比較PDF](phase-12-comparison.pdf) | 途中から授業に加わり、本人が試した課題と習得を再訪。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/e9da85bb03c6c5e6529beda24e1d465515d5c2e4/docs/experience-design) |
 | D13　スポーツ・競技 | [設計書](phase-13.md) ／ [比較PDF](phase-13-comparison.pdf) | 一球の得点・次担当と押し残しを比較。種目別の全身・用具の等速見本は下書き。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/f80bc7116f30cfb9015c5abc03bfaeabe886851e/docs/experience-design) |
 | D14　文化・作品・公演 | [設計書](phase-14.md) ／ [比較PDF](phase-14-comparison.pdf) | 作品版と一回の公演・遊戯・訂正を照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/7220885054c61b1e16916a1be9fa57760d2dbe09/docs/experience-design) |
-| D15　栽培・飼育・採取の人の作業 | [設計書](phase-15.md) ／ [比較PDF](phase-15-comparison.pdf) | 株・個体に誰が手を入れ、次にどの現物を受け取れるか。 | この一覧の版 |
+| D15　栽培・飼育・採取の人の作業 | [設計書](phase-15.md) ／ [比較PDF](phase-15-comparison.pdf) | 株・個体に誰が手を入れ、次にどの現物を受け取れるか。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/ac4f0b85ed3255af83372e998b7565d6c0a7feb5/docs/experience-design) |
+| D16　食材保管・料理 | [設計書](phase-16.md) ／ [比較PDF](phase-16-comparison.pdf) | 同じロット・工程／保存温度を変え、取り分と残りを比較。 | この一覧の版 |
 
-**次の設計位置**　D16。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D17。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

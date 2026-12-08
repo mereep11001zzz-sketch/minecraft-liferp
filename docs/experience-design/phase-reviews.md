@@ -28,6 +28,7 @@
 | D22　公共交通・物流・地域間移動 | [設計書](phase-22.md) ／ [比較PDF](phase-22-comparison.pdf) | 乗客・一便・現物の荷の所在と代替便を比較。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/a2c12629fac43aaab64071dbf46d843c3a377b59/docs/experience-design) |
 | D23　給排水・電力・通信と復旧 | [設計書](phase-23.md) ／ [比較PDF](phase-23-comparison.pdf) | 区間の停止と復旧で、影響のある家庭・物・連絡をたどる。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/0a0eb82c3a29d3aa23fb9740fcf093d52138221b/docs/experience-design) |
 | D24　医療・行政・組織・治安と支援 | [設計書](phase-24.md) ／ [比較PDF](phase-24-comparison.pdf) | 架空の相談・届出を本人の同意、担当、保管品と追う。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/04c8869985138af44411adf2dd13b16cec733de7/docs/experience-design) |
-| D25　地域の成り立ち・地区差 | [設計書](phase-25.md) ／ [比較PDF](phase-25-comparison.pdf) | 同じ気候の二地区で、仕事・通学・水・住宅へのアクセスを比較。 | この一覧の版 |
+| D25　地域の成り立ち・地区差 | [設計書](phase-25.md) ／ [比較PDF](phase-25-comparison.pdf) | 同じ気候の二地区で、仕事・通学・水・住宅へのアクセスを比較。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/9620a3661a28ea6326835f144aa1c83f98f2f829/docs/experience-design) |
+| D26　季節・経年・転居・世代継承 | [設計書](phase-26.md) ／ [比較PDF](phase-26-comparison.pdf) | 同じ土地・家・人物を再訪し、旧住所と承継対象を照合。 | この一覧の版 |
 
-**次の設計位置**　D26。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D27。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

@@ -2,7 +2,7 @@
 
 [設計フェーズ表](design-roadmap.md) ／ [実装フェーズ表](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)
 
-**再開はD01。** [現在の証拠と次に判断する部位](design-roadmap.md#resume) ／ [フェーズ1設計書](phase-01.md) ／ [比較PDF](phase-01-comparison.pdf)
+**詳細設計と比較PDFは[フェーズ別のレビュー一覧](phase-reviews.md)から開く。** [D01の既存証拠と採用待ちの部位](design-roadmap.md#resume)
 
 ## 今回の洗い出しで見つけたこと
 

@@ -9,22 +9,22 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Minecraft.class)
 abstract class ReviewFrame {
-    @Inject(method="runTick", at=@At("HEAD"))
+    @Inject(method="renderFrame(Z)V", at=@At("HEAD"))
     private void liferp$frame(CallbackInfo ci) {
         if (ReviewTrace.ENABLED) ReviewTrace.startFrame();
     }
 
-    @Inject(method="runTick", at=@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;pick(F)V"))
+    @Inject(method="renderFrame(Z)V", at=@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;pick(F)V"))
     private void liferp$beforePick(CallbackInfo ci) {
         if (ReviewTrace.ENABLED) ReviewTrace.renderPick = true;
     }
 
-    @Inject(method="runTick", at=@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;pick(F)V", shift=At.Shift.AFTER))
+    @Inject(method="renderFrame(Z)V", at=@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;pick(F)V", shift=At.Shift.AFTER))
     private void liferp$afterPick(CallbackInfo ci) {
         if (ReviewTrace.ENABLED) ReviewTrace.recordPose();
     }
 
-    @Inject(method="runTick", at=@At(value="INVOKE", target="Lcom/mojang/blaze3d/systems/RenderSystem;flipFrame(Lcom/mojang/blaze3d/TracyFrameCapture;)V"))
+    @Inject(method="renderFrame(Z)V", at=@At(value="INVOKE", target="Lcom/mojang/blaze3d/systems/RenderSystem;flipFrame(Lcom/mojang/blaze3d/TracyFrameCapture;)V"))
     private void liferp$swap(CallbackInfo ci) {
         if (ReviewTrace.active()) ReviewTrace.begin("beforeSwap").commit();
     }

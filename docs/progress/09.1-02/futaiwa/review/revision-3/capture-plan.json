@@ -1,0 +1,141 @@
+{
+  "status": "unmeasured",
+  "baseline_versions": {
+    "old": "dd9e57b",
+    "reported_jar_sha256": "52614d2393de96bf6e6e1794c25fd61b8d12b3d74ea52b76bb06560b86f6fc22",
+    "release_candidate_jar_sha256": null
+  },
+  "sites": [
+    {
+      "id": "flower-family",
+      "x": 41.147,
+      "feet_y": 70.71875,
+      "z": 81.255,
+      "yaw_deg": -110,
+      "front_pitch_deg": 18,
+      "flight_eye_y": 73.11875,
+      "flight_z_range": [
+        79.255,
+        83.255
+      ]
+    },
+    {
+      "id": "gravel",
+      "x": 65.28,
+      "feet_y": 64.9375,
+      "z": 85.85,
+      "yaw_deg": -140,
+      "front_pitch_deg": 12,
+      "flight_eye_y": 67.3375,
+      "flight_z_range": [
+        83.85,
+        87.85
+      ]
+    }
+  ],
+  "capture": {
+    "fov_deg": 70,
+    "actions": [
+      "standing_creative",
+      "level_creative_flight"
+    ],
+    "pose_order": [
+      "front_1",
+      "down",
+      "front_2"
+    ],
+    "down_pitch_deg": 85,
+    "warmup_min_s": 60,
+    "settle_s": 2,
+    "valid_s_per_pose": 15,
+    "paired_runs_per_site": 5,
+    "flight_segment_m": 4,
+    "flight_speed_m_per_s": 1.3333333333333333,
+    "flight_passes_per_pose_per_run": 5
+  },
+  "pick_outline": {
+    "normal": [
+      true,
+      true
+    ],
+    "pick_only": [
+      true,
+      false
+    ],
+    "outline_from_recording": [
+      false,
+      true
+    ],
+    "both_bypassed": [
+      false,
+      false
+    ],
+    "order_of_flags": [
+      "live_ground_pick",
+      "outline_pass"
+    ]
+  },
+  "frame_columns": [
+    "run_id",
+    "pass_id",
+    "frame_id",
+    "tick",
+    "present_monotonic_ns",
+    "frame_ms",
+    "x",
+    "eye_y",
+    "z",
+    "speed_m_per_s",
+    "yaw_deg",
+    "pitch_deg",
+    "pose",
+    "hit_type",
+    "hit_block_xyz",
+    "hit_face",
+    "ray_record_id",
+    "pick_calls",
+    "pick_cpu_ms",
+    "outline_visible",
+    "outline_cpu_ms",
+    "outline_gpu_ms",
+    "land_draws",
+    "plant_vertices_submitted",
+    "land_gpu_ms",
+    "shadow_builds",
+    "shadow_sample_mode",
+    "counter_validity"
+  ],
+  "event_columns": [
+    "run_id",
+    "first_frame",
+    "last_frame",
+    "video_pts",
+    "roi_image_xywh",
+    "roi_world_xyz",
+    "pattern_visible",
+    "pattern_motion",
+    "stutter_observed",
+    "reason_excluded"
+  ],
+  "summary_columns": [
+    "version",
+    "site",
+    "action",
+    "pose",
+    "mode",
+    "run_id",
+    "n_intervals",
+    "median_ms",
+    "p95_ms",
+    "down_minus_front1_median_ms",
+    "down_minus_front1_p95_ms",
+    "front2_minus_front1_median_ms",
+    "front2_minus_front1_p95_ms",
+    "baseline_range_ms",
+    "decision",
+    "evidence"
+  ],
+  "p95": "sorted[ceil(0.95*N)-1]",
+  "full_quality_gate": "../ACCEPTANCE.md",
+  "schema_note": "Mode pairs, missing counters, exclusion rules, repeated-run aggregation and replay are defined in FLIGHT-TEST.md. No observations are prefilled."
+}

@@ -24,6 +24,7 @@
 | D18　図面・組立・仕立て・改修 | [設計書](phase-18.md) ／ [比較PDF](phase-18-comparison.pdf) | 図面・型紙・取付面と、現物の適合、変更版と回収材。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/8283bdeeb6404a2ad7e54b1ffbcb46a3211cecf6/docs/experience-design) |
 | D19　車両・道路交通・整備 | [設計書](phase-19.md) ／ [比較PDF](phase-19-comparison.pdf) | 荷・席・部品を変えた時の乗降、試走と支持。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/5b036280ca8373fa77cddcdf45aada3c88edc84b/docs/experience-design) |
 | D20　仕事・事業・委任 | [設計書](phase-20.md) ／ [比較PDF](phase-20-comparison.pdf) | 部分検収・権限・委任・退職後に残る未解決の依頼。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/018d67a29f6a5c6b9005febf7ea8901f887070df/docs/experience-design) |
-| D21　売買・在庫・家計と金融 | [設計書](phase-21.md) ／ [比較PDF](phase-21-comparison.pdf) | 最後の一品・返品・家計と事業の資金移動を照合。 | この一覧の版 |
+| D21　売買・在庫・家計と金融 | [設計書](phase-21.md) ／ [比較PDF](phase-21-comparison.pdf) | 最後の一品・返品・家計と事業の資金移動を照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/021011576367e920f02d3163e3a630bc1063a409/docs/experience-design) |
+| D22　公共交通・物流・地域間移動 | [設計書](phase-22.md) ／ [比較PDF](phase-22-comparison.pdf) | 乗客・一便・現物の荷の所在と代替便を比較。 | この一覧の版 |
 
-**次の設計位置**　D22。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D23。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

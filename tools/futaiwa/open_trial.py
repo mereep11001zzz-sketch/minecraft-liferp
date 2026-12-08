@@ -20,8 +20,8 @@ WORLD = "Futaiwa-09102-R4"
 VERSION = "0.9.1-02-r4.2"
 JAR = f"liferp-futaiwa-{VERSION}.jar"
 SHA256 = "770400ee668bbbacc524b208d8bb636274d5e01a14ec4ebaa02f4afeb08720a2"
-# Set only with a recorded first render, walk, save/re-entry and gameplay video for this hash.
-PLAY_VERIFIED_SHA256 = None
+# Verified against the two gameplay recordings from GitHub Actions run 47987785319.
+PLAY_VERIFIED_SHA256 = "770400ee668bbbacc524b208d8bb636274d5e01a14ec4ebaa02f4afeb08720a2"
 
 
 def require(condition, reason):

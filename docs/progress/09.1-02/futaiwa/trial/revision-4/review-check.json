@@ -1,0 +1,205 @@
+{
+  "jar_sha256": "47bbad9a7569e3c56b834f5a2c584505150b23e8ee6ef4912c31c742301f0a00",
+  "joined_stems": [
+    "T044-079",
+    "T058-080",
+    "T087-075",
+    "T042-092",
+    "T056-071"
+  ],
+  "trunk_views": {
+    "T039-082-width-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T039-082-width-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-front-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-front-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-front-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-front-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-oblique-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-oblique-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-oblique-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T042-092-oblique-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-front-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-front-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-front-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-front-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-oblique-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-oblique-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-oblique-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-oblique-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-width-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-079-width-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-084-width-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T044-084-width-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-front-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-front-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-front-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-front-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-oblique-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-oblique-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-oblique-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T056-071-oblique-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-front-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-front-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-front-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-front-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-oblique-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-oblique-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-oblique-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T058-080-oblique-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-front-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-front-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-front-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-front-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-oblique-whole-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-oblique-whole-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-oblique-detail-before.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    },
+    "T087-075-oblique-detail-after.png": {
+      "pixels_differ": 0,
+      "maximum_rgb": 0
+    }
+  },
+  "added_leaf_triangles": {
+    "M": 94174,
+    "H": 96666
+  },
+  "surface_changes": {
+    "slope": 2145,
+    "shoulder": 2314,
+    "edge": 2569
+  }
+}

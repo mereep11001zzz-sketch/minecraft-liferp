@@ -31,7 +31,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends xvfb xauth openbox wmctrl xdotool ffmpeg python3-venv
           python3 -m venv "$TRIAL/venv"
           "$TRIAL/venv/bin/pip" -q install nbtlib==2.0.4
-          bash gradlew -p "$TRIAL/runtime" --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4g prepareClientRun writeTrialClasspath > "$RUNNER_TEMP/runtime.log" 2>&1 || { tail -65 "$RUNNER_TEMP/runtime.log"; exit 1; }
+          bash gradlew -p "$TRIAL/runtime" --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx2g createMinecraftArtifacts downloadAssets prepareClientRun writeTrialClasspath > "$RUNNER_TEMP/runtime.log" 2>&1 || { tail -65 "$RUNNER_TEMP/runtime.log"; exit 1; }
           openssl req -newkey rsa:3072 -nodes -x509 -days 1 -subj /CN=FutaiwaCapture \
             -keyout "$TRIAL/private/key.pem" -out "$TRIAL/capture.pem" 2>/dev/null
       - uses: actions/upload-artifact@v4

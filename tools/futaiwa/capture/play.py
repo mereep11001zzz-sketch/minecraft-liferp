@@ -55,7 +55,7 @@ def session(number):
         deadline = begin + 240
         while time.monotonic() < deadline:
             log = console.read_text(errors="replace")
-            matches = re.search(r'FutaiwaReview logged in with entity id .*? at \(([-\d., ]+)\)', log)
+            matches = re.search(r'logged in with entity id \d+ at \(([-\d., ]+)\)', log)
             if matches:
                 joined = time.monotonic()
                 break

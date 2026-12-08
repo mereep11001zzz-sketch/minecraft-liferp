@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from prepare_meadow import DESIGN, RGBA_SHA, check_hash, read_json
+from review_geometry import write_review
 
 KINDS = ("wood", "herbs", "shrubs", "leaves", "floor", "grass", "flowers")
 
@@ -49,7 +50,9 @@ def write_vegetation(out, meadow_path, python):
         subprocess.run([sys.executable, str(joins / "assemble_adopted.py"),
                         str(forest / "F7_SCENE"), str(forest / "BASE_RUN"), str(meadow), str(scene)], check=True)
         for key in KINDS:
-            write_mesh(scene / f"{key}.npy", out / f"{key}.mesh")
+            if key != "wood":
+                write_mesh(scene / f"{key}.npy", out / f"{key}.mesh")
+        write_review(out, scene, meadow / "plants.npz")
         owners = read_json(DESIGN / "meadow/plants/generated/reproduction-check.json")["full_file_sha256"]
         for key in ("grass-owners.npy", "flowers-owners.npy"):
             data = (meadow / key).read_bytes()

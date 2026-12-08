@@ -6,7 +6,7 @@ LEAF_IDS=(11,12,13,23,24,25)
 def swatch(material):
     return (np.where(material<20,material-11,material-23)+220).astype('i2')
 
-def inner_groups(wood, records, replacement):
+def inner_groups(wood, records, replacement, emit=None):
     lo,hi=replacement['replace_rows']
     shift=1398-(hi-lo)
     # Level 1 supplies the modest amount. Level 2 adds a second set of terminals.
@@ -58,7 +58,11 @@ def inner_groups(wood, records, replacement):
             if scale<.45:continue
             placed=(seat+scale*delta).astype('f4').reshape(-1,3,3)
             assert placed[:,:,1].min()>=tree_y[0]-.0001 and placed[:,:,1].max()<=tree_y[1]+.0001
+            if emit is not None:
+                emit(level, subset.reshape(-1,6,15)[owner==i].reshape(-1,15), placed, rotation)
+                counts[level]+=1
+                continue
             slots[level][0].append(placed)
             slots[level][1].append(np.repeat(swatch(materials[owner==i]),2))
             counts[level]+=1
-    return [(np.concatenate(p),np.concatenate(m)) for p,m in slots],counts
+    return ([] if emit is not None else [(np.concatenate(p),np.concatenate(m)) for p,m in slots]),counts

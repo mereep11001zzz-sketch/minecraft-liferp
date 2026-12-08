@@ -7,7 +7,6 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from model import Model, revised_trees
-from raster import draw
 
 HERE = Path(__file__).resolve().parent
 
@@ -51,6 +50,7 @@ def camera(eye,target,config,clay=False):
                 focal=h*.5/math.tan(math.radians(config['vfov']*.5)),clay=clay)
 
 def layer(cam, triangles, materials):
+    from raster import draw
     # Bounding sphere per triangle conservatively rejects off-screen geometry.
     basis = cam['basis']
     tan_y = cam['depth'].shape[0]/(2*cam['focal'])

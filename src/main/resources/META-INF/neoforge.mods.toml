@@ -1,7 +1,7 @@
 license="All Rights Reserved"
 [[mods]]
 modId="liferp"
-version="0.9.1-02"
+version="0.9.1-02-r4"
 displayName="LifeRP 双岩沢"
 description="09.1-02 双岩沢の植生と歩行試験"
 [[dependencies.liferp]]

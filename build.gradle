@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.149'
 }
 
-version = '0.9.1-02'
+version = '0.9.1-02-r4'
 group = 'dev.liferp'
 base.archivesName = 'liferp-futaiwa'
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -30,7 +30,7 @@ tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 def prepareBasin = tasks.register('prepareBasin', Exec) {
     inputs.files(fileTree('tools/futaiwa') { include '*.py', '*.json', 'requirements.txt' })
-    ['foot', 'meadow', 'joins-base', 'materials'].each { family ->
+    ['foot', 'meadow', 'joins-base', 'materials', 'review'].each { family ->
         inputs.files(fileTree("docs/progress/09.1-02/futaiwa/${family}") {
             include '**/*.py', '**/*.npy', '**/*.npz', '**/*.json', '**/geometry.part-*'
         })

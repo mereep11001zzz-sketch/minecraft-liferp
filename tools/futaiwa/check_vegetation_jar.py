@@ -23,6 +23,20 @@ def verify(jar):
             name = "land" if key == "retained" else key
             sha = hashlib.sha256()
             count = 0
+            # R4 extracts the bark rows of seven individuals into alternative buffers.
+            # Restore the exact R order for the original-scene regression.
+            split = key == "wood" and base + "wood-original.indices" in archive.namelist()
+            if split:
+                lo, hi = geo["ranges"][key]
+                idx = np.frombuffer(archive.read(base + "wood-original.indices"), dtype="<i4")
+                assert np.all((idx >= 0) & (idx < hi-lo)) and len(np.unique(idx)) == len(idx)
+                joint = np.frombuffer(archive.read(base + "wood-original.mesh"), dtype="<f4").reshape(-1,20)
+                assert np.array_equal(joint[:,3:8], joint[:,15:20])
+                restored = np.empty((hi-lo,15), dtype="<f4")
+                restored[idx] = joint[:,:15]
+                shared = np.ones(hi-lo, dtype=bool)
+                shared[idx] = False
+                shared = np.flatnonzero(shared)
             with archive.open(base + name + ".mesh") as stream:
                 while data := stream.read(80 * 65536):
                     gpu = np.frombuffer(data, dtype="<f4").reshape(-1, 20)
@@ -31,8 +45,15 @@ def verify(jar):
                         original[:, 3:8] = gpu[:, 15:20]
                     elif not np.array_equal(gpu[:, 3:8], gpu[:, 15:20]):
                         raise ValueError(f"{key}: physical normal or UV differs in the GPU stream")
-                    sha.update(original)
+                    if split:
+                        restored[shared[count:count+len(gpu)]] = original
+                    else:
+                        sha.update(original)
                     count += len(gpu)
+            if split:
+                assert len(shared) == count
+                count += len(idx)
+                sha.update(restored)
             lo, hi = geo["ranges"][key]
             if sha.hexdigest() != geo["sha256"][key] or count != hi - lo:
                 raise ValueError(f"{key}: {count} vertices, SHA-256 {sha.hexdigest()}")

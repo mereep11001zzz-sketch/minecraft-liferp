@@ -37,7 +37,7 @@ class Wood(Model):
     def crown(self,*args):
         pass
 
-def repair_leader(tree, key, rows, config, height, geom):
+def repair_leader(tree, key, rows, config, height, geom, world=False):
     origin = np.array(tree['origin'])
     stem = [i for i,s in enumerate(tree['segments']) if s['part']=='stem']
     i,j = stem[-2:]
@@ -73,6 +73,8 @@ def repair_leader(tree, key, rows, config, height, geom):
                 widths_m=dict(start=float(side(start)),old_tip=float(side(head)),
                 old_extension_base=float(side(old_base)),new_joint=float(side(ring_list[2])),tip=float(side(end))),
                 triangles=[len(before),len(after)])
+    if world:
+        return old, np.asarray(ring_list, dtype='f4'), after, data
     return [p-origin for p in (before,after)], pivot-origin,data
 
 def specimen(p, eye, target, size, vfov, name, config):

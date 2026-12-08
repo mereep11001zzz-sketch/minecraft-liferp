@@ -1,9 +1,9 @@
 """Edit surface classes on the archived 1/16-m grid. No mesh edits."""
 import numpy as np
 from scipy.ndimage import distance_transform_edt, gaussian_filter, map_coordinates
-from raster import PALETTE
 
 def palette():
+    from raster import PALETTE
     c = PALETTE.copy()
     c[53] = [121,103,73]
     c[234:238] = [[142,139,87],[134,143,81],[113,128,87],[129,117,86]]

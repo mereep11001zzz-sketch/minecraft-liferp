@@ -57,7 +57,7 @@ jobs:
             -inkey "$TRIAL/private/key.pem" -out "$TRIAL/private/trial.zip"
           unzip -q "$TRIAL/private/trial.zip" -d "$TRIAL/game"
           echo "770400ee668bbbacc524b208d8bb636274d5e01a14ec4ebaa02f4afeb08720a2  $TRIAL/game/mods/liferp-futaiwa-0.9.1-02-r4.2.jar" | sha256sum -c
-      - name: Capture ridge entry, walking, save and re-entry
+      - name: Capture ridge entry, mouse look, walking, save and re-entry
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
           ALSOFT_DRIVERS: 'null'

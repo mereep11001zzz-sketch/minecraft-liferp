@@ -6,6 +6,7 @@
 |---|---|---|---|
 | D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [比較PDF](phase-01-comparison.pdf) | 既存の比較。草花C・根元Jは採用済み、岩場などは部位別に採用待ち。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/c5462a5c455f1a1c4975bf447e396ab374f75813/docs/experience-design) |
 | D02　水辺・天候 | [設計書](phase-02.md) ／ [比較PDF](phase-02-comparison.pdf) | 乾いた棚の平水／増水、入水・上陸、雨雪と融解。水際・表示は採用待ち。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d/docs/experience-design) |
-| D03　植物・生育 | [設計書](phase-03.md) ／ [比較PDF](phase-03-comparison.pdf) | 草花Cの同じ株・母群を基準に、発根・結実・再生の見せ方を判断。 | この一覧の版 |
+| D03　植物・生育 | [設計書](phase-03.md) ／ [比較PDF](phase-03-comparison.pdf) | 草花Cの同じ株・母群を基準に、発根・結実・再生の見せ方を判断。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/3044818d6938cd81dd0ace1f9dc013070bdd64c4/docs/experience-design) |
+| D04　動物・生態 | [設計書](phase-04.md) ／ [比較PDF](phase-04-comparison.pdf) | 獣・鳥・魚・訪花昆虫の観察、逃避と復帰、親子・漁獲を照合。 | この一覧の版 |
 
-**次の設計位置**　D04。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D05。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

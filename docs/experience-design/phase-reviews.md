@@ -2,14 +2,18 @@
 
 **最初のレビューはD02「水辺・天候」。** [同じ岸を平水と増水で比べる（2頁）](phase-02-comparison.pdf#page=2) → [断面と足を置く位置（3頁）](phase-02-comparison.pdf#page=3) → [雨の後・雪解けと採用項目（4–7頁）](phase-02-comparison.pdf#page=4)。棚の見え方、接触環の有無、雨・雪の境界を個別に選べる。
 
-D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（計139頁）。表のリンクから各組を開く。比較見本は新規案の採用判断用。実ゲーム画像の出所・過去に試した範囲・実機での合格条件は各組に記載した。
+**上流から海までのD02比較**は[流域の接続（8頁）](phase-02-comparison.pdf#page=8)から。各場所の通常目線と断面は[滝（9–10頁）](phase-02-comparison.pdf#page=9)、[下流（11–12頁）](phase-02-comparison.pdf#page=11)、[河口（13–14頁）](phase-02-comparison.pdf#page=13)、[砂浜（15–16頁）](phase-02-comparison.pdf#page=15)、[岩岸（17–18頁）](phase-02-comparison.pdf#page=17)。[等速見本（19頁）](phase-02-comparison.pdf#page=19)を見て、[採用票（20頁）](phase-02-comparison.pdf#page=20)で表示・退路を部位ごとに選ぶ。
 
-[設計28フェーズ](design-roadmap.md) ／ [実装29フェーズと着手条件](implementation-roadmap.md) ／ [旧IDの対応](old-id-map.md) ／ [開始版 c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) ／ [レビュー資料の固定版 cf69a65](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/cf69a65d7ecc7b411bbecf3c5b9ac9616399f1e5/docs/experience-design)
+[今回のD02比較PDF・固定版 fadf1fa](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/fadf1fa386bdf63e7c1cde2f2cee075cb2a448d8/docs/experience-design/phase-02-comparison.pdf) ／ [同じ版の設計書](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/fadf1fa386bdf63e7c1cde2f2cee075cb2a448d8/docs/experience-design/phase-02.md)
+
+D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（計152頁）。表のリンクから各組を開く。比較見本は新規案の採用判断用。実ゲーム画像の出所・過去に試した範囲・実機での合格条件は各組に記載した。
+
+[設計28フェーズ](design-roadmap.md) ／ [実装29フェーズと着手条件](implementation-roadmap.md) ／ [旧IDの対応](old-id-map.md) ／ [開始版 c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) ／ [D02拡張前のレビュー資料の固定版 cf69a65](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/cf69a65d7ecc7b411bbecf3c5b9ac9616399f1e5/docs/experience-design)
 
 | 設計フェーズ | 設計書と比較PDF | 判断できること・残る下書き | 収録初版 |
 |---|---|---|---|
 | D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [PDF・12頁](phase-01-comparison.pdf) | 既存の比較。草花C・根元Jは採用済み、岩場などは部位別に採用待ち。 | [c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) |
-| D02　水辺・天候 | [設計書](phase-02.md) ／ [PDF・7頁](phase-02-comparison.pdf) | 平水と増水の同じ岸、入水・上陸と雨雪。未採用の岩が出口幅を変える区間だけ保留。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
+| D02　水辺・天候 | [設計書](phase-02.md) ／ [PDF・20頁](phase-02-comparison.pdf) ／ 等速動画 [滝](phase-02-falls.mp4)・[河口](phase-02-estuary.mp4)・[海岸](phase-02-coast.mp4) | 双岩沢の平水・増水、入水・上陸と雨雪。独立区画では滝の主流、下流の砂州、河口の四水位、砂浜・岩岸の濡れ帯と帰路を選ぶ。未採用の岩が出口幅を変える区間だけ保留。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
 | D03　植物・生育 | [設計書](phase-03.md) ／ [PDF・6頁](phase-03-comparison.pdf) | 草花Cの母群と8株の原形、地下の発根・花から幼果・採取後の再訪。 | [3044818](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3044818d6938cd81dd0ace1f9dc013070bdd64c4) |
 | D04　動物・生態 | [設計書](phase-04.md) ／ [PDF・7頁](phase-04-comparison.pdf) | 獣の警戒、鳥・魚の行き先、訪花、親子、漁獲を個体の所在で比較。 | [543e322](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/543e3227bc5ad8ee2e8b31f573b7b3fa9544aec4) |
 | D05　地質資源・発見・採掘 | [設計書](phase-05.md) ／ [PDF・6頁](phase-05-comparison.pdf) | 露頭の手掛かり・採跡の断面・二人で最後の一片を採った時の残量。 | [ce7e060](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/ce7e0603cf518299f40cc3bc9e0dee0d86702761) |
@@ -39,7 +43,7 @@ D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（�
 
 ## 中断後に再開するところ
 
-- **固定コミット。** 上の固定版から全ペアと動画を開ける。『収録初版』はそのフェーズが初めて揃ったコミット。D01の地形・道・草花C・根元Jは既存の採用記録に従い、岩場・葉量等は部位別の判断を引き継ぐ。[D01の採用と未決](design-roadmap.md#resume)
-- **次の設計。** D02の棚、入水境界、雨雪の見え方について、対象頁・部位・採用／部分採用／差戻し／保留・理由・判定者・日付・固定SHAを記録。選んだ表示を同じ立点に戻して確認する。未採用の岩場が出口幅を左右する区間は保留のまま、採用済みの岸で進める。
+- **固定コミット。** 上の固定版はD02拡張前の全ペアと当時の動画を収録。拡張したD02と等速動画3本は、この一覧と同じコミット内のD02行から開く。『収録初版』はそのフェーズが初めて揃ったコミット。D01の地形・道・草花C・根元Jは既存の採用記録に従い、岩場・葉量等は部位別の判断を引き継ぐ。[D01の採用と未決](design-roadmap.md#resume)
+- **次の設計。** D02の棚、入水境界、雨雪の見え方、滝の主流と飛沫、河口の低岸、砂浜・岩岸の帰路について、対象頁・部位・採用／部分採用／差戻し／保留・理由・判定者・日付・固定SHAを記録。選んだ表示を同じ立点に戻して確認する。未採用の岩場が出口幅を左右する区間は保留のまま、採用済みの岸で進める。
 - **原本・見本待ち。** D06・D07は同一人物IDと採用元画像・素体・上着版の対応を照合し、同条件の立像と動作を揃える。D13・D18・D19・D24〜D26は表の該当する動き・外観だけが下書き。D08・D14の動画は音付きの設計見本。ゲームの音・入力遅延・人物の動作は実機で判定する。
 - **実機に残すもの。** D19・D22の工房での実荷CARGO-P01の固定、旋回、入庫、荷下ろし、D27の多数参加・同時会話、D28の同一製品候補での導入・移行・切戻しは未検証。数値は『仮値・要計測』、新規案は『採用待ち』。実装・試験・配布の結果は候補版の証拠と合わせて追記する。

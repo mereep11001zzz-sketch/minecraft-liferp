@@ -6,6 +6,7 @@ NPCの暮らしが続く街に住民の一人として入り、学校へ通う�
 
 | 読みたいもの | 開く文書 |
 |---|---|
+| 次に設計する範囲と、体験ごとの実装着手条件 | [設計フェーズ表](docs/experience-design/design-roadmap.md) ／ [実装フェーズ表](docs/experience-design/implementation-roadmap.md) ／ [旧ID対応表](docs/experience-design/old-id-map.md) |
 | 今回見つけた重要な要素・設計方針・原本の状態 | [体験から組み直した設計](docs/experience-design/README.md) ／ [確認した原本と未決](docs/experience-design/sources.md) |
 | 普通の日・予定が崩れた日・不在や再参加 | [一日を前後まで追う](docs/experience-design/journeys.md) |
 | 既存要素・新規要素・親仕様・作業番号 | [全要素台帳](docs/experience-design/inventory.md) |
@@ -13,9 +14,9 @@ NPCの暮らしが続く街に住民の一人として入り、学校へ通う�
 | 地区・家庭・ものづくり・移動、仕事・公共サービス | [土地と生活](docs/experience-design/world.md) ／ [仕事と社会](docs/experience-design/society.md) ／ [交通・創作・地域の継続](docs/experience-design/expanded.md) |
 | 入力と物の確定・同期・保存 | [操作と状態の詳細設計](docs/experience-design/interaction.md) |
 | 見本・実機・単体配布の合格条件 | [採用と計測](docs/experience-design/acceptance.md) |
-| 前提を外した理由・並行して作れる範囲・開発順 | [依存と抜けの監査](docs/experience-design/audit.md) ／ [最終フェーズ表](docs/experience-design/phases.md) |
+| 前提を外した理由・並行して作れる範囲・以前の開発順 | [依存と抜けの監査](docs/experience-design/audit.md) ／ [旧7段階表](docs/experience-design/phases.md) |
 
-**現在地は詳細設計。** 既決人物の原本・見本を照合して立ち姿を比べる作業と、標準プレイヤーで土地を歩く作業は独立して始められる。人物設計全体の採用には、異なる年代・体格・所作のNPCが生成され、同じ仕組みをキャラメイクから実際に操作できることが要る。実機の採用記録は今後の工程で追加する。
+**現在地はD01の部位別採用判断。** [フェーズ1設計書](docs/experience-design/phase-01.md)と[比較PDF](docs/experience-design/phase-01-comparison.pdf)で再開する。既決人物の原本・見本を照合して立ち姿を比べる作業と、標準プレイヤーで土地を歩く作業は独立して始められる。人物設計全体の採用には、異なる年代・体格・所作のNPCが生成され、同じ仕組みをキャラメイクから実際に操作できることが要る。土地で既に確認できた操作と、今後の実機試験は[現在の証拠](docs/experience-design/design-roadmap.md#resume)から引ける。
 
 対象環境はMinecraft Java版26.1.2・NeoForge 26.1.2.130・JDK 25。LifeRPだけで初日から翌日、不在後の再参加まで通す。Robot RP・SF RP・Fantasy RPは任意の拡張。[環境の採用記録](docs/minecraft-version.md)
 

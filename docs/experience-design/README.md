@@ -1,6 +1,8 @@
 # LifeRP 単体版の体験と設計
 
-[完成までの18フェーズ](roadmap-18.md) ／ [フェーズ1の設計・採用待ち](phase-01.md) ／ [比較PDF](phase-01-comparison.pdf)
+[設計フェーズ表](design-roadmap.md) ／ [実装フェーズ表](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)
+
+**再開はD01。** [現在の証拠と次に判断する部位](design-roadmap.md#resume) ／ [フェーズ1設計書](phase-01.md) ／ [比較PDF](phase-01-comparison.pdf)
 
 ## 今回の洗い出しで見つけたこと
 
@@ -20,6 +22,7 @@
 | どう遊べて、何が確定するか | [人物・会話・学び・文化](people.md) ／ [土地・家庭・製作・交通・設備](world.md) ／ [仕事・商い・公共の暮らし](society.md) ／ [合奏・発明・交通と世代](expanded.md) ／ [入力・状態・時間・保存](interaction.md) |
 | 何を見て採用するか | [造形・操作見本・実機・単体配布の判定](acceptance.md) |
 | どの依存を残し、何を外したか | [依存と抜けの監査](audit.md) |
-| どの順に、どこまで着手できるか | [監査後の開発フェーズ](phases.md) |
+| どの設計が揃えば、どの体験を作れるか | [体験ごとの着手条件・実機合格](implementation-roadmap.md) |
+| 以前の順序と元IDを照合する | [旧18フェーズ](roadmap-18.md) ／ [旧7段階](phases.md) ／ [旧IDから現在の担当へ](old-id-map.md) |
 
 LifeRPは成熟した街でNPCの生活が先に続いており、プレイヤーは住民の一人としてそこに入る。日常、専門作業、委任は工程ごとに移れる。取引・部活・事業・行政などへの参加は自分で選ぶ。導入するゲーム内容はLifeRP単体で完結する。この版は設計提案と将来の採用条件。採用済みの参照と、これから選ぶ数値・見本は各文書で区別する。

@@ -1,0 +1,69 @@
+{
+  "grass": {
+    "plants": 5737,
+    "triangles": 481784,
+    "connections": {
+      "buried base to archived support": 17340,
+      "leaf insertion on parent axis": 44476,
+      "seed rachis to fertile tiller": 1732,
+      "spikelet to rachis": 6928
+    },
+    "max_anchor_error_m": {
+      "buried base to archived support": 0.0,
+      "leaf insertion on parent axis": 0.0,
+      "seed rachis to fertile tiller": 0.0,
+      "spikelet to rachis": 0.0
+    },
+    "vertices_on_protected_cells": 0,
+    "vertices_inside_wood_buffer": 0,
+    "vertices_in_route_core": 0,
+    "min_route_m": 1.3141602277755737,
+    "min_wood_gap_m": 0.15638570487499237,
+    "file_sha256": "93c9ba2d69bf730b91eec3d658f6b1b658c1ee0f937d96df56bc99fd12d9424b"
+  },
+  "flowers": {
+    "plants": 519,
+    "triangles": 31287,
+    "connections": {
+      "buried base to archived support": 519,
+      "leaf insertion on parent axis": 1713,
+      "receptacle to flowering stem": 251,
+      "disc to receptacle": 251,
+      "petal insertion inside receptacle": 1663,
+      "bud base to stem": 157
+    },
+    "max_anchor_error_m": {
+      "buried base to archived support": 0.0,
+      "leaf insertion on parent axis": 0.0,
+      "receptacle to flowering stem": 0.0,
+      "disc to receptacle": 0.0,
+      "petal insertion inside receptacle": 0.0,
+      "bud base to stem": 0.0
+    },
+    "vertices_on_protected_cells": 0,
+    "vertices_inside_wood_buffer": 0,
+    "vertices_in_route_core": 0,
+    "min_route_m": 1.773882508277893,
+    "min_wood_gap_m": 0.23271873593330383,
+    "file_sha256": "7e3ab465e0097459cb62eec8de8ad25355d672b1cd44de6b507ff48209c7d83c"
+  },
+  "seed_heads": 1732,
+  "core_rule": "elliptical distance <= .40 and local suitability >= .50",
+  "rim_rule": ".68 <= elliptical distance <= 1.00",
+  "flower_stages": [
+    [
+      84,
+      129,
+      204
+    ],
+    [
+      27,
+      28,
+      47
+    ]
+  ],
+  "grass_species_population": [
+    5358,
+    379
+  ]
+}

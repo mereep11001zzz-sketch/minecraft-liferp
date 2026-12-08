@@ -1,0 +1,14 @@
+{
+  "assets/liferp/basin/corners.bin": "9e35efbda328a18087d00caec42118e05f72517ec9af4b9e5f4e24c710a8a90f",
+  "assets/liferp/basin/water-level.bin": "7629e17eebcacc847c67221a4575e1b71005e8eb1f415720fe36f7599ec463ee",
+  "assets/liferp/basin/water.mesh": "29e5d923a49577751facee802794f71fabc92a19a4e228040c50518dcc3d8b35",
+  "dev/liferp/Basin.class": "67cc534c60d3d7d40070cf3acd914bee37fb03cb2a7b6327b811b9e8588a7f00",
+  "dev/liferp/BasinGenerator.class": "72880783dd07e182fb23c004068b917ff05cb1bd12353b3aa0c7fd0cb5e77c99",
+  "dev/liferp/Futaiwa.class": "33cd7fcea4c99bd08adf11ff1a0296b794f495eb6ce7d9c55c40d3076e77828a",
+  "dev/liferp/GroundBlock$ColumnShape.class": "719288975789ea740726f16db64fb6fcd2c4539f5f620a8e2e0deb766f5f0b43",
+  "dev/liferp/GroundBlock.class": "bdd59fc26f59a6372079a91d0fb658e049b7a44d9068ff75844bafdbd05aaf93",
+  "dev/liferp/mixin/BasinStep.class": "dcfc3c1afe67a18355aa65727c67fed311c3c39a57933878c47e5bcfa8adba49",
+  "data/liferp/function/ridge.mcfunction": "9106c70034fca7c014ad961da055b718222d5e5315299d82bd3d524b948cf40a",
+  "data/liferp/worldgen/world_preset/futaiwa.json": "dfa30d161dd7bac98db5a9db2549b01702bd2e05f2380450a973f3520eaf79c0",
+  "data/minecraft/tags/worldgen/world_preset/normal.json": "9da389f6629f243cfd5091e38fa51711f8d7d759c4249dbb56966b9a7e7a7ad2"
+}

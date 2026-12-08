@@ -1,0 +1,51 @@
+{
+  "old_sha256": "47bbad9a7569e3c56b834f5a2c584505150b23e8ee6ef4912c31c742301f0a00",
+  "candidate_sha256": "3b4922c790732addee59e36577a0fc7da625219bbdce22d5efd8d0e72d17489c",
+  "cases": {
+    "old-off": {
+      "diagnostics": false,
+      "exit_code": 1,
+      "all_hooks_applied": false,
+      "expected_result_observed": true
+    },
+    "candidate-off": {
+      "diagnostics": false,
+      "exit_code": 0,
+      "all_hooks_applied": false,
+      "expected_result_observed": true
+    },
+    "candidate-on": {
+      "diagnostics": true,
+      "exit_code": 0,
+      "all_hooks_applied": true,
+      "expected_result_observed": true
+    },
+    "broken-off": {
+      "diagnostics": false,
+      "exit_code": 0,
+      "all_hooks_applied": false,
+      "expected_result_observed": true
+    },
+    "broken-on": {
+      "diagnostics": true,
+      "exit_code": 1,
+      "all_hooks_applied": false,
+      "expected_result_observed": true
+    }
+  },
+  "changed_jar_entries": [
+    "META-INF/neoforge.mods.toml",
+    "dev/liferp/diagnostics/ReviewMixinPlugin.class",
+    "dev/liferp/mixin/ReviewFrame.class",
+    "liferp.diagnostics.mixins.json",
+    "liferp.mixins.json"
+  ],
+  "identical_asset_entries": 30,
+  "runtime_jar_sha256": "de672db76bbcb6ae34db340c31d7da9e96ef0074c9ca19f0b659dff852c1a74d",
+  "fml": "11.0.15",
+  "neoforge": "26.1.2.130",
+  "minecraft": "26.1.2",
+  "installed_sha256": "3b4922c790732addee59e36577a0fc7da625219bbdce22d5efd8d0e72d17489c",
+  "client_start_diagnostics_off": "unverified",
+  "solo_save_entry": "unverified"
+}

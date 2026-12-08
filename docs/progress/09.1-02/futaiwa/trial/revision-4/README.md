@@ -1,6 +1,8 @@
 # 双岩沢 09.1-02　22頁版の試遊候補
 
-**再開点**　正常な別PCで専用の一人用セーブ `Futaiwa-09102-R4` を開き、尾根の開始位置、通常歩行、途中で保存して再び入った位置を確認する。葉、幹の接続、幹径、地表3区間の採否を部位ごとに記録する。足元急落の再現と性能の合否は別欄。今回はこのPCでMinecraftを起動していない。
+**起動修正版 R4.1**　旧R4の初回起動は診断Mixinで失敗した。通常試遊にはR4.1を使用する。元のR4の記録を以下に保存する。[修正版のSHA・実行クラスでの検証・再開点](R4.1.md)
+
+**旧R4の再開点**　正常な別PCで専用の一人用セーブ `Futaiwa-09102-R4` を開き、尾根の開始位置、通常歩行、途中で保存して再び入った位置を確認する。葉、幹の接続、幹径、地表3区間の採否を部位ごとに記録する。足元急落の再現と性能の合否は別欄。今回はこのPCでMinecraftを起動していない。
 
 候補 `liferp-futaiwa-0.9.1-02-r4.jar` ｜ SHA-256 `47bbad9a7569e3c56b834f5a2c584505150b23e8ee6ef4912c31c742301f0a00` ｜ Minecraft Java 26.1.2・NeoForge 26.1.2.130・Temurin 25.0.5.1。作業ブランチ `codex/09-1-02-futaiwa`。設計の固定点 [3159db2](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3159db2c92811d0dee48d679cd0882130c564ed8)、[22頁PDF](../../review/revision-4/Futaiwa-09.1-02-trunk-120.pdf)、[全レビュー項目](../../review/revision-4/README.md)。JARはローカルの `build/libs` と専用ゲームディレクトリの `mods` に配置。GitHubから復元する手順は下記。
 
@@ -38,7 +40,7 @@
 ```powershell
 $env:JAVA_HOME = (Resolve-Path .work/jdk/jdk-25.0.5.1+2).Path
 .\gradlew.bat '-PbasinPython=.work/venv/Scripts/python.exe' '-PmeadowPython=.work/vegetation-venv/Scripts/python.exe' '-PverifiedMeadow=.work/verified-meadow' build
-$jar = 'build/libs/liferp-futaiwa-0.9.1-02-r4.jar'
+$jar = 'build/libs/liferp-futaiwa-0.9.1-02-r4.1.jar'
 Get-FileHash $jar -Algorithm SHA256
 & .work/venv/Scripts/python.exe tools/futaiwa/check_vegetation_jar.py $jar
 & .work/venv/Scripts/python.exe tools/futaiwa/check_review_jar.py $jar

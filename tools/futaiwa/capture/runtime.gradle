@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge {
+    version = '26.1.2.130'
+    runs {
+        client { client() }
+    }
+}
+
+tasks.register('writeTrialClasspath') {
+    dependsOn 'prepareClientRun'
+    doLast {
+        def jars = tasks.named('runClient').get().classpathProvider.files.findAll { it.isFile() }
+        assert jars.any { it.name == 'minecraft-patched-26.1.2.130.jar' }
+        file('classpath.txt').text = jars.join(File.pathSeparator)
+    }
+}

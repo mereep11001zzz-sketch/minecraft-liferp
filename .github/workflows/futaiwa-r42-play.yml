@@ -1,0 +1,77 @@
+name: Record Futaiwa R4.2
+on:
+  push:
+    branches: [codex/09-1-02-futaiwa]
+    paths: [.github/workflows/futaiwa-r42-play.yml]
+permissions:
+  contents: write
+jobs:
+  play:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - run: echo "TRIAL=$RUNNER_TEMP/futaiwa-trial" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            gradle/wrapper
+            tools/futaiwa/capture
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Prepare the game runtime on the runner
+        run: |
+          mkdir -p "$TRIAL/runtime" "$TRIAL/private" "$TRIAL/output"
+          chmod 700 "$TRIAL/private"
+          cp tools/futaiwa/capture/runtime.gradle "$TRIAL/runtime/build.gradle"
+          cp settings.gradle "$TRIAL/runtime/"
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends xvfb xauth openbox wmctrl xdotool ffmpeg python3-venv
+          python3 -m venv "$TRIAL/venv"
+          "$TRIAL/venv/bin/pip" -q install nbtlib==2.0.4
+          bash gradlew -p "$TRIAL/runtime" --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4g prepareClientRun writeTrialClasspath > "$RUNNER_TEMP/runtime.log" 2>&1 || { tail -65 "$RUNNER_TEMP/runtime.log"; exit 1; }
+          openssl req -newkey rsa:3072 -nodes -x509 -days 1 -subj /CN=FutaiwaCapture \
+            -keyout "$TRIAL/private/key.pem" -out "$TRIAL/capture.pem" 2>/dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-certificate
+          path: ${{ runner.temp }}/futaiwa-trial/capture.pem
+          retention-days: 1
+      - name: Receive the authorized encrypted input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="private-futaiwa-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          for attempt in {1..100}; do
+            asset=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq \
+              ".[] | select(.draft == true and .tag_name == \"$tag\") | .assets[] | select(.name == \"trial.cms\" and .state == \"uploaded\") | .id")
+            if [[ -n "$asset" ]]; then break; fi
+            sleep 6
+          done
+          test -n "$asset"
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$asset" > "$TRIAL/private/trial.cms"
+          openssl cms -decrypt -binary -inform DER -in "$TRIAL/private/trial.cms" -recip "$TRIAL/capture.pem" \
+            -inkey "$TRIAL/private/key.pem" -out "$TRIAL/private/trial.zip"
+          unzip -q "$TRIAL/private/trial.zip" -d "$TRIAL/game"
+          echo "770400ee668bbbacc524b208d8bb636274d5e01a14ec4ebaa02f4afeb08720a2  $TRIAL/game/mods/liferp-futaiwa-0.9.1-02-r4.2.jar" | sha256sum -c
+      - name: Record the two singleplayer sessions
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          ALSOFT_DRIVERS: 'null'
+        run: |
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' "$TRIAL/venv/bin/python" tools/futaiwa/capture/play.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: futaiwa-gameplay
+          path: ${{ runner.temp }}/futaiwa-trial/output/
+          if-no-files-found: ignore
+          retention-days: 1
+      - name: Remove temporary private inputs and game runtime
+        if: always()
+        run: |
+          test "$TRIAL" = "$RUNNER_TEMP/futaiwa-trial"
+          rm -rf -- "$TRIAL"

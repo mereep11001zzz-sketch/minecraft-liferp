@@ -30,12 +30,12 @@ jobs:
           glxgears -geometry 960x540+0+0 > /dev/null &
           gears=$!
           timeout 10 xdotool search --sync --name '^glxgears$' > /dev/null
-          ffmpeg -hide_banner -loglevel error -f x11grab -video_size 960x540 -framerate 15 \
+          ffmpeg -nostdin -hide_banner -loglevel error -f x11grab -video_size 960x540 -framerate 15 \
             -i "$DISPLAY" -t 2 -c:v libx264 -pix_fmt yuv420p "$RUNNER_TEMP/probe.mp4"
           kill "$gears"
           ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames \
             -of default=noprint_wrappers=1 "$RUNNER_TEMP/probe.mp4"
-          frames=$(ffmpeg -loglevel error -i "$RUNNER_TEMP/probe.mp4" -f framemd5 - | awk '!/^#/ {print $NF}' | sort -u | wc -l)
+          frames=$(ffmpeg -nostdin -loglevel error -i "$RUNNER_TEMP/probe.mp4" -f framemd5 - | awk '!/^#/ {print $NF}' | sort -u | wc -l)
           test "$frames" -gt 1
           echo "Distinct captured frames: $frames"
           CHECK

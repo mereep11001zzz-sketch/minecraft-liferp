@@ -26,6 +26,7 @@
 | D20　仕事・事業・委任 | [設計書](phase-20.md) ／ [比較PDF](phase-20-comparison.pdf) | 部分検収・権限・委任・退職後に残る未解決の依頼。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/018d67a29f6a5c6b9005febf7ea8901f887070df/docs/experience-design) |
 | D21　売買・在庫・家計と金融 | [設計書](phase-21.md) ／ [比較PDF](phase-21-comparison.pdf) | 最後の一品・返品・家計と事業の資金移動を照合。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/021011576367e920f02d3163e3a630bc1063a409/docs/experience-design) |
 | D22　公共交通・物流・地域間移動 | [設計書](phase-22.md) ／ [比較PDF](phase-22-comparison.pdf) | 乗客・一便・現物の荷の所在と代替便を比較。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/a2c12629fac43aaab64071dbf46d843c3a377b59/docs/experience-design) |
-| D23　給排水・電力・通信と復旧 | [設計書](phase-23.md) ／ [比較PDF](phase-23-comparison.pdf) | 区間の停止と復旧で、影響のある家庭・物・連絡をたどる。 | この一覧の版 |
+| D23　給排水・電力・通信と復旧 | [設計書](phase-23.md) ／ [比較PDF](phase-23-comparison.pdf) | 区間の停止と復旧で、影響のある家庭・物・連絡をたどる。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/0a0eb82c3a29d3aa23fb9740fcf093d52138221b/docs/experience-design) |
+| D24　医療・行政・組織・治安と支援 | [設計書](phase-24.md) ／ [比較PDF](phase-24-comparison.pdf) | 架空の相談・届出を本人の同意、担当、保管品と追う。 | この一覧の版 |
 
-**次の設計位置**　D24。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D25。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

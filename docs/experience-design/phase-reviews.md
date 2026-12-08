@@ -21,6 +21,7 @@
 | D15　栽培・飼育・採取の人の作業 | [設計書](phase-15.md) ／ [比較PDF](phase-15-comparison.pdf) | 株・個体に誰が手を入れ、次にどの現物を受け取れるか。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/ac4f0b85ed3255af83372e998b7565d6c0a7feb5/docs/experience-design) |
 | D16　食材保管・料理 | [設計書](phase-16.md) ／ [比較PDF](phase-16-comparison.pdf) | 同じロット・工程／保存温度を変え、取り分と残りを比較。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/d83b89da540e7f1d644c6e0e79a73dba5a5f97f4/docs/experience-design) |
 | D17　素材・加工・試作 | [設計書](phase-17.md) ／ [比較PDF](phase-17-comparison.pdf) | 総量が同じ束と一本の有効長、端材・試験片・加工損。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/00ca77ba027f13b963d04a3a2b30402168307f99/docs/experience-design) |
-| D18　図面・組立・仕立て・改修 | [設計書](phase-18.md) ／ [比較PDF](phase-18-comparison.pdf) | 図面・型紙・取付面と、現物の適合、変更版と回収材。 | この一覧の版 |
+| D18　図面・組立・仕立て・改修 | [設計書](phase-18.md) ／ [比較PDF](phase-18-comparison.pdf) | 図面・型紙・取付面と、現物の適合、変更版と回収材。 | [固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/8283bdeeb6404a2ad7e54b1ffbcb46a3211cecf6/docs/experience-design) |
+| D19　車両・道路交通・整備 | [設計書](phase-19.md) ／ [比較PDF](phase-19-comparison.pdf) | 荷・席・部品を変えた時の乗降、試走と支持。 | この一覧の版 |
 
-**次の設計位置**　D19。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。
+**次の設計位置**　D20。既存の原本や動作見本が揃わない部位は各行の下書きから再開。独立して設計できる範囲は順に進める。

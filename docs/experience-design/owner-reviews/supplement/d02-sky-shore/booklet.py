@@ -18,16 +18,25 @@ def build(out):
         for num in [1,4,5,6]+list(range(98,106)):
             if num<=len(doc):
                 page=doc[num-1]
-                for link in page.get_links():page.delete_link(link)
+                # The base PDF shares footer annotation objects across pages.
+                # Detach only this page instead of deleting those shared objects.
+                doc.xref_set_key(page.xref, 'Annots', '[]')
+                page = doc.reload_page(page)
                 page.add_redact_annot(page.rect,fill=(1,1,1));page.apply_redactions()
             else:page=doc.new_page(width=960,height=666)
             def text(x,y,txt,size=16,color='ink'):
                 page.insert_text((x,y),txt,fontsize=size,fontname='NewShoreJP',color=SCHEME[color])
             def img(name,box,crop=None):
-                im=Image.open(HERE/name).convert('RGB')
-                if crop:im=im.crop(crop)
-                im.thumbnail((1250,700),Image.Resampling.LANCZOS);b=io.BytesIO();im.save(b,'JPEG',quality=82,optimize=True)
-                page.insert_image(fitz.Rect(*box),stream=b.getvalue(),keep_proportion=True)
+                path = HERE / name
+                if crop is None:
+                    # D01, D03 and D05-V use these exact encoded originals.
+                    page.insert_image(fitz.Rect(*box), filename=str(path), keep_proportion=True)
+                    return
+                with Image.open(path) as original:
+                    detail = original.crop(crop).convert('RGB')
+                buffer = io.BytesIO()
+                detail.save(buffer, 'PNG')
+                page.insert_image(fitz.Rect(*box), stream=buffer.getvalue(), keep_proportion=True)
             def line(y):page.draw_line((35,y),(925,y),color=SCHEME['line'],width=.8)
             def head(title,sub):
                 text(35,76,title,28);text(36,106,sub,14,'muted')
@@ -39,8 +48,8 @@ def build(out):
             page.insert_font(fontname='NewShoreJP',fontfile=f.name)
             page.draw_rect(page.rect,color=None,fill=SCHEME['bg'])
             text(35,28,'LifeRP     設計レビュー     /     D02　水辺・空と天候',13,'teal')
-            text(790,28,'修正案　採用待ち',13,'teal');line(40);line(627)
-            text(35,650,'全画面を判定する　｜　原本・撮影条件・未検証は担当判定票へ',12,'muted')
+            text(736,28,'全景は下書き　判定待ち',13,'teal');line(40);line(627)
+            text(35,650,'目次　／　判定票・原本の版　／　履歴と下書きは担当票へ',12,'muted')
             text(823,650,f'{num:02d}  /  105',13,'teal')
             if num==1:
                 head('岸を読む、空を追う','変更頁と見る順番　　固定の海岸・双岩沢の洗い場・火山支溝をそれぞれの担当原本に登録')
@@ -61,7 +70,7 @@ def build(out):
                 body(452,['左は給水なし、右は給水あり。同じE2・目線・縮尺・地形・光。発光と水蒸気を切った状態。','右は枝を下った水と接触した狭い範囲に皮膜が生じる。周囲の溶岩内部には高温部が残る。','水の供給・到達と残水をD02で、外皮・熱・支持候補はD05-V 14頁の同図で照合する。'])
             if num==98:
                 head('川岸　洗い場の礫は浅い水を通して見えるか','上陸口を見る立点。左は前の岸材、右はD01の岸材。水面・流れ・空・木・草花・視点を固定。')
-                gallery([('river-before.jpg',35,133,471,417,'現行の比較元　｜　岸の礫'),('river-after.jpg',489,133,925,417,'修正案　｜　浅底から乾いた道肩へ')])
+                gallery([('river-before.jpg',35,133,471,417,'履歴との比較　｜　前の岸材'),('river-after.jpg',489,133,925,417,'修正案　｜　浅底から乾いた道肩へ')])
                 body(465,['手前の水を通して見える河床、対岸へ向かう灰色の礫、その上の乾いた道肩を順番に指す。','波は流れに沿う細い起伏。川の水位は元ワールドの頂点高で、横断線 Z=86.5 m の最大深は0.625 m。','T061-094の根・群落と支持面は元の座標。波打ち際の粒子は足していない。','初見で上陸口を選べるか、浅底から陸への接地切替は確認待ち。'])
             if num==99:
                 head('砂浜と岩礁　波頭の奥で岸はどう変わるか','上が砂浜、下が岩礁。左は3.45秒、右は5.60秒。陸側の判定図と同じ場面・光・水位。')
@@ -104,5 +113,32 @@ def build(out):
                 gallery([('weather-baseline.jpg',35,136,470,387,'比較元　｜　固定色と散在する一層雲'),('weather-clear.jpg',490,136,925,387,'修正案　｜　二層の雲と太陽')])
                 body(437,['空の切替で太陽の位置と雲の重なりを比較する。世界時計と地上影・水面の連動は101–103頁と映像で読む。','101–103頁の雲・影・太陽・星に独立した時計を設けず、保存時は共有の位相・雲移流の状態を記録。','日長が変更されても、同位相の天体方向は保つ。割当秒数、季節・緯度の軌道差、低負荷時の実測は保留。'])
             if page.get_text().count('LifeRP')!=1:raise ValueError(f'Unexpected page content {num}')
+        # Add destinations after all pages exist. Old pages keep their stored links.
+        new_pages = [1, 4, 5, 6, *range(98, 106)]
+        root = ('https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/'
+                'design/18-phases-terrain/docs/experience-design/owner-reviews/')
+        for number in new_pages:
+            page = doc[number - 1]
+            page.insert_link({'kind': fitz.LINK_GOTO, 'from': fitz.Rect(30, 631, 68, 659), 'page': 0})
+            page.insert_link({'kind': fitz.LINK_URI, 'from': fitz.Rect(76, 631, 420, 659),
+                              'uri': root + 'd02.md#shore-sky'})
+        cover = doc[0]
+        for line, target in enumerate([4, 98, 101, 104]):
+            y = 368 + 24 * line
+            cover.insert_link({'kind': fitz.LINK_GOTO, 'from': fitz.Rect(31, y, 929, y + 23),
+                               'page': target - 1})
+        for number, film, phrase in [(101, 'coast-day.mp4', 'coast-day.mp4'),
+                                     (103, 'coast-front.mp4', 'coast-front.mp4')]:
+            page = doc[number - 1]
+            rect, = page.search_for(phrase)
+            page.insert_link({'kind': fitz.LINK_URI, 'from': rect,
+                              'uri': root + 'supplement/d02-sky-shore/' + film})
+        outline = doc.get_toc()
+        outline += [[1, '三つの岸・同じ立点の一日', 98],
+                    [2, '川岸の礫と出口', 98], [2, '砂浜・岩礁の砕波と引き波', 99],
+                    [2, '水面から見る上陸口', 100], [2, '太陽と海面・朝から翌朝', 101],
+                    [2, '星の移動と雲の遮蔽', 102], [2, '同時刻の三つの天候', 103],
+                    [2, '水面の反射だけを切り替える', 104], [2, '旧方式と時計に沿った空', 105]]
+        doc.set_toc(outline)
         doc.save(out,garbage=4,deflate=True);doc.close()
 if __name__=='__main__':build(OWN/'d02.pdf')

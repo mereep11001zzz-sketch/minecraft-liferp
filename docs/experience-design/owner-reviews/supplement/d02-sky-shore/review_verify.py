@@ -4,6 +4,59 @@ import argparse,hashlib,json,subprocess
 from PIL import Image,ImageDraw
 import fitz
 from shore_inputs import HERE,DESIGN
+
+def check_source_and_navigation(doc):
+    baseline = "3301c22bca498cd1b86d4e422cd4f809310d1ad0"
+    path = 'docs/experience-design/owner-reviews/d02.pdf'
+    data = subprocess.check_output(['git', 'show', f'{baseline}:{path}'], cwd=HERE)
+    original = fitz.open(stream=data, filetype='pdf')
+    updated = {1, 4, 5, 6}
+    preserved = []
+    for number, old_page in enumerate(original, start=1):
+        if number in updated:
+            continue
+        new_page = doc[number - 1]
+        def targets(page):
+            return [(link['kind'], tuple(link['from']), link.get('page'), link.get('uri'))
+                    for link in page.get_links()]
+        if targets(old_page) != targets(new_page):
+            raise ValueError(f'Changed links on preserved page {number}')
+        matrix = fitz.Matrix(0.55, 0.55)
+        if old_page.get_pixmap(matrix=matrix).samples != new_page.get_pixmap(matrix=matrix).samples:
+            raise ValueError(f'Changed appearance on preserved page {number}')
+        preserved.append(number)
+    original.close()
+
+    expected_images = {
+        4: ['sand-offshore', 'sand-shoal', 'rock-offshore', 'rock-shoal'],
+        5: ['sand-strike', 'sand-retreat', 'rock-strike', 'rock-retreat'],
+        6: ['../d05-v/surface-r2/contact-pair'],
+        98: ['river-before', 'river-after'],
+        99: ['sand-hit', 'sand-after', 'rock-hit', 'rock-after'],
+        100: ['sand-exit', 'rock-exit'],
+        101: ['clock-000', 'clock-048', 'clock-093', 'clock-143', 'clock-192'],
+        102: ['clock-125', 'clock-143', 'clock-153'],
+        103: ['weather-clear', 'weather-cloud', 'weather-front'],
+        104: ['sand-optical-base', 'sand-after', 'rock-optical-base', 'rock-after'],
+        105: ['weather-baseline', 'weather-clear'],
+    }
+    originals = []
+    for number, stems in expected_images.items():
+        exported = {hashlib.sha256(doc.extract_image(item[0])['image']).hexdigest()
+                    for item in doc[number - 1].get_images()}
+        for stem in stems:
+            name = stem + '.jpg'
+            digest = hashlib.sha256((HERE / name).read_bytes()).hexdigest()
+            if digest not in exported:
+                raise ValueError(f'Missing original image on page {number}: {name}')
+            originals.append({'page': number, 'source': name, 'sha256': digest})
+
+    links = [link for page in doc for link in page.get_links()]
+    if any(link['kind'] == fitz.LINK_GOTO and not 0 <= link['page'] < len(doc) for link in links):
+        raise ValueError('Internal destination out of range')
+    return {'baseline': baseline, 'visually_and_navigationally_unchanged': preserved,
+            'links': len(links), 'full_images_as_original_bytes': originals}
+
 def verify(stage):
     stage.mkdir(parents=True,exist_ok=True)
     doc=fitz.open(HERE.parents[1]/'d02.pdf')
@@ -29,6 +82,6 @@ def verify(stage):
             frame=Image.frombytes('RGB',(w,h),thumbs[start:start+w*h*3]);x=(j%5)*w;y=(j//5)*(h+16);grid.paste(frame,(x,y));draw.text((x,y+h),f'{k}',fill='black')
         grid.save(stage/(path.stem+'.jpg'))
         films.append(dict(path=str(path.relative_to(DESIGN)),**probe,decoded_frames=len(frames),decoded_sha256=hashlib.sha256('\n'.join(frames).encode()).hexdigest()))
-    (HERE/'full-frame-check.json').write_text(json.dumps(dict(pdf_pages=page_records,films=films),indent=2)+'\n')
+    (HERE/'full-frame-check.json').write_text(json.dumps(dict(pdf_pages=page_records,films=films,source_check=check_source_and_navigation(doc)),indent=2)+'\n')
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('stage',type=Path);verify(parser.parse_args().stage)

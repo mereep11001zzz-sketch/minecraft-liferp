@@ -2,7 +2,7 @@
   "pdf_pages": [
     {
       "page": 1,
-      "pix_sha256": "47bc454e7fc2ee9fe2fd836097348c3eae9b62274d673f4733770163133931d8",
+      "pix_sha256": "f0076ed43c618dc395094a547c3e6235d14eed3779383bfd407ec7d2defa07ee",
       "images": 1,
       "width": 960,
       "height": 666
@@ -23,21 +23,21 @@
     },
     {
       "page": 4,
-      "pix_sha256": "cbddba03c8a247482400488e22f7bb3af820689f757a03bd1cf7d658d435de83",
+      "pix_sha256": "137d23e408161e68f624bfe27023da7ff3d53ac9167b557c392e4660f2fa94f0",
       "images": 4,
       "width": 960,
       "height": 666
     },
     {
       "page": 5,
-      "pix_sha256": "0a623463e61d50c63f74f5e18cddce0e160c7658ff8868edc387be20a4fdcf87",
+      "pix_sha256": "ebd0f197b6b857ab19d95dbcbc8fd802faea9c018bf8ea909e7565126673b30d",
       "images": 4,
       "width": 960,
       "height": 666
     },
     {
       "page": 6,
-      "pix_sha256": "fa8a68ff2d88be413f4b938cb010784f3c3c59f26e4eadbb5516332166e6ffd8",
+      "pix_sha256": "39c815c270f9f161e73c2fc4300ecdf6b2c239462ab8b3def97e2f156c86ed8d",
       "images": 1,
       "width": 960,
       "height": 666
@@ -681,56 +681,56 @@
     },
     {
       "page": 98,
-      "pix_sha256": "9e42e1b7a8e5f2a41c821312d3fd00bbd6856e4e30455bc5be2e6062c02ac9d8",
+      "pix_sha256": "7bb694b7020d1fb1a18cce49d11453096637bbe7906f8b0c02bda1020a68466d",
       "images": 2,
       "width": 960,
       "height": 666
     },
     {
       "page": 99,
-      "pix_sha256": "36391bb00d7cae468b88f80ce1ac0772cd63ac93503119b9180bcc3943545c82",
+      "pix_sha256": "6dd58a4c542d4e261f0fed01c1c39f561af97a553a9bd1d2c404c0c84fb24a8c",
       "images": 4,
       "width": 960,
       "height": 666
     },
     {
       "page": 100,
-      "pix_sha256": "dac6d731e5e10c418679fcd7d42adab93970dda06f39ba7366472027b70763a0",
+      "pix_sha256": "bd4871587f503e9d49f8688a6eec5acdf3ed0fdf3bf0fc53a7fa59ecb1de9fc0",
       "images": 4,
       "width": 960,
       "height": 666
     },
     {
       "page": 101,
-      "pix_sha256": "d393366ca478bb4b960ca0060cb233f91911dad93930b1ce489a38b1acf4bdf1",
+      "pix_sha256": "4988cfa3206a52935170b6d579f4d566c052bfacaf2c39e1c74f2c9fccbe70d0",
       "images": 5,
       "width": 960,
       "height": 666
     },
     {
       "page": 102,
-      "pix_sha256": "1ec2529237df1724cb4180fc02fb8b98d49adccea8a5d32b2333698d7f66dcd6",
+      "pix_sha256": "369ebe017f7305c166a1379086f265019b94b6c671c62c12598f6289a992b7a2",
       "images": 6,
       "width": 960,
       "height": 666
     },
     {
       "page": 103,
-      "pix_sha256": "5a255b7d3f1d1ffe4fa642394e058b7a38ce0177ddc586398738cb7adf264b90",
+      "pix_sha256": "0593df3976602ceba015d26266dfb6f15855448962a18cdf3fd1c2f7c99d24cf",
       "images": 6,
       "width": 960,
       "height": 666
     },
     {
       "page": 104,
-      "pix_sha256": "c6896c6263dfadbb926d45b36561378385d62cb475344ee6125c2ed9e400295a",
+      "pix_sha256": "1c3fce7cd2514480e800d312ea07c5c4055751b524537b4e86fcc5478a4c3831",
       "images": 4,
       "width": 960,
       "height": 666
     },
     {
       "page": 105,
-      "pix_sha256": "8c92f4bd893e3c400c5e66603f3c9b0ca6f1da91fce847aece486f0204411715",
+      "pix_sha256": "47faee2cba6f3253f28a4f5f8cc49146ba3724c9ab21026746c13e1627951fdf",
       "images": 2,
       "width": 960,
       "height": 666
@@ -827,5 +827,276 @@
       "decoded_frames": 73,
       "decoded_sha256": "1ba95d49d51c26833d600f19592d60dd1884b45c6632b5af2940bc0e7b07dd42"
     }
-  ]
+  ],
+  "source_check": {
+    "baseline": "3301c22bca498cd1b86d4e422cd4f809310d1ad0",
+    "visually_and_navigationally_unchanged": [
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "links": 237,
+    "full_images_as_original_bytes": [
+      {
+        "page": 4,
+        "source": "sand-offshore.jpg",
+        "sha256": "1afc1a4ff719707be9b20b865d18cd6cdb3f58bdbfe7887d955b24ff0ab31476"
+      },
+      {
+        "page": 4,
+        "source": "sand-shoal.jpg",
+        "sha256": "d75c4f808474f2ca71a597d7cfdbccb3b49c83968ac874a52316cc860e2b0843"
+      },
+      {
+        "page": 4,
+        "source": "rock-offshore.jpg",
+        "sha256": "13816e22fda8ac352a8215d17ad3c8addf403e3e091e87c4754414acec620bf6"
+      },
+      {
+        "page": 4,
+        "source": "rock-shoal.jpg",
+        "sha256": "af172e71eb29b047b4fbdde55392842682e030e9d17b89f611c72beac0778671"
+      },
+      {
+        "page": 5,
+        "source": "sand-strike.jpg",
+        "sha256": "035921ce6d0d06a244f1d587c393c9bda350be17a1d3c5d8d50299ada1dc3f92"
+      },
+      {
+        "page": 5,
+        "source": "sand-retreat.jpg",
+        "sha256": "74bbbfd594bbef9e6331af2fcbad2d543362e5a0eb3d2974c14eae0e09bd6973"
+      },
+      {
+        "page": 5,
+        "source": "rock-strike.jpg",
+        "sha256": "ca96f9cda8908ccad7f5f8a7cfe1cf334246b7bce7fff6bba97f98161fdad859"
+      },
+      {
+        "page": 5,
+        "source": "rock-retreat.jpg",
+        "sha256": "544f5cb78e6801a520d7fa4a371772d902d6da426415a20b155a439f14a8fbc5"
+      },
+      {
+        "page": 6,
+        "source": "../d05-v/surface-r2/contact-pair.jpg",
+        "sha256": "69f6a24a273c9f1ee49edf4d784e633d288dac0927005f1c75098e3cbe0fa0f3"
+      },
+      {
+        "page": 98,
+        "source": "river-before.jpg",
+        "sha256": "22e30fa0d2fd69dd50c26589ee1fe28f7571bc39a1c8ff2c5c6f12e6a2180a60"
+      },
+      {
+        "page": 98,
+        "source": "river-after.jpg",
+        "sha256": "e709772ad8148295186bfec631d1c3e8a49bbcb67db29246d9a0d27099f59217"
+      },
+      {
+        "page": 99,
+        "source": "sand-hit.jpg",
+        "sha256": "59e29b82c32ef85e48fafcfcb8aa88f7d50603247265219e347b6a8a627c4e0a"
+      },
+      {
+        "page": 99,
+        "source": "sand-after.jpg",
+        "sha256": "c3904dc3224f50b64be2b49b0d087657edd2878517f0f6a39d027fb27e04f9a7"
+      },
+      {
+        "page": 99,
+        "source": "rock-hit.jpg",
+        "sha256": "2c7d0a946956bf0c87c25ad35b295665497eaba0d312d784fcf1e72ea24f90e8"
+      },
+      {
+        "page": 99,
+        "source": "rock-after.jpg",
+        "sha256": "0e2f50d6ab302ed0cfaefa1ccf451f7aa0de0dc0ec39cae3df555e15ccca71dd"
+      },
+      {
+        "page": 100,
+        "source": "sand-exit.jpg",
+        "sha256": "45abdfa4f08adcf930ba7587f5ad92eb566d604e14a1d61ea873901ee71660d3"
+      },
+      {
+        "page": 100,
+        "source": "rock-exit.jpg",
+        "sha256": "d237ec40939b24846482baefb4d2f23d80903b473f6798a9477d33daf873fe34"
+      },
+      {
+        "page": 101,
+        "source": "clock-000.jpg",
+        "sha256": "b72f8759abb0290939c8df073a4ada9f9347d14d80ef707b63d0cf1e874ca17d"
+      },
+      {
+        "page": 101,
+        "source": "clock-048.jpg",
+        "sha256": "da1c325cdbc0e79d72159cd6333f4982d248171fa9c754f0dec57a429439a9b7"
+      },
+      {
+        "page": 101,
+        "source": "clock-093.jpg",
+        "sha256": "8b37b29d4078fbd6c2606b10d215a3520280dd9361cc3532e0733cf77b28fc84"
+      },
+      {
+        "page": 101,
+        "source": "clock-143.jpg",
+        "sha256": "5cd1e6f085bc13e2267f5dba673b110e0a285632699dd14d6df948369b7580b0"
+      },
+      {
+        "page": 101,
+        "source": "clock-192.jpg",
+        "sha256": "52d6bc5284a00af523e37b6be864ffae548139d96d19a5b004963b27685527fa"
+      },
+      {
+        "page": 102,
+        "source": "clock-125.jpg",
+        "sha256": "fda33e66574d279c1bcd928e2b9f7d627e0f2ed253158eccde9e4d7589f9f318"
+      },
+      {
+        "page": 102,
+        "source": "clock-143.jpg",
+        "sha256": "5cd1e6f085bc13e2267f5dba673b110e0a285632699dd14d6df948369b7580b0"
+      },
+      {
+        "page": 102,
+        "source": "clock-153.jpg",
+        "sha256": "2c9c92171577a3f85de1daf964d14ee9dac3e3c8008183ea478d411bcabbee85"
+      },
+      {
+        "page": 103,
+        "source": "weather-clear.jpg",
+        "sha256": "1c5d6165a46c7b067a541ded94c4d5d204cea58d1730246d7482076997a61371"
+      },
+      {
+        "page": 103,
+        "source": "weather-cloud.jpg",
+        "sha256": "d7d44f50d6e36438188651c366cc2fed04e6ea01c090c5cc5b4c0315572929a9"
+      },
+      {
+        "page": 103,
+        "source": "weather-front.jpg",
+        "sha256": "cad8ea4c6c6ffd82611ac52f39a8b5f67cdde13cd9e13c8e0471c539cc2e8da7"
+      },
+      {
+        "page": 104,
+        "source": "sand-optical-base.jpg",
+        "sha256": "34c8b197a4de8ccb75a95eee07cbde564f3a239fe342f52c30fda3b3fd6a369b"
+      },
+      {
+        "page": 104,
+        "source": "sand-after.jpg",
+        "sha256": "c3904dc3224f50b64be2b49b0d087657edd2878517f0f6a39d027fb27e04f9a7"
+      },
+      {
+        "page": 104,
+        "source": "rock-optical-base.jpg",
+        "sha256": "b0a37ae42554d32132c7becc822658d8aee77e1d8ebf8f7a9a5502f0951dfe6c"
+      },
+      {
+        "page": 104,
+        "source": "rock-after.jpg",
+        "sha256": "0e2f50d6ab302ed0cfaefa1ccf451f7aa0de0dc0ec39cae3df555e15ccca71dd"
+      },
+      {
+        "page": 105,
+        "source": "weather-baseline.jpg",
+        "sha256": "1232b9d19f5f6f5c7d6f299a2280712db4560a0dc13e07f2d27604f46d72a2d9"
+      },
+      {
+        "page": 105,
+        "source": "weather-clear.jpg",
+        "sha256": "1c5d6165a46c7b067a541ded94c4d5d204cea58d1730246d7482076997a61371"
+      }
+    ]
+  }
 }

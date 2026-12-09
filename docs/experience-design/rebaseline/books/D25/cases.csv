@@ -1,0 +1,5 @@
+case,district,school,bridge,walk_m,wait_s,walk_rate_m_s,return_decision
+A,market,S-local,open,250,12,1.4,lookup-again
+B,haul,S-neighbour,open,550,12,1.4,lookup-again
+B-north,haul,S-neighbour,main-closed,750,12,1.4,lookup-again
+B-wait,haul,S-neighbour,both-closed,,,,wait-on-current-bank

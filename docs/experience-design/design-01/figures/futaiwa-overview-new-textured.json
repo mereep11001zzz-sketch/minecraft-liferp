@@ -1,0 +1,65 @@
+{
+  "eye_m": [
+    42,
+    135,
+    146
+  ],
+  "target_m": [
+    61,
+    77,
+    65
+  ],
+  "horizontal_fov_degrees": 64,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 558647,
+  "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+    "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+    "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+    "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+    "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+  "image": "futaiwa-overview-new-textured.jpg",
+  "version": "P01-R2-20261210",
+  "site": "futaiwa",
+  "source_revision": "r2",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "unchanged saved basin water levels",
+  "publication_role": "current candidate",
+  "historical_comparison_side": "unchanged saved B plus local shelves",
+  "accepted_C_cache_sha256": {
+    "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+  },
+  "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+}

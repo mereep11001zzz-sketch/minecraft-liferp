@@ -1,0 +1,103 @@
+{
+  "version": "P01-R2-20261210",
+  "models": [
+    {
+      "path": "models/futaiwa-r2.bbmodel",
+      "sha256": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+      "elements": 30,
+      "faces": 37483,
+      "vertices": 23534,
+      "texture_count": 113,
+      "source_r1_sha256": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+      "change": "face.uv only"
+    },
+    {
+      "path": "models/estuary-r2.bbmodel",
+      "sha256": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1",
+      "elements": 24,
+      "faces": 31881,
+      "vertices": 19417,
+      "texture_count": 113,
+      "source_r1_sha256": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+      "change": "face.uv only"
+    },
+    {
+      "path": "models/coast-r2.bbmodel",
+      "sha256": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209",
+      "elements": 44,
+      "faces": 34493,
+      "vertices": 20518,
+      "texture_count": 113,
+      "source_r1_sha256": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+      "change": "face.uv only"
+    },
+    {
+      "path": "models/volcano-r2.bbmodel",
+      "sha256": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5",
+      "elements": 36,
+      "faces": 33878,
+      "vertices": 20854,
+      "texture_count": 113,
+      "source_r1_sha256": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+      "change": "face.uv only"
+    },
+    {
+      "path": "models/boundary-r1.bbmodel",
+      "sha256": "9ac998754ba70752fb590d733eb7d93d48a903c0f6349f9260b0a2162571276d",
+      "elements": 7,
+      "faces": 93,
+      "vertices": 90,
+      "texture_count": 116
+    }
+  ],
+  "sources": {
+    "builder_sha256": "f32c52140bc35d79eaa9340f0a50ff844d9243b6ab7a1aa4056353c99a4c54e0"
+  },
+  "Blockbench_UI": "unverified: web editor could not start (WebGL context error)",
+  "Minecraft": "not run",
+  "historical_models": [
+    {
+      "path": "models/futaiwa-r1.bbmodel",
+      "sha256": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+      "elements": 30,
+      "faces": 37483,
+      "vertices": 23534,
+      "texture_count": 113
+    },
+    {
+      "path": "models/estuary-r1.bbmodel",
+      "sha256": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+      "elements": 24,
+      "faces": 31881,
+      "vertices": 19417,
+      "texture_count": 113
+    },
+    {
+      "path": "models/coast-r1.bbmodel",
+      "sha256": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+      "elements": 44,
+      "faces": 34493,
+      "vertices": 20518,
+      "texture_count": 113
+    },
+    {
+      "path": "models/volcano-r1.bbmodel",
+      "sha256": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+      "elements": 36,
+      "faces": 33878,
+      "vertices": 20854,
+      "texture_count": 113
+    },
+    {
+      "path": "models/boundary-r1.bbmodel",
+      "sha256": "9ac998754ba70752fb590d733eb7d93d48a903c0f6349f9260b0a2162571276d",
+      "elements": 7,
+      "faces": 93,
+      "vertices": 90,
+      "texture_count": 116
+    }
+  ],
+  "current_uv_report": "uv-continuity-check.json",
+  "non_uv_equality_report": "revision-validation.json",
+  "strict_style_ratio_pass": false
+}

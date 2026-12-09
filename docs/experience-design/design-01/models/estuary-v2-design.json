@@ -1,0 +1,349 @@
+{
+  "version": "P01-R1-20261210",
+  "site": "estuary",
+  "world_domain_m": [
+    112,
+    128
+  ],
+  "world_origin_m": [
+    56.0,
+    60.0,
+    64.0
+  ],
+  "still_water_reference_y_m": 60.0,
+  "pixels_per_m": 16,
+  "status": "design candidate; Minecraft / collision performance / adoption not tested",
+  "source_design": {
+    "title_ja": "低い非対称の河口 — 主水路・侵食岸・細粒棚・砂礫舌",
+    "process_scope": "fixed channel bed / banks / sediment bodies; no moving water or growth",
+    "main_channel_xz": [
+      [
+        37,
+        -4
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        40,
+        34
+      ],
+      [
+        54,
+        53
+      ],
+      [
+        58,
+        75
+      ],
+      [
+        72,
+        93
+      ],
+      [
+        65,
+        111
+      ],
+      [
+        77,
+        132
+      ]
+    ],
+    "tributary_xz": [
+      [
+        5,
+        94
+      ],
+      [
+        18,
+        83
+      ],
+      [
+        24,
+        66
+      ],
+      [
+        37,
+        55
+      ],
+      [
+        48,
+        51
+      ]
+    ],
+    "inner_creek_xz": [
+      [
+        13,
+        24
+      ],
+      [
+        21,
+        34
+      ],
+      [
+        19,
+        43
+      ],
+      [
+        30,
+        52
+      ],
+      [
+        39,
+        55
+      ]
+    ],
+    "polygons": {
+      "west-mud-shelf": [
+        [
+          2,
+          17
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          25,
+          43
+        ],
+        [
+          33,
+          56
+        ],
+        [
+          23,
+          72
+        ],
+        [
+          8,
+          81
+        ],
+        [
+          0,
+          63
+        ]
+      ],
+      "inner-sand-tongue": [
+        [
+          25,
+          12
+        ],
+        [
+          32,
+          21
+        ],
+        [
+          34,
+          32
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          46,
+          37
+        ],
+        [
+          48,
+          29
+        ],
+        [
+          43,
+          19
+        ],
+        [
+          36,
+          11
+        ]
+      ],
+      "upper-gravel-pointbar": [
+        [
+          53,
+          79
+        ],
+        [
+          56,
+          85
+        ],
+        [
+          62,
+          91
+        ],
+        [
+          67,
+          92
+        ],
+        [
+          70,
+          88
+        ],
+        [
+          65,
+          80
+        ],
+        [
+          61,
+          74
+        ]
+      ],
+      "east-erosion-bank": [
+        [
+          65,
+          54
+        ],
+        [
+          73,
+          64
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          81,
+          89
+        ],
+        [
+          79,
+          98
+        ],
+        [
+          74,
+          95
+        ],
+        [
+          69,
+          85
+        ],
+        [
+          66,
+          75
+        ],
+        [
+          60,
+          65
+        ]
+      ],
+      "dry-west-shoulder": [
+        [
+          0,
+          86
+        ],
+        [
+          15,
+          94
+        ],
+        [
+          22,
+          112
+        ],
+        [
+          23,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ]
+    },
+    "regions": [
+      [
+        "main-channel",
+        "Broadens toward the mouth; submerged thalweg and unequal banks.",
+        "REF-07 / REF-06"
+      ],
+      [
+        "west-mud-shelf",
+        "Low exposed fine sediment with branching channels, not a raised rock platform.",
+        "REF-07"
+      ],
+      [
+        "inner-sand-tongue",
+        "Convex depositional tongue; an opposite concave erosion bank remains distinct.",
+        "REF-07 / REF-06"
+      ],
+      [
+        "upper-gravel-pointbar",
+        "Coarser upper-channel deposit with a narrow tapered head.",
+        "REF-06"
+      ],
+      [
+        "east-erosion-bank",
+        "A steeper bank outside the bend; the cut changes the actual ground.",
+        "REF-06"
+      ],
+      [
+        "dry-west-shoulder",
+        "A low dry receiving shoulder tied to the whole floodplain.",
+        "REF-07"
+      ]
+    ]
+  },
+  "material_policy": "Native Minecraft tiles at 16 px/m; no resolution increase; tiny grains are texture.",
+  "geometry_rule": "One rebuilt surface; layer thickness / open cracks / support are geometry. No stacked duplicate ground skin.",
+  "scope_exclusions": [
+    "moving water",
+    "weather",
+    "flowing lava",
+    "plant growth"
+  ],
+  "bounds_y_m": [
+    57.8,
+    65.512
+  ],
+  "regions_cells": {
+    "dry-west-shoulder": 731,
+    "east-erosion-bank": 396,
+    "inner-sand-tongue": 328,
+    "inner_creek": 96,
+    "low-floodplain": 9288,
+    "main-channel": 1580,
+    "tributary": 214,
+    "upper-gravel-pointbar": 165,
+    "west-mud-shelf": 1538
+  },
+  "mesh_groups": [
+    "estuary--low-floodplain--top--mud",
+    "estuary--low-floodplain--thickness--mud",
+    "estuary--main-channel--top--gravel",
+    "estuary--main-channel--thickness--gravel",
+    "estuary--inner-sand-tongue--top--sand",
+    "estuary--inner-sand-tongue--thickness--sand",
+    "estuary--west-mud-shelf--top--mud",
+    "estuary--west-mud-shelf--thickness--mud",
+    "estuary--inner_creek--top--mud",
+    "estuary--inner_creek--thickness--mud",
+    "estuary--tributary--top--mud",
+    "estuary--tributary--thickness--mud",
+    "estuary--east-erosion-bank--top--dirt",
+    "estuary--east-erosion-bank--thickness--dirt",
+    "estuary--low-floodplain--top--coarse_dirt",
+    "estuary--low-floodplain--thickness--dirt",
+    "estuary--upper-gravel-pointbar--top--gravel",
+    "estuary--upper-gravel-pointbar--thickness--gravel",
+    "estuary--low-floodplain--top--grass_block_top",
+    "estuary--dry-west-shoulder--top--grass_block_top",
+    "estuary--dry-west-shoulder--thickness--dirt",
+    "estuary--dry-west-shoulder--top--coarse_dirt",
+    "estuary--dry-west-shoulder--top--mud",
+    "estuary--dry-west-shoulder--thickness--mud"
+  ],
+  "validation": {
+    "finite_corners": true,
+    "surface_cells": 14336,
+    "named_groups": 24,
+    "faces": 31881
+  }
+}

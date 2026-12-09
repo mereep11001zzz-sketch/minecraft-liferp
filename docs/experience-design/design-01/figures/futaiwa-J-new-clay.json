@@ -1,0 +1,55 @@
+{
+  "eye_m": [
+    73.8,
+    80.2,
+    117.5
+  ],
+  "target_m": [
+    76.5,
+    78.2,
+    121.5
+  ],
+  "horizontal_fov_degrees": 50,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "clay",
+  "triangles": 38054,
+  "geometry_and_uv_buffer_sha256": "4adc3f2c1c8e6a1b670576fa054e4278849fe54b859f7baa24143f2a5d3d252e",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+    "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "d0348ccd230a913ee3be0b2322f498329f8b3fd692c11baf373e923f834b2d5f",
+  "image": "futaiwa-J-new-clay.jpg",
+  "version": "P01-R2-20261210",
+  "site": "futaiwa",
+  "source_revision": "r2",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "none",
+  "publication_role": "current candidate",
+  "historical_comparison_side": "unchanged saved B plus local shelves"
+}

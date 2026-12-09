@@ -1,0 +1,149 @@
+{
+  "version": "P01-R1-20261210",
+  "source_manifest": "../../owner-reviews/supplement/d01-blockbench/materials/material-manifest.json",
+  "source_client_sha1": "4e618f09a0c649dde3fdf829df443ce0b8831e65",
+  "new_resolution": false,
+  "records": {
+    "stone": {
+      "native16_sha256": "cd123433e95d12399c4d93bb07d6ddf67e9c4d2d05e696625b477aaec3c1b2d3",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "dirt": {
+      "native16_sha256": "d5cef04cb6b6e321d94d67e7255110845eb78731eaa39e26be236cb13d750e29",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "coarse_dirt": {
+      "native16_sha256": "cb437803a5990523038c1652afbac8cec45fcc129363dc710e2efe8e96cb7afe",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "dirt_path_top": {
+      "native16_sha256": "0be0d864639cbf9c1a7de53db175d53175aadb2ade6d027f342e07953fee5d93",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "grass_block_top": {
+      "native16_sha256": "474247057f7b93b36c1f7d1d4b2e63f2362d2f2180d0cad4c2d30bcfe257d29b",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": "#91BD59",
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "sand": {
+      "native16_sha256": "76c312405cdbefb21fd7e277aa8dfad9f9f1460c23ec72254715565c64db932b",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "gravel": {
+      "native16_sha256": "8f094218dde20f9652acddb69e33363045f83472bce2d141f53d76684fa7e005",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "podzol_top": {
+      "native16_sha256": "dd72b77174a0f365389f1a21b28d8184fe2411f926dc02ddc28c2cd10969cb8b",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "mud": {
+      "native16_sha256": "27a16e001ff06063c57b78a7b8f96d89743c583c55fb2c98838bc112c00a6305",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "clay": {
+      "native16_sha256": "5f965ce0bbf350d8c3faa133ef6bc42fe72fe512eb6a9c385296364e038992fe",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "basalt_side": {
+      "native16_sha256": "5552f309614773250988c0bd8c045e42a5b55071627e771d8dc7f35602df2f12",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "basalt_top": {
+      "native16_sha256": "4a519977f68384b3ed47e4c21f322799595427b3189c9cbcce87a235e659dbd3",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "tuff": {
+      "native16_sha256": "bbcf09256e47688652d606be064bfa9a66247a7bc91710ccdfa7168077cff005",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    },
+    "andesite": {
+      "native16_sha256": "7efe4f39f86ab27962375b0c1f6b01b83d02b698c58007469d05fef61604bfbf",
+      "source": "Mojang/Microsoft Java 26.1.2 (pinned comparison source, not current-version claim)",
+      "tint": null,
+      "pixels_per_m": 16,
+      "repeat256_extent_m": [
+        16,
+        16
+      ]
+    }
+  },
+  "status": "comparison materials; accepted material-family sources unchanged"
+}

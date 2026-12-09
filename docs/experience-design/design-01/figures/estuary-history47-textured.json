@@ -1,0 +1,45 @@
+{
+  "eye_m": [
+    105,
+    98,
+    144
+  ],
+  "target_m": [
+    57,
+    61,
+    67
+  ],
+  "horizontal_fov_degrees": 64,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 61736,
+  "geometry_and_uv_buffer_sha256": "30a0a7dde483df62cc21b74b7ce721d04fc6e8125dc0317024b7f7d139290ea9",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "build/design01/b.bbmodel": "6965a8dec111f9eb6ce6ef10f7a02a5cf139486ee877233cfca543fccc8d891b",
+    "build/design01/shelves.bbmodel": "e67a676476f360072d1ca8b7cf9d558c1a0d1a03585c7bc4fd38013bc7a043ab",
+    "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+    "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "98115e79b8c001048988adbdc84d098d2db5e6b0aa9900e6aa99bcbd2d00cc11",
+  "image": "estuary-history47-textured.jpg"
+}

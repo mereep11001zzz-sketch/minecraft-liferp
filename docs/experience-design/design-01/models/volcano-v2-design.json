@@ -1,0 +1,496 @@
+{
+  "version": "P01-R1-20261210",
+  "site": "volcano",
+  "world_domain_m": [
+    112,
+    128
+  ],
+  "world_origin_m": [
+    56.0,
+    60.0,
+    64.0
+  ],
+  "still_water_reference_y_m": 60.0,
+  "pixels_per_m": 16,
+  "status": "design candidate; Minecraft / collision performance / adoption not tested",
+  "source_design": {
+    "title_ja": "古い固定ローブと冷却面 — 割れと灰のたまる低所",
+    "process_scope": "old solid surface only; no flowing lava, emission, thermal change, smoke, weather, or growth",
+    "polygons": {
+      "west-old-lobe": [
+        [
+          13,
+          112
+        ],
+        [
+          24,
+          124
+        ],
+        [
+          35,
+          118
+        ],
+        [
+          43,
+          104
+        ],
+        [
+          42,
+          83
+        ],
+        [
+          54,
+          69
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          51,
+          35
+        ],
+        [
+          40,
+          32
+        ],
+        [
+          31,
+          44
+        ],
+        [
+          28,
+          66
+        ],
+        [
+          16,
+          84
+        ]
+      ],
+      "east-old-lobe": [
+        [
+          46,
+          98
+        ],
+        [
+          63,
+          106
+        ],
+        [
+          76,
+          94
+        ],
+        [
+          83,
+          74
+        ],
+        [
+          85,
+          61
+        ],
+        [
+          96,
+          49
+        ],
+        [
+          95,
+          34
+        ],
+        [
+          85,
+          23
+        ],
+        [
+          73,
+          25
+        ],
+        [
+          65,
+          40
+        ],
+        [
+          62,
+          59
+        ],
+        [
+          52,
+          73
+        ]
+      ],
+      "low-terminal-lobe": [
+        [
+          51,
+          59
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          73,
+          53
+        ],
+        [
+          77,
+          33
+        ],
+        [
+          70,
+          18
+        ],
+        [
+          61,
+          12
+        ],
+        [
+          53,
+          18
+        ],
+        [
+          48,
+          34
+        ]
+      ],
+      "west-rubble-toe": [
+        [
+          5,
+          44
+        ],
+        [
+          16,
+          49
+        ],
+        [
+          29,
+          41
+        ],
+        [
+          38,
+          29
+        ],
+        [
+          40,
+          16
+        ],
+        [
+          31,
+          8
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          8,
+          26
+        ]
+      ],
+      "central-ash-hollow": [
+        [
+          42,
+          76
+        ],
+        [
+          49,
+          78
+        ],
+        [
+          54,
+          72
+        ],
+        [
+          54,
+          61
+        ],
+        [
+          48,
+          54
+        ],
+        [
+          40,
+          59
+        ],
+        [
+          38,
+          67
+        ]
+      ],
+      "east-ash-basin": [
+        [
+          88,
+          81
+        ],
+        [
+          99,
+          85
+        ],
+        [
+          109,
+          77
+        ],
+        [
+          109,
+          62
+        ],
+        [
+          104,
+          54
+        ],
+        [
+          95,
+          56
+        ],
+        [
+          87,
+          66
+        ]
+      ]
+    },
+    "fractures": [
+      {
+        "name": "west-cooling-rift",
+        "line_xz": [
+          [
+            30,
+            111
+          ],
+          [
+            32,
+            98
+          ],
+          [
+            30,
+            88
+          ],
+          [
+            35,
+            79
+          ],
+          [
+            36,
+            69
+          ],
+          [
+            42,
+            61
+          ],
+          [
+            43,
+            49
+          ]
+        ],
+        "width_m": 1.4,
+        "depth_m": 1.1
+      },
+      {
+        "name": "west-cross-joint",
+        "line_xz": [
+          [
+            18,
+            91
+          ],
+          [
+            26,
+            92
+          ],
+          [
+            32,
+            90
+          ],
+          [
+            39,
+            92
+          ]
+        ],
+        "width_m": 0.8,
+        "depth_m": 0.65
+      },
+      {
+        "name": "east-cooling-rift",
+        "line_xz": [
+          [
+            63,
+            96
+          ],
+          [
+            68,
+            82
+          ],
+          [
+            69,
+            68
+          ],
+          [
+            76,
+            57
+          ],
+          [
+            77,
+            43
+          ],
+          [
+            84,
+            33
+          ]
+        ],
+        "width_m": 1.1,
+        "depth_m": 0.9
+      },
+      {
+        "name": "terminal-split",
+        "line_xz": [
+          [
+            60,
+            46
+          ],
+          [
+            64,
+            38
+          ],
+          [
+            61,
+            29
+          ],
+          [
+            63,
+            19
+          ]
+        ],
+        "width_m": 0.9,
+        "depth_m": 0.75
+      },
+      {
+        "name": "short-east-cross-joint",
+        "line_xz": [
+          [
+            73,
+            62
+          ],
+          [
+            80,
+            65
+          ],
+          [
+            86,
+            64
+          ]
+        ],
+        "width_m": 0.75,
+        "depth_m": 0.55
+      }
+    ],
+    "regions": [
+      [
+        "older-substrate",
+        "Uneven fixed receiving ground; no repeated contour bands or moving fluid.",
+        "REF-09"
+      ],
+      [
+        "west-old-lobe",
+        "Long irregular cooled body with a broad crown and thick rounded terminal front.",
+        "REF-09"
+      ],
+      [
+        "east-old-lobe",
+        "A separate branch turning east, with different width, length and front.",
+        "REF-09"
+      ],
+      [
+        "low-terminal-lobe",
+        "Lower overlapping-generation toe, tapering south toward old substrate.",
+        "REF-09"
+      ],
+      [
+        "west-rubble-toe",
+        "Angular fragment field at an older front; large pieces affect the silhouette.",
+        "REF-09"
+      ],
+      [
+        "central-ash-hollow",
+        "Fine material held in a real low pocket between the solid bodies.",
+        "REF-09"
+      ],
+      [
+        "east-ash-basin",
+        "A broad collecting hollow; tuff is a native-material comparison, not an asserted ash simulation.",
+        "REF-09"
+      ]
+    ]
+  },
+  "material_policy": "Native Minecraft tiles at 16 px/m; no resolution increase; tiny grains are texture.",
+  "geometry_rule": "One rebuilt surface; layer thickness / open cracks / support are geometry. No stacked duplicate ground skin.",
+  "scope_exclusions": [
+    "moving water",
+    "weather",
+    "flowing lava",
+    "plant growth"
+  ],
+  "bounds_y_m": [
+    62.10001825737565,
+    73.07721568627451
+  ],
+  "regions_cells": {
+    "central-ash-hollow": 277,
+    "east-ash-basin": 524,
+    "east-cooling-rift": 77,
+    "east-old-lobe": 1765,
+    "low-terminal-lobe": 1054,
+    "old-angular-rubble-1": 48,
+    "old-angular-rubble-2": 48,
+    "old-angular-rubble-3": 40,
+    "old-angular-rubble-4": 28,
+    "old-angular-rubble-5": 24,
+    "old-angular-rubble-6": 7,
+    "older-substrate": 7871,
+    "short-east-cross-joint": 9,
+    "terminal-split": 27,
+    "west-cooling-rift": 75,
+    "west-cross-joint": 17,
+    "west-old-lobe": 1707,
+    "west-rubble-toe": 738
+  },
+  "mesh_groups": [
+    "volcano--older-substrate--top--basalt_top",
+    "volcano--older-substrate--thickness--basalt_side",
+    "volcano--west-rubble-toe--top--gravel",
+    "volcano--west-rubble-toe--thickness--gravel",
+    "volcano--low-terminal-lobe--top--basalt_top",
+    "volcano--low-terminal-lobe--thickness--basalt_side",
+    "volcano--old-angular-rubble-4--top--basalt_side",
+    "volcano--old-angular-rubble-4--thickness--basalt_side",
+    "volcano--old-angular-rubble-5--top--basalt_side",
+    "volcano--old-angular-rubble-5--thickness--basalt_side",
+    "volcano--terminal-split--top--basalt_side",
+    "volcano--terminal-split--thickness--basalt_side",
+    "volcano--old-angular-rubble-2--top--basalt_side",
+    "volcano--old-angular-rubble-2--thickness--basalt_side",
+    "volcano--east-old-lobe--top--basalt_top",
+    "volcano--east-old-lobe--thickness--basalt_side",
+    "volcano--old-angular-rubble-3--top--basalt_side",
+    "volcano--old-angular-rubble-3--thickness--basalt_side",
+    "volcano--old-angular-rubble-1--top--basalt_side",
+    "volcano--old-angular-rubble-1--thickness--basalt_side",
+    "volcano--west-old-lobe--top--basalt_top",
+    "volcano--west-old-lobe--thickness--basalt_side",
+    "volcano--east-cooling-rift--top--basalt_side",
+    "volcano--east-cooling-rift--thickness--basalt_side",
+    "volcano--old-angular-rubble-6--top--basalt_side",
+    "volcano--old-angular-rubble-6--thickness--basalt_side",
+    "volcano--west-cooling-rift--top--basalt_side",
+    "volcano--west-cooling-rift--thickness--basalt_side",
+    "volcano--central-ash-hollow--top--tuff",
+    "volcano--central-ash-hollow--thickness--tuff",
+    "volcano--east-ash-basin--top--tuff",
+    "volcano--east-ash-basin--thickness--tuff",
+    "volcano--short-east-cross-joint--top--basalt_side",
+    "volcano--short-east-cross-joint--thickness--basalt_side",
+    "volcano--west-cross-joint--top--basalt_side",
+    "volcano--west-cross-joint--thickness--basalt_side"
+  ],
+  "validation": {
+    "finite_corners": true,
+    "surface_cells": 14336,
+    "named_groups": 36,
+    "faces": 33878
+  }
+}

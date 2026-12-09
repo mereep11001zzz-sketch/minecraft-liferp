@@ -1,0 +1,54 @@
+{
+  "eye_m": [
+    55.5,
+    67.76083518749999,
+    65.5
+  ],
+  "target_m": [
+    34.0,
+    72.555644478125,
+    85.0
+  ],
+  "horizontal_fov_degrees": 70,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 33878,
+  "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "663d01b401ec4b8992819ddce2f8ca6ea466f399b0ef015ca18d387404ad8603",
+  "image": "site-detail-volcano-eye-new.jpg",
+  "version": "P01-R2-20261210",
+  "site": "volcano",
+  "source_revision": "r2",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "none",
+  "publication_role": "current candidate",
+  "matched_pair_camera": true,
+  "historical_comparison_side": "unchanged rejected 47-page geometry"
+}

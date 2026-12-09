@@ -1,0 +1,48 @@
+{
+  "eye_m": [
+    55.5,
+    67.76083518749999,
+    65.5
+  ],
+  "target_m": [
+    54.68520906178515,
+    65.6608351875,
+    66.2389964323344
+  ],
+  "horizontal_fov_degrees": 70,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 33064,
+  "geometry_and_uv_buffer_sha256": "1b577cf2a1aa9451ea804c39b01c74a6f11d5b85ad4810048d416ac90c61f657",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/volcano-new.bbmodel": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "63344d3cf336a95af984f779fa4376286fe79d4707c6c0e82ec25f1d535f53c9",
+  "image": "site-detail-volcano-foot-old.jpg",
+  "view": "foot",
+  "comparison_side": "old",
+  "site": "volcano",
+  "matched_pair_camera": true,
+  "stand_clearances_m": [
+    1.6200000000000045,
+    1.625239753124987
+  ],
+  "water_reference": "none"
+}

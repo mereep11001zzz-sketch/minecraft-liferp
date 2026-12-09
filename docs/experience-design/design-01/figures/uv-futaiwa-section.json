@@ -1,0 +1,22 @@
+{
+  "image": "uv-futaiwa-section.png",
+  "image_sha256": "03b5296148c3e0bbe945ee67bffbfa2dd14e656af3721de04abee91d5ddb2283",
+  "site": "futaiwa",
+  "source_files": {
+    "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+    "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+  },
+  "plane_z_m": 59.5,
+  "aspect": "equal",
+  "x_limits_m": [
+    1,
+    111
+  ],
+  "section_segments_per_side": 241,
+  "triangle_arrays_identical": true,
+  "section_segments_identical": true,
+  "maximum_vertex_displacement_m": 0,
+  "not_a_schematic": true,
+  "runtime_collision_or_walk_test": false,
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+}

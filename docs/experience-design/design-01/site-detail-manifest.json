@@ -1,0 +1,974 @@
+{
+  "version": "P01-R2-20261210",
+  "scope": "Additional matched design renders, not Minecraft captures.",
+  "script_sha256": "e1ad8cd5c01e3f91a73e1ea079e07670e96ccd83dd73f3df1d3c0d04829f20db",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "sites": {
+    "estuary": {
+      "title_ja": "河口",
+      "question": "低い堆積棚・侵食側の岸・砂礫舌が、形と材の両方で分かれるか。",
+      "sources": {
+        "old": {
+          "path": "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel",
+          "sha256": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef",
+          "world_origin_m": [
+            0.0,
+            60.0,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -48.0,
+              57.8,
+              -48.0
+            ],
+            [
+              160.0,
+              66.75,
+              176.0
+            ]
+          ],
+          "triangles": 33064
+        },
+        "new": {
+          "path": "docs/experience-design/design-01/models/estuary-r2.bbmodel",
+          "sha256": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1",
+          "world_origin_m": [
+            56.0,
+            60.0,
+            64.0
+          ],
+          "bounds_m": [
+            [
+              0.0,
+              48.0,
+              0.0
+            ],
+            [
+              112.0,
+              65.512,
+              128.0
+            ]
+          ],
+          "triangles": 32035
+        }
+      },
+      "camera": {
+        "eye_m": [
+          65.5,
+          62.509130281249995,
+          89.5
+        ],
+        "normal_target_m": [
+          52.0,
+          58.38762495,
+          65.0
+        ],
+        "foot_target_m": [
+          64.96913477098815,
+          60.40913028124999,
+          88.53657791771924
+        ],
+        "horizontal_fov_degrees": 70,
+        "dimensions_px": [
+          1600,
+          900
+        ],
+        "old_ground_at_eye_xz_m": 60.88913028125,
+        "new_ground_at_eye_xz_m": 60.85426029375,
+        "old_eye_clearance_m": 1.6199999999999974,
+        "new_eye_clearance_m": 1.6548699874999926,
+        "height_difference_at_anchor_m": -0.03486998749999515,
+        "common_plan_range_m": [
+          [
+            0,
+            112
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "selection": "One common dry point; old/new height difference <=0.25m. Eye is 1.62m above the higher of the two saved surfaces and remains identical for both models.",
+        "runtime_standing_or_collision_checked": false
+      },
+      "images": [
+        {
+          "eye_m": [
+            65.5,
+            62.509130281249995,
+            89.5
+          ],
+          "target_m": [
+            52.0,
+            58.38762495,
+            65.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 61736,
+          "geometry_and_uv_buffer_sha256": "bd33f72f16df748acaf7d70403ad33d414ab31297fd910a4798d68960e8b716e",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "ed3fd5a48b6c219fe84fb908b1b20fc7cbbb6cdfc49f6536d082cf92d8b18f53",
+          "image": "site-detail-estuary-eye-old.jpg",
+          "view": "eye",
+          "comparison_side": "old",
+          "site": "estuary",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6199999999999974,
+            1.6548699874999926
+          ],
+          "water_reference": "same static opaque Y=60m plane; no water design change"
+        },
+        {
+          "eye_m": [
+            65.5,
+            62.509130281249995,
+            89.5
+          ],
+          "target_m": [
+            52.0,
+            58.38762495,
+            65.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 60707,
+          "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "8f189a7bb350281f9450c8d29222d0b3043fd484fd133efe9931242288f251a4",
+          "image": "site-detail-estuary-eye-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "estuary",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "same opaque Y=60m plane",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        },
+        {
+          "eye_m": [
+            65.5,
+            62.509130281249995,
+            89.5
+          ],
+          "target_m": [
+            64.96913477098815,
+            60.40913028124999,
+            88.53657791771924
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 61736,
+          "geometry_and_uv_buffer_sha256": "bd33f72f16df748acaf7d70403ad33d414ab31297fd910a4798d68960e8b716e",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "bbb7604c86ace759d4fcbf786ac49dc66bb0ed1c1b01b9120c41e15bfec27c72",
+          "image": "site-detail-estuary-foot-old.jpg",
+          "view": "foot",
+          "comparison_side": "old",
+          "site": "estuary",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6199999999999974,
+            1.6548699874999926
+          ],
+          "water_reference": "same static opaque Y=60m plane; no water design change"
+        },
+        {
+          "eye_m": [
+            65.5,
+            62.509130281249995,
+            89.5
+          ],
+          "target_m": [
+            64.96913477098815,
+            60.40913028124999,
+            88.53657791771924
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 60707,
+          "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "0df8511c79f8fb52e68fe835859174fec525c63261f2fccd969620f729875aa9",
+          "image": "site-detail-estuary-foot-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "estuary",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "same opaque Y=60m plane",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        }
+      ],
+      "section_and_plan": {
+        "image": "figures/site-section-estuary.png",
+        "sha256": "89812d952af0909e1519047fb5b12ea3f2b341d677e71782193015b364c1c8fe",
+        "plane_z_m": 84.5,
+        "old_intersection_segments": 222,
+        "new_intersection_segments": 232,
+        "x_limits_m": [
+          1,
+          111
+        ],
+        "y_limits_m": [
+          56,
+          66
+        ],
+        "aspect": "equal",
+        "sample_grid_m": 1,
+        "plan_sampling": "Highest saved triangle intersection at every cell centre; no procedural terrain regeneration.",
+        "plan_old_finite_cells": 14336,
+        "plan_new_finite_cells": 14336,
+        "not_a_schematic": true
+      }
+    },
+    "coast": {
+      "title_ja": "砂浜・岩礁",
+      "question": "砂の緩い斜面から、厚い岩棚・割れ・土のくぼみへ変わるか。",
+      "sources": {
+        "old": {
+          "path": "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/coast-new.bbmodel",
+          "sha256": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a",
+          "world_origin_m": [
+            0.0,
+            60.0,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -48.0,
+              56.5,
+              -48.0
+            ],
+            [
+              160.0,
+              92.3675,
+              176.0
+            ]
+          ],
+          "triangles": 33064
+        },
+        "new": {
+          "path": "docs/experience-design/design-01/models/coast-r2.bbmodel",
+          "sha256": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209",
+          "world_origin_m": [
+            56.0,
+            60.0,
+            64.0
+          ],
+          "bounds_m": [
+            [
+              0.0,
+              48.0,
+              0.0
+            ],
+            [
+              112.0,
+              82.94679843750001,
+              128.0
+            ]
+          ],
+          "triangles": 34653
+        }
+      },
+      "camera": {
+        "eye_m": [
+          70.5,
+          62.5304735625,
+          64.5
+        ],
+        "normal_target_m": [
+          91.0,
+          68.96404471281527,
+          52.0
+        ],
+        "foot_target_m": [
+          71.43917579337344,
+          60.4304735625,
+          63.92733183330888
+        ],
+        "horizontal_fov_degrees": 70,
+        "dimensions_px": [
+          1600,
+          900
+        ],
+        "old_ground_at_eye_xz_m": 60.9104735625,
+        "new_ground_at_eye_xz_m": 60.820175425,
+        "old_eye_clearance_m": 1.6199999999999974,
+        "new_eye_clearance_m": 1.710298137499997,
+        "height_difference_at_anchor_m": -0.0902981374999996,
+        "common_plan_range_m": [
+          [
+            0,
+            112
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "selection": "One common dry point; old/new height difference <=0.25m. Eye is 1.62m above the higher of the two saved surfaces and remains identical for both models.",
+        "runtime_standing_or_collision_checked": false
+      },
+      "images": [
+        {
+          "eye_m": [
+            70.5,
+            62.5304735625,
+            64.5
+          ],
+          "target_m": [
+            91.0,
+            68.96404471281527,
+            52.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 61736,
+          "geometry_and_uv_buffer_sha256": "f18a8e8d9e393cd14f8fb7577298ca75fbdd01f608ea4cb30b8146e94c2b3794",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/coast-new.bbmodel": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "bd703bd9ee0217966ea82f427773945e23f4c26491fe93ff140102d3b32b5427",
+          "image": "site-detail-coast-eye-old.jpg",
+          "view": "eye",
+          "comparison_side": "old",
+          "site": "coast",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6199999999999974,
+            1.710298137499997
+          ],
+          "water_reference": "same static opaque Y=60m plane; no water design change"
+        },
+        {
+          "eye_m": [
+            70.5,
+            62.5304735625,
+            64.5
+          ],
+          "target_m": [
+            91.0,
+            68.96404471281527,
+            52.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 63325,
+          "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "ccbccb6134fc4759738bd5d2c63eef25fcc215eb2e7d16ec997d46f1a659e57e",
+          "image": "site-detail-coast-eye-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "coast",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "same opaque Y=60m plane",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        },
+        {
+          "eye_m": [
+            70.5,
+            62.5304735625,
+            64.5
+          ],
+          "target_m": [
+            71.43917579337344,
+            60.4304735625,
+            63.92733183330888
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 61736,
+          "geometry_and_uv_buffer_sha256": "f18a8e8d9e393cd14f8fb7577298ca75fbdd01f608ea4cb30b8146e94c2b3794",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/coast-new.bbmodel": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "3c753cb9185a54fe62f7b772fff8cf019ff07914bb0585967fec2fa305bde55b",
+          "image": "site-detail-coast-foot-old.jpg",
+          "view": "foot",
+          "comparison_side": "old",
+          "site": "coast",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6199999999999974,
+            1.710298137499997
+          ],
+          "water_reference": "same static opaque Y=60m plane; no water design change"
+        },
+        {
+          "eye_m": [
+            70.5,
+            62.5304735625,
+            64.5
+          ],
+          "target_m": [
+            71.43917579337344,
+            60.4304735625,
+            63.92733183330888
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 63325,
+          "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "eca1ea44b4a0eefb77a3dcf48b37aa41aaf0e033b497f80f976a11b419eeeff0",
+          "image": "site-detail-coast-foot-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "coast",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "same opaque Y=60m plane",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        }
+      ],
+      "section_and_plan": {
+        "image": "figures/site-section-coast.png",
+        "sha256": "8ab606e608a2238b04aab8eee59c0170291bac3f4fe474bcbb47b7dbe4f70b1e",
+        "plane_z_m": 55.5,
+        "old_intersection_segments": 222,
+        "new_intersection_segments": 228,
+        "x_limits_m": [
+          1,
+          111
+        ],
+        "y_limits_m": [
+          58,
+          76
+        ],
+        "aspect": "equal",
+        "sample_grid_m": 1,
+        "plan_sampling": "Highest saved triangle intersection at every cell centre; no procedural terrain regeneration.",
+        "plan_old_finite_cells": 14336,
+        "plan_new_finite_cells": 14336,
+        "not_a_schematic": true
+      }
+    },
+    "volcano": {
+      "title_ja": "火山の固定地盤",
+      "question": "古い固い張出し・割れ・低い細粒だまりを、色替えに頼らず読めるか。",
+      "sources": {
+        "old": {
+          "path": "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/volcano-new.bbmodel",
+          "sha256": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8",
+          "world_origin_m": [
+            0.0,
+            60.0,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -48.0,
+              55.592,
+              -48.0
+            ],
+            [
+              160.0,
+              77.60483425,
+              176.0
+            ]
+          ],
+          "triangles": 33064
+        },
+        "new": {
+          "path": "docs/experience-design/design-01/models/volcano-r2.bbmodel",
+          "sha256": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5",
+          "world_origin_m": [
+            56.0,
+            60.0,
+            64.0
+          ],
+          "bounds_m": [
+            [
+              0.0,
+              48.0,
+              0.0
+            ],
+            [
+              112.0,
+              73.0772156875,
+              128.0
+            ]
+          ],
+          "triangles": 33878
+        }
+      },
+      "camera": {
+        "eye_m": [
+          55.5,
+          67.76083518749999,
+          65.5
+        ],
+        "normal_target_m": [
+          34.0,
+          72.555644478125,
+          85.0
+        ],
+        "foot_target_m": [
+          54.68520906178515,
+          65.6608351875,
+          66.2389964323344
+        ],
+        "horizontal_fov_degrees": 70,
+        "dimensions_px": [
+          1600,
+          900
+        ],
+        "old_ground_at_eye_xz_m": 66.14083518749999,
+        "new_ground_at_eye_xz_m": 66.135595434375,
+        "old_eye_clearance_m": 1.6200000000000045,
+        "new_eye_clearance_m": 1.625239753124987,
+        "height_difference_at_anchor_m": -0.0052397531249823714,
+        "common_plan_range_m": [
+          [
+            0,
+            112
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "selection": "One common dry point; old/new height difference <=0.25m. Eye is 1.62m above the higher of the two saved surfaces and remains identical for both models.",
+        "runtime_standing_or_collision_checked": false
+      },
+      "images": [
+        {
+          "eye_m": [
+            55.5,
+            67.76083518749999,
+            65.5
+          ],
+          "target_m": [
+            34.0,
+            72.555644478125,
+            85.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 33064,
+          "geometry_and_uv_buffer_sha256": "1b577cf2a1aa9451ea804c39b01c74a6f11d5b85ad4810048d416ac90c61f657",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/volcano-new.bbmodel": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "02a54d841b4ffb0a2127cf04e70b83519db8be4911c5dc8296b8d0ea25721443",
+          "image": "site-detail-volcano-eye-old.jpg",
+          "view": "eye",
+          "comparison_side": "old",
+          "site": "volcano",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6200000000000045,
+            1.625239753124987
+          ],
+          "water_reference": "none"
+        },
+        {
+          "eye_m": [
+            55.5,
+            67.76083518749999,
+            65.5
+          ],
+          "target_m": [
+            34.0,
+            72.555644478125,
+            85.0
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 33878,
+          "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "663d01b401ec4b8992819ddce2f8ca6ea466f399b0ef015ca18d387404ad8603",
+          "image": "site-detail-volcano-eye-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "volcano",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "none",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        },
+        {
+          "eye_m": [
+            55.5,
+            67.76083518749999,
+            65.5
+          ],
+          "target_m": [
+            54.68520906178515,
+            65.6608351875,
+            66.2389964323344
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 33064,
+          "geometry_and_uv_buffer_sha256": "1b577cf2a1aa9451ea804c39b01c74a6f11d5b85ad4810048d416ac90c61f657",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/volcano-new.bbmodel": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "63344d3cf336a95af984f779fa4376286fe79d4707c6c0e82ec25f1d535f53c9",
+          "image": "site-detail-volcano-foot-old.jpg",
+          "view": "foot",
+          "comparison_side": "old",
+          "site": "volcano",
+          "matched_pair_camera": true,
+          "stand_clearances_m": [
+            1.6200000000000045,
+            1.625239753124987
+          ],
+          "water_reference": "none"
+        },
+        {
+          "eye_m": [
+            55.5,
+            67.76083518749999,
+            65.5
+          ],
+          "target_m": [
+            54.68520906178515,
+            65.6608351875,
+            66.2389964323344
+          ],
+          "horizontal_fov_degrees": 70,
+          "orthographic_width_m": null,
+          "dimensions_px": [
+            1600,
+            900
+          ],
+          "mode": "textured",
+          "triangles": 33878,
+          "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+          "all_modes_same_flat_normals": true,
+          "fog": false,
+          "depth_of_field": false,
+          "cast_shadow": false,
+          "tone_mapping": false,
+          "light_direction": [
+            -0.31,
+            0.79,
+            -0.41
+          ],
+          "ambient": 0.59,
+          "directional": 0.46,
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+          "image_sha256": "26148737ce9a1b679fe6eb82e665906418ea9245a5115a09c9a1b06e1467b332",
+          "image": "site-detail-volcano-foot-new.jpg",
+          "version": "P01-R2-20261210",
+          "site": "volcano",
+          "source_revision": "r2",
+          "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+          "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+          "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+          "adoption": "pending",
+          "Minecraft": false,
+          "Blockbench_UI_checked": false,
+          "geometry_generation": false,
+          "actual_scene_sources_only": true,
+          "static_water_reference": "none",
+          "publication_role": "current candidate",
+          "matched_pair_camera": true,
+          "historical_comparison_side": "unchanged rejected 47-page geometry"
+        }
+      ],
+      "section_and_plan": {
+        "image": "figures/site-section-volcano.png",
+        "sha256": "50dcf6ce5d2a2fd14fdb4f1e58c3fe399d16bca2d2cf272021ef8a61bd24daed",
+        "plane_z_m": 82.5,
+        "old_intersection_segments": 222,
+        "new_intersection_segments": 239,
+        "x_limits_m": [
+          1,
+          111
+        ],
+        "y_limits_m": [
+          62,
+          76
+        ],
+        "aspect": "equal",
+        "sample_grid_m": 1,
+        "plan_sampling": "Highest saved triangle intersection at every cell centre; no procedural terrain regeneration.",
+        "plan_old_finite_cells": 14336,
+        "plan_new_finite_cells": 14336,
+        "not_a_schematic": true
+      }
+    }
+  },
+  "shared": {
+    "light_direction": [
+      -0.31,
+      0.79,
+      -0.41
+    ],
+    "ambient": 0.59,
+    "directional": 0.46,
+    "fov_horizontal_degrees": 70,
+    "dimensions_px": [
+      1600,
+      900
+    ],
+    "moving_water_weather_lava_or_growth": false,
+    "adoption": "pending",
+    "runtime": "未実施"
+  },
+  "current_candidate": "UV repaired r2; saved historical comparison cameras retained unchanged"
+}

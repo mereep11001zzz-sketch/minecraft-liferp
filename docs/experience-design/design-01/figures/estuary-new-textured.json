@@ -1,0 +1,53 @@
+{
+  "eye_m": [
+    105,
+    98,
+    144
+  ],
+  "target_m": [
+    57,
+    61,
+    67
+  ],
+  "horizontal_fov_degrees": 64,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 60707,
+  "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+  "image": "estuary-new-textured.jpg",
+  "version": "P01-R2-20261210",
+  "site": "estuary",
+  "source_revision": "r2",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "same opaque Y=60m plane",
+  "publication_role": "current candidate",
+  "historical_comparison_side": "unchanged rejected 47-page geometry"
+}

@@ -1,0 +1,2847 @@
+{
+  "version": "P01-R2-20261210",
+  "scope": "UV before/after paired exact-source design renders and current-candidate refresh",
+  "not_Minecraft_or_Blockbench_UI": true,
+  "images": {
+    "uv-futaiwa-overview-before.jpg": {
+      "eye_m": [
+        42,
+        135,
+        146
+      ],
+      "target_m": [
+        61,
+        77,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "b54baf7ab90d0d7b448fb0f6885e4ca874f8e45c260e49e84f10aa0b97c0fe01",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "261a876ed45eae7edfb02d75f20180b3a94a1fd1a1d695f53e680d933787e5ea",
+      "image": "uv-futaiwa-overview-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "comparison_side": "before",
+      "comparison_group": "uv-futaiwa-overview",
+      "camera_fixed_between_sides": true,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "uv-futaiwa-overview-after.jpg": {
+      "eye_m": [
+        42,
+        135,
+        146
+      ],
+      "target_m": [
+        61,
+        77,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+      "image": "uv-futaiwa-overview-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "comparison_side": "after",
+      "comparison_group": "uv-futaiwa-overview",
+      "camera_fixed_between_sides": true,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "uv-futaiwa-foot-before.jpg": {
+      "eye_m": [
+        58.03,
+        67.75,
+        86.08
+      ],
+      "target_m": [
+        60.8,
+        65.8,
+        88.5
+      ],
+      "horizontal_fov_degrees": 72,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "b54baf7ab90d0d7b448fb0f6885e4ca874f8e45c260e49e84f10aa0b97c0fe01",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "1957b1d70c1bcb3b390765f8498eeb03bfa5a347a3abe63aa027cd5a26080d89",
+      "image": "uv-futaiwa-foot-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "comparison_side": "before",
+      "comparison_group": "uv-futaiwa-foot",
+      "camera_fixed_between_sides": true,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "uv-futaiwa-foot-after.jpg": {
+      "eye_m": [
+        58.03,
+        67.75,
+        86.08
+      ],
+      "target_m": [
+        60.8,
+        65.8,
+        88.5
+      ],
+      "horizontal_fov_degrees": 72,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "9f86d932dc7a238743b9e0872ad87b29dc9ea905b7dac43058476ee2302e6f7a",
+      "image": "uv-futaiwa-foot-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "comparison_side": "after",
+      "comparison_group": "uv-futaiwa-foot",
+      "camera_fixed_between_sides": true,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "uv-estuary-overview-before.jpg": {
+      "eye_m": [
+        105,
+        98,
+        144
+      ],
+      "target_m": [
+        57,
+        61,
+        67
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "3012ba482efc6f0a359ef452c2476094b29a86740e8cb65b6d197939ddb29763",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "8aaecd7fe13084f0eae2741ef031e95f3d51f4e8023fbaf69b964ba508c48875",
+      "image": "uv-estuary-overview-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "before",
+      "comparison_group": "uv-estuary-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-estuary-overview-after.jpg": {
+      "eye_m": [
+        105,
+        98,
+        144
+      ],
+      "target_m": [
+        57,
+        61,
+        67
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+      "image": "uv-estuary-overview-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "after",
+      "comparison_group": "uv-estuary-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-estuary-foot-before.jpg": {
+      "eye_m": [
+        65.5,
+        62.509130281249995,
+        89.5
+      ],
+      "target_m": [
+        64.96913477098815,
+        60.40913028124999,
+        88.53657791771924
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "3012ba482efc6f0a359ef452c2476094b29a86740e8cb65b6d197939ddb29763",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "1b39b242b561410ddf656e71e94feacf26b574637581a02311ce29bded1a96fe",
+      "image": "uv-estuary-foot-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "before",
+      "comparison_group": "uv-estuary-foot",
+      "camera_fixed_between_sides": true
+    },
+    "uv-estuary-foot-after.jpg": {
+      "eye_m": [
+        65.5,
+        62.509130281249995,
+        89.5
+      ],
+      "target_m": [
+        64.96913477098815,
+        60.40913028124999,
+        88.53657791771924
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "0df8511c79f8fb52e68fe835859174fec525c63261f2fccd969620f729875aa9",
+      "image": "uv-estuary-foot-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "after",
+      "comparison_group": "uv-estuary-foot",
+      "camera_fixed_between_sides": true
+    },
+    "uv-coast-overview-before.jpg": {
+      "eye_m": [
+        105,
+        106,
+        145
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "0f2d4de14579ca72d5529698aacb523b78a385a67f21f8ae2b47899700f07617",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "715163f40ae91d7dcbe7f4ac3a0e681b0dd9a510fdb516c0e8b97f1103062e64",
+      "image": "uv-coast-overview-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "before",
+      "comparison_group": "uv-coast-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-coast-overview-after.jpg": {
+      "eye_m": [
+        105,
+        106,
+        145
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "b8062aa873ebe52aa194e541bdef6aef490927b84a72e9e5b2276119e8ac43fc",
+      "image": "uv-coast-overview-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "after",
+      "comparison_group": "uv-coast-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-coast-foot-before.jpg": {
+      "eye_m": [
+        70.5,
+        62.5304735625,
+        64.5
+      ],
+      "target_m": [
+        71.43917579337344,
+        60.4304735625,
+        63.92733183330888
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "0f2d4de14579ca72d5529698aacb523b78a385a67f21f8ae2b47899700f07617",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "210161d6f3cdd554a89af1842095d5a4e8482fc9ada624ff0bf574d01f4275dc",
+      "image": "uv-coast-foot-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "before",
+      "comparison_group": "uv-coast-foot",
+      "camera_fixed_between_sides": true
+    },
+    "uv-coast-foot-after.jpg": {
+      "eye_m": [
+        70.5,
+        62.5304735625,
+        64.5
+      ],
+      "target_m": [
+        71.43917579337344,
+        60.4304735625,
+        63.92733183330888
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "eca1ea44b4a0eefb77a3dcf48b37aa41aaf0e033b497f80f976a11b419eeeff0",
+      "image": "uv-coast-foot-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "comparison_side": "after",
+      "comparison_group": "uv-coast-foot",
+      "camera_fixed_between_sides": true
+    },
+    "uv-volcano-overview-before.jpg": {
+      "eye_m": [
+        102,
+        116,
+        146
+      ],
+      "target_m": [
+        55,
+        66,
+        64
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "103136e29dab497a163cbbc7d82b9c309fb7e610fea4c1e5f192b58ef6b0b8d0",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "91e78460eadcdf5a8ecd09161a663a5f7f447313e24476d5fc2f138488487957",
+      "image": "uv-volcano-overview-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "comparison_side": "before",
+      "comparison_group": "uv-volcano-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-volcano-overview-after.jpg": {
+      "eye_m": [
+        102,
+        116,
+        146
+      ],
+      "target_m": [
+        55,
+        66,
+        64
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "2afd28a4d519e6a3e45d19da77820becfc3ea4c0ac764d5e9eb78e84e7e59c0f",
+      "image": "uv-volcano-overview-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "comparison_side": "after",
+      "comparison_group": "uv-volcano-overview",
+      "camera_fixed_between_sides": true
+    },
+    "uv-volcano-foot-before.jpg": {
+      "eye_m": [
+        55.5,
+        67.76083518749999,
+        65.5
+      ],
+      "target_m": [
+        54.68520906178515,
+        65.6608351875,
+        66.2389964323344
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "103136e29dab497a163cbbc7d82b9c309fb7e610fea4c1e5f192b58ef6b0b8d0",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "eb29219056e3db5fdc114b72e2b76c60e6b67bd288fda5241475e6b49db1f899",
+      "image": "uv-volcano-foot-before.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r1",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "comparison_side": "before",
+      "comparison_group": "uv-volcano-foot",
+      "camera_fixed_between_sides": true
+    },
+    "uv-volcano-foot-after.jpg": {
+      "eye_m": [
+        55.5,
+        67.76083518749999,
+        65.5
+      ],
+      "target_m": [
+        54.68520906178515,
+        65.6608351875,
+        66.2389964323344
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "26148737ce9a1b679fe6eb82e665906418ea9245a5115a09c9a1b06e1467b332",
+      "image": "uv-volcano-foot-after.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "comparison_side": "after",
+      "comparison_group": "uv-volcano-foot",
+      "camera_fixed_between_sides": true
+    },
+    "futaiwa-overview-new-textured.jpg": {
+      "eye_m": [
+        42,
+        135,
+        146
+      ],
+      "target_m": [
+        61,
+        77,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+      "image": "futaiwa-overview-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-overview-new-clay.jpg": {
+      "eye_m": [
+        42,
+        135,
+        146
+      ],
+      "target_m": [
+        61,
+        77,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "07889e4831a5d5d7241e32210279daa83e891e917dd4832094435f969450917d",
+      "image": "futaiwa-overview-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-eye-new-textured.jpg": {
+      "eye_m": [
+        37.79566,
+        74.29566,
+        74.9393
+      ],
+      "target_m": [
+        78,
+        77,
+        57
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "20603d5b90f095d131b69675917f200264a2df8361f854d9efa267bf523d8fb3",
+      "image": "futaiwa-eye-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-eye-new-clay.jpg": {
+      "eye_m": [
+        37.79566,
+        74.29566,
+        74.9393
+      ],
+      "target_m": [
+        78,
+        77,
+        57
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "9de860f07aa11d36a1c6192bb07ac5d4d75de29c95e1b96e10da228142e0198b",
+      "image": "futaiwa-eye-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-foot-new-textured.jpg": {
+      "eye_m": [
+        58.03,
+        67.75,
+        86.08
+      ],
+      "target_m": [
+        60.8,
+        65.8,
+        88.5
+      ],
+      "horizontal_fov_degrees": 72,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "9f86d932dc7a238743b9e0872ad87b29dc9ea905b7dac43058476ee2302e6f7a",
+      "image": "futaiwa-foot-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-foot-new-clay.jpg": {
+      "eye_m": [
+        58.03,
+        67.75,
+        86.08
+      ],
+      "target_m": [
+        60.8,
+        65.8,
+        88.5
+      ],
+      "horizontal_fov_degrees": 72,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "cbfd7e4eeb440ffecc4d082557dccce2b2f33c4f69faac8d9939e75d1b254ecf",
+      "image": "futaiwa-foot-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-rock-new-textured.jpg": {
+      "eye_m": [
+        69,
+        82,
+        80
+      ],
+      "target_m": [
+        88,
+        86,
+        55
+      ],
+      "horizontal_fov_degrees": 65,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "f27aaa36317e3172f6cf02e0b75528b65bc38b406192e24b204ea27ed2b0c375",
+      "image": "futaiwa-rock-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-rock-new-clay.jpg": {
+      "eye_m": [
+        69,
+        82,
+        80
+      ],
+      "target_m": [
+        88,
+        86,
+        55
+      ],
+      "horizontal_fov_degrees": 65,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "9c341e4538e30d35dfb7d09aac18216eaf90691f8732e19543dff45a5ce414a6",
+      "image": "futaiwa-rock-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-bank-new-textured.jpg": {
+      "eye_m": [
+        64.6,
+        67.3,
+        83.4
+      ],
+      "target_m": [
+        67.35,
+        64.790625,
+        86.5
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "1d5dc639af25b72191c472d71b0afa276e0163c7c6022c2d021a17252fd4653f",
+      "image": "futaiwa-bank-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-bank-new-clay.jpg": {
+      "eye_m": [
+        64.6,
+        67.3,
+        83.4
+      ],
+      "target_m": [
+        67.35,
+        64.790625,
+        86.5
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "b76991e533775a8d48ddc95988ac2ea891192597d777800b9c4b4ea64ea5ea18",
+      "image": "futaiwa-bank-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-J-new-textured.jpg": {
+      "eye_m": [
+        73.8,
+        80.2,
+        117.5
+      ],
+      "target_m": [
+        76.5,
+        78.2,
+        121.5
+      ],
+      "horizontal_fov_degrees": 50,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 551125,
+      "geometry_and_uv_buffer_sha256": "f65635f66fe7fe2763feeab8429a7dbfbcedbd8afe59bacaa99c4902bea0015f",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "a715a77bb20fa1b184507d8f5636621353054d6ff101c17b1f23c27e5c3e1076",
+      "image": "futaiwa-J-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-J-new-clay.jpg": {
+      "eye_m": [
+        73.8,
+        80.2,
+        117.5
+      ],
+      "target_m": [
+        76.5,
+        78.2,
+        121.5
+      ],
+      "horizontal_fov_degrees": 50,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 38054,
+      "geometry_and_uv_buffer_sha256": "4adc3f2c1c8e6a1b670576fa054e4278849fe54b859f7baa24143f2a5d3d252e",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "d0348ccd230a913ee3be0b2322f498329f8b3fd692c11baf373e923f834b2d5f",
+      "image": "futaiwa-J-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "futaiwa-ledge-detail-new-textured.jpg": {
+      "eye_m": [
+        70,
+        74,
+        69
+      ],
+      "target_m": [
+        76,
+        73.2,
+        62
+      ],
+      "horizontal_fov_degrees": 65,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "a7bfb6964bcd8c51a629c6a0c2572b6b791d9925acb7fb7274b1733161128159",
+      "image": "futaiwa-ledge-detail-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves",
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "futaiwa-ledge-detail-new-clay.jpg": {
+      "eye_m": [
+        70,
+        74,
+        69
+      ],
+      "target_m": [
+        76,
+        73.2,
+        62
+      ],
+      "horizontal_fov_degrees": 65,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 37548,
+      "geometry_and_uv_buffer_sha256": "995d8c7dc92c7d73a3f2ed893d7fe2c7dd889a0055962e270bc620c742224ac9",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "5db912562743fbeda970093f154e6b0fd192ee788dd2e18ede43aed217660fdf",
+      "image": "futaiwa-ledge-detail-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged saved B plus local shelves"
+    },
+    "fps-front-a.jpg": {
+      "eye_m": [
+        65.28,
+        67.3375,
+        85.85
+      ],
+      "target_m": [
+        71.56741158196307,
+        65.25838309182241,
+        78.35695465907708
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1200,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "05103e0d0d9d75f2d36791a0e157ceac06b7e47c808a0e9ba38dc7855a23e43f",
+      "image": "fps-front-a.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate performance-test setup illustration",
+      "measured_FPS": false,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "fps-foot.jpg": {
+      "eye_m": [
+        65.28,
+        67.3375,
+        85.85
+      ],
+      "target_m": [
+        65.84022631551223,
+        57.37555301908255,
+        85.18234827582249
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1200,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "2eb121b39d4becc87d84ecb80aa47fef5a4f52138ae4fd20c7627818a35b4365",
+      "image": "fps-foot.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate performance-test setup illustration",
+      "measured_FPS": false,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "fps-front-b.jpg": {
+      "eye_m": [
+        65.28,
+        67.3375,
+        85.85
+      ],
+      "target_m": [
+        71.56741158196307,
+        65.25838309182241,
+        78.35695465907708
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1200,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 558647,
+      "geometry_and_uv_buffer_sha256": "385e8f0d6833775cc04d8756008408397a0edd11049a2c705c7c58b5ad16f96a",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+        "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+        "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+        "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+        "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+        "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "05103e0d0d9d75f2d36791a0e157ceac06b7e47c808a0e9ba38dc7855a23e43f",
+      "image": "fps-front-b.jpg",
+      "version": "P01-R2-20261210",
+      "site": "futaiwa",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "unchanged saved basin water levels",
+      "publication_role": "current candidate performance-test setup illustration",
+      "measured_FPS": false,
+      "accepted_C_cache_sha256": {
+        "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+        "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405"
+      },
+      "accepted_C_geometry": "Copied exact adopted C arrays, no relocation/resizing/retexturing"
+    },
+    "estuary-new-textured.jpg": {
+      "eye_m": [
+        105,
+        98,
+        144
+      ],
+      "target_m": [
+        57,
+        61,
+        67
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+      "image": "estuary-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "estuary-new-clay.jpg": {
+      "eye_m": [
+        105,
+        98,
+        144
+      ],
+      "target_m": [
+        57,
+        61,
+        67
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "8b7e6015ed70c9d0cac97b21c797e655a86618de5cfcd0a480a1d341a2d96fd0",
+      "image": "estuary-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-estuary-eye-new.jpg": {
+      "eye_m": [
+        65.5,
+        62.509130281249995,
+        89.5
+      ],
+      "target_m": [
+        52.0,
+        58.38762495,
+        65.0
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "8f189a7bb350281f9450c8d29222d0b3043fd484fd133efe9931242288f251a4",
+      "image": "site-detail-estuary-eye-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-estuary-foot-new.jpg": {
+      "eye_m": [
+        65.5,
+        62.509130281249995,
+        89.5
+      ],
+      "target_m": [
+        64.96913477098815,
+        60.40913028124999,
+        88.53657791771924
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 60707,
+      "geometry_and_uv_buffer_sha256": "194f280e735e788c56ba0aece4136e63189cee99e886f49f13439eea2e96552c",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "0df8511c79f8fb52e68fe835859174fec525c63261f2fccd969620f729875aa9",
+      "image": "site-detail-estuary-foot-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "estuary",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "coast-new-textured.jpg": {
+      "eye_m": [
+        105,
+        106,
+        145
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "b8062aa873ebe52aa194e541bdef6aef490927b84a72e9e5b2276119e8ac43fc",
+      "image": "coast-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "coast-new-clay.jpg": {
+      "eye_m": [
+        105,
+        106,
+        145
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "758af27c65d02e122904bface13d5511b28ae782e031516e3b14300534841552",
+      "image": "coast-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "coast-front-new-textured.jpg": {
+      "eye_m": [
+        143,
+        108,
+        -35
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "255df3241b51ce5c4f10266126c6888d1bd3601e3774f6fef9b98b81b3f4dad3",
+      "image": "coast-front-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "coast-front-new-clay.jpg": {
+      "eye_m": [
+        143,
+        108,
+        -35
+      ],
+      "target_m": [
+        57,
+        64,
+        65
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "1af0beceb458c06774abe54038ba71282afc54ba2007d7c96adeab2e2c5e541c",
+      "image": "coast-front-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-coast-eye-new.jpg": {
+      "eye_m": [
+        70.5,
+        62.5304735625,
+        64.5
+      ],
+      "target_m": [
+        91.0,
+        68.96404471281527,
+        52.0
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "ccbccb6134fc4759738bd5d2c63eef25fcc215eb2e7d16ec997d46f1a659e57e",
+      "image": "site-detail-coast-eye-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-coast-foot-new.jpg": {
+      "eye_m": [
+        70.5,
+        62.5304735625,
+        64.5
+      ],
+      "target_m": [
+        71.43917579337344,
+        60.4304735625,
+        63.92733183330888
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 63325,
+      "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "eca1ea44b4a0eefb77a3dcf48b37aa41aaf0e033b497f80f976a11b419eeeff0",
+      "image": "site-detail-coast-foot-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "coast",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "same opaque Y=60m plane",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "volcano-new-textured.jpg": {
+      "eye_m": [
+        102,
+        116,
+        146
+      ],
+      "target_m": [
+        55,
+        66,
+        64
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "2afd28a4d519e6a3e45d19da77820becfc3ea4c0ac764d5e9eb78e84e7e59c0f",
+      "image": "volcano-new-textured.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "volcano-new-clay.jpg": {
+      "eye_m": [
+        102,
+        116,
+        146
+      ],
+      "target_m": [
+        55,
+        66,
+        64
+      ],
+      "horizontal_fov_degrees": 64,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "clay",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "445dcd182b8385c330f67e46942e1c50ed10635b18bc4aa7a98fee9b9cc062d0",
+      "image": "volcano-new-clay.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-volcano-eye-new.jpg": {
+      "eye_m": [
+        55.5,
+        67.76083518749999,
+        65.5
+      ],
+      "target_m": [
+        34.0,
+        72.555644478125,
+        85.0
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "663d01b401ec4b8992819ddce2f8ca6ea466f399b0ef015ca18d387404ad8603",
+      "image": "site-detail-volcano-eye-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    },
+    "site-detail-volcano-foot-new.jpg": {
+      "eye_m": [
+        55.5,
+        67.76083518749999,
+        65.5
+      ],
+      "target_m": [
+        54.68520906178515,
+        65.6608351875,
+        66.2389964323344
+      ],
+      "horizontal_fov_degrees": 70,
+      "orthographic_width_m": null,
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "mode": "textured",
+      "triangles": 33878,
+      "geometry_and_uv_buffer_sha256": "745d235aea68936d823e07aebae6b5caa4c59dd45d9182c5b92fed12ff71043d",
+      "all_modes_same_flat_normals": true,
+      "fog": false,
+      "depth_of_field": false,
+      "cast_shadow": false,
+      "tone_mapping": false,
+      "light_direction": [
+        -0.31,
+        0.79,
+        -0.41
+      ],
+      "ambient": 0.59,
+      "directional": 0.46,
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+      "image_sha256": "26148737ce9a1b679fe6eb82e665906418ea9245a5115a09c9a1b06e1467b332",
+      "image": "site-detail-volcano-foot-new.jpg",
+      "version": "P01-R2-20261210",
+      "site": "volcano",
+      "source_revision": "r2",
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+      "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "adoption": "pending",
+      "Minecraft": false,
+      "Blockbench_UI_checked": false,
+      "geometry_generation": false,
+      "actual_scene_sources_only": true,
+      "static_water_reference": "none",
+      "publication_role": "current candidate",
+      "matched_pair_camera": true,
+      "historical_comparison_side": "unchanged rejected 47-page geometry"
+    }
+  },
+  "sections": {
+    "futaiwa": {
+      "image": "uv-futaiwa-section.png",
+      "image_sha256": "03b5296148c3e0bbe945ee67bffbfa2dd14e656af3721de04abee91d5ddb2283",
+      "site": "futaiwa",
+      "source_files": {
+        "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+        "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+      },
+      "plane_z_m": 59.5,
+      "aspect": "equal",
+      "x_limits_m": [
+        1,
+        111
+      ],
+      "section_segments_per_side": 241,
+      "triangle_arrays_identical": true,
+      "section_segments_identical": true,
+      "maximum_vertex_displacement_m": 0,
+      "not_a_schematic": true,
+      "runtime_collision_or_walk_test": false,
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+    },
+    "estuary": {
+      "image": "uv-estuary-section.png",
+      "image_sha256": "9a2e7e9352716e628df0e24f3323ad000b7774932b9141dee0482812166c1174",
+      "site": "estuary",
+      "source_files": {
+        "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+        "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+      },
+      "plane_z_m": 84.5,
+      "aspect": "equal",
+      "x_limits_m": [
+        1,
+        111
+      ],
+      "section_segments_per_side": 232,
+      "triangle_arrays_identical": true,
+      "section_segments_identical": true,
+      "maximum_vertex_displacement_m": 0,
+      "not_a_schematic": true,
+      "runtime_collision_or_walk_test": false,
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+    },
+    "coast": {
+      "image": "uv-coast-section.png",
+      "image_sha256": "f1262be41456036e810de4feee2712c65d5ac02a01098f91cbdc3789547596bc",
+      "site": "coast",
+      "source_files": {
+        "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+        "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+      },
+      "plane_z_m": 55.5,
+      "aspect": "equal",
+      "x_limits_m": [
+        1,
+        111
+      ],
+      "section_segments_per_side": 228,
+      "triangle_arrays_identical": true,
+      "section_segments_identical": true,
+      "maximum_vertex_displacement_m": 0,
+      "not_a_schematic": true,
+      "runtime_collision_or_walk_test": false,
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+    },
+    "volcano": {
+      "image": "uv-volcano-section.png",
+      "image_sha256": "22cc00e257042950f37cf5de44130c4822d16d2357b7ca1db1f0d19247f4cba5",
+      "site": "volcano",
+      "source_files": {
+        "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+        "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+      },
+      "plane_z_m": 82.5,
+      "aspect": "equal",
+      "x_limits_m": [
+        1,
+        111
+      ],
+      "section_segments_per_side": 239,
+      "triangle_arrays_identical": true,
+      "section_segments_identical": true,
+      "maximum_vertex_displacement_m": 0,
+      "not_a_schematic": true,
+      "runtime_collision_or_walk_test": false,
+      "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+    }
+  },
+  "pairs": {
+    "futaiwa": {
+      "same_geometry": true,
+      "same_materials": true,
+      "views": {
+        "overview": {
+          "before": "uv-futaiwa-overview-before.jpg",
+          "after": "uv-futaiwa-overview-after.jpg",
+          "camera_light_scale_equal": true
+        },
+        "foot": {
+          "before": "uv-futaiwa-foot-before.jpg",
+          "after": "uv-futaiwa-foot-after.jpg",
+          "camera_light_scale_equal": true
+        }
+      }
+    },
+    "estuary": {
+      "same_geometry": true,
+      "same_materials": true,
+      "views": {
+        "overview": {
+          "before": "uv-estuary-overview-before.jpg",
+          "after": "uv-estuary-overview-after.jpg",
+          "camera_light_scale_equal": true
+        },
+        "foot": {
+          "before": "uv-estuary-foot-before.jpg",
+          "after": "uv-estuary-foot-after.jpg",
+          "camera_light_scale_equal": true
+        }
+      }
+    },
+    "coast": {
+      "same_geometry": true,
+      "same_materials": true,
+      "views": {
+        "overview": {
+          "before": "uv-coast-overview-before.jpg",
+          "after": "uv-coast-overview-after.jpg",
+          "camera_light_scale_equal": true
+        },
+        "foot": {
+          "before": "uv-coast-foot-before.jpg",
+          "after": "uv-coast-foot-after.jpg",
+          "camera_light_scale_equal": true
+        }
+      }
+    },
+    "volcano": {
+      "same_geometry": true,
+      "same_materials": true,
+      "views": {
+        "overview": {
+          "before": "uv-volcano-overview-before.jpg",
+          "after": "uv-volcano-overview-after.jpg",
+          "camera_light_scale_equal": true
+        },
+        "foot": {
+          "before": "uv-volcano-foot-before.jpg",
+          "after": "uv-volcano-foot-after.jpg",
+          "camera_light_scale_equal": true
+        }
+      }
+    }
+  },
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+}

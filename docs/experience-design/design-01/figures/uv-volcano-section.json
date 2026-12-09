@@ -1,0 +1,22 @@
+{
+  "image": "uv-volcano-section.png",
+  "image_sha256": "22cc00e257042950f37cf5de44130c4822d16d2357b7ca1db1f0d19247f4cba5",
+  "site": "volcano",
+  "source_files": {
+    "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+    "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+  },
+  "plane_z_m": 82.5,
+  "aspect": "equal",
+  "x_limits_m": [
+    1,
+    111
+  ],
+  "section_segments_per_side": 239,
+  "triangle_arrays_identical": true,
+  "section_segments_identical": true,
+  "maximum_vertex_displacement_m": 0,
+  "not_a_schematic": true,
+  "runtime_collision_or_walk_test": false,
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+}

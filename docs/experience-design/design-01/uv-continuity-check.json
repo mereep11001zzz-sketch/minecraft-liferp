@@ -1,0 +1,3264 @@
+{
+  "version": "P01-UV2-20261210",
+  "source_commit": "0dd5b28df4de311a0827138527cef2e1ef78d4bd",
+  "method": "Shared-vertex continuous charts, bounded reweighted ARAP, one rigid root-face phase alignment, then whole-face integer-tile offsets.",
+  "scope": "Only face UV dictionaries in four new r2 copies. All r1 and material-cycle sources preserved.",
+  "thresholds": {
+    "join_dihedral_degrees": 5.0,
+    "phase_tolerance_px": 0.05,
+    "target_px_per_m": 16,
+    "iterations_per_chart_limit": 200,
+    "reweight_scale_relative": 0.003,
+    "reweight_scale_is_adoption_tolerance": false,
+    "phase_measurement": "analytic maximum over each entire linear edge"
+  },
+  "strict_style_ratio_pass": false,
+  "limitations": [
+    "Zero seam count applies to same-texture adjacent faces at <=5 degrees; 10/15/30 degree strata are separately reported.",
+    "The target remains 16px/m. Nonzero principal stretch is measured, not adopted as a new tolerance.",
+    "Intrinsic angle defects exist on fixed curved patches; exact per-face isometry and loop closure cannot both hold there.",
+    "Original nonmanifold edges are retained and every same-material incident pair is inspected.",
+    "Offline saved-JSON inspection only; no Minecraft run, adoption, or new terrain geometry."
+  ],
+  "preserved_inputs": {
+    "byte_identical_before_after": true,
+    "sha256": {
+      "docs/experience-design/design-01/models/boundary-r1.bbmodel": "9ac998754ba70752fb590d733eb7d93d48a903c0f6349f9260b0a2162571276d",
+      "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+      "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+      "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+      "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+      "docs/experience-design/design-01/models/cycle-gravel-backfilled.bbmodel": "06bf1475a85757feb60820e8aa9664a6f0b5d46b6dbe9b4ab99435fcb9cd8372",
+      "docs/experience-design/design-01/models/cycle-gravel-before.bbmodel": "a96a79f9e1bd2f0c1e6cafeed103679a9a1484165f9598d35928975c99cfbc9e",
+      "docs/experience-design/design-01/models/cycle-gravel-collected.bbmodel": "3d11e45b0b01205e666d33e2677fd2fded0e9d2d1fa40172c739b14a123cea41",
+      "docs/experience-design/design-01/models/cycle-gravel-excavated.bbmodel": "e8c66a44999767f275b30e831e12eb8cdcf033c5f61fe04ce17a9577612744b0",
+      "docs/experience-design/design-01/models/cycle-gravel-reentered.bbmodel": "5dea22de9e5c2faa0686a7c56b2343527f84456e5bc5fd433970b9a8fed2882d",
+      "docs/experience-design/design-01/models/cycle-sand-backfilled.bbmodel": "655aa9722fc8989d7381c2d20918ecc4a589bdcc96f6f941598704f16d2c8133",
+      "docs/experience-design/design-01/models/cycle-sand-before.bbmodel": "2be3bf19c49b9c852adbcbd3523f4f78138a7ae5a09f9c725c3a21a6c55c48c1",
+      "docs/experience-design/design-01/models/cycle-sand-collected.bbmodel": "b4a597ad69df24cf46068bf0d70a2d631595ab0a4b8c97172c3efd2ad5879620",
+      "docs/experience-design/design-01/models/cycle-sand-excavated.bbmodel": "e87f8f55773022bb9696e9f33d72f3286b35b5cd14a438b332300bfa10c11ba8",
+      "docs/experience-design/design-01/models/cycle-sand-reentered.bbmodel": "43461f911aa15257c9db7fef83bc6106db3cf2567b89d7d8168a661784152262",
+      "docs/experience-design/design-01/models/cycle-soil_dry-backfilled.bbmodel": "205c6b692e7e050b434d19196bafdedc5fb969167d064088aac78ef8fd728c44",
+      "docs/experience-design/design-01/models/cycle-soil_dry-before.bbmodel": "8891184e5f62effeddaa56e98749c9833177af4104ad9bec400501a3ce26c616",
+      "docs/experience-design/design-01/models/cycle-soil_dry-collected.bbmodel": "a38955273f2a14a6a5b88a41b817fcc393f1028c5e4ea55e9bafb78106e52a07",
+      "docs/experience-design/design-01/models/cycle-soil_dry-excavated.bbmodel": "6fac4210ef167c5a87cbb41d26a67db68f38065fc48949ab8c53aa14cd5e3620",
+      "docs/experience-design/design-01/models/cycle-soil_dry-reentered.bbmodel": "3787951abfbbed4207210949896879a721df55f90fa24d6bb3964d6770f304b9",
+      "docs/experience-design/design-01/models/cycle-stone-backfilled.bbmodel": "5f2c8d51df9841240f64e44945263ac789f0078a34366ddc4e51e615f706258c",
+      "docs/experience-design/design-01/models/cycle-stone-before.bbmodel": "56dbc75fe51080bd3ee09ff89795bc0cf399081618062b2b0ef70d24464ea6f5",
+      "docs/experience-design/design-01/models/cycle-stone-collected.bbmodel": "9c8faf21830449f1439f7623ceb49f1b1c19bd53bf8c474a2d876cf2473b8e82",
+      "docs/experience-design/design-01/models/cycle-stone-excavated.bbmodel": "71c1f0c1547476d694f961987eef0cda7b5eaa83cf98185c68b2f4c5a79d0c74",
+      "docs/experience-design/design-01/models/cycle-stone-reentered.bbmodel": "343183284bcd04e47eadeb33103b851b4e278d4cfb196fe40d296d68e881b281",
+      "docs/experience-design/design-01/figures/cycle-gravel-backfilled.png": "8286af003ca5ea23447ccd54c73897b7842826c9beb58df22558c228ed3f6736",
+      "docs/experience-design/design-01/figures/cycle-gravel-before.png": "91cec61b087081b541774829fbd3518dec7471e550888dcdfccd4f99d41dc2a7",
+      "docs/experience-design/design-01/figures/cycle-gravel-collected.png": "4f619e44c743209c855a634992641d11b281509c778b883a49da680f1fcc61fd",
+      "docs/experience-design/design-01/figures/cycle-gravel-excavated.png": "7f794e17a9300e97ba159a6ea66357fb322936357ed254a074131a6e5319f83a",
+      "docs/experience-design/design-01/figures/cycle-gravel-reentered.png": "9bd2bceecc22ed57e3c84e7a3a8ac33e8802c4998224220e91033c09c72a1c40",
+      "docs/experience-design/design-01/figures/cycle-gravel.png": "f6bd1a32650fef096a3bb2f8205c6f05625cffce0644e962f7b6ab4171b978f6",
+      "docs/experience-design/design-01/figures/cycle-sand-backfilled.png": "7bd385d8b8c9a05902ac699f8f864219a040759b350c4de56dbcdd885eb6f89a",
+      "docs/experience-design/design-01/figures/cycle-sand-before.png": "4a47baa4edd54222034cb7f9d2f69c8d298a0d46c7369e7b0e3841f0a6511da8",
+      "docs/experience-design/design-01/figures/cycle-sand-collected.png": "f7f723264a36d091f2144c09ee33ea4db57ae5844b5b7e654aed0a8a75424915",
+      "docs/experience-design/design-01/figures/cycle-sand-excavated.png": "0e3572925ebda51aa6afba29b62fd4e06ac23ebc4cc518a4deea1fdad6bdd4cb",
+      "docs/experience-design/design-01/figures/cycle-sand-reentered.png": "3f3ca22f879d7e2766c5e8dcec1643d8401267b55e1b94fc5f11acbd63885255",
+      "docs/experience-design/design-01/figures/cycle-sand.png": "0681f5b46b1a5cc374a469290cb68e89a3f8dbcb6d9b044b8a781fb065d365c8",
+      "docs/experience-design/design-01/figures/cycle-soil_dry-backfilled.png": "2d7d52d40b93149e7152a13456c55e93f2dcb2071dc8191086dc07be2edba6ed",
+      "docs/experience-design/design-01/figures/cycle-soil_dry-before.png": "e37c4bdf34f2d21d0678ee5be8efa2a9df640fc23eb90fc808bfc05b741f94b1",
+      "docs/experience-design/design-01/figures/cycle-soil_dry-collected.png": "562e030c04c137cd83409dca8ea55aa922f1dc50be47ef8143fddc2b677ef510",
+      "docs/experience-design/design-01/figures/cycle-soil_dry-excavated.png": "ebcd6a9db8228644a4768103ca4ac06fcf561ef508c549f5ae7287ae7754cbef",
+      "docs/experience-design/design-01/figures/cycle-soil_dry-reentered.png": "7e84c3daa3b4690441c3a24c0836bc766ab4d09f83009afd4ece9245dbb8b6c4",
+      "docs/experience-design/design-01/figures/cycle-soil_dry.png": "8e76f5edb70db9de263444790124a7a98244465ad2d80be46b4b60954ba17f37",
+      "docs/experience-design/design-01/figures/cycle-stone-backfilled.png": "74b6519e690d3070b138ecd424e56f8dd76ca3b83555fe51763a624cc96af4e3",
+      "docs/experience-design/design-01/figures/cycle-stone-before.png": "44ce5e3852caaea87c8565b10e32598a34d937d32ce771acf6120366a0a7212f",
+      "docs/experience-design/design-01/figures/cycle-stone-collected.png": "e36eb0c670d8bb32760e69071dffdd45b0750baffc5e072c9968c1be04540664",
+      "docs/experience-design/design-01/figures/cycle-stone-excavated.png": "d1c3b5fd4adbc521a6bfb1b990417149fe8322bd1b4c8460a2bf41441076fcfa",
+      "docs/experience-design/design-01/figures/cycle-stone-reentered.png": "3d04d490add7c6696b4a66e5f6d4c89614cf9a1f2aecde8636747d2f8d5bef2c",
+      "docs/experience-design/design-01/figures/cycle-stone.png": "8d64dd2ab85b006aac706612888eddeb33a655bea1221ccecf80194c79a5f94d",
+      "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+      "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+      "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+      "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6",
+      "docs/progress/09.1-02/futaiwa/foot/wood/model/foot.npy": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b",
+      "docs/progress/09.1-02/futaiwa/meadow/Futaiwa-Meadow-Design.md": "5681d3f154f03cb4be69cdf59b36665c263d8e80cb452fd07ac38848755eb62d",
+      "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f"
+    }
+  },
+  "models": {
+    "futaiwa": {
+      "source_path": "models/futaiwa-r1.bbmodel",
+      "path": "models/futaiwa-r2.bbmodel",
+      "source_sha256": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+      "output_sha256": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+      "structural_sha256": "b8759a019b48035105a2ed9bc0df5c656c4a9f004d7772d1f98e69b79c7be2af",
+      "all_fields_except_face_uv_unchanged": true,
+      "geometry_materials_and_root_metadata_unchanged": true,
+      "retained_contact_uv_changed_faces": 6779,
+      "changed_uv_faces": 32250,
+      "before": {
+        "all_same_material": {
+          "shared_edges": 53537,
+          "seams_over_0_05px": 37982,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 110615.81328320298,
+          "seam_length_m": 45886.30729399367
+        },
+        "retained_contact_internal": {
+          "shared_edges": 9697,
+          "seams_over_0_05px": 6204,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 11897.719853576864,
+          "seam_length_m": 7439.887372492205
+        },
+        "retained_contact_interface": {
+          "shared_edges": 1884,
+          "seams_over_0_05px": 1684,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 2000.5584213003976,
+          "seam_length_m": 1789.6004996434456
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 24,
+          "seams_over_0_05px": 6,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 17.560457375018693,
+          "seam_length_m": 9.68545737501869
+        },
+        "angle_le_5": {
+          "shared_edges": 40198,
+          "seams_over_0_05px": 24744,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 94947.78267190258,
+          "seam_length_m": 30360.588977607993
+        },
+        "angle_le_10": {
+          "shared_edges": 48142,
+          "seams_over_0_05px": 32667,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 104300.78488370558,
+          "seam_length_m": 39691.79515621296
+        },
+        "angle_le_15": {
+          "shared_edges": 50732,
+          "seams_over_0_05px": 35253,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 107281.01019034364,
+          "seam_length_m": 42667.89316471184
+        },
+        "angle_le_30": {
+          "shared_edges": 52737,
+          "seams_over_0_05px": 37246,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 109649.9575909488,
+          "seam_length_m": 45025.75265053949
+        },
+        "largest_low_angle_seam_examples": [
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.2979600830034717,
+            "world_edge_m": [
+              [
+                106.0,
+                90.8222839,
+                0.0
+              ],
+              [
+                107.0,
+                90.7715694,
+                1.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "200"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "201"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.2917755416055716,
+            "world_edge_m": [
+              [
+                111.0,
+                91.1444573,
+                1.0
+              ],
+              [
+                112.0,
+                91.5256583,
+                2.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "280"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "281"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 4.768202023004621,
+            "world_edge_m": [
+              [
+                0.0,
+                84.7281386,
+                3.0
+              ],
+              [
+                1.0,
+                85.25,
+                4.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "330"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "331"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 2.701053460046882,
+            "world_edge_m": [
+              [
+                105.0,
+                91.75,
+                4.0
+              ],
+              [
+                106.0,
+                91.4295892,
+                4.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "390"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "513"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5120300550621516,
+            "world_edge_m": [
+              [
+                13.0,
+                85.6875,
+                4.0
+              ],
+              [
+                14.0,
+                85.555711,
+                5.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "416"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "417"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5075268776044,
+            "world_edge_m": [
+              [
+                36.0,
+                82.3825179,
+                6.0
+              ],
+              [
+                37.0,
+                81.9863991,
+                7.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "774"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "775"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.7678089817058986,
+            "world_edge_m": [
+              [
+                62.0,
+                77.8648983,
+                6.0
+              ],
+              [
+                63.0,
+                77.4718361,
+                7.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "818"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "819"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 4.854916453095927,
+            "world_edge_m": [
+              [
+                67.0,
+                79.5821014,
+                7.0
+              ],
+              [
+                68.0,
+                78.6479203,
+                8.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "1036"
+              },
+              {
+                "element": "futaiwa--rebuilt-mantle--grass_block_top",
+                "face": "1037"
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "all_same_material": {
+          "shared_edges": 53537,
+          "seams_over_0_05px": 10685,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 110615.81328320298,
+          "seam_length_m": 12531.081084879603
+        },
+        "retained_contact_internal": {
+          "shared_edges": 9697,
+          "seams_over_0_05px": 1424,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 11897.719853576864,
+          "seam_length_m": 1709.5529288989783
+        },
+        "retained_contact_interface": {
+          "shared_edges": 1884,
+          "seams_over_0_05px": 496,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 2000.5584213003976,
+          "seam_length_m": 537.4638642353451
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 24,
+          "seams_over_0_05px": 6,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 17.560457375018693,
+          "seam_length_m": 9.68545737501869
+        },
+        "angle_le_5": {
+          "shared_edges": 40198,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 1.4210854715202004e-14,
+          "shared_length_m": 94947.78267190258,
+          "seam_length_m": 0.0
+        },
+        "angle_le_10": {
+          "shared_edges": 48142,
+          "seams_over_0_05px": 5521,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 104300.78488370558,
+          "seam_length_m": 6514.921971427355
+        },
+        "angle_le_15": {
+          "shared_edges": 50732,
+          "seams_over_0_05px": 7995,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 107281.01019034364,
+          "seam_length_m": 9356.968254717456
+        },
+        "angle_le_30": {
+          "shared_edges": 52737,
+          "seams_over_0_05px": 9950,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 109649.9575909488,
+          "seam_length_m": 11671.534223643961
+        },
+        "largest_low_angle_seam_examples": []
+      },
+      "density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.518850902360384,
+        "max_px_per_m": 16.40726393692657,
+        "median_abs_deviation_percent": 0.005360995368519639,
+        "p95_abs_deviation_percent": 0.6203073178858237,
+        "p99_abs_deviation_percent": 1.2895973161623164,
+        "max_abs_deviation_percent": 3.0071818602475986,
+        "area_weighted_mean_abs_deviation_percent": 0.07086282740885139,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "10552",
+            "center_m": [
+              18.333333333333332,
+              77.78992916874999,
+              86.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              15.893667762459708,
+              15.518850902360384
+            ],
+            "max_abs_deviation_percent": 3.0071818602475986
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "10715",
+            "center_m": [
+              17.666666666666668,
+              77.65551919791666,
+              87.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              15.996423493711639,
+              15.572342670406485
+            ],
+            "max_abs_deviation_percent": 2.6728583099594694
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11545",
+            "center_m": [
+              19.333333333333332,
+              75.72835469791666,
+              92.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.40726393692657,
+              15.952724417188303
+            ],
+            "max_abs_deviation_percent": 2.5453996057910544
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "8690",
+            "center_m": [
+              16.333333333333332,
+              78.68697253124999,
+              70.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.40276494666224,
+              16.006808528164576
+            ],
+            "max_abs_deviation_percent": 2.5172809166390087
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "10538",
+            "center_m": [
+              11.333333333333334,
+              75.70499568958333,
+              86.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              15.98140572345528,
+              15.597653093456186
+            ],
+            "max_abs_deviation_percent": 2.514668165898837
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11543",
+            "center_m": [
+              18.333333333333332,
+              75.63796493958334,
+              92.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.40019062186096,
+              15.96020795283976
+            ],
+            "max_abs_deviation_percent": 2.5011913866310076
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11547",
+            "center_m": [
+              20.333333333333332,
+              75.74110158541666,
+              92.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.39668009843378,
+              15.937386593727227
+            ],
+            "max_abs_deviation_percent": 2.479250615211126
+          },
+          {
+            "element": "futaiwa--retained-contact--grass_block_top",
+            "face": "4254",
+            "center_m": [
+              19.333333333333332,
+              77.77083333333333,
+              86.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              15.953628419620149,
+              15.61183332759595
+            ],
+            "max_abs_deviation_percent": 2.4260417025253167
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11382",
+            "center_m": [
+              23.666666666666668,
+              75.94776954375,
+              91.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.38781227350611,
+              15.982019025184387
+            ],
+            "max_abs_deviation_percent": 2.4238267094131904
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "8802",
+            "center_m": [
+              15.666666666666666,
+              78.46657018541666,
+              71.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.38606645182798,
+              16.031208640986314
+            ],
+            "max_abs_deviation_percent": 2.412915323924869
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11213",
+            "center_m": [
+              24.333333333333332,
+              76.00237592291667,
+              90.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.385692917383412,
+              15.978685193330783
+            ],
+            "max_abs_deviation_percent": 2.410580733646328
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "11541",
+            "center_m": [
+              17.333333333333332,
+              75.47057841666667,
+              92.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.377982051110756,
+              15.965732195516347
+            ],
+            "max_abs_deviation_percent": 2.3623878194422243
+          }
+        ]
+      },
+      "before_density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.999995533587812,
+        "max_px_per_m": 16.000002320953627,
+        "median_abs_deviation_percent": 1.8971296755765366e-07,
+        "p95_abs_deviation_percent": 9.229452341275035e-07,
+        "p99_abs_deviation_percent": 2.4561109734921892e-06,
+        "max_abs_deviation_percent": 2.7915076172835285e-05,
+        "area_weighted_mean_abs_deviation_percent": 2.2723777606342376e-07,
+        "exact_16px_per_m": true,
+        "worst_density_faces": [
+          {
+            "element": "futaiwa--east-upper-buttress--stone",
+            "face": "506",
+            "center_m": [
+              95.54871795000001,
+              90.85421718541666,
+              48.715384616666675
+            ],
+            "principal_density_px_per_m": [
+              16.000000608692375,
+              15.999995533587812
+            ],
+            "max_abs_deviation_percent": 2.7915076172835285e-05
+          },
+          {
+            "element": "futaiwa--west-shoulder-bare-ground--coarse_dirt",
+            "face": "302",
+            "center_m": [
+              35.50324675416667,
+              78.50062029375,
+              66.04199134375
+            ],
+            "principal_density_px_per_m": [
+              16.000000042688427,
+              15.999996479549601
+            ],
+            "max_abs_deviation_percent": 2.20028149922058e-05
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "8304",
+            "center_m": [
+              35.16991342083333,
+              78.71928937291666,
+              66.00865801041667
+            ],
+            "principal_density_px_per_m": [
+              15.999999929686163,
+              15.99999669673013
+            ],
+            "max_abs_deviation_percent": 2.0645436682453777e-05
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "9137",
+            "center_m": [
+              85.40958164791668,
+              77.55798751666667,
+              74.71052631666667
+            ],
+            "principal_density_px_per_m": [
+              16.000000848715278,
+              15.999997197968986
+            ],
+            "max_abs_deviation_percent": 1.7512693839538684e-05
+          },
+          {
+            "element": "futaiwa--east-upper-buttress--stone",
+            "face": "509",
+            "center_m": [
+              95.55652173958333,
+              90.9045540125,
+              48.5420289875
+            ],
+            "principal_density_px_per_m": [
+              16.000002179262378,
+              15.999997462004606
+            ],
+            "max_abs_deviation_percent": 1.5862471214322937e-05
+          },
+          {
+            "element": "futaiwa--west-shoulder-bare-ground--coarse_dirt",
+            "face": "346",
+            "center_m": [
+              44.80844156041667,
+              73.73747565833332,
+              69.77987012916667
+            ],
+            "principal_density_px_per_m": [
+              15.999999845967185,
+              15.999997475970792
+            ],
+            "max_abs_deviation_percent": 1.5775182549138123e-05
+          },
+          {
+            "element": "futaiwa--east-lower-rock-toe--andesite",
+            "face": "122",
+            "center_m": [
+              81.05730994375,
+              75.61845556041668,
+              70.07953216458334
+            ],
+            "principal_density_px_per_m": [
+              16.00000126256186,
+              15.999997595579773
+            ],
+            "max_abs_deviation_percent": 1.5027626421026952e-05
+          },
+          {
+            "element": "futaiwa--west-rock-nose--andesite",
+            "face": "241",
+            "center_m": [
+              44.53571428749999,
+              74.09212445416667,
+              69.50714285625
+            ],
+            "principal_density_px_per_m": [
+              16.000000083525478,
+              15.999997610738395
+            ],
+            "max_abs_deviation_percent": 1.4932885028517973e-05
+          },
+          {
+            "element": "futaiwa--east-upper-buttress--stone",
+            "face": "80",
+            "center_m": [
+              95.48034188125,
+              91.15119952708334,
+              37.572649570833335
+            ],
+            "principal_density_px_per_m": [
+              16.000002320953627,
+              15.99999978204454
+            ],
+            "max_abs_deviation_percent": 1.4505960166388832e-05
+          },
+          {
+            "element": "futaiwa--east-middle-projecting-bed--stone",
+            "face": "321",
+            "center_m": [
+              92.02083333333333,
+              85.12671190416665,
+              59.06845237916667
+            ],
+            "principal_density_px_per_m": [
+              16.000002288106554,
+              16.00000014578891
+            ],
+            "max_abs_deviation_percent": 1.430066596252999e-05
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "8605",
+            "center_m": [
+              44.891774893750004,
+              73.686401475,
+              69.79653679583333
+            ],
+            "principal_density_px_per_m": [
+              16.000000996303537,
+              15.999997793466918
+            ],
+            "max_abs_deviation_percent": 1.379083176544782e-05
+          },
+          {
+            "element": "futaiwa--rebuilt-mantle--grass_block_top",
+            "face": "4173",
+            "center_m": [
+              52.58547008333333,
+              73.25730012499999,
+              25.61111111041667
+            ],
+            "principal_density_px_per_m": [
+              16.00000002814892,
+              15.999997805429476
+            ],
+            "max_abs_deviation_percent": 1.3716065772051422e-05
+          }
+        ]
+      },
+      "chart_count": 4745,
+      "largest_chart_faces": 6235,
+      "bounded_iterations_per_chart": 200,
+      "uv_foldovers": 0,
+      "curved_interior_vertices": 6283,
+      "maximum_intrinsic_angle_defect_degrees": 2.127819209023226,
+      "nonmanifold_source_edges": [
+        {
+          "edge_m": [
+            [
+              78.0,
+              75.2929558,
+              60.0
+            ],
+            [
+              78.0,
+              76.5601496,
+              59.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              65.0,
+              66.125,
+              77.0
+            ],
+            [
+              65.0,
+              66.625,
+              77.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              67.0,
+              66.125,
+              76.0
+            ],
+            [
+              67.0,
+              66.625,
+              76.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              68.0,
+              65.4375,
+              80.0
+            ],
+            [
+              68.0,
+              65.75,
+              80.0
+            ]
+          ],
+          "incident_faces": 4
+        }
+      ],
+      "nonmanifold_pairs_included_in_metrics": true,
+      "low_angle_continuity_pass": true,
+      "strict_style_ratio_pass": false,
+      "adoption": "未判定。連続UV候補。原寸比率の残差は採用許容値ではない。"
+    },
+    "estuary": {
+      "source_path": "models/estuary-r1.bbmodel",
+      "path": "models/estuary-r2.bbmodel",
+      "source_sha256": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+      "output_sha256": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1",
+      "structural_sha256": "9b197038b303dc8f0f8e649704bf898dacdceb5e5ee1f2c5af0c81ea5e5030c5",
+      "all_fields_except_face_uv_unchanged": true,
+      "geometry_materials_and_root_metadata_unchanged": true,
+      "retained_contact_uv_changed_faces": 0,
+      "changed_uv_faces": 29553,
+      "before": {
+        "all_same_material": {
+          "shared_edges": 46472,
+          "seams_over_0_05px": 18854,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 67260.69044894158,
+          "seam_length_m": 21697.028506783623
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 41921,
+          "seams_over_0_05px": 14688,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 61911.063680138366,
+          "seam_length_m": 16822.67674110498
+        },
+        "angle_le_10": {
+          "shared_edges": 43362,
+          "seams_over_0_05px": 16124,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 63703.58604848326,
+          "seam_length_m": 18610.1038334364
+        },
+        "angle_le_15": {
+          "shared_edges": 43943,
+          "seams_over_0_05px": 16705,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 64418.622788208246,
+          "seam_length_m": 19325.140573161385
+        },
+        "angle_le_30": {
+          "shared_edges": 44598,
+          "seams_over_0_05px": 17359,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 65215.26226471845,
+          "seam_length_m": 20120.779799760494
+        },
+        "largest_low_angle_seam_examples": [
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.4470517316203233,
+            "world_edge_m": [
+              [
+                52.0,
+                59.9365271,
+                28.0
+              ],
+              [
+                53.0,
+                60.3619184,
+                28.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "4106"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "4231"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.0283913762462977,
+            "world_edge_m": [
+              [
+                52.0,
+                60.5887422,
+                35.0
+              ],
+              [
+                53.0,
+                60.966534,
+                35.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "4986"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "5115"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.9407954408336574,
+            "world_edge_m": [
+              [
+                30.0,
+                59.0048576,
+                36.0
+              ],
+              [
+                31.0,
+                58.8546023,
+                37.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "5240"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "5241"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.7696548710838278,
+            "world_edge_m": [
+              [
+                61.0,
+                60.2785722,
+                48.0
+              ],
+              [
+                62.0,
+                60.7839228,
+                48.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "6746"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "6881"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.918667963103085,
+            "world_edge_m": [
+              [
+                63.0,
+                61.2192643,
+                48.0
+              ],
+              [
+                64.0,
+                61.5464075,
+                48.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "6750"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "6885"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.3841694457229536,
+            "world_edge_m": [
+              [
+                64.0,
+                61.0338614,
+                50.0
+              ],
+              [
+                65.0,
+                61.4314683,
+                50.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "7018"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "7149"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.3731992599534377,
+            "world_edge_m": [
+              [
+                63.0,
+                60.2328356,
+                51.0
+              ],
+              [
+                64.0,
+                60.5257599,
+                52.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "7266"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "7267"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 4.174598652060265,
+            "world_edge_m": [
+              [
+                37.0,
+                60.7355346,
+                59.0
+              ],
+              [
+                38.0,
+                61.4770819,
+                60.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "8112"
+              },
+              {
+                "element": "estuary--low-floodplain--top--mud",
+                "face": "8113"
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "all_same_material": {
+          "shared_edges": 46472,
+          "seams_over_0_05px": 3579,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 67260.69044894158,
+          "seam_length_m": 4185.711555575488
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 41921,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 1.4210854715202004e-14,
+          "shared_length_m": 61911.063680138366,
+          "seam_length_m": 0.0
+        },
+        "angle_le_10": {
+          "shared_edges": 43362,
+          "seams_over_0_05px": 955,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 63703.58604848326,
+          "seam_length_m": 1218.232173161713
+        },
+        "angle_le_15": {
+          "shared_edges": 43943,
+          "seams_over_0_05px": 1469,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 64418.622788208246,
+          "seam_length_m": 1854.9155264309904
+        },
+        "angle_le_30": {
+          "shared_edges": 44598,
+          "seams_over_0_05px": 2084,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 65215.26226471845,
+          "seam_length_m": 2609.462848552356
+        },
+        "largest_low_angle_seam_examples": []
+      },
+      "density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.886051131723463,
+        "max_px_per_m": 16.16855244308441,
+        "median_abs_deviation_percent": 0.003810046549179713,
+        "p95_abs_deviation_percent": 0.13382029099893666,
+        "p99_abs_deviation_percent": 0.362122672747068,
+        "max_abs_deviation_percent": 1.053452769277552,
+        "area_weighted_mean_abs_deviation_percent": 0.020601174428350636,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4352",
+            "center_m": [
+              51.333333333333336,
+              59.8943323,
+              29.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.16855244308441,
+              15.999279148135912
+            ],
+            "max_abs_deviation_percent": 1.053452769277552
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4854",
+            "center_m": [
+              50.333333333333336,
+              59.82777496041666,
+              33.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.167842662878403,
+              15.974462022341882
+            ],
+            "max_abs_deviation_percent": 1.0490166429900194
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4982",
+            "center_m": [
+              50.333333333333336,
+              59.835036633333324,
+              34.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.164724793164286,
+              15.973096438423111
+            ],
+            "max_abs_deviation_percent": 1.0295299572767869
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4728",
+            "center_m": [
+              50.333333333333336,
+              59.7691139875,
+              32.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.16260048480211,
+              15.97913662851467
+            ],
+            "max_abs_deviation_percent": 1.0162530300131811
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "5374",
+            "center_m": [
+              51.333333333333336,
+              59.86518731458333,
+              37.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.15826706184812,
+              15.981867316139686
+            ],
+            "max_abs_deviation_percent": 0.9891691365507604
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4477",
+            "center_m": [
+              50.666666666666664,
+              59.68305485624999,
+              30.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.156166861547735,
+              15.996184014559814
+            ],
+            "max_abs_deviation_percent": 0.9760428846733449
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "3978",
+            "center_m": [
+              52.333333333333336,
+              59.83561442916667,
+              26.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.15265960808265,
+              15.994839733582822
+            ],
+            "max_abs_deviation_percent": 0.9541225505165674
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4602",
+            "center_m": [
+              50.333333333333336,
+              59.68208872916667,
+              31.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.15056089245633,
+              15.982954372521153
+            ],
+            "max_abs_deviation_percent": 0.941005577852061
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "5110",
+            "center_m": [
+              50.333333333333336,
+              59.763002318750004,
+              35.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.14807897127817,
+              15.977497505911417
+            ],
+            "max_abs_deviation_percent": 0.925493570488567
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4228",
+            "center_m": [
+              51.333333333333336,
+              59.744851475,
+              28.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.147711570668694,
+              15.990507137960217
+            ],
+            "max_abs_deviation_percent": 0.9231973166793361
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "3728",
+            "center_m": [
+              53.333333333333336,
+              59.86079522916666,
+              24.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.146383873779794,
+              16.001866240007836
+            ],
+            "max_abs_deviation_percent": 0.9148992111237098
+          },
+          {
+            "element": "estuary--low-floodplain--top--mud",
+            "face": "4105",
+            "center_m": [
+              51.666666666666664,
+              59.668189489583334,
+              27.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.142195463137618,
+              15.996783869257412
+            ],
+            "max_abs_deviation_percent": 0.8887216446101132
+          }
+        ]
+      },
+      "before_density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.999539224369412,
+        "max_px_per_m": 16.002806428989263,
+        "median_abs_deviation_percent": 2.3426851569752216e-07,
+        "p95_abs_deviation_percent": 5.442892692109069e-07,
+        "p99_abs_deviation_percent": 6.824687787121418e-07,
+        "max_abs_deviation_percent": 0.017540181182895687,
+        "area_weighted_mean_abs_deviation_percent": 1.924379428106404e-07,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "200",
+            "center_m": [
+              2.0,
+              60.2459569125,
+              18.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.002806428989263,
+              15.99998857713785
+            ],
+            "max_abs_deviation_percent": 0.017540181182895687
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "216",
+            "center_m": [
+              2.0,
+              60.32956385208333,
+              19.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.002805478988712,
+              15.999989526972188
+            ],
+            "max_abs_deviation_percent": 0.017534243679451222
+          },
+          {
+            "element": "estuary--west-mud-shelf--thickness--mud",
+            "face": "125",
+            "center_m": [
+              28.0,
+              60.37805503333334,
+              48.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.000041170716557,
+              15.999539224369412
+            ],
+            "max_abs_deviation_percent": 0.0028798476911728876
+          },
+          {
+            "element": "estuary--west-mud-shelf--thickness--mud",
+            "face": "121",
+            "center_m": [
+              28.0,
+              60.807366839583345,
+              47.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.000038327243388,
+              15.999542067745532
+            ],
+            "max_abs_deviation_percent": 0.0028620765904263656
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "215",
+            "center_m": [
+              2.0,
+              60.37061243541667,
+              19.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.000000786027677,
+              15.999792964646527
+            ],
+            "max_abs_deviation_percent": 0.0012939709592041382
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "231",
+            "center_m": [
+              2.0,
+              60.450129545833335,
+              20.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.000000683617515,
+              15.999793067055425
+            ],
+            "max_abs_deviation_percent": 0.0012933309035956242
+          },
+          {
+            "element": "estuary--west-mud-shelf--thickness--mud",
+            "face": "267",
+            "center_m": [
+              26.0,
+              60.335465275,
+              67.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000004581474588,
+              15.999823155155863
+            ],
+            "max_abs_deviation_percent": 0.0011052802758593216
+          },
+          {
+            "element": "estuary--west-mud-shelf--thickness--mud",
+            "face": "76",
+            "center_m": [
+              27.333333333333332,
+              60.242536585416666,
+              38.0
+            ],
+            "principal_density_px_per_m": [
+              16.00000381689805,
+              15.999838057693154
+            ],
+            "max_abs_deviation_percent": 0.00101213941778866
+          },
+          {
+            "element": "estuary--west-mud-shelf--thickness--mud",
+            "face": "79",
+            "center_m": [
+              27.0,
+              60.42777713958333,
+              38.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.000002256802993,
+              15.999839617772203
+            ],
+            "max_abs_deviation_percent": 0.001002388923732056
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "141",
+            "center_m": [
+              7.333333333333333,
+              59.78479256875,
+              15.0
+            ],
+            "principal_density_px_per_m": [
+              16.000102203346266,
+              15.99999996911663
+            ],
+            "max_abs_deviation_percent": 0.0006387709141630893
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "139",
+            "center_m": [
+              6.666666666666667,
+              59.77220024583334,
+              15.0
+            ],
+            "principal_density_px_per_m": [
+              16.000102172692593,
+              15.999999999770107
+            ],
+            "max_abs_deviation_percent": 0.0006385793287044805
+          },
+          {
+            "element": "estuary--low-floodplain--thickness--mud",
+            "face": "230",
+            "center_m": [
+              2.0,
+              60.4893791,
+              20.666666666666668
+            ],
+            "principal_density_px_per_m": [
+              16.000000171754543,
+              15.999948009098826
+            ],
+            "max_abs_deviation_percent": 0.00032494313233488725
+          }
+        ]
+      },
+      "chart_count": 1841,
+      "largest_chart_faces": 7733,
+      "bounded_iterations_per_chart": 200,
+      "uv_foldovers": 0,
+      "curved_interior_vertices": 3255,
+      "maximum_intrinsic_angle_defect_degrees": 2.0190610800656077,
+      "nonmanifold_source_edges": [],
+      "nonmanifold_pairs_included_in_metrics": true,
+      "low_angle_continuity_pass": true,
+      "strict_style_ratio_pass": false,
+      "adoption": "未判定。連続UV候補。原寸比率の残差は採用許容値ではない。"
+    },
+    "coast": {
+      "source_path": "models/coast-r1.bbmodel",
+      "path": "models/coast-r2.bbmodel",
+      "source_sha256": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+      "output_sha256": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209",
+      "structural_sha256": "222b8780f3bfb53f8499aeb2cb6efb0ca46a4abab0b873f8b80b0dce2a3bcef7",
+      "all_fields_except_face_uv_unchanged": true,
+      "geometry_materials_and_root_metadata_unchanged": true,
+      "retained_contact_uv_changed_faces": 0,
+      "changed_uv_faces": 32854,
+      "before": {
+        "all_same_material": {
+          "shared_edges": 50473,
+          "seams_over_0_05px": 29525,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 87463.91859973504,
+          "seam_length_m": 33497.29318834252
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 30,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 34.5,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 48476,
+          "seams_over_0_05px": 27953,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 84608.42093792558,
+          "seam_length_m": 31845.555754968773
+        },
+        "angle_le_10": {
+          "shared_edges": 48915,
+          "seams_over_0_05px": 28392,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85109.25705777884,
+          "seam_length_m": 32346.39187482202
+        },
+        "angle_le_15": {
+          "shared_edges": 48998,
+          "seams_over_0_05px": 28474,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85204.08984154531,
+          "seam_length_m": 32440.208224152797
+        },
+        "angle_le_30": {
+          "shared_edges": 49023,
+          "seams_over_0_05px": 28499,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85231.28272551336,
+          "seam_length_m": 32467.40110812083
+        },
+        "largest_low_angle_seam_examples": [
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.8567283063665165,
+            "world_edge_m": [
+              [
+                83.0,
+                61.5360105,
+                55.0
+              ],
+              [
+                84.0,
+                61.9884119,
+                56.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--bay-beach--top--sand",
+                "face": "9056"
+              },
+              {
+                "element": "coast--bay-beach--top--sand",
+                "face": "9057"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.032158895417543,
+            "world_edge_m": [
+              [
+                69.0,
+                61.7856027,
+                75.0
+              ],
+              [
+                70.0,
+                62.0414017,
+                75.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--bay-beach--top--sand",
+                "face": "11234"
+              },
+              {
+                "element": "coast--bay-beach--top--sand",
+                "face": "11305"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5879071739817392,
+            "world_edge_m": [
+              [
+                101.0,
+                73.3488235,
+                58.0
+              ],
+              [
+                102.0,
+                73.338877,
+                59.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "848"
+              },
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "849"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5854983925651178,
+            "world_edge_m": [
+              [
+                102.0,
+                73.5736898,
+                61.0
+              ],
+              [
+                103.0,
+                73.5337968,
+                62.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "1002"
+              },
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "1003"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.6016285040241144,
+            "world_edge_m": [
+              [
+                87.0,
+                73.24,
+                72.0
+              ],
+              [
+                88.0,
+                73.409893,
+                73.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "1472"
+              },
+              {
+                "element": "coast--upper-headland--top--stone",
+                "face": "1473"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.572170593154488,
+            "world_edge_m": [
+              [
+                111.0,
+                76.2603731,
+                99.0
+              ],
+              [
+                112.0,
+                75.946026,
+                99.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--inland-receiving-slope--top--grass_block_top",
+                "face": "3960"
+              },
+              {
+                "element": "coast--inland-receiving-slope--top--grass_block_top",
+                "face": "4117"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5976991367434369,
+            "world_edge_m": [
+              [
+                93.0,
+                73.188877,
+                67.0
+              ],
+              [
+                94.0,
+                73.3512834,
+                68.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--upper-soil-pocket--top--dirt",
+                "face": "112"
+              },
+              {
+                "element": "coast--upper-soil-pocket--top--dirt",
+                "face": "113"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 0.5987724161601752,
+            "world_edge_m": [
+              [
+                92.0,
+                73.066631,
+                68.0
+              ],
+              [
+                93.0,
+                73.2290374,
+                69.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "coast--upper-soil-pocket--top--dirt",
+                "face": "124"
+              },
+              {
+                "element": "coast--upper-soil-pocket--top--dirt",
+                "face": "125"
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "all_same_material": {
+          "shared_edges": 50473,
+          "seams_over_0_05px": 1413,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 87463.91859973504,
+          "seam_length_m": 1463.271171200388
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 30,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 34.5,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 48476,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 1.4210854715202004e-14,
+          "shared_length_m": 84608.42093792558,
+          "seam_length_m": 0.0
+        },
+        "angle_le_10": {
+          "shared_edges": 48915,
+          "seams_over_0_05px": 283,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85109.25705777884,
+          "seam_length_m": 316.612799241832
+        },
+        "angle_le_15": {
+          "shared_edges": 48998,
+          "seams_over_0_05px": 363,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85204.08984154531,
+          "seam_length_m": 407.6005911898045
+        },
+        "angle_le_30": {
+          "shared_edges": 49023,
+          "seams_over_0_05px": 387,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 85231.28272551336,
+          "seam_length_m": 433.3790909787017
+        },
+        "largest_low_angle_seam_examples": []
+      },
+      "density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.9202389166987,
+        "max_px_per_m": 16.07683378302864,
+        "median_abs_deviation_percent": 0.0025044048550137976,
+        "p95_abs_deviation_percent": 0.11022817537520158,
+        "p99_abs_deviation_percent": 0.21150958257805216,
+        "max_abs_deviation_percent": 0.49850677063312254,
+        "area_weighted_mean_abs_deviation_percent": 0.01486659026524149,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "coast--inland-receiving-swale--top--grass_block_top",
+            "face": "181",
+            "center_m": [
+              54.666666666666664,
+              64.0008646125,
+              94.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              15.993839446142253,
+              15.9202389166987
+            ],
+            "max_abs_deviation_percent": 0.49850677063312254
+          },
+          {
+            "element": "coast--inland-receiving-swale--top--grass_block_top",
+            "face": "177",
+            "center_m": [
+              52.666666666666664,
+              63.90276159374999,
+              94.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              15.998518621626868,
+              15.922559983743806
+            ],
+            "max_abs_deviation_percent": 0.4840001016012119
+          },
+          {
+            "element": "coast--inland-receiving-swale--top--grass_block_top",
+            "face": "179",
+            "center_m": [
+              53.666666666666664,
+              63.948132066666666,
+              94.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              15.99816828498625,
+              15.922991138165015
+            ],
+            "max_abs_deviation_percent": 0.4813053864686556
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4975",
+            "center_m": [
+              111.66666666666667,
+              77.55998415625,
+              105.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.07683378302864,
+              15.996334477146508
+            ],
+            "max_abs_deviation_percent": 0.4802111439289991
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "5111",
+            "center_m": [
+              111.66666666666667,
+              77.76339583333333,
+              106.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.076790629535633,
+              15.996216880954805
+            ],
+            "max_abs_deviation_percent": 0.4799414345977082
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4839",
+            "center_m": [
+              111.66666666666667,
+              77.34651115416666,
+              104.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.07623264545255,
+              15.996457576498782
+            ],
+            "max_abs_deviation_percent": 0.4764540340784329
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4534",
+            "center_m": [
+              95.33333333333333,
+              78.66824487291667,
+              102.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.076193604581142,
+              15.995831294375567
+            ],
+            "max_abs_deviation_percent": 0.47621002863214024
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4670",
+            "center_m": [
+              95.33333333333333,
+              78.9162524,
+              103.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.07616116429727,
+              15.995787729918177
+            ],
+            "max_abs_deviation_percent": 0.4760072768579482
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "5247",
+            "center_m": [
+              111.66666666666667,
+              77.95656748958334,
+              107.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.07604308075719,
+              15.996119948265271
+            ],
+            "max_abs_deviation_percent": 0.47526925473244663
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4388",
+            "center_m": [
+              95.33333333333333,
+              78.4089403,
+              101.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.075627335847287,
+              15.99589338180787
+            ],
+            "max_abs_deviation_percent": 0.47267084904554224
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4806",
+            "center_m": [
+              95.33333333333333,
+              79.15248136875,
+              104.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.075492914049562,
+              15.995765010723124
+            ],
+            "max_abs_deviation_percent": 0.4718307128097621
+          },
+          {
+            "element": "coast--inland-receiving-slope--top--grass_block_top",
+            "face": "4703",
+            "center_m": [
+              111.66666666666667,
+              77.12320342083333,
+              103.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.07503750331467,
+              15.996584339278037
+            ],
+            "max_abs_deviation_percent": 0.46898439571669837
+          }
+        ]
+      },
+      "before_density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.999950585832533,
+        "max_px_per_m": 16.00027590539789,
+        "median_abs_deviation_percent": 1.8852395200497085e-07,
+        "p95_abs_deviation_percent": 5.961400706411268e-07,
+        "p99_abs_deviation_percent": 1.2235602347976357e-06,
+        "max_abs_deviation_percent": 0.001724408736802907,
+        "area_weighted_mean_abs_deviation_percent": 2.1027323512856036e-07,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "21",
+            "center_m": [
+              58.0,
+              63.103146639583336,
+              89.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.00027590539789,
+              15.999996671723277
+            ],
+            "max_abs_deviation_percent": 0.001724408736802907
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "19",
+            "center_m": [
+              58.0,
+              62.95649077291667,
+              88.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.000275777615663,
+              15.99999679950849
+            ],
+            "max_abs_deviation_percent": 0.0017236100978923474
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "20",
+            "center_m": [
+              58.0,
+              62.88349709583333,
+              88.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000074339112768,
+              15.999999137263998
+            ],
+            "max_abs_deviation_percent": 0.00046461945479858713
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "18",
+            "center_m": [
+              58.333333333333336,
+              62.8479964,
+              88.0
+            ],
+            "principal_density_px_per_m": [
+              16.00007370954862,
+              15.999999766825214
+            ],
+            "max_abs_deviation_percent": 0.0004606846788712815
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "24",
+            "center_m": [
+              43.666666666666664,
+              63.24356371041666,
+              92.0
+            ],
+            "principal_density_px_per_m": [
+              16.000051698513204,
+              15.999999776233128
+            ],
+            "max_abs_deviation_percent": 0.0003231157075234137
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "25",
+            "center_m": [
+              44.333333333333336,
+              63.17140256041666,
+              92.0
+            ],
+            "principal_density_px_per_m": [
+              16.000051570353236,
+              15.99999990439268
+            ],
+            "max_abs_deviation_percent": 0.00032231470772359216
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "17",
+            "center_m": [
+              59.0,
+              62.78028014166667,
+              87.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000000557012445,
+              15.999950585832533
+            ],
+            "max_abs_deviation_percent": 0.000308838546669854
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "16",
+            "center_m": [
+              59.333333333333336,
+              62.747110424999995,
+              87.0
+            ],
+            "principal_density_px_per_m": [
+              16.00000016748814,
+              15.999950975355631
+            ],
+            "max_abs_deviation_percent": 0.00030640402730597316
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "11",
+            "center_m": [
+              56.0,
+              61.231108210416664,
+              81.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000000333590165,
+              15.999951938274855
+            ],
+            "max_abs_deviation_percent": 0.0003003857821592959
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "9",
+            "center_m": [
+              56.0,
+              61.148943283333345,
+              80.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.000000073801637,
+              15.999952198062621
+            ],
+            "max_abs_deviation_percent": 0.0002987621086192327
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "31",
+            "center_m": [
+              50.333333333333336,
+              63.43862369375,
+              93.0
+            ],
+            "principal_density_px_per_m": [
+              16.000000012149005,
+              15.999966170113439
+            ],
+            "max_abs_deviation_percent": 0.0002114367910088788
+          },
+          {
+            "element": "coast--back-beach-hollow--thickness--dirt",
+            "face": "30",
+            "center_m": [
+              49.666666666666664,
+              63.418544660416664,
+              93.0
+            ],
+            "principal_density_px_per_m": [
+              16.000000005402008,
+              15.999966176860406
+            ],
+            "max_abs_deviation_percent": 0.00021139462246244634
+          }
+        ]
+      },
+      "chart_count": 663,
+      "largest_chart_faces": 11547,
+      "bounded_iterations_per_chart": 200,
+      "uv_foldovers": 0,
+      "curved_interior_vertices": 7545,
+      "maximum_intrinsic_angle_defect_degrees": 0.33708841945019397,
+      "nonmanifold_source_edges": [
+        {
+          "edge_m": [
+            [
+              86.0,
+              63.842,
+              36.0
+            ],
+            [
+              86.0,
+              64.992,
+              36.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              89.0,
+              64.082,
+              38.0
+            ],
+            [
+              89.0,
+              65.232,
+              38.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              94.0,
+              70.325,
+              40.0
+            ],
+            [
+              94.0,
+              71.475,
+              40.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              97.0,
+              70.525,
+              41.0
+            ],
+            [
+              97.0,
+              71.675,
+              41.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              101.0,
+              70.5,
+              42.0
+            ],
+            [
+              101.0,
+              71.65,
+              42.0
+            ]
+          ],
+          "incident_faces": 4
+        }
+      ],
+      "nonmanifold_pairs_included_in_metrics": true,
+      "low_angle_continuity_pass": true,
+      "strict_style_ratio_pass": false,
+      "adoption": "未判定。連続UV候補。原寸比率の残差は採用許容値ではない。"
+    },
+    "volcano": {
+      "source_path": "models/volcano-r1.bbmodel",
+      "path": "models/volcano-r2.bbmodel",
+      "source_sha256": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+      "output_sha256": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5",
+      "structural_sha256": "7d8d8c3d3550a166152b12203cf48ec996c4a9b04f1f2755ec3baa3bac4d5b84",
+      "all_fields_except_face_uv_unchanged": true,
+      "geometry_materials_and_root_metadata_unchanged": true,
+      "retained_contact_uv_changed_faces": 0,
+      "changed_uv_faces": 31020,
+      "before": {
+        "all_same_material": {
+          "shared_edges": 48539,
+          "seams_over_0_05px": 21501,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 78968.91465795304,
+          "seam_length_m": 25657.284846939117
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 26,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 21.100000000000023,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 43027,
+          "seams_over_0_05px": 16550,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 72426.32506005956,
+          "seam_length_m": 19598.333621085327
+        },
+        "angle_le_10": {
+          "shared_edges": 44448,
+          "seams_over_0_05px": 17969,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 74276.89856239088,
+          "seam_length_m": 21446.87814386615
+        },
+        "angle_le_15": {
+          "shared_edges": 45091,
+          "seams_over_0_05px": 18611,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 75120.56852813932,
+          "seam_length_m": 22289.54766582715
+        },
+        "angle_le_30": {
+          "shared_edges": 46100,
+          "seams_over_0_05px": 19616,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 76411.97302047405,
+          "seam_length_m": 23576.947578725598
+        },
+        "largest_low_angle_seam_examples": [
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.5505267131256377,
+            "world_edge_m": [
+              [
+                61.0,
+                65.0575359,
+                13.0
+              ],
+              [
+                62.0,
+                65.6299833,
+                14.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "8"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "9"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.4894304450730704,
+            "world_edge_m": [
+              [
+                62.0,
+                65.6299833,
+                14.0
+              ],
+              [
+                63.0,
+                66.0756824,
+                15.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "20"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "21"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 2.3545146118947553,
+            "world_edge_m": [
+              [
+                63.0,
+                66.0756824,
+                15.0
+              ],
+              [
+                64.0,
+                66.5224814,
+                16.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "40"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "41"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 1.4265216296595684,
+            "world_edge_m": [
+              [
+                64.0,
+                65.2451318,
+                15.0
+              ],
+              [
+                64.0,
+                66.5224814,
+                16.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "41"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "42"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 2.9331672267996525,
+            "world_edge_m": [
+              [
+                64.0,
+                65.2451318,
+                15.0
+              ],
+              [
+                65.0,
+                65.742276,
+                16.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "42"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "43"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.0014371590524056,
+            "world_edge_m": [
+              [
+                57.0,
+                65.0694388,
+                16.0
+              ],
+              [
+                57.0,
+                66.2992624,
+                17.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "49"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "50"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 3.8345025791645653,
+            "world_edge_m": [
+              [
+                65.0,
+                65.742276,
+                16.0
+              ],
+              [
+                66.0,
+                66.1707147,
+                17.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "66"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "67"
+              }
+            ]
+          },
+          {
+            "phase_jump_px": 8.0,
+            "angle_degrees": 2.783917467635708,
+            "world_edge_m": [
+              [
+                66.0,
+                66.1707147,
+                17.0
+              ],
+              [
+                67.0,
+                65.3729694,
+                17.0
+              ]
+            ],
+            "faces": [
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "68"
+              },
+              {
+                "element": "volcano--low-terminal-lobe--top--basalt_top",
+                "face": "97"
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "all_same_material": {
+          "shared_edges": 48539,
+          "seams_over_0_05px": 4750,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 78968.91465795304,
+          "seam_length_m": 5798.8747033780455
+        },
+        "retained_contact_internal": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "retained_contact_interface": {
+          "shared_edges": 0,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 0.0,
+          "shared_length_m": 0.0,
+          "seam_length_m": 0.0
+        },
+        "nonmanifold_same_material": {
+          "shared_edges": 26,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 4.000000011217253e-07,
+          "shared_length_m": 21.100000000000023,
+          "seam_length_m": 0.0
+        },
+        "angle_le_5": {
+          "shared_edges": 43027,
+          "seams_over_0_05px": 0,
+          "max_phase_jump_px": 1.4210854715202004e-14,
+          "shared_length_m": 72426.32506005956,
+          "seam_length_m": 0.0
+        },
+        "angle_le_10": {
+          "shared_edges": 44448,
+          "seams_over_0_05px": 1241,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 74276.89856239088,
+          "seam_length_m": 1616.183342798859
+        },
+        "angle_le_15": {
+          "shared_edges": 45091,
+          "seams_over_0_05px": 1858,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 75120.56852813932,
+          "seam_length_m": 2430.383988673527
+        },
+        "angle_le_30": {
+          "shared_edges": 46100,
+          "seams_over_0_05px": 2862,
+          "max_phase_jump_px": 8.0,
+          "shared_length_m": 76411.97302047405,
+          "seam_length_m": 3715.5272474020658
+        },
+        "largest_low_angle_seam_examples": []
+      },
+      "density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.925976347415498,
+        "max_px_per_m": 16.065960987068383,
+        "median_abs_deviation_percent": 0.00029913867796160787,
+        "p95_abs_deviation_percent": 0.011143647507763643,
+        "p99_abs_deviation_percent": 0.037114441522927324,
+        "max_abs_deviation_percent": 0.4626478286531399,
+        "area_weighted_mean_abs_deviation_percent": 0.001925765228906814,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "332",
+            "center_m": [
+              91.33333333333333,
+              68.97306969791667,
+              34.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.04278710279295,
+              15.925976347415498
+            ],
+            "max_abs_deviation_percent": 0.4626478286531399
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "367",
+            "center_m": [
+              90.66666666666667,
+              69.20358333333334,
+              35.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.00044738703985,
+              15.929635115757966
+            ],
+            "max_abs_deviation_percent": 0.43978052651271193
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "369",
+            "center_m": [
+              91.66666666666667,
+              69.03822169791667,
+              35.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.065960987068383,
+              15.962697825155024
+            ],
+            "max_abs_deviation_percent": 0.41225616917739405
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "331",
+            "center_m": [
+              90.66666666666667,
+              69.06633876041667,
+              34.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.057105343816513,
+              15.959094497727012
+            ],
+            "max_abs_deviation_percent": 0.35690839885320624
+          },
+          {
+            "element": "volcano--east-ash-basin--top--tuff",
+            "face": "36",
+            "center_m": [
+              103.33333333333333,
+              66.46507247500001,
+              56.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.028225758037788,
+              15.944116877135924
+            ],
+            "max_abs_deviation_percent": 0.34926951790047456
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "405",
+            "center_m": [
+              91.66666666666667,
+              69.15661355416667,
+              36.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.055517905821798,
+              15.995314438677328
+            ],
+            "max_abs_deviation_percent": 0.34698691138623783
+          },
+          {
+            "element": "volcano--east-ash-basin--top--tuff",
+            "face": "37",
+            "center_m": [
+              103.66666666666667,
+              66.56166525833333,
+              56.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.052136960465372,
+              15.994081152620947
+            ],
+            "max_abs_deviation_percent": 0.3258560029085755
+          },
+          {
+            "element": "volcano--east-ash-basin--top--tuff",
+            "face": "35",
+            "center_m": [
+              102.66666666666667,
+              66.44202052291666,
+              56.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              16.05115195709421,
+              15.979034918235737
+            ],
+            "max_abs_deviation_percent": 0.3196997318388073
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "298",
+            "center_m": [
+              90.33333333333333,
+              68.97007766875,
+              33.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.045952061009952,
+              15.993210015047461
+            ],
+            "max_abs_deviation_percent": 0.2872003813122026
+          },
+          {
+            "element": "volcano--east-old-lobe--top--basalt_top",
+            "face": "330",
+            "center_m": [
+              90.33333333333333,
+              69.1738712125,
+              34.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.021114166944102,
+              15.955232472536986
+            ],
+            "max_abs_deviation_percent": 0.2797970466438371
+          },
+          {
+            "element": "volcano--east-ash-basin--top--tuff",
+            "face": "59",
+            "center_m": [
+              102.66666666666667,
+              66.35200430625,
+              57.333333333333336
+            ],
+            "principal_density_px_per_m": [
+              15.983695355202084,
+              15.958276724199997
+            ],
+            "max_abs_deviation_percent": 0.26077047375001605
+          },
+          {
+            "element": "volcano--east-ash-basin--top--tuff",
+            "face": "14",
+            "center_m": [
+              102.33333333333333,
+              66.54296082708333,
+              55.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.040210884434103,
+              15.9880819217178
+            ],
+            "max_abs_deviation_percent": 0.25131802771314327
+          }
+        ]
+      },
+      "before_density": {
+        "target_px_per_m": 16,
+        "min_px_per_m": 15.999184047498009,
+        "max_px_per_m": 16.009791412241416,
+        "median_abs_deviation_percent": 2.176158364619596e-07,
+        "p95_abs_deviation_percent": 5.951026560424566e-07,
+        "p99_abs_deviation_percent": 8.653361205368522e-07,
+        "max_abs_deviation_percent": 0.061196326508849985,
+        "area_weighted_mean_abs_deviation_percent": 2.1828379530966108e-07,
+        "exact_16px_per_m": false,
+        "worst_density_faces": [
+          {
+            "element": "volcano--older-substrate--thickness--basalt_side",
+            "face": "850",
+            "center_m": [
+              64.33333333333333,
+              64.31085772708333,
+              14.0
+            ],
+            "principal_density_px_per_m": [
+              16.009791412241416,
+              15.999243496921556
+            ],
+            "max_abs_deviation_percent": 0.061196326508849985
+          },
+          {
+            "element": "volcano--older-substrate--thickness--basalt_side",
+            "face": "849",
+            "center_m": [
+              63.666666666666664,
+              64.1026600875,
+              14.0
+            ],
+            "principal_density_px_per_m": [
+              16.00903554041521,
+              15.999998906411527
+            ],
+            "max_abs_deviation_percent": 0.056472127595053045
+          },
+          {
+            "element": "volcano--low-terminal-lobe--thickness--basalt_side",
+            "face": "15",
+            "center_m": [
+              70.0,
+              64.42823899583334,
+              18.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.000000374031814,
+              15.999184047498009
+            ],
+            "max_abs_deviation_percent": 0.005099703137445566
+          },
+          {
+            "element": "volcano--older-substrate--thickness--basalt_side",
+            "face": "926",
+            "center_m": [
+              69.66666666666667,
+              64.40659205208334,
+              18.0
+            ],
+            "principal_density_px_per_m": [
+              16.00000009958593,
+              15.99918432193002
+            ],
+            "max_abs_deviation_percent": 0.005097987937374704
+          },
+          {
+            "element": "volcano--central-ash-hollow--thickness--tuff",
+            "face": "24",
+            "center_m": [
+              54.0,
+              66.15456209583334,
+              66.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.000000147281863,
+              15.999681089404046
+            ],
+            "max_abs_deviation_percent": 0.001993191224713975
+          },
+          {
+            "element": "volcano--central-ash-hollow--thickness--tuff",
+            "face": "29",
+            "center_m": [
+              54.0,
+              66.18316185833334,
+              67.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000000145910654,
+              15.999681090775082
+            ],
+            "max_abs_deviation_percent": 0.001993182655735115
+          },
+          {
+            "element": "volcano--west-old-lobe--thickness--basalt_side",
+            "face": "280",
+            "center_m": [
+              43.0,
+              67.42932855625001,
+              100.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000000019081934,
+              15.999964541530574
+            ],
+            "max_abs_deviation_percent": 0.0002216154339151899
+          },
+          {
+            "element": "volcano--west-old-lobe--thickness--basalt_side",
+            "face": "276",
+            "center_m": [
+              43.0,
+              67.41374516458335,
+              99.66666666666667
+            ],
+            "principal_density_px_per_m": [
+              16.00000000008796,
+              15.999964560524505
+            ],
+            "max_abs_deviation_percent": 0.00022149672184168523
+          },
+          {
+            "element": "volcano--west-old-lobe--thickness--basalt_side",
+            "face": "77",
+            "center_m": [
+              55.0,
+              66.07684735208333,
+              64.33333333333333
+            ],
+            "principal_density_px_per_m": [
+              16.000000013835198,
+              15.999965608878265
+            ],
+            "max_abs_deviation_percent": 0.00021494451084569377
+          },
+          {
+            "element": "volcano--west-old-lobe--thickness--basalt_side",
+            "face": "70",
+            "center_m": [
+              55.0,
+              66.06113609583333,
+              63.666666666666664
+            ],
+            "principal_density_px_per_m": [
+              16.000000000144073,
+              15.99996562256936
+            ],
+            "max_abs_deviation_percent": 0.00021485894150519158
+          },
+          {
+            "element": "volcano--east-old-lobe--thickness--basalt_side",
+            "face": "1",
+            "center_m": [
+              85.0,
+              64.97100446458334,
+              23.333333333333332
+            ],
+            "principal_density_px_per_m": [
+              16.00003253918684,
+              15.999999987580708
+            ],
+            "max_abs_deviation_percent": 0.00020336991775060653
+          },
+          {
+            "element": "volcano--older-substrate--thickness--basalt_side",
+            "face": "1013",
+            "center_m": [
+              84.66666666666667,
+              64.94969037708334,
+              23.0
+            ],
+            "principal_density_px_per_m": [
+              16.000032533109188,
+              15.999999993658356
+            ],
+            "max_abs_deviation_percent": 0.00020333193242461078
+          }
+        ]
+      },
+      "chart_count": 2610,
+      "largest_chart_faces": 15765,
+      "bounded_iterations_per_chart": 200,
+      "uv_foldovers": 0,
+      "curved_interior_vertices": 3431,
+      "maximum_intrinsic_angle_defect_degrees": 1.5063817485390387,
+      "nonmanifold_source_edges": [
+        {
+          "edge_m": [
+            [
+              62.0,
+              67.5145035,
+              24.0
+            ],
+            [
+              62.0,
+              68.2645035,
+              24.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              62.0,
+              67.9878828,
+              32.0
+            ],
+            [
+              62.0,
+              68.7378828,
+              32.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              63.0,
+              68.1338,
+              35.0
+            ],
+            [
+              63.0,
+              68.8838,
+              35.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              63.0,
+              68.2679379,
+              40.0
+            ],
+            [
+              63.0,
+              69.0179379,
+              40.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              62.0,
+              68.3531931,
+              42.0
+            ],
+            [
+              62.0,
+              69.1031931,
+              42.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              61.0,
+              68.4384483,
+              44.0
+            ],
+            [
+              61.0,
+              69.1884483,
+              44.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              82.0,
+              68.54275,
+              36.0
+            ],
+            [
+              82.0,
+              69.44275,
+              36.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              79.0,
+              68.8373864,
+              40.0
+            ],
+            [
+              79.0,
+              69.7373864,
+              40.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              74.0,
+              70.0778409,
+              60.0
+            ],
+            [
+              74.0,
+              70.9778409,
+              60.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              71.0,
+              70.2853182,
+              65.0
+            ],
+            [
+              71.0,
+              71.1853182,
+              65.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              67.0,
+              70.6121364,
+              85.0
+            ],
+            [
+              67.0,
+              71.5121364,
+              85.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              64.0,
+              70.6486818,
+              93.0
+            ],
+            [
+              64.0,
+              71.5486818,
+              93.0
+            ]
+          ],
+          "incident_faces": 4
+        },
+        {
+          "edge_m": [
+            [
+              29.0,
+              71.591161,
+              91.0
+            ],
+            [
+              29.0,
+              72.241161,
+              91.0
+            ]
+          ],
+          "incident_faces": 4
+        }
+      ],
+      "nonmanifold_pairs_included_in_metrics": true,
+      "low_angle_continuity_pass": true,
+      "strict_style_ratio_pass": false,
+      "adoption": "未判定。連続UV候補。原寸比率の残差は採用許容値ではない。"
+    }
+  },
+  "tool_sha256": "6573b93994ef89f8ee3cbb38a6a903801f7d2d86f3b1bdd58308dce35729022d"
+}

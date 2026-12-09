@@ -1,0 +1,611 @@
+{
+  "version": "P01-R1-20261210",
+  "site": "coast",
+  "world_domain_m": [
+    112,
+    128
+  ],
+  "world_origin_m": [
+    56.0,
+    60.0,
+    64.0
+  ],
+  "still_water_reference_y_m": 60.0,
+  "pixels_per_m": 16,
+  "status": "design candidate; Minecraft / collision performance / adoption not tested",
+  "source_design": {
+    "title_ja": "湾入する砂浜と層の岬 — 緩い被覆と硬い岩端を分ける",
+    "process_scope": "fixed beach / bedrock / rockfall blocks; no waves, tide animation, weather, or growth",
+    "shoreline_xz": [
+      [
+        0,
+        28
+      ],
+      [
+        16,
+        35
+      ],
+      [
+        31,
+        53
+      ],
+      [
+        46,
+        65
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        75,
+        50
+      ],
+      [
+        86,
+        34
+      ],
+      [
+        96,
+        20
+      ],
+      [
+        112,
+        25
+      ]
+    ],
+    "polygons": {
+      "upper-headland": [
+        [
+          88,
+          41
+        ],
+        [
+          98,
+          37
+        ],
+        [
+          108,
+          43
+        ],
+        [
+          112,
+          54
+        ],
+        [
+          112,
+          82
+        ],
+        [
+          101,
+          87
+        ],
+        [
+          87,
+          76
+        ],
+        [
+          82,
+          63
+        ],
+        [
+          85,
+          55
+        ]
+      ],
+      "middle-bedding-ledge": [
+        [
+          83,
+          31
+        ],
+        [
+          94,
+          25
+        ],
+        [
+          103,
+          29
+        ],
+        [
+          108,
+          37
+        ],
+        [
+          109,
+          47
+        ],
+        [
+          99,
+          51
+        ],
+        [
+          90,
+          49
+        ],
+        [
+          86,
+          43
+        ],
+        [
+          78,
+          43
+        ],
+        [
+          77,
+          37
+        ]
+      ],
+      "lower-wave-platform": [
+        [
+          77,
+          27
+        ],
+        [
+          85,
+          22
+        ],
+        [
+          95,
+          18
+        ],
+        [
+          104,
+          22
+        ],
+        [
+          107,
+          29
+        ],
+        [
+          103,
+          33
+        ],
+        [
+          93,
+          31
+        ],
+        [
+          86,
+          35
+        ],
+        [
+          77,
+          34
+        ],
+        [
+          72,
+          31
+        ]
+      ],
+      "left-rock-nose": [
+        [
+          0,
+          24
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          17,
+          34
+        ],
+        [
+          19,
+          43
+        ],
+        [
+          13,
+          51
+        ],
+        [
+          4,
+          54
+        ],
+        [
+          0,
+          48
+        ]
+      ],
+      "upper-soil-pocket": [
+        [
+          88,
+          63
+        ],
+        [
+          91,
+          60
+        ],
+        [
+          96,
+          62
+        ],
+        [
+          98,
+          66
+        ],
+        [
+          95,
+          70
+        ],
+        [
+          90,
+          69
+        ]
+      ],
+      "back-beach-hollow": [
+        [
+          33,
+          77
+        ],
+        [
+          43,
+          73
+        ],
+        [
+          53,
+          77
+        ],
+        [
+          60,
+          86
+        ],
+        [
+          55,
+          94
+        ],
+        [
+          43,
+          92
+        ],
+        [
+          36,
+          85
+        ]
+      ],
+      "outer-stump": [
+        [
+          95,
+          11
+        ],
+        [
+          99,
+          9
+        ],
+        [
+          103,
+          12
+        ],
+        [
+          104,
+          16
+        ],
+        [
+          100,
+          19
+        ],
+        [
+          96,
+          17
+        ]
+      ]
+    },
+    "fractures": [
+      {
+        "name": "headland-open-joint",
+        "line_xz": [
+          [
+            94,
+            43
+          ],
+          [
+            93,
+            51
+          ],
+          [
+            95,
+            60
+          ],
+          [
+            94,
+            70
+          ]
+        ],
+        "width_m": 1.15,
+        "depth_m": 2.2
+      },
+      {
+        "name": "middle-ledged-joint",
+        "line_xz": [
+          [
+            83,
+            34
+          ],
+          [
+            89,
+            38
+          ],
+          [
+            97,
+            41
+          ],
+          [
+            105,
+            43
+          ]
+        ],
+        "width_m": 0.85,
+        "depth_m": 1.15
+      }
+    ],
+    "talus": [
+      {
+        "name": "fallen-block-01",
+        "polygon": [
+          [
+            75,
+            41
+          ],
+          [
+            78,
+            40
+          ],
+          [
+            80,
+            42
+          ],
+          [
+            79,
+            45
+          ],
+          [
+            76,
+            45
+          ]
+        ],
+        "height_m": 1.7
+      },
+      {
+        "name": "fallen-block-02",
+        "polygon": [
+          [
+            80,
+            29
+          ],
+          [
+            82,
+            28
+          ],
+          [
+            84,
+            30
+          ],
+          [
+            84,
+            32
+          ],
+          [
+            81,
+            33
+          ]
+        ],
+        "height_m": 1.15
+      },
+      {
+        "name": "fallen-block-03",
+        "polygon": [
+          [
+            73,
+            36
+          ],
+          [
+            75,
+            35
+          ],
+          [
+            77,
+            37
+          ],
+          [
+            76,
+            39
+          ],
+          [
+            74,
+            39
+          ]
+        ],
+        "height_m": 0.8
+      },
+      {
+        "name": "fallen-block-04",
+        "polygon": [
+          [
+            86,
+            23
+          ],
+          [
+            88,
+            22
+          ],
+          [
+            90,
+            23
+          ],
+          [
+            90,
+            25
+          ],
+          [
+            87,
+            26
+          ]
+        ],
+        "height_m": 1.4
+      },
+      {
+        "name": "fallen-block-05",
+        "polygon": [
+          [
+            14,
+            27
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            15,
+            30
+          ]
+        ],
+        "height_m": 1.0
+      }
+    ],
+    "regions": [
+      [
+        "bay-beach",
+        "A concave gently rising sand beach; the shoreline is an elevation intersection, not a rectangle.",
+        "REF-08 / REF-11"
+      ],
+      [
+        "inland-low-divide",
+        "A rebuilt oblique low divide continues behind the beach, beside a receiving swale.",
+        "REF-08"
+      ],
+      [
+        "inland-receiving-swale",
+        "A real low ground connection from the back-beach hollow inland.",
+        "REF-08"
+      ],
+      [
+        "upper-headland",
+        "Thick inclined upper bed tied into inland ridge and broken by a true joint.",
+        "REF-02 / REF-04"
+      ],
+      [
+        "middle-bedding-ledge",
+        "A separately bounded lower bed with unequal run lengths and thickness.",
+        "REF-02 / REF-04"
+      ],
+      [
+        "lower-wave-platform",
+        "A low hard platform near still water with detached blocks and narrow sediment recesses.",
+        "REF-08"
+      ],
+      [
+        "left-rock-nose",
+        "A second smaller rock end closes the opposite side of the bay.",
+        "REF-08"
+      ],
+      [
+        "upper-soil-pocket",
+        "A recessed top retains soil without fading every rock boundary.",
+        "REF-03"
+      ],
+      [
+        "back-beach-hollow",
+        "A low receiving hollow behind the beach rather than a parallel painted stripe.",
+        "REF-08"
+      ],
+      [
+        "outer-stump",
+        "Separate rock remnant with real thickness, connected below the water reference.",
+        "REF-08"
+      ]
+    ]
+  },
+  "material_policy": "Native Minecraft tiles at 16 px/m; no resolution increase; tiny grains are texture.",
+  "geometry_rule": "One rebuilt surface; layer thickness / open cracks / support are geometry. No stacked duplicate ground skin.",
+  "scope_exclusions": [
+    "moving water",
+    "weather",
+    "flowing lava",
+    "plant growth"
+  ],
+  "bounds_y_m": [
+    54.020000000015344,
+    82.94679844110642
+  ],
+  "regions_cells": {
+    "back-beach-hollow": 361,
+    "bay-beach": 5820,
+    "cliff-toe-coarse-deposit": 234,
+    "fallen-block-01": 17,
+    "fallen-block-02": 12,
+    "fallen-block-03": 10,
+    "fallen-block-04": 11,
+    "fallen-block-05": 11,
+    "headland-open-joint": 22,
+    "inland-low-divide": 750,
+    "inland-receiving-slope": 4187,
+    "inland-receiving-swale": 793,
+    "left-rock-nose": 403,
+    "lower-wave-platform": 214,
+    "middle-bedding-ledge": 330,
+    "middle-ledged-joint": 24,
+    "outer-stump": 60,
+    "upper-headland": 1008,
+    "upper-soil-pocket": 69
+  },
+  "mesh_groups": [
+    "coast--bay-beach--top--sand",
+    "coast--bay-beach--thickness--sand",
+    "coast--outer-stump--top--stone",
+    "coast--outer-stump--thickness--stone",
+    "coast--lower-wave-platform--top--stone",
+    "coast--lower-wave-platform--thickness--stone",
+    "coast--fallen-block-04--top--andesite",
+    "coast--fallen-block-04--thickness--andesite",
+    "coast--left-rock-nose--top--andesite",
+    "coast--left-rock-nose--thickness--andesite",
+    "coast--middle-bedding-ledge--top--andesite",
+    "coast--middle-bedding-ledge--thickness--andesite",
+    "coast--fallen-block-05--top--andesite",
+    "coast--fallen-block-05--thickness--andesite",
+    "coast--fallen-block-02--top--andesite",
+    "coast--fallen-block-02--thickness--andesite",
+    "coast--cliff-toe-coarse-deposit--top--gravel",
+    "coast--cliff-toe-coarse-deposit--thickness--gravel",
+    "coast--middle-ledged-joint--top--andesite",
+    "coast--middle-ledged-joint--thickness--andesite",
+    "coast--fallen-block-03--top--andesite",
+    "coast--fallen-block-03--thickness--andesite",
+    "coast--upper-headland--top--stone",
+    "coast--upper-headland--thickness--stone",
+    "coast--middle-ledged-joint--top--stone",
+    "coast--middle-ledged-joint--thickness--stone",
+    "coast--fallen-block-01--top--andesite",
+    "coast--fallen-block-01--thickness--andesite",
+    "coast--headland-open-joint--top--stone",
+    "coast--headland-open-joint--thickness--stone",
+    "coast--bay-beach--top--coarse_dirt",
+    "coast--bay-beach--thickness--dirt",
+    "coast--inland-receiving-slope--top--coarse_dirt",
+    "coast--inland-receiving-slope--thickness--dirt",
+    "coast--inland-receiving-slope--top--grass_block_top",
+    "coast--upper-soil-pocket--top--dirt",
+    "coast--upper-soil-pocket--thickness--dirt",
+    "coast--back-beach-hollow--top--coarse_dirt",
+    "coast--back-beach-hollow--thickness--dirt",
+    "coast--inland-low-divide--top--grass_block_top",
+    "coast--inland-low-divide--thickness--dirt",
+    "coast--inland-receiving-swale--top--grass_block_top",
+    "coast--inland-receiving-swale--thickness--dirt",
+    "coast--inland-receiving-swale--top--coarse_dirt"
+  ],
+  "validation": {
+    "finite_corners": true,
+    "surface_cells": 14336,
+    "named_groups": 44,
+    "faces": 34493
+  }
+}

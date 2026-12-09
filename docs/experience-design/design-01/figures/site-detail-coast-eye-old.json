@@ -1,0 +1,48 @@
+{
+  "eye_m": [
+    70.5,
+    62.5304735625,
+    64.5
+  ],
+  "target_m": [
+    91.0,
+    68.96404471281527,
+    52.0
+  ],
+  "horizontal_fov_degrees": 70,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 61736,
+  "geometry_and_uv_buffer_sha256": "f18a8e8d9e393cd14f8fb7577298ca75fbdd01f608ea4cb30b8146e94c2b3794",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/coast-new.bbmodel": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "bd703bd9ee0217966ea82f427773945e23f4c26491fe93ff140102d3b32b5427",
+  "image": "site-detail-coast-eye-old.jpg",
+  "view": "eye",
+  "comparison_side": "old",
+  "site": "coast",
+  "matched_pair_camera": true,
+  "stand_clearances_m": [
+    1.6199999999999974,
+    1.710298137499997
+  ],
+  "water_reference": "same static opaque Y=60m plane; no water design change"
+}

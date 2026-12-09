@@ -1,0 +1,48 @@
+{
+  "eye_m": [
+    65.5,
+    62.509130281249995,
+    89.5
+  ],
+  "target_m": [
+    64.96913477098815,
+    60.40913028124999,
+    88.53657791771924
+  ],
+  "horizontal_fov_degrees": 70,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 61736,
+  "geometry_and_uv_buffer_sha256": "bd33f72f16df748acaf7d70403ad33d414ab31297fd910a4798d68960e8b716e",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "bbb7604c86ace759d4fcbf786ac49dc66bb0ed1c1b01b9120c41e15bfec27c72",
+  "image": "site-detail-estuary-foot-old.jpg",
+  "view": "foot",
+  "comparison_side": "old",
+  "site": "estuary",
+  "matched_pair_camera": true,
+  "stand_clearances_m": [
+    1.6199999999999974,
+    1.6548699874999926
+  ],
+  "water_reference": "same static opaque Y=60m plane; no water design change"
+}

@@ -1,0 +1,434 @@
+{
+  "version": "P01-R2-20261210",
+  "starting_commit": "0dd5b28df4de311a0827138527cef2e1ef78d4bd",
+  "checked_at_jst": "2026-12-10T04:29:58.200148+09:00",
+  "method": "Full parsed JSON equality after removing only face.uv; original Git blob identity; donor hashes.",
+  "models": [
+    {
+      "site": "futaiwa",
+      "before": "models/futaiwa-r1.bbmodel",
+      "after": "models/futaiwa-r2.bbmodel",
+      "before_sha256": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+      "after_sha256": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+      "all_fields_except_uv_exactly_equal": true,
+      "original_is_baseline_git_blob": true,
+      "inherited_r1_validation_hash_matches": true,
+      "uv_changed_faces": 32250,
+      "geometry_and_material_change_count": 0
+    },
+    {
+      "site": "estuary",
+      "before": "models/estuary-r1.bbmodel",
+      "after": "models/estuary-r2.bbmodel",
+      "before_sha256": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+      "after_sha256": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1",
+      "all_fields_except_uv_exactly_equal": true,
+      "original_is_baseline_git_blob": true,
+      "inherited_r1_validation_hash_matches": true,
+      "uv_changed_faces": 29553,
+      "geometry_and_material_change_count": 0
+    },
+    {
+      "site": "coast",
+      "before": "models/coast-r1.bbmodel",
+      "after": "models/coast-r2.bbmodel",
+      "before_sha256": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+      "after_sha256": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209",
+      "all_fields_except_uv_exactly_equal": true,
+      "original_is_baseline_git_blob": true,
+      "inherited_r1_validation_hash_matches": true,
+      "uv_changed_faces": 32854,
+      "geometry_and_material_change_count": 0
+    },
+    {
+      "site": "volcano",
+      "before": "models/volcano-r1.bbmodel",
+      "after": "models/volcano-r2.bbmodel",
+      "before_sha256": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+      "after_sha256": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5",
+      "all_fields_except_uv_exactly_equal": true,
+      "original_is_baseline_git_blob": true,
+      "inherited_r1_validation_hash_matches": true,
+      "uv_changed_faces": 31020,
+      "geometry_and_material_change_count": 0
+    }
+  ],
+  "preserved_material_assets": [
+    {
+      "path": "docs/experience-design/design-01/models/cycle-gravel-backfilled.bbmodel",
+      "sha256": "06bf1475a85757feb60820e8aa9664a6f0b5d46b6dbe9b4ab99435fcb9cd8372",
+      "baseline_blob": "97f4f0105a845583db2200968a90fb548c0665ef",
+      "current_blob": "97f4f0105a845583db2200968a90fb548c0665ef",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-gravel-before.bbmodel",
+      "sha256": "a96a79f9e1bd2f0c1e6cafeed103679a9a1484165f9598d35928975c99cfbc9e",
+      "baseline_blob": "cc10f95db1d6ced8d833423c060180cce893881a",
+      "current_blob": "cc10f95db1d6ced8d833423c060180cce893881a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-gravel-collected.bbmodel",
+      "sha256": "3d11e45b0b01205e666d33e2677fd2fded0e9d2d1fa40172c739b14a123cea41",
+      "baseline_blob": "f9af2b5867c2e6be9097cbc878df99e53f3e31ec",
+      "current_blob": "f9af2b5867c2e6be9097cbc878df99e53f3e31ec",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-gravel-excavated.bbmodel",
+      "sha256": "e8c66a44999767f275b30e831e12eb8cdcf033c5f61fe04ce17a9577612744b0",
+      "baseline_blob": "9e6556b2003a92308649e87b5526a88c713887ed",
+      "current_blob": "9e6556b2003a92308649e87b5526a88c713887ed",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-gravel-reentered.bbmodel",
+      "sha256": "5dea22de9e5c2faa0686a7c56b2343527f84456e5bc5fd433970b9a8fed2882d",
+      "baseline_blob": "18e6e2991ae7c5a79a7c5fa19812b1b16df72c12",
+      "current_blob": "18e6e2991ae7c5a79a7c5fa19812b1b16df72c12",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-sand-backfilled.bbmodel",
+      "sha256": "655aa9722fc8989d7381c2d20918ecc4a589bdcc96f6f941598704f16d2c8133",
+      "baseline_blob": "bfcb3d8530f3b429a7a407c8c697a88980dc1e06",
+      "current_blob": "bfcb3d8530f3b429a7a407c8c697a88980dc1e06",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-sand-before.bbmodel",
+      "sha256": "2be3bf19c49b9c852adbcbd3523f4f78138a7ae5a09f9c725c3a21a6c55c48c1",
+      "baseline_blob": "e179307a0775d8a4c10cb54b5d998872a0b63eef",
+      "current_blob": "e179307a0775d8a4c10cb54b5d998872a0b63eef",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-sand-collected.bbmodel",
+      "sha256": "b4a597ad69df24cf46068bf0d70a2d631595ab0a4b8c97172c3efd2ad5879620",
+      "baseline_blob": "94b9a5da9cc58c368300f39da9caee427895c41c",
+      "current_blob": "94b9a5da9cc58c368300f39da9caee427895c41c",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-sand-excavated.bbmodel",
+      "sha256": "e87f8f55773022bb9696e9f33d72f3286b35b5cd14a438b332300bfa10c11ba8",
+      "baseline_blob": "ad97711091c9d5f63db0a5df91be3e2ed7a10ed2",
+      "current_blob": "ad97711091c9d5f63db0a5df91be3e2ed7a10ed2",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-sand-reentered.bbmodel",
+      "sha256": "43461f911aa15257c9db7fef83bc6106db3cf2567b89d7d8168a661784152262",
+      "baseline_blob": "314673ebb4fab7940bebf7804d3971c23f90ed27",
+      "current_blob": "314673ebb4fab7940bebf7804d3971c23f90ed27",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-soil_dry-backfilled.bbmodel",
+      "sha256": "205c6b692e7e050b434d19196bafdedc5fb969167d064088aac78ef8fd728c44",
+      "baseline_blob": "e429acf5c82ad3afcafddba56324378240b3f985",
+      "current_blob": "e429acf5c82ad3afcafddba56324378240b3f985",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-soil_dry-before.bbmodel",
+      "sha256": "8891184e5f62effeddaa56e98749c9833177af4104ad9bec400501a3ce26c616",
+      "baseline_blob": "7ac886b3d6f2656863951171d7b5ba2013c3e096",
+      "current_blob": "7ac886b3d6f2656863951171d7b5ba2013c3e096",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-soil_dry-collected.bbmodel",
+      "sha256": "a38955273f2a14a6a5b88a41b817fcc393f1028c5e4ea55e9bafb78106e52a07",
+      "baseline_blob": "ec4b1f24f174db75f6006e6e5e32027b0e2afb2c",
+      "current_blob": "ec4b1f24f174db75f6006e6e5e32027b0e2afb2c",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-soil_dry-excavated.bbmodel",
+      "sha256": "6fac4210ef167c5a87cbb41d26a67db68f38065fc48949ab8c53aa14cd5e3620",
+      "baseline_blob": "d256d130ebad58680cae5ece0d339609e63c55f8",
+      "current_blob": "d256d130ebad58680cae5ece0d339609e63c55f8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-soil_dry-reentered.bbmodel",
+      "sha256": "3787951abfbbed4207210949896879a721df55f90fa24d6bb3964d6770f304b9",
+      "baseline_blob": "93aa5a67e10252504c8cadef4ade2935ceb6d0ef",
+      "current_blob": "93aa5a67e10252504c8cadef4ade2935ceb6d0ef",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-stone-backfilled.bbmodel",
+      "sha256": "5f2c8d51df9841240f64e44945263ac789f0078a34366ddc4e51e615f706258c",
+      "baseline_blob": "8cf56dc66e95171a63b1929e3e44b5f9339247f1",
+      "current_blob": "8cf56dc66e95171a63b1929e3e44b5f9339247f1",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-stone-before.bbmodel",
+      "sha256": "56dbc75fe51080bd3ee09ff89795bc0cf399081618062b2b0ef70d24464ea6f5",
+      "baseline_blob": "4d28cf661fac844f5726f1e10cc746b5f911d5a6",
+      "current_blob": "4d28cf661fac844f5726f1e10cc746b5f911d5a6",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-stone-collected.bbmodel",
+      "sha256": "9c8faf21830449f1439f7623ceb49f1b1c19bd53bf8c474a2d876cf2473b8e82",
+      "baseline_blob": "a8f73e500c5185874c54e8b4ee2d6809c3c70035",
+      "current_blob": "a8f73e500c5185874c54e8b4ee2d6809c3c70035",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-stone-excavated.bbmodel",
+      "sha256": "71c1f0c1547476d694f961987eef0cda7b5eaa83cf98185c68b2f4c5a79d0c74",
+      "baseline_blob": "f762f1d4ebaf2cb0aeff7023ac68feee05fa5c6f",
+      "current_blob": "f762f1d4ebaf2cb0aeff7023ac68feee05fa5c6f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/models/cycle-stone-reentered.bbmodel",
+      "sha256": "343183284bcd04e47eadeb33103b851b4e278d4cfb196fe40d296d68e881b281",
+      "baseline_blob": "e04616748d992b35155a0ea259bf6e4af6fd01e9",
+      "current_blob": "e04616748d992b35155a0ea259bf6e4af6fd01e9",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel-backfilled.png",
+      "sha256": "8286af003ca5ea23447ccd54c73897b7842826c9beb58df22558c228ed3f6736",
+      "baseline_blob": "914fa8dea6b97525bd8dc434c3e2c09ecce202f3",
+      "current_blob": "914fa8dea6b97525bd8dc434c3e2c09ecce202f3",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel-before.png",
+      "sha256": "91cec61b087081b541774829fbd3518dec7471e550888dcdfccd4f99d41dc2a7",
+      "baseline_blob": "6f6a923aa71010b5bf9d2728d858df4772e4de75",
+      "current_blob": "6f6a923aa71010b5bf9d2728d858df4772e4de75",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel-collected.png",
+      "sha256": "4f619e44c743209c855a634992641d11b281509c778b883a49da680f1fcc61fd",
+      "baseline_blob": "3f66b16fafb61f7883b8970148f724467ac9f3b1",
+      "current_blob": "3f66b16fafb61f7883b8970148f724467ac9f3b1",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel-excavated.png",
+      "sha256": "7f794e17a9300e97ba159a6ea66357fb322936357ed254a074131a6e5319f83a",
+      "baseline_blob": "a1b8fdc771cf8023f36342fd1dfd819de78155e1",
+      "current_blob": "a1b8fdc771cf8023f36342fd1dfd819de78155e1",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel-reentered.png",
+      "sha256": "9bd2bceecc22ed57e3c84e7a3a8ac33e8802c4998224220e91033c09c72a1c40",
+      "baseline_blob": "f3f5be4b3bf69161a6622b9007d491cd6c8c134b",
+      "current_blob": "f3f5be4b3bf69161a6622b9007d491cd6c8c134b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-gravel.png",
+      "sha256": "f6bd1a32650fef096a3bb2f8205c6f05625cffce0644e962f7b6ab4171b978f6",
+      "baseline_blob": "6c6865c6cac0a8ee564fd89a819f15b27ea16266",
+      "current_blob": "6c6865c6cac0a8ee564fd89a819f15b27ea16266",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand-backfilled.png",
+      "sha256": "7bd385d8b8c9a05902ac699f8f864219a040759b350c4de56dbcdd885eb6f89a",
+      "baseline_blob": "424c512d18ab6f5fb9ac95f70f473bf0402cbbe7",
+      "current_blob": "424c512d18ab6f5fb9ac95f70f473bf0402cbbe7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand-before.png",
+      "sha256": "4a47baa4edd54222034cb7f9d2f69c8d298a0d46c7369e7b0e3841f0a6511da8",
+      "baseline_blob": "0e27d9d40eb9e7d978bc0997fdd5fc908abccfff",
+      "current_blob": "0e27d9d40eb9e7d978bc0997fdd5fc908abccfff",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand-collected.png",
+      "sha256": "f7f723264a36d091f2144c09ee33ea4db57ae5844b5b7e654aed0a8a75424915",
+      "baseline_blob": "83bb092a9327485c27020fa3b8f1f81c4071cb95",
+      "current_blob": "83bb092a9327485c27020fa3b8f1f81c4071cb95",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand-excavated.png",
+      "sha256": "0e3572925ebda51aa6afba29b62fd4e06ac23ebc4cc518a4deea1fdad6bdd4cb",
+      "baseline_blob": "e5594d7e2c5f021ce87ec7bcd294342d88775ca8",
+      "current_blob": "e5594d7e2c5f021ce87ec7bcd294342d88775ca8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand-reentered.png",
+      "sha256": "3f3ca22f879d7e2766c5e8dcec1643d8401267b55e1b94fc5f11acbd63885255",
+      "baseline_blob": "b3ad178fb670897ba670a9aa0a0dfba74486848f",
+      "current_blob": "b3ad178fb670897ba670a9aa0a0dfba74486848f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-sand.png",
+      "sha256": "0681f5b46b1a5cc374a469290cb68e89a3f8dbcb6d9b044b8a781fb065d365c8",
+      "baseline_blob": "03d44408b289c5f1cba04f85c4694d1e450683db",
+      "current_blob": "03d44408b289c5f1cba04f85c4694d1e450683db",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry-backfilled.png",
+      "sha256": "2d7d52d40b93149e7152a13456c55e93f2dcb2071dc8191086dc07be2edba6ed",
+      "baseline_blob": "c8685fdf39e478ac5a2300c8a112f823c55a41a2",
+      "current_blob": "c8685fdf39e478ac5a2300c8a112f823c55a41a2",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry-before.png",
+      "sha256": "e37c4bdf34f2d21d0678ee5be8efa2a9df640fc23eb90fc808bfc05b741f94b1",
+      "baseline_blob": "1c8e7140f8c393a2aba018f47e636016d72addcd",
+      "current_blob": "1c8e7140f8c393a2aba018f47e636016d72addcd",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry-collected.png",
+      "sha256": "562e030c04c137cd83409dca8ea55aa922f1dc50be47ef8143fddc2b677ef510",
+      "baseline_blob": "f77d50cb43abbef8b4291ac13d43fd459f491f52",
+      "current_blob": "f77d50cb43abbef8b4291ac13d43fd459f491f52",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry-excavated.png",
+      "sha256": "ebcd6a9db8228644a4768103ca4ac06fcf561ef508c549f5ae7287ae7754cbef",
+      "baseline_blob": "7c94ccdefd7884dfd95e55b599f24c5bf3cf4ee8",
+      "current_blob": "7c94ccdefd7884dfd95e55b599f24c5bf3cf4ee8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry-reentered.png",
+      "sha256": "7e84c3daa3b4690441c3a24c0836bc766ab4d09f83009afd4ece9245dbb8b6c4",
+      "baseline_blob": "3496baf95476bc4d952c42eccf1384461ab6f767",
+      "current_blob": "3496baf95476bc4d952c42eccf1384461ab6f767",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-soil_dry.png",
+      "sha256": "8e76f5edb70db9de263444790124a7a98244465ad2d80be46b4b60954ba17f37",
+      "baseline_blob": "889c52204692e65215913095a9a881fa84574f2d",
+      "current_blob": "889c52204692e65215913095a9a881fa84574f2d",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone-backfilled.png",
+      "sha256": "74b6519e690d3070b138ecd424e56f8dd76ca3b83555fe51763a624cc96af4e3",
+      "baseline_blob": "99a455cca1afd8f3588b99b39f591f4333ad4d1e",
+      "current_blob": "99a455cca1afd8f3588b99b39f591f4333ad4d1e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone-before.png",
+      "sha256": "44ce5e3852caaea87c8565b10e32598a34d937d32ce771acf6120366a0a7212f",
+      "baseline_blob": "cee29b66d782a536fa1e87b8618f55d9ba8cc75e",
+      "current_blob": "cee29b66d782a536fa1e87b8618f55d9ba8cc75e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone-collected.png",
+      "sha256": "e36eb0c670d8bb32760e69071dffdd45b0750baffc5e072c9968c1be04540664",
+      "baseline_blob": "ee3ceff6524d24f120910d8317306b6cce921350",
+      "current_blob": "ee3ceff6524d24f120910d8317306b6cce921350",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone-excavated.png",
+      "sha256": "d1c3b5fd4adbc521a6bfb1b990417149fe8322bd1b4c8460a2bf41441076fcfa",
+      "baseline_blob": "906ee152035b61e95a744b473ca06d71e45f6db0",
+      "current_blob": "906ee152035b61e95a744b473ca06d71e45f6db0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone-reentered.png",
+      "sha256": "3d04d490add7c6696b4a66e5f6d4c89614cf9a1f2aecde8636747d2f8d5bef2c",
+      "baseline_blob": "6122e3a73ccdd5b7f9186de8e56389e06b53c961",
+      "current_blob": "6122e3a73ccdd5b7f9186de8e56389e06b53c961",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/cycle-stone.png",
+      "sha256": "8d64dd2ab85b006aac706612888eddeb33a655bea1221ccecf80194c79a5f94d",
+      "baseline_blob": "c1e90fc3b66ba6c5842a9374cfd5bfb2c51ce231",
+      "current_blob": "c1e90fc3b66ba6c5842a9374cfd5bfb2c51ce231",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/material-cycle.json",
+      "sha256": "2ebf462ebb5c23cdf348071abe555cfd97879e74c5bfe5e921a02cb2c8de1dc4",
+      "baseline_blob": "638873ed6aa23de44cc63a1b8be1a8465bf1a106",
+      "current_blob": "638873ed6aa23de44cc63a1b8be1a8465bf1a106",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/material-cycle.md",
+      "sha256": "736eeae6256930933d54e4ffb12e4cdd646c5cb2eb44412e9491bb58f478877a",
+      "baseline_blob": "6a7489fa2526d8378687bd72939e87bd10e41cc5",
+      "current_blob": "6a7489fa2526d8378687bd72939e87bd10e41cc5",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-01/figures/material-sections.png",
+      "sha256": "08087c996eb44de362337c8fc8eacd3edc9f702499694ecd64e7acddb16169dc",
+      "baseline_blob": "63ee9b803759547806077120d48e163d58ce7327",
+      "current_blob": "63ee9b803759547806077120d48e163d58ce7327",
+      "unchanged": true
+    }
+  ],
+  "accepted_inputs": [
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/basin.npz",
+      "sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+      "actual_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+      "unchanged_from_verified_r1_input": true
+    },
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/route.csv",
+      "sha256": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+      "actual_sha256": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+      "unchanged_from_verified_r1_input": true
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/foot/wood/model/foot.npy",
+      "sha256": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b",
+      "actual_sha256": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b",
+      "unchanged_from_verified_r1_input": true
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/meadow/Futaiwa-Meadow-Design.md",
+      "sha256": "5681d3f154f03cb4be69cdf59b36665c263d8e80cb452fd07ac38848755eb62d",
+      "actual_sha256": "5681d3f154f03cb4be69cdf59b36665c263d8e80cb452fd07ac38848755eb62d",
+      "unchanged_from_verified_r1_input": true
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/foot/Futaiwa-Foot-Design.md",
+      "sha256": "7e3fb73151e4f3c2007fea5803443b16974b26f9b7a7b5cef05da36c4d54a8c5",
+      "actual_sha256": "7e3fb73151e4f3c2007fea5803443b16974b26f9b7a7b5cef05da36c4d54a8c5",
+      "unchanged_from_verified_r1_input": true
+    }
+  ],
+  "all_preservation_checks_pass": true,
+  "inherited_support_evidence": {
+    "file": "model-validation.json",
+    "version": "P01-R1-20261210",
+    "new_measurement_performed": false,
+    "r2_connection": "Every non-UV model field is identical to the hashed R1 input. No collision/support geometry is edited."
+  },
+  "uv_quality_evidence": "uv-continuity-check.json",
+  "not_claimed": [
+    "Style Guide acceptance",
+    "Blockbench editor validation",
+    "Minecraft runtime",
+    "adoption",
+    "all following phases updated"
+  ]
+}

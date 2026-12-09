@@ -1,0 +1,22 @@
+{
+  "image": "uv-estuary-section.png",
+  "image_sha256": "9a2e7e9352716e628df0e24f3323ad000b7774932b9141dee0482812166c1174",
+  "site": "estuary",
+  "source_files": {
+    "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+    "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+  },
+  "plane_z_m": 84.5,
+  "aspect": "equal",
+  "x_limits_m": [
+    1,
+    111
+  ],
+  "section_segments_per_side": 232,
+  "triangle_arrays_identical": true,
+  "section_segments_identical": true,
+  "maximum_vertex_displacement_m": 0,
+  "not_a_schematic": true,
+  "runtime_collision_or_walk_test": false,
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+}

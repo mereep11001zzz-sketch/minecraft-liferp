@@ -1,0 +1,51 @@
+{
+  "eye_m": [
+    22,
+    15,
+    25
+  ],
+  "target_m": [
+    10,
+    1,
+    2.5
+  ],
+  "horizontal_fov_degrees": 60,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 152,
+  "geometry_and_uv_buffer_sha256": "49d898bca23550d1c2d234a3493f1243cf994213065d9bab259b4dafeb5ad290",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "build/design01/b.bbmodel": "6965a8dec111f9eb6ce6ef10f7a02a5cf139486ee877233cfca543fccc8d891b",
+    "build/design01/shelves.bbmodel": "e67a676476f360072d1ca8b7cf9d558c1a0d1a03585c7bc4fd38013bc7a043ab",
+    "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+    "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/estuary-new.bbmodel": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef",
+    "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/coast-new.bbmodel": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a",
+    "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+    "docs/experience-design/owner-reviews/supplement/d01-landscape/terrain/volcano-new.bbmodel": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8",
+    "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+    "docs/experience-design/design-01/models/boundary-r1.bbmodel": "9ac998754ba70752fb590d733eb7d93d48a903c0f6349f9260b0a2162571276d"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "afb3d9ec012bf1f45b8f2b3bdc89fadfecb3bc415aedd6e8446d34196e41427f",
+  "image": "boundary-textured.jpg"
+}

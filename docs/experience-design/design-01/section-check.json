@@ -1,0 +1,18 @@
+{
+  "sections": [
+    {
+      "z_m": 50.5,
+      "old_segments": 276,
+      "new_segments": 251,
+      "source": "saved bbmodel triangle-plane intersections"
+    },
+    {
+      "z_m": 59.5,
+      "old_segments": 280,
+      "new_segments": 257,
+      "source": "saved bbmodel triangle-plane intersections"
+    }
+  ],
+  "not_a_schematic": true,
+  "collision_runtime_checked": false
+}

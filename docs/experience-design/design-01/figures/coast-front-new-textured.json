@@ -1,0 +1,53 @@
+{
+  "eye_m": [
+    143,
+    108,
+    -35
+  ],
+  "target_m": [
+    57,
+    64,
+    65
+  ],
+  "horizontal_fov_degrees": 64,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 63325,
+  "geometry_and_uv_buffer_sha256": "86f0ebd53f02a9d2b0770ff4f4db3e4112ee67694b58b4d1a236272fa1bf7fea",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "255df3241b51ce5c4f10266126c6888d1bd3601e3774f6fef9b98b81b3f4dad3",
+  "image": "coast-front-new-textured.jpg",
+  "version": "P01-R2-20261210",
+  "site": "coast",
+  "source_revision": "r2",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "same opaque Y=60m plane",
+  "publication_role": "current candidate",
+  "historical_comparison_side": "unchanged rejected 47-page geometry"
+}

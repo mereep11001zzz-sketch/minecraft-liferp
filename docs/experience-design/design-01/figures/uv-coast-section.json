@@ -1,0 +1,22 @@
+{
+  "image": "uv-coast-section.png",
+  "image_sha256": "f1262be41456036e810de4feee2712c65d5ac02a01098f91cbdc3789547596bc",
+  "site": "coast",
+  "source_files": {
+    "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+    "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+  },
+  "plane_z_m": 55.5,
+  "aspect": "equal",
+  "x_limits_m": [
+    1,
+    111
+  ],
+  "section_segments_per_side": 228,
+  "triangle_arrays_identical": true,
+  "section_segments_identical": true,
+  "maximum_vertex_displacement_m": 0,
+  "not_a_schematic": true,
+  "runtime_collision_or_walk_test": false,
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842"
+}

@@ -1,0 +1,54 @@
+{
+  "eye_m": [
+    55.5,
+    67.76083518749999,
+    65.5
+  ],
+  "target_m": [
+    54.68520906178515,
+    65.6608351875,
+    66.2389964323344
+  ],
+  "horizontal_fov_degrees": 70,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "textured",
+  "triangles": 33878,
+  "geometry_and_uv_buffer_sha256": "103136e29dab497a163cbbc7d82b9c309fb7e610fea4c1e5f192b58ef6b0b8d0",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "eb29219056e3db5fdc114b72e2b76c60e6b67bd288fda5241475e6b49db1f899",
+  "image": "uv-volcano-foot-before.jpg",
+  "version": "P01-R2-20261210",
+  "site": "volcano",
+  "source_revision": "r1",
+  "script_sha256": "93ad526d4b7d326aeee28c4b5f13fba9563248761aaa08b873400c6bffd2d842",
+  "renderer_sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+  "raster_sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+  "adoption": "pending",
+  "Minecraft": false,
+  "Blockbench_UI_checked": false,
+  "geometry_generation": false,
+  "actual_scene_sources_only": true,
+  "static_water_reference": "none",
+  "comparison_side": "before",
+  "comparison_group": "uv-volcano-foot",
+  "camera_fixed_between_sides": true
+}

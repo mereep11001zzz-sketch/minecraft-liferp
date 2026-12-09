@@ -1,0 +1,44 @@
+{
+  "eye_m": [
+    73.8,
+    80.2,
+    117.5
+  ],
+  "target_m": [
+    76.5,
+    78.2,
+    121.5
+  ],
+  "horizontal_fov_degrees": 50,
+  "orthographic_width_m": null,
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "mode": "clay",
+  "triangles": 29760,
+  "geometry_and_uv_buffer_sha256": "7b4e58fefe9ce5028490ca82ec45c6a7aa62c6344b6c4ed6335ff7cc732795ee",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "build/design01/b.bbmodel": "6965a8dec111f9eb6ce6ef10f7a02a5cf139486ee877233cfca543fccc8d891b",
+    "build/design01/shelves.bbmodel": "e67a676476f360072d1ca8b7cf9d558c1a0d1a03585c7bc4fd38013bc7a043ab",
+    "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+    "accepted-C/grass": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "accepted-C/flowers": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image_sha256": "653c0f261cafd9f3d9ad34d59a0946d8d02b7d07677d3559b96afd617ebbe246",
+  "image": "futaiwa-J-current-clay.jpg"
+}

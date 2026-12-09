@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" font-family="Noto Sans CJK JP,sans-serif"><rect width="880" height="415" fill="#fbfbf6"/>
+<text x="35" y="32" text-anchor="start" fill="#1a3538" font-size="20">A　水位 ±0 mm</text>
+<rect x="60" y="171.7" width="360" height="117.6" fill="#d3e8e9"/>
+<path d="M60 132.5h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="54" y="137.52" text-anchor="end" fill="#1a3538" font-size="12">100</text>
+<path d="M60 171.7h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="54" y="176.72" text-anchor="end" fill="#1a3538" font-size="12">0</text>
+<path d="M60 210.9h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="54" y="215.92000000000002" text-anchor="end" fill="#1a3538" font-size="12">-100</text>
+<path d="M60 250.1h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="54" y="255.12" text-anchor="end" fill="#1a3538" font-size="12">-200</text>
+<path d="M60 171.7h360" stroke="#177885" stroke-width="2"/>
+<line x1="77" x2="77" y1="271.10" y2="280.10" stroke="#216377" stroke-width="8"/>
+<circle cx="77" cy="275.60" r="3" fill="#16272d"/>
+<text x="77" y="310" text-anchor="middle" fill="#1a3538" font-size="14">1</text>
+<text x="77" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="123" x2="123" y1="252.62" y2="261.63" stroke="#216377" stroke-width="8"/>
+<circle cx="123" cy="257.13" r="3" fill="#16272d"/>
+<text x="123" y="310" text-anchor="middle" fill="#1a3538" font-size="14">2</text>
+<text x="123" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="169" x2="169" y1="229.54" y2="238.85" stroke="#216377" stroke-width="8"/>
+<circle cx="169" cy="234.05" r="3" fill="#16272d"/>
+<text x="169" y="310" text-anchor="middle" fill="#1a3538" font-size="14">3</text>
+<text x="169" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="215" x2="215" y1="220.72" y2="220.72" stroke="#216377" stroke-width="8"/>
+<circle cx="215" cy="220.72" r="3" fill="#16272d"/>
+<text x="215" y="310" text-anchor="middle" fill="#1a3538" font-size="14">4</text>
+<text x="215" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="261" x2="261" y1="201.17" y2="213.91" stroke="#216377" stroke-width="8"/>
+<circle cx="261" cy="207.54" r="3" fill="#16272d"/>
+<text x="261" y="310" text-anchor="middle" fill="#1a3538" font-size="14">5</text>
+<text x="261" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="307" x2="307" y1="180.25" y2="193.28" stroke="#216377" stroke-width="8"/>
+<circle cx="307" cy="186.91" r="3" fill="#16272d"/>
+<text x="307" y="310" text-anchor="middle" fill="#1a3538" font-size="14">6</text>
+<text x="307" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="353" x2="353" y1="152.81" y2="170.83" stroke="#9a501c" stroke-width="8"/>
+<circle cx="353" cy="161.82" r="3" fill="#16272d"/>
+<text x="353" y="310" text-anchor="middle" fill="#1a3538" font-size="14">7</text>
+<text x="353" y="334" text-anchor="middle" fill="#9a501c" font-size="12">水上</text>
+<line x1="399" x2="399" y1="113.71" y2="131.73" stroke="#9a501c" stroke-width="8"/>
+<circle cx="399" cy="122.72" r="3" fill="#16272d"/>
+<text x="399" y="310" text-anchor="middle" fill="#1a3538" font-size="14">8</text>
+<text x="399" y="334" text-anchor="middle" fill="#9a501c" font-size="12">水上</text>
+<text x="55" y="74" text-anchor="start" fill="#1a3538" font-size="14">地盤高 mm（帯＝靴底45点の最低–最高）</text>
+<text x="53" y="385" text-anchor="start" fill="#1a3538" font-size="14">歩順　右・左の交互。横軸は距離を表さない。</text>
+<text x="470" y="32" text-anchor="start" fill="#1a3538" font-size="20">B　水位 ＋50 mm</text>
+<rect x="495" y="152.1" width="360" height="137.2" fill="#d3e8e9"/>
+<path d="M495 132.5h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="489" y="137.52" text-anchor="end" fill="#1a3538" font-size="12">100</text>
+<path d="M495 171.7h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="489" y="176.72" text-anchor="end" fill="#1a3538" font-size="12">0</text>
+<path d="M495 210.9h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="489" y="215.92000000000002" text-anchor="end" fill="#1a3538" font-size="12">-100</text>
+<path d="M495 250.1h360" fill="none" stroke="#b7c4be" stroke-width="1"/>
+<text x="489" y="255.12" text-anchor="end" fill="#1a3538" font-size="12">-200</text>
+<path d="M495 152.1h360" stroke="#177885" stroke-width="2"/>
+<line x1="512" x2="512" y1="271.10" y2="280.10" stroke="#216377" stroke-width="8"/>
+<circle cx="512" cy="275.60" r="3" fill="#16272d"/>
+<text x="512" y="310" text-anchor="middle" fill="#1a3538" font-size="14">1</text>
+<text x="512" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="558" x2="558" y1="252.62" y2="261.63" stroke="#216377" stroke-width="8"/>
+<circle cx="558" cy="257.13" r="3" fill="#16272d"/>
+<text x="558" y="310" text-anchor="middle" fill="#1a3538" font-size="14">2</text>
+<text x="558" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="604" x2="604" y1="229.54" y2="238.85" stroke="#216377" stroke-width="8"/>
+<circle cx="604" cy="234.05" r="3" fill="#16272d"/>
+<text x="604" y="310" text-anchor="middle" fill="#1a3538" font-size="14">3</text>
+<text x="604" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="650" x2="650" y1="220.72" y2="220.72" stroke="#216377" stroke-width="8"/>
+<circle cx="650" cy="220.72" r="3" fill="#16272d"/>
+<text x="650" y="310" text-anchor="middle" fill="#1a3538" font-size="14">4</text>
+<text x="650" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="696" x2="696" y1="201.17" y2="213.91" stroke="#216377" stroke-width="8"/>
+<circle cx="696" cy="207.54" r="3" fill="#16272d"/>
+<text x="696" y="310" text-anchor="middle" fill="#1a3538" font-size="14">5</text>
+<text x="696" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="742" x2="742" y1="180.25" y2="193.28" stroke="#216377" stroke-width="8"/>
+<circle cx="742" cy="186.91" r="3" fill="#16272d"/>
+<text x="742" y="310" text-anchor="middle" fill="#1a3538" font-size="14">6</text>
+<text x="742" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="788" x2="788" y1="152.81" y2="170.83" stroke="#216377" stroke-width="8"/>
+<circle cx="788" cy="161.82" r="3" fill="#16272d"/>
+<text x="788" y="310" text-anchor="middle" fill="#1a3538" font-size="14">7</text>
+<text x="788" y="334" text-anchor="middle" fill="#216377" font-size="12">水中</text>
+<line x1="834" x2="834" y1="113.71" y2="131.73" stroke="#9a501c" stroke-width="8"/>
+<circle cx="834" cy="122.72" r="3" fill="#16272d"/>
+<text x="834" y="310" text-anchor="middle" fill="#1a3538" font-size="14">8</text>
+<text x="834" y="334" text-anchor="middle" fill="#9a501c" font-size="12">水上</text>
+<text x="490" y="74" text-anchor="start" fill="#1a3538" font-size="14">地盤高 mm（帯＝靴底45点の最低–最高）</text>
+<text x="488" y="385" text-anchor="start" fill="#1a3538" font-size="14">歩順　右・左の交互。横軸は距離を表さない。</text>
+</svg>

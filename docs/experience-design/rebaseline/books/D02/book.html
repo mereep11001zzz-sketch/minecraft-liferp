@@ -1,0 +1,78 @@
+<section><h1>岸に上がれる瞬間と、雨の翌朝</h1>
+<p>川から戻った人が濡れた坂を通り、翌朝、同じ低い岸へ出る。D02は水の高さ・動きと天候履歴を持つ。地面が見えた瞬間から乾いた足場へ戻るまでを、本人とNPCが同じ判定で辿れるかを選ぶ。</p>
+<figure><img src="../../../owner-reviews/supplement/d02-sky-shore/river-after.jpg" style="max-height:63mm"><figcaption>双岩沢・洗い場。保存された設計描画。左の道材の直角が残る。新しいD01地盤へ適用する前の全景下書き。</figcaption></figure>
+<h2>旧105頁から追加した判断</h2>
+<table><tr><th>頁</th><th>同じものをどう替えて読むか</th></tr>
+<tr><td>2–3</td><td>同じ地盤・同じ八歩で水面だけを50 mm上げる。片足が出た時点と、両足が水を離れた時点を区別する。</td></tr>
+<tr><td>4–6</td><td>岸材と出口、日周と前線、雪と薄氷を、それぞれ同一条件の対で読む。景観に残る差戻し箇所も見る。</td></tr>
+<tr><td>7–8</td><td>降雨後の水収支、世界停止／本人だけ不在、遠方化とLOWを比較。採用時に引き渡す条件を確認する。</td></tr></table>
+<p>9頁以降に主担当15要素の通常・失敗・復帰を収録。水位差50 mmは比較入力。歩容、滑り、氷の支持、世界時計の倍率、地区別の頻度と描画負荷は未確定。</p>
+<p><a href="../../../owner-reviews/d02.pdf">旧105頁の比較履歴</a>　<a href="../../../owner-reviews/d02-inventory.md">旧場面別の観察索引</a>　<a href="../../coverage/d02.md">15要素・旧枝</a></p></section>
+
+<section><h1>水面、足裏、支持面を別に読む</h1>
+<p>入り江の砂底と岸は同じ地盤。保存原本の晴天・濁り0.05・八接地点を固定する。各歩で同一寸法の靴を置き、外周を含む45点の地盤高を、その地点の水面高と比較した。</p>
+<figure><img src="shore-section.svg"><figcaption>編集可能な設計断面。黒点が足中央、太線が一足内の採寸高の範囲。いずれも同じ高さ軸と歩順。段差・靴の可動・地形の連続曲線は示していない。</figcaption></figure>
+<table><tr><th>基準水位からの変更</th><th>同一の⑦右／⑧左</th><th>照合する値</th></tr>
+<tr><td>A　0 mm</td><td>⑦の全点が水面上。両足が揃うには⑧まで進む。</td><td>⑦最低 ＋2.269 mm<br>⑧最低 ＋102.019 mm</td></tr>
+<tr><td>B　＋50 mm</td><td>⑦は全点が水面下。⑧だけが水面上。⑦の右足がまだ水に入っている。</td><td>⑦最高 ＋48.231 mm<br>⑧最高 ＋147.981 mm</td></tr></table>
+<p>候補判定は最低点が水面を越えた足だけを「全面水上」とする。水面と一致すれば境界接触を保つ。水中歩行にも底の支持があり、水上という分類だけでは歩行への切替を認めない。</p>
+<p><a href="../../../owner-reviews/supplement/d02-landing/footsteps.csv">八接地点の測定原本</a>　<a href="shore_section.py">図の再描画</a>　<a href="../../../owner-reviews/d02.pdf#page=97">元の同一視点と接地順</a></p></section>
+
+<section><h1>片足が出ても、出口を再照会する</h1>
+<figure><img src="../../../owner-reviews/supplement/d02-landing/foot-targets.jpg" style="max-height:75mm"><figcaption>保存原図。同じ眼（2.70、0.50、5.30 m）、水平77°。無印から先に見る。目印を表示した後で選択した出口と浅底を照合する。</figcaption></figure>
+<table><tr><th>場面</th><th>本人・NPCが共有する操作結果</th></tr>
+<tr><td>入水→浅底</td><td>位置・接触部位・水面・底面IDを同じ確定時刻に読む。支持が残れば浅底を歩く。支持が外れ、身体が水に支えられる場合に水中操作へ移る。</td></tr>
+<tr><td>上陸を試す</td><td>足を置いた面、後ろ足の支持、頭上と前方の空間、戻れる立点を同一区間版で照合。一足の水上表示だけで後ろ足を陸へ移さない。</td></tr>
+<tr><td>出口が水没・閉鎖</td><td>支持が成立しなければ元の移動を保ち、低い別の縁か元の浅底を選ぶ。NPCも同じ可否と、自分が実際に見た範囲から選ぶ。</td></tr>
+<tr><td>接触前後で離脱</td><td>最後の成立済み位置・速度・支持ID・操作状態を保存。再入場時は現時刻の水と地盤で再照会。旧版にしかない足場なら、再び水中側から出口を探す。</td></tr></table>
+<p>一歩の接触に対応する音・波紋・入力切替は各一回。空振りした岩に着地音を出さない。画面・字幕・消音のいずれでも退出先を選べることを通常視点で確認する。</p>
+<p><a href="../../../owner-reviews/supplement/d02-landing/README.md">カメラ・足寸・地盤・原本</a>　<a href="../../../phase-08.md">D08 操作復帰</a></p></section>
+
+<section><h1>三つの岸を、同じ岸の前後で比較する</h1>
+<table style="table-layout:fixed"><tr><th style="width:16%">立地</th><th>基準描画</th><th>保存済みの修正候補</th></tr>
+<tr><td>洗い場</td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/river-before.jpg"></td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/river-after.jpg"></td></tr>
+<tr><td>砂浜</td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/sand-before.jpg"></td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/sand-after.jpg"></td></tr>
+<tr><td>岩礁</td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/rock-before.jpg"></td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/rock-after.jpg"></td></tr></table>
+<p>洗い場は同一視点・水位・樹木で岸材を比較。左の道の直角にはD01の材と配置を戻して照合する。砂浜／岩礁はいずれも通常波5.60秒・同じ岸の前後で、岸材と樹冠が替わる。砂の広い濡れ帯、岩礁中央に続く平行な段は未解決。</p>
+<p>満ちた時は低い溝から帰路が切れ、引いた後の孤立凹地には水が残る。潮位、波の位相、着水後の濡れは別状態。河口で逆流した時は流向も記録し、内陸池に海の満潮を同時適用しない。初見・無印で出口を選び、戻りも通せるかを同じ立点で比較する。</p>
+<p><a href="../../../owner-reviews/supplement/d02-sky-shore/README.md">カメラ・時刻・差分</a>　<a href="https://www.noaa.gov/education/resource-collections/ocean-coasts/tides">NOAAの潮汐と潮溜まり</a>　<a href="../../../phase-02-wave-source.zip">一波の編集原本</a></p></section>
+
+<section><h1>朝から翌朝へ、同じ天候が通る</h1>
+<table style="table-layout:fixed"><tr><th>晴天・共通の日周位相</th><th>前線接近・同じ位相</th></tr><tr><td><img src="../../../owner-reviews/supplement/d02-sky-shore/weather-clear.jpg"></td><td><img src="../../../owner-reviews/supplement/d02-sky-shore/weather-front.jpg"></td></tr></table>
+<p>観測点の太陽位相0.230、地盤・海岸・カメラを固定した設計画。晴天の影と海面反射に対し、雲・雲影が通った後の地上と水平線の明暗を見る。<a href="../../../owner-reviews/supplement/d02-sky-shore/coast-day.mp4">朝から翌朝の193コマ</a>は16秒の早送りで、時計倍率の根拠には使わない。<a href="../../../owner-reviews/supplement/d02-sky-shore/coast-front.mp4">晴天／嵐前の対照動画</a></p>
+<table><tr><th>何を分けるか</th><th>再現する観察</th></tr>
+<tr><td>予報と観測</td><td>予報の発表時刻・対象区間と、本人／NPCが通知を受けた時刻を分ける。予報が外れた時も現地の雨は変えず、見た人だけ予定を選び直す。</td></tr>
+<tr><td>一地区内の差</td><td>同じ雨雲を屋根下、露天、日陰へ通す。雨滴・風向・日射・外気温・湿度を採時し、屋根下で直接降水がゼロでも吹込み、地表の残水、蒸発は別々に更新する。</td></tr>
+<tr><td>二地区の差</td><td>低い海岸と上流の積雪地で同じ擾乱を受けた後、路面・融水と人の外出先を比較。観測頻度、気温差、日照時間は地区別計測まで仮値。</td></tr>
+<tr><td>視界と低設定</td><td>霧・逆光・消音で水位と出口の輪郭が読めるか確かめる。風音や粒子を減らしても、風向、流向、支持、進める岸の状態は一致する。</td></tr></table>
+<p><a href="https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html">気象庁・降水の用語</a>　<a href="https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html">気象庁・氷、霧、日照</a>。実際の観測の区別を使い、雨粒径・視程等のゲーム値は比較入力として記録する。</p></section>
+
+<section><h1>雪、薄氷、濡れが残る時間</h1>
+<table style="table-layout:fixed"><tr><th>突風後の露地と風下</th><th>同じ柱元で液体／薄氷</th></tr><tr><td><img src="../../../owner-reviews/supplement/d02-snow/snow-crops.jpg"></td><td><img src="../../../owner-reviews/supplement/d02-ice/post-ice.jpg"></td></tr></table>
+<p>保存済み設計原図。左は同じ露天の砂礫・同一支持高1.9375 mに、高さ0.78 mの試験板を立てた比較。突風前の雪深入力55 mmは開地10 mm、風下100 mmへ変わる。描画面を補間した高さと雪深入力を別々に記録する。</p>
+<p>右は柱・光・水の落ちる帯を固定し、水たまりと淡い氷縁を比較した。光沢で通行可否を決めない。凍り始め、支持が成立した氷、融解後を分け、強度未確認の面は徒歩の退出先に使わない。雪・氷から液体へ戻った量は水当量で移す。</p>
+<table><tr><th>失敗とやり直し</th><th>翌朝の合格条件</th></tr>
+<tr><td>除雪済みの道に融水が流入</td><td>雪を寄せた先の堆積と水量を保ち、道の再冠水を観測できる。D09は利用できる経路、D19はその時点の車輪支持を見る。</td></tr>
+<tr><td>停電した建物の脇で霜が融ける</td><td>外気・遮蔽・面温度の履歴と日照を読み、止まった設備の流量と外部の降水を別記する。D23へ確定時刻・入出量を一回渡す。</td></tr></table>
+<p><a href="../../../owner-reviews/supplement/d02-snow/README.md">雪の計測・原本</a>　<a href="../../../owner-reviews/supplement/d02-ice/README.md">薄氷の比較条件</a>　<a href="../../../phase-02-nature-source.zip">気象原本</a></p></section>
+
+<section><h1>雨が止んだ後の水を勘定する</h1>
+<p>流域水量はD02が区間と確定時刻ごとに管理する。地表、土・地下水、河道・孤立池、落下中の水、雪氷を水当量で数える。浸透と湧出、凍結と融解は流域内の移送。取水・流出・蒸発を境界の外へ出た量として別記する。</p>
+<table><tr><th>検算用入力（m³）</th><th>独立した一区間で照合する値</th></tr>
+<tr><td>開始貯留 10.000</td><td>9,992 m²に一様な雨1 mm。外からの降水入力は9.992。他の流入・取水はこの試験で0。</td></tr>
+<tr><td>終了貯留 17.000</td><td>地表2.000、土・地下水7.000、河道8.000に残す。区間の流出2.392、蒸発0.600。すべて比較用の仮配分。</td></tr>
+<tr><td>差分 0.000</td><td>10.000＋9.992−17.000−2.392−0.600＝0。地表から土へ移った量を第二の降水として数えない。</td></tr></table>
+<h2>中断境界と遠方化</h2>
+<p>同じ水面の試験入力を0／20／40 tickで0／＋0.15／＋0.30 mとする。20で保存・停止すれば停止時間の加算はゼロ。あと20進めた結果は連続40と一致する。本人だけ離れた場合は現在の水位・速度で再照会する。前頁までの＋50 mmとは別の試験条件。</p>
+<p>落下開始で引いた水を落下途中にも保持し、着水で一回だけ受け取る。遠方では区間の合計と確定済み区間番号を保つ。近傍化で細分しても同一区間の和、境界の受渡、最後の時刻は等しい。復帰のたびに雨や給水をもう一度発生させると不合格。</p>
+<p><a href="https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle">USGS・浸透と地下貯留</a>　<a href="../../../phase-02.md">水の正本・停止中の比較</a>。地下への移動と滞留を採り、実流域の浸透係数はこの架空区間に転用しない。</p></section>
+
+<section><h1>引き渡す版と判定票</h1>
+<table><tr><th>受取先</th><th>共有する値と版</th><th>合格を観察する場面</th></tr>
+<tr><td>D01・D07・D08</td><td>支持面ID／地盤版、水位版、足／頭の接触、支持と移動の確定時刻</td><td>川岸往復と上陸中断で前後の両足と入力が一致。地盤変更時は同じ眼、靴寸、同じ八点で再採寸。</td></tr>
+<tr><td>D03・D04・D15</td><td>株・個体の地点、冠水深、湿り、水温、日照・風・時間区間</td><td>雨後に湿地へ戻った時、訪花・成育・採取可否を個体の担当が一度だけ決定。</td></tr>
+<tr><td>D05-V・D23</td><td>水源／接触番号、時刻、流入・戻り・残量</td><td>同じ側枝の給水だけを切替。熱と強度はD05-V、設備の貯留と排出はD23へ渡し二重控除を防ぐ。</td></tr>
+<tr><td>D09・D19・D22・D25</td><td>進入に適した面と被覆、路面の濡れ、降雪・風・可視距離、観測時刻</td><td>道路が乾く前に通行を戻さない。本人に届いた運休情報と、実際の通行可否を別々に確認。</td></tr>
+<tr><td>D27・D29</td><td>水塊・場所ID、版、確定tick、処理済みの境界イベント、停止時刻</td><td>通常／LOWと別端末、停止／無人稼働、近傍／遠方で位置・収支が同じ。負荷増で古い出口を確定しない。</td></tr></table>
+<h2>設計候補としてレビューする条件</h2><p>無印の水面目線で行き帰りの低い縁を指定できるか、＋50 mmで⑦の分類だけが変わるか、雨の差分が0になるかを別々に記入する。場面・時刻・視点・資料版・変えた入力と結果を一行に残す。選んだ範囲と固定原本が揃えば受け手の該当条件に渡す。</p>
+<p>次の一手は砂浜の濡れ帯と岩礁の段を、新D01地盤と同じ版に載せ、同じ水位・位相・出口カメラで無印再撮影すること。本人の選択、支持と実歩行、Windowsを含む性能・地区頻度は別途実測。<a href="../../../owner-reviews/d02.md">元の判定票</a>　<a href="../../../whole-frame-review.md">全景の検査基準</a></p></section>

@@ -1,0 +1,4 @@
+__pycache__/
+figures/*-probe.*
+*.so
+_work/

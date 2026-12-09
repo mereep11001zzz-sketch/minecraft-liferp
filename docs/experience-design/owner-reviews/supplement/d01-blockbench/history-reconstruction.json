@@ -1,0 +1,239 @@
+{
+  "schema": "liferp-d01-rejected47-reconstruction-1",
+  "status": "Historical comparison only; rejected47 remains rejected",
+  "reproduction_command": "python docs/experience-design/owner-reviews/supplement/d01-blockbench/history-inputs.py",
+  "optional_work_argument": "--work /absolute/path/to/review-work",
+  "optional_input_argument": "--inputs /absolute/path/to/verified-adopted-meadow",
+  "default_work": "build/d01-blockbench-review",
+  "output_subdirectory": "old47-scenes",
+  "historical_source": "docs/experience-design/owner-reviews/supplement/d01-landscape/render/scene-manifest.json",
+  "historical_manifest_sha256": "a5680a991971977499272566bdec761c15b64f2ca2c578200f03874f89039b0b",
+  "exporter_sha256": "3cd6d3b69e44252aaebfb15bdb6149f91ef78c58c921b4f1cae5fd1befcdf667",
+  "version_argument": "new",
+  "geometry_layout": {
+    "dtype": "float32",
+    "shape": [
+      "triangles",
+      3,
+      15
+    ],
+    "units": "metres",
+    "columns": {
+      "0:3": "position",
+      "3:6": "normal",
+      "6:8": "UV normalized to 256 pixels",
+      "8": "atlas layer",
+      "9:12": "RGB multiplier",
+      "12": "legacy material flag, 0 for rejected47",
+      "13": "root class: 1 adjusted; 2 adopted J",
+      "14": "smooth terrain normal flag"
+    }
+  },
+  "input_npy_file_sha256": {
+    "plant-rgba.npy": "e1b988372be3d6b353668a2900f6f11e553c4e264b7a7aa378e272c139764ec9",
+    "grass.npy": "087573d0e15b44a9dc7deeef33dd0315cd7f413509b737d0ea2acf641870c739",
+    "flowers.npy": "475c30178d459e89f1f4df86a5f0bcc988fbc53f79668330a35d57816b4a5405",
+    "grass-owners.npy": "07da53d470db5aaa3c5205f7d38badd912d2e38713fbc503d7d4c47a3a6bfacf",
+    "flowers-owners.npy": "416b202a79781b2fd7f01e1bdc63f27bcd17674425d417967a4f272572575688",
+    "plants.npz": "bcf433e5d97c6c438e65369c627f34d351ca3c6258fbb5a0b240b1f8c6c9d59d"
+  },
+  "source_code_hashes": {
+    "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+    "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+    "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+    "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+  },
+  "startup_texture_preload": [
+    {
+      "source": "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel",
+      "sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+      "atlas_indices": [
+        217,
+        218
+      ]
+    },
+    {
+      "source": "docs/experience-design/review-sources/tree-revision/T061-094.bbmodel",
+      "sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
+      "atlas_indices": [
+        219,
+        220
+      ]
+    },
+    {
+      "source": "docs/experience-design/owner-reviews/supplement/d01/T043-010-crown.bbmodel",
+      "sha256": "54b43f12cd92257281689f0cc6d8620d0db3e2ee28885835efb9954e5eb9f7e0",
+      "atlas_indices": [
+        221,
+        222
+      ]
+    },
+    {
+      "source": "docs/experience-design/review-sources/tree-revision/R049-038.bbmodel",
+      "sha256": "65fddf5d3c0b8105e1f23b0f0b5e23aa483590c4ce7031a16e4fb7963662e0a6",
+      "atlas_indices": [
+        223,
+        224
+      ]
+    }
+  ],
+  "sites": {
+    "futaiwa": {
+      "scene_file": "futaiwa.npy",
+      "atlas_file": "futaiwa-atlas.npy",
+      "shape": [
+        509884,
+        3,
+        15
+      ],
+      "array_sha256": "51aed9942988efe2ebd510f38af6f6541a8f0b4b4ab60b70e9855257e9507999",
+      "expected_array_sha256": "51aed9942988efe2ebd510f38af6f6541a8f0b4b4ab60b70e9855257e9507999",
+      "array_matches_saved_manifest": true,
+      "npy_sha256": "bbf0c9f70f07200bb1072b248687a336b496418fddd013226e41ad627cc9dbf0",
+      "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb",
+      "terrain_triangles": 33180,
+      "terrain_array_sha256": "0f3db3d86ce9a8dc3c591f990b70b659be244e74be94ecf4b86df979966beaa7",
+      "water_triangles": 1420,
+      "water_array_sha256": "81ad86f9a641c6c2cc9568ec666664ea6814ec201deb00a04e7fb6c59c8c98d7",
+      "material_min_max": [
+        1,
+        240
+      ],
+      "tree_instance_count": 28,
+      "tree_instance_records_match": true,
+      "models_match_saved_manifest": true,
+      "model_sha256": {
+        "flora/forest-pine.bbmodel": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "flora/forest-pine-a.bbmodel": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "flora/forest-pine-b.bbmodel": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "flora/alder.bbmodel": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "flora/alder-bank.bbmodel": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "flora/ridge-pine.bbmodel": "8a36ff028f6c5ea685d866c0c2d992fe574272482117b98e2c2ef2396aa713f7",
+        "flora/shrub.bbmodel": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "flora/shrub-edge.bbmodel": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692"
+      },
+      "source_code_hashes_match": true,
+      "support_sha256_match": true
+    },
+    "estuary": {
+      "scene_file": "estuary.npy",
+      "atlas_file": "estuary-atlas.npy",
+      "shape": [
+        323030,
+        3,
+        15
+      ],
+      "array_sha256": "763cbefb782b6ca59d27fb0f34d6c25364490b1e8409c79a4c661c2e5008d643",
+      "expected_array_sha256": "763cbefb782b6ca59d27fb0f34d6c25364490b1e8409c79a4c661c2e5008d643",
+      "array_matches_saved_manifest": true,
+      "npy_sha256": "c2b692318f140c86e342c2da178487f9de80cbb0da718a63994545539db9c19e",
+      "positions_sha256": "c17754144a1803cac3d90bc2555617a0779f425a21c88274e34128870ef65725",
+      "terrain_triangles": 33064,
+      "terrain_array_sha256": "1ce971852245bb034527a519b64b16ba78364aed08403c4b5fcdae74f9ba0a22",
+      "water_triangles": 28672,
+      "water_array_sha256": "b82d6334b7b1136fe2b71dc6a2a9ddd5f473f3ec5a859253cd75ba29cefa1e9f",
+      "material_min_max": [
+        1,
+        240
+      ],
+      "tree_instance_count": 88,
+      "tree_instance_records_match": true,
+      "models_match_saved_manifest": true,
+      "model_sha256": {
+        "flora/alder.bbmodel": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "flora/alder-bank.bbmodel": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "flora/forest-pine.bbmodel": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "flora/forest-pine-a.bbmodel": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "flora/forest-pine-b.bbmodel": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "flora/shrub-edge.bbmodel": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "flora/shrub.bbmodel": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641"
+      },
+      "source_code_hashes_match": true,
+      "support_sha256_match": true
+    },
+    "coast": {
+      "scene_file": "coast.npy",
+      "atlas_file": "coast-atlas.npy",
+      "shape": [
+        218647,
+        3,
+        15
+      ],
+      "array_sha256": "b116f14a69b9e649928fc5502b1e1b7660833e1130d482cf3115dd7b6ea2c85e",
+      "expected_array_sha256": "b116f14a69b9e649928fc5502b1e1b7660833e1130d482cf3115dd7b6ea2c85e",
+      "array_matches_saved_manifest": true,
+      "npy_sha256": "6809efc6b00b758604b347a54e8ebcc40f25b4e15afc8247362226b47ccf6201",
+      "positions_sha256": "4c491f37cd825ea34762a8554cb98d215450f5a2e92c01e8bcbcff83e26ee937",
+      "terrain_triangles": 33064,
+      "terrain_array_sha256": "60e6b50a196a4d51b2b49f4ae82a37f1eca7257d4664929f740b376e50827308",
+      "water_triangles": 28672,
+      "water_array_sha256": "b82d6334b7b1136fe2b71dc6a2a9ddd5f473f3ec5a859253cd75ba29cefa1e9f",
+      "material_min_max": [
+        1,
+        242
+      ],
+      "tree_instance_count": 69,
+      "tree_instance_records_match": true,
+      "models_match_saved_manifest": true,
+      "model_sha256": {
+        "flora/coast127.bbmodel": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "flora/shrub.bbmodel": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "flora/shrub-edge.bbmodel": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692"
+      },
+      "source_code_hashes_match": true,
+      "support_sha256_match": true
+    },
+    "volcano": {
+      "scene_file": "volcano.npy",
+      "atlas_file": "volcano-atlas.npy",
+      "shape": [
+        33064,
+        3,
+        15
+      ],
+      "array_sha256": "29e66fb0150d80ba288499bb2b0f3baa93643f0570b0bb064649846d77e57d75",
+      "expected_array_sha256": "29e66fb0150d80ba288499bb2b0f3baa93643f0570b0bb064649846d77e57d75",
+      "array_matches_saved_manifest": true,
+      "npy_sha256": "e082970b17ab8b673288fc39a1baf89984038d9fb7d7fa8b0a6e9f5ddd1806c7",
+      "positions_sha256": "4291b7f52a815d10d7f7d69a9d0b65c69ad07bdd58daf5477cfa0c53fc7404d5",
+      "terrain_triangles": 33064,
+      "terrain_array_sha256": "29e66fb0150d80ba288499bb2b0f3baa93643f0570b0bb064649846d77e57d75",
+      "water_triangles": 0,
+      "water_array_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "material_min_max": [
+        5,
+        6
+      ],
+      "tree_instance_count": 0,
+      "tree_instance_records_match": true,
+      "models_match_saved_manifest": true,
+      "model_sha256": {},
+      "source_code_hashes_match": true,
+      "support_sha256_match": true
+    }
+  },
+  "scope_notes": [
+    "Exact original scene() and new_wood() code generates placement and root adjustments.",
+    "Source scene array hashes include all 15 columns, including normals, UVs and material indices.",
+    "Historical material and plant arrays are temporary local reproduction outputs, not committed assets.",
+    "The shared atlas is the final cumulative atlas. Per-site aliases point to that same file.",
+    "No original history-source file is edited; save_json output is redirected to local records/."
+  ],
+  "atlas": {
+    "file": "atlas.npy",
+    "shape": [
+      243,
+      256,
+      256,
+      4
+    ],
+    "dtype": "uint8",
+    "array_sha256": "f65a89a4fe81ac00304aaa1fb0ccbeb8b0687bf930c8d3d14021dc1e12b52a7f",
+    "npy_sha256": "80ef252988f66663b31839161a7c13f4665fef34d5f8245978beb9e3a81216a6",
+    "all_site_indices_in_range": true
+  },
+  "existing_history_sources_unchanged": true,
+  "all_scene_arrays_match_saved_manifest": true,
+  "all_model_sources_match_saved_manifest": true,
+  "all_placement_and_root_adjustment_records_match": true
+}

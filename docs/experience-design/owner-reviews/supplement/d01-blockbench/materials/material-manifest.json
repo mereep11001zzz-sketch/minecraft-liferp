@@ -1,0 +1,862 @@
+{
+  "schema": "liferp.d01.material-review/1",
+  "status": "design-review-candidate; runtime-unverified",
+  "scope": "Terrain/ground material trials only. Adopted path/support and C/J are unchanged.",
+  "external_source": {
+    "publisher": "Mojang / Microsoft",
+    "minecraft_version": "26.1.2",
+    "client_jar_url": "https://piston-data.mojang.com/v1/objects/4e618f09a0c649dde3fdf829df443ce0b8831e65/client.jar",
+    "client_jar_sha1": "4e618f09a0c649dde3fdf829df443ce0b8831e65",
+    "client_jar_sha256": "b1b3158572666445eff01e82fad8c7de2e4953db6d354f311730d77a8359d0b0",
+    "jar_committed": false,
+    "selected_entries_only": true
+  },
+  "metric": {
+    "block_m": 1,
+    "native_tile_px": 16,
+    "pixel_size_m": 0.0625,
+    "pixels_per_m": 16,
+    "texture_px": [
+      256,
+      256
+    ],
+    "texture_extent_m": [
+      16,
+      16
+    ],
+    "sampler": "nearest",
+    "repeat_native_tile": [
+      16,
+      16
+    ],
+    "uv_rule": "One .bbmodel UV pixel = one Blockbench length unit = 1/16 m. Do not fit a 16px tile across a longer face."
+  },
+  "tints": {
+    "grass_oak": {
+      "rgb": [
+        145,
+        189,
+        89
+      ],
+      "hex": "#91BD59",
+      "operator": "floor(sourceRGB*tintRGB/255); preserve alpha",
+      "purpose": "Fixed comparison tint, not a biome/season simulation"
+    },
+    "spruce": {
+      "rgb": [
+        97,
+        153,
+        97
+      ],
+      "hex": "#619961",
+      "operator": "floor(sourceRGB*tintRGB/255); preserve alpha",
+      "purpose": "Fixed comparison tint"
+    }
+  },
+  "source_textures": {
+    "stone": {
+      "jar_entry": "assets/minecraft/textures/block/stone.png",
+      "sha256_png": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+      "sha256_rgba": "057ffefa8bfcd516c6f7828cdf33271f15a5fd429b127e8caa348d50a0787304",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/stone.png",
+      "commit": false
+    },
+    "dirt": {
+      "jar_entry": "assets/minecraft/textures/block/dirt.png",
+      "sha256_png": "67197d5371efc3ca1638217c38349665dbd5a977b47bfb20075c858dff87d510",
+      "sha256_rgba": "327b802852d3662bb8bded6acd1cfbd559be990d521d2609ec1a91de6f27b4c9",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/dirt.png",
+      "commit": false
+    },
+    "coarse_dirt": {
+      "jar_entry": "assets/minecraft/textures/block/coarse_dirt.png",
+      "sha256_png": "6889a193decb2c38cd8559456693c15192917c7b917d6ef9c3c2e142f7819ad4",
+      "sha256_rgba": "02901d785420d22f2d2df0e0534e8bcd9273bf1311e758ad958fc57d7bf3a1b8",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/coarse_dirt.png",
+      "commit": false
+    },
+    "dirt_path_top": {
+      "jar_entry": "assets/minecraft/textures/block/dirt_path_top.png",
+      "sha256_png": "653ab9be45372827da221f787435e2ad5adddc6257c29d45fe56947963784ac3",
+      "sha256_rgba": "62e02777a69bb0dc69082870cc25f73be2644f37dba434124b3d38f69e93fe8b",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/dirt_path_top.png",
+      "commit": false
+    },
+    "grass_block_top": {
+      "jar_entry": "assets/minecraft/textures/block/grass_block_top.png",
+      "sha256_png": "52f44b64ce884a13dfe35e4b4da2e35898b790dd4d7a5ea536f1b0c0d56d29b4",
+      "sha256_rgba": "31bb5d5d3c5516aadfd1fd5c605fa46252c0f0612091d753c0621ca6890549fd",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/grass_block_top.png",
+      "commit": false
+    },
+    "sand": {
+      "jar_entry": "assets/minecraft/textures/block/sand.png",
+      "sha256_png": "3be385d7e4402f24327dacbf7557d622e7d0cef4650e582457d144d90476f106",
+      "sha256_rgba": "419fc26081190f9a43757aa58be5e3858becfc8e8f956af31987a504135eba90",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/sand.png",
+      "commit": false
+    },
+    "gravel": {
+      "jar_entry": "assets/minecraft/textures/block/gravel.png",
+      "sha256_png": "bc1558fa64b238fabca4cc957e61c232337d410495784b106676bf73e52e16e0",
+      "sha256_rgba": "6f4f89e763e3370139833ee4eda730b9487f66f2725ef704452f3f63baa2485b",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/gravel.png",
+      "commit": false
+    },
+    "podzol_top": {
+      "jar_entry": "assets/minecraft/textures/block/podzol_top.png",
+      "sha256_png": "598072d5a4db38ec4ea081a584a2de6b5960785bc2287e18e93427c7433c5d56",
+      "sha256_rgba": "24e2663605d56a5b619d5899aeea82a164171becc4df3af13ba7680651afaddf",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/podzol_top.png",
+      "commit": false
+    },
+    "mud": {
+      "jar_entry": "assets/minecraft/textures/block/mud.png",
+      "sha256_png": "3ddc6e47abc12db1e2e85938da5d0b0d49e0357d8c3424b069f521741ec42d23",
+      "sha256_rgba": "007923eb834c34301727b03193a2f4a727365c240d044f3279ec5f946f93619c",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/mud.png",
+      "commit": false
+    },
+    "clay": {
+      "jar_entry": "assets/minecraft/textures/block/clay.png",
+      "sha256_png": "b07491d561b5814961019829cc802a4ec5ad8cc66a9075572364eacc51350c58",
+      "sha256_rgba": "498efc5f35930c57c349f84ef4a5d0aaed89b06980d8c761c863d7349b2885c1",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/clay.png",
+      "commit": false
+    },
+    "basalt_side": {
+      "jar_entry": "assets/minecraft/textures/block/basalt_side.png",
+      "sha256_png": "4d775e556719fd74851584fa9c53ddb5abb4969cefba8eb5ef73e35373423085",
+      "sha256_rgba": "63d10d9eb9ecfd576d627e17e3f48fdb571e90e11b7278ffd1bf6047a1844639",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/basalt_side.png",
+      "commit": false
+    },
+    "basalt_top": {
+      "jar_entry": "assets/minecraft/textures/block/basalt_top.png",
+      "sha256_png": "d31e1840ac2f25add0890516f3e2ae38bf1b686b2aca360adcf32c25b980cfe5",
+      "sha256_rgba": "572ec2cfea1774f024ed3582c41a8533a5fe74c8f9c9057d59e67c0e577baf66",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/basalt_top.png",
+      "commit": false
+    },
+    "tuff": {
+      "jar_entry": "assets/minecraft/textures/block/tuff.png",
+      "sha256_png": "a9e5466e34449fb0c73de64341e38a6bef1bcb16efba2a387a5ad6700af2cd90",
+      "sha256_rgba": "d042882696e7d1048a4d95c85cc0a632ef15e4486e85228b863d378c47e1edba",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/tuff.png",
+      "commit": false
+    },
+    "andesite": {
+      "jar_entry": "assets/minecraft/textures/block/andesite.png",
+      "sha256_png": "7c7960dd3dd2084233907c1529dcbea0b8a2195fadaa608027f395b6f430fbd7",
+      "sha256_rgba": "ad8ef4aaf41a4142192c88b7a49d0cb85a90b18e4176d6e55a97efd2dc6acb04",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/andesite.png",
+      "commit": false
+    },
+    "oak_log": {
+      "jar_entry": "assets/minecraft/textures/block/oak_log.png",
+      "sha256_png": "61735859c9c9ea82601191a77c6f256d93619cbaf7cad998a3ed5762877a34e6",
+      "sha256_rgba": "8e54912e87d9df3e55c7a57268e6c0ea4022dc8a38781141eefbef1f4cf0fc26",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/oak_log.png",
+      "commit": false
+    },
+    "oak_log_top": {
+      "jar_entry": "assets/minecraft/textures/block/oak_log_top.png",
+      "sha256_png": "a520800a833ea0c6214481245ab40397aa0c08b4ffc909046dac266386f9fc01",
+      "sha256_rgba": "1d0146307d44c6ffdc5e1d3b370dbdc77b4f0c89d4893b78a821bdbedabb72de",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/oak_log_top.png",
+      "commit": false
+    },
+    "spruce_log": {
+      "jar_entry": "assets/minecraft/textures/block/spruce_log.png",
+      "sha256_png": "a87a55ec454cb682934666bdf864dbd7fab4a561415f76834f3c53bb75bf0ba9",
+      "sha256_rgba": "433104bfb3dcce4c96a21466e360173985e06c0db5a8de84a1c874dc55062b52",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/spruce_log.png",
+      "commit": false
+    },
+    "spruce_log_top": {
+      "jar_entry": "assets/minecraft/textures/block/spruce_log_top.png",
+      "sha256_png": "8583ff5fc439af8bbc108bef5d71e947fb1655734dadd9470478d8d26ca3900b",
+      "sha256_rgba": "a6308ea698101833c38b3a7d73cc75c64a511ee8025e56e02ede06ccc0133eed",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/spruce_log_top.png",
+      "commit": false
+    },
+    "oak_leaves": {
+      "jar_entry": "assets/minecraft/textures/block/oak_leaves.png",
+      "sha256_png": "69c9c7048695e014aee6b8a2c4cb080607bd7a2a5291c06218b8134cbfcdc04f",
+      "sha256_rgba": "576b9aa6e28e2bf4f017b2940914200e0d190677f16de4fd2942477f39184320",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/oak_leaves.png",
+      "commit": false
+    },
+    "spruce_leaves": {
+      "jar_entry": "assets/minecraft/textures/block/spruce_leaves.png",
+      "sha256_png": "538a4d679a8677d710cde7a99c44f9dd95d1e117aa42844d1dad1e24ed47fb16",
+      "sha256_rgba": "0f8bd311b8d310bbce764b595cc826cd9f152703df964d98aef59cb136849bdc",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/spruce_leaves.png",
+      "commit": false
+    },
+    "grass_block_side": {
+      "jar_entry": "assets/minecraft/textures/block/grass_block_side.png",
+      "sha256_png": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+      "sha256_rgba": "62c47cebea3514034a031ca1199a2ce0dfcedf4be0d3d669f0067087ffe95419",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/grass_block_side.png",
+      "commit": false
+    },
+    "grass_block_side_overlay": {
+      "jar_entry": "assets/minecraft/textures/block/grass_block_side_overlay.png",
+      "sha256_png": "872056682c3b059c04aba88f8b4e706f2526b907e1acef12626a9f912f573a85",
+      "sha256_rgba": "acc365a4695b2b4973f49f13bc846da4a46b4e26d89c56ed6bbd9973971c096d",
+      "size_px": [
+        16,
+        16
+      ],
+      "path": "source16/grass_block_side_overlay.png",
+      "commit": false
+    }
+  },
+  "materials": {
+    "stone": {
+      "sha256_png": "cd4eac09d82fc73586cbfefc30d2d0b10a43c6c1cf5ac513b9b04a2da7d38100",
+      "sha256_rgba": "68d89b517b57c07981c491f421c43b9a5c147227eccb5268c7bb18dc1595670d",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/stone.png",
+      "source_ids": [
+        "stone"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "dirt": {
+      "sha256_png": "adfa9bbbee69ad220ef472152510dbfee8faaf175c44e5ee3e6fd6ec3f163d37",
+      "sha256_rgba": "9ec80d5b0b58f01f396d0f19547f002e802396922132387c740a02aa5553ec3e",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/dirt.png",
+      "source_ids": [
+        "dirt"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "coarse_dirt": {
+      "sha256_png": "2414db958430666a5d39c23b7d97350bf2caede37c96f2b4171e2fe67e67c84a",
+      "sha256_rgba": "93c7306f5b2a43a3517f26053663d24aee24ccbe5d3ff8dcf88ae12381ac7772",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/coarse_dirt.png",
+      "source_ids": [
+        "coarse_dirt"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "dirt_path_top": {
+      "sha256_png": "5b157a58a123f49879573d2414840e30dd6d6edce012f6800dd5f72e0c2278ef",
+      "sha256_rgba": "e8a6ea44a10bb2e6dbc8461b103edd59df66eae7da71c3c335400d3adfe06371",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/dirt_path_top.png",
+      "source_ids": [
+        "dirt_path_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "grass_block_top": {
+      "sha256_png": "75f48b25dbf4cd8b6bbc52e1a2950f15d1b04b2a6ac17b243c691a3fa405bf0f",
+      "sha256_rgba": "a1be850834646a30dda91ef2ea3f20444cf4386191390e7c480a6a8983d54073",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/grass_block_top.png",
+      "source_ids": [
+        "grass_block_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": "grass_oak",
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "sand": {
+      "sha256_png": "e095650495b3e572b7fbca21e81f2f145a367c650c749dc98ff7857955cc8b5c",
+      "sha256_rgba": "91442206de790e0d025aedfe9952d5fe0d0e96e51375d63d656741350798a604",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/sand.png",
+      "source_ids": [
+        "sand"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "gravel": {
+      "sha256_png": "e55f7c48722e75df650dcf69c558dfb853f9bea24cfe96fe75d0859d2a17c6b9",
+      "sha256_rgba": "d33405327bd46e6fc19717ab89de0f5c54548deb9e6cc18386788d7a4e7d8996",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/gravel.png",
+      "source_ids": [
+        "gravel"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "podzol_top": {
+      "sha256_png": "af4b64ef39fae5f5896cb5eec03a23d5d58868aca2cafc11e96cdb753a15cef6",
+      "sha256_rgba": "a356123574903d9cd9f8558abd821a1df5f99de94396735f7be5bfcb68e782bd",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/podzol_top.png",
+      "source_ids": [
+        "podzol_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "mud": {
+      "sha256_png": "f178c58ab31b8c6b0dfe8c0a3c34ac781081781582a074b392cf815b878c1136",
+      "sha256_rgba": "88bf8078d400f04d58373f1b8355f323d61bd724b3cbd1b46ab65863d0e4e9b2",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/mud.png",
+      "source_ids": [
+        "mud"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "clay": {
+      "sha256_png": "df13e7af3ac71fa764772300786f4e74f97822a488fdcc6b2289b9f81db1df15",
+      "sha256_rgba": "8f966e301fc81aabb909c90d649835ae0309a48b50c0fc9236ae19ea3762564e",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/clay.png",
+      "source_ids": [
+        "clay"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "basalt_side": {
+      "sha256_png": "333ef725c7d87f88a3fcdaf895e59aac98d61f63fd02aa59cfc06c8aebae9bda",
+      "sha256_rgba": "fe7b35ec863556b11daf5ca02214a1ff363f36008616ebf955e8a11ae1d31c78",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/basalt_side.png",
+      "source_ids": [
+        "basalt_side"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "basalt_top": {
+      "sha256_png": "ba5920c3952cb81f63d1eaf07fe95da12e10a49b6112c44fcce5d89c294fc74a",
+      "sha256_rgba": "165dd10c9368650e5b7d9957fba0b1a264b7a96642fa8bcc4bca573fafb6b890",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/basalt_top.png",
+      "source_ids": [
+        "basalt_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "tuff": {
+      "sha256_png": "8d0d2cf910cd4cdd5493272a4ab73b7e068bd4554a21406839bb8e027e0aeac9",
+      "sha256_rgba": "41b8fb63c00797c306783170f519b958c668147b113fcc50161de17b8597711d",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/tuff.png",
+      "source_ids": [
+        "tuff"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "andesite": {
+      "sha256_png": "7be1138e0233bfd958c2b7a84cc3985cf0d0ab65ded352501a9d8bbf6a309457",
+      "sha256_rgba": "8d26ab185e175d76f49093cdb29c21386a13e81a9555506f4c1fccdf8d02a7dc",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/andesite.png",
+      "source_ids": [
+        "andesite"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "oak_log": {
+      "sha256_png": "81a9d5ba9961d22e695ebb6013ec5384db1c746ac2a8b152779aa3522654f06b",
+      "sha256_rgba": "31e388ecb37cfdbd1ae35d0c7f1240484046fe117a117bba17233a7145fdf37e",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/oak_log.png",
+      "source_ids": [
+        "oak_log"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "oak_log_top": {
+      "sha256_png": "7593d80fc79fdca0a2071525cfae180a3f2daf69594f38e3854ab0b030f999c8",
+      "sha256_rgba": "80fb2c6849d198e2a73527c5d17288b76d2b965643c7f28c9b669646a658348f",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/oak_log_top.png",
+      "source_ids": [
+        "oak_log_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "spruce_log": {
+      "sha256_png": "e1ff601392417c6d08fb8867c3009db61c2c40f204fb7dc0a4fa0c47b9de825e",
+      "sha256_rgba": "71743f58f99456eafe27785d76e6487970f81fc05ce6917e83c9a638477572f4",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/spruce_log.png",
+      "source_ids": [
+        "spruce_log"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "spruce_log_top": {
+      "sha256_png": "4f09bf7aa88e229157abbd78d9d6548901ff1e5ed83ad07582f8b2199772b676",
+      "sha256_rgba": "6c67c12c53329bb539b9d98066262fc00edc977a3ab8df0e172f1e869dd4b15c",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/spruce_log_top.png",
+      "source_ids": [
+        "spruce_log_top"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": null,
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "oak_leaves": {
+      "sha256_png": "b218ac4d1eed84d385df372e712255b3c74164fc247ec1167acd3f8c6722ff7c",
+      "sha256_rgba": "1b2f8ec83d8e8ccaff33e16d66ad10bb03479a64e01e1ce0cc731e36080f6e6d",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/oak_leaves.png",
+      "source_ids": [
+        "oak_leaves"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": "grass_oak",
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "spruce_leaves": {
+      "sha256_png": "5f5ed1ea079f3eeed4629f66b2441b9ee707662d138b0736f6f50d3d83eafd28",
+      "sha256_rgba": "852e5c9083dd3d86f8ec10a8174564b68cfff77cd32939ff5e5322426c5c5e0e",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/spruce_leaves.png",
+      "source_ids": [
+        "spruce_leaves"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": "spruce",
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "grass_block_side": {
+      "sha256_png": "57f3997d00e1293bb026d56ed5e08a84fc2dc05092ad99f30ef5ab03b3ee14bf",
+      "sha256_rgba": "a8dd9c9aa4ddafef970d803d8cdad045b3f90e307eebf136ea69cc2ffd78a59c",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/grass_block_side.png",
+      "source_ids": [
+        "grass_block_side",
+        "grass_block_side_overlay"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": "grass_oak",
+      "composition": "alpha overlay, then repeat",
+      "commit": false
+    },
+    "grass_block_side_overlay": {
+      "sha256_png": "339c00947bebf7edf7163547b021f0bf7c01cd3fc9dfe8416a14cdd7396fb1cf",
+      "sha256_rgba": "40a8edfa09cd9840ab2c378feb93b95b66cbbf6988a12bc7b062cadd8fb29acd",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/grass_block_side_overlay.png",
+      "source_ids": [
+        "grass_block_side_overlay"
+      ],
+      "repeat": [
+        16,
+        16
+      ],
+      "pixels_per_m": 16,
+      "tint": "grass_oak",
+      "composition": "native pixels, optional documented tint, then repeat",
+      "commit": false
+    },
+    "grass_soil_pocket": {
+      "sha256_png": "1773cdbdfed119dbcb3aa8f2278d0020c93ae36353d0d58ad7476a5dc6bf2688",
+      "sha256_rgba": "82844a456112b4987a03c054d1c4f6e9973818dd46eb04d5183f6b7f4524dac8",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/grass_soil_pocket.png",
+      "foreground_material": "grass_block_top",
+      "background_material": "dirt",
+      "mask_id": "grass_into_soil_pocket",
+      "composition": "binary selection of untouched (or fixed-tinted) native pixels",
+      "pixels_per_m": 16,
+      "tile_usage": "Local contact trial; do not tile the boundary mask across the world",
+      "commit": false
+    },
+    "rock_soil_hard": {
+      "sha256_png": "985b726b2f5a4e28f38205381da8166df788f7b18529b374309cf2b0d9e55222",
+      "sha256_rgba": "a7abd10ff24fef6e19b4d3316c66365cfc572ac5c965be026da656e6b213ae0c",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/rock_soil_hard.png",
+      "foreground_material": "stone",
+      "background_material": "dirt",
+      "mask_id": "exposed_rock_hard_edge",
+      "composition": "binary selection of untouched (or fixed-tinted) native pixels",
+      "pixels_per_m": 16,
+      "tile_usage": "Local contact trial; do not tile the boundary mask across the world",
+      "commit": false
+    },
+    "path_trampling": {
+      "sha256_png": "ffb430f73062256371635d8930a804df4cff76c6f77a077900cdbc293a84a702",
+      "sha256_rgba": "2b9f692100146ebd2a4d4ad3906c9c72dd6b7297f4ff372877a2883545ebbc6b",
+      "width": 256,
+      "height": 256,
+      "path": "tiles-256/path_trampling.png",
+      "foreground_material": "grass_block_top",
+      "background_material": "dirt_path_top",
+      "mask_id": "trampling_grass_clusters",
+      "composition": "binary selection of untouched (or fixed-tinted) native pixels",
+      "pixels_per_m": 16,
+      "tile_usage": "Local contact trial; do not tile the boundary mask across the world",
+      "commit": false
+    }
+  },
+  "masks": {
+    "grass_into_soil_pocket": {
+      "sha256_png": "03aff68d74a49509ef963295304fb4451b666bc883e69b643ac26818042ae058",
+      "sha256_rgba": "058ec718e7c8f8d6fa7577c10fe1bf28530ce82528bffc22d56148533f327190",
+      "width": 256,
+      "height": 256,
+      "white": "grass_block_top",
+      "black": "dirt",
+      "mechanism": "Separate grass tongues and open soil pockets; no gradient or noise. Place only on soil-bearing surfaces.",
+      "edge_rule": "Migration band is uneven, approximately 0.25-1.0 m here. This is a comparison hypothesis, not an adopted biome rule.",
+      "crop_center_px": [
+        128,
+        128
+      ],
+      "authorship": "Original D01 review mask, ChatGPT, 2026-12-09",
+      "mask_values": [
+        0,
+        255
+      ],
+      "pixel_size_m": 0.0625,
+      "extent_m": [
+        16,
+        16
+      ],
+      "resample": "nearest",
+      "noise": false,
+      "gradient": false,
+      "path": "masks/grass_into_soil_pocket.png",
+      "commit": true,
+      "contains_minecraft_pixels": false
+    },
+    "exposed_rock_hard_edge": {
+      "sha256_png": "8e8a8b2c71f4b0fc6d818db2b12cefa37ef4bee4dbd044ffb5d13837ed85a134",
+      "sha256_rgba": "d690c4445d0cc78c210e62b9bb4c2cdbed93fdf0f3987f92b91622fef7f00f68",
+      "width": 256,
+      "height": 256,
+      "white": "stone",
+      "black": "dirt",
+      "mechanism": "Abrupt stone/soil selection. Geometry must supply ledge thickness and fracture depth.",
+      "edge_rule": "No global blur. This mask cannot replace a cliff silhouette, contact recess or walk support.",
+      "crop_center_px": [
+        128,
+        128
+      ],
+      "authorship": "Original D01 review mask, ChatGPT, 2026-12-09",
+      "mask_values": [
+        0,
+        255
+      ],
+      "pixel_size_m": 0.0625,
+      "extent_m": [
+        16,
+        16
+      ],
+      "resample": "nearest",
+      "noise": false,
+      "gradient": false,
+      "path": "masks/exposed_rock_hard_edge.png",
+      "commit": true,
+      "contains_minecraft_pixels": false
+    },
+    "trampling_grass_clusters": {
+      "sha256_png": "c73901ef4209b1369cb5730da25de9103b7200dd3a1d5c6f140cb73f7b2bfff8",
+      "sha256_rgba": "31c870d319901bf553e55091c24d6c52e41512ceec979d161f7dc38de1b8240a",
+      "width": 256,
+      "height": 256,
+      "white": "grass_block_top",
+      "black": "dirt_path_top",
+      "mechanism": "An open path core with discontinuous grass near its shoulder, without a uniform edge ribbon.",
+      "edge_rule": "A visual hypothesis only. Does not alter adopted support, route, C ownership/placement or trampling state simulation.",
+      "crop_center_px": [
+        128,
+        128
+      ],
+      "authorship": "Original D01 review mask, ChatGPT, 2026-12-09",
+      "mask_values": [
+        0,
+        255
+      ],
+      "pixel_size_m": 0.0625,
+      "extent_m": [
+        16,
+        16
+      ],
+      "resample": "nearest",
+      "noise": false,
+      "gradient": false,
+      "path": "masks/trampling_grass_clusters.png",
+      "commit": true,
+      "contains_minecraft_pixels": false
+    }
+  },
+  "review_boards": {
+    "vanilla_3x3": {
+      "path": "material-reference-board.png",
+      "review_only": true,
+      "sha256_png": "70aa7c838df3a40fdff8d219b7dfc3a6a57c368bd55889d3fd4135f5ca247401",
+      "sha256_rgba": "bc4c95acd1474b38de557c36e29b58e8ab00bca4fe6de5325776086f0e41d7a2",
+      "width": 1920,
+      "height": 1510
+    },
+    "boundary_uv": {
+      "path": "boundary-control-board.png",
+      "review_only": true,
+      "sha256_png": "60bd57e95b052fb364152a1240b4627f372b3c23d613f0b1f22a97db1689099e",
+      "sha256_rgba": "37d8379ca9807c1caf1b3f54814ba8121c85dac47973c62a92d5e000697b07cf",
+      "width": 1920,
+      "height": 1570
+    }
+  },
+  "verification": {
+    "official_jar_sha1_matches": true,
+    "native_dimensions_all_16x16": true,
+    "native_png_bytes_preserved": true,
+    "mask_alpha_binary": true,
+    "composites_are_exact_pixel_selection": true,
+    "no_noise_or_gradient": true,
+    "all_materials_256x256": true,
+    "accepted_C_J_changed": false,
+    "runtime_tested": false
+  }
+}

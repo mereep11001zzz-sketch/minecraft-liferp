@@ -1,0 +1,111 @@
+--- nature.cpp
++++ nature.cpp
+@@ -7,7 +7,7 @@
+ string env, mode, view;
+ Land land;
+ constexpr double TAU=6.283185307179586;
+-const int W=740,H=415;
++const int W=840,H=465;
+ struct Weather {double wind=0,wet=0,rain=0,snow=0,fog=85,over=.2,freeze=0,heat=0,frost=0,pellets=0,hail=0,flash=0,deposit=0, level=0, turb=.15,time=2;};
+ Weather w;
+ double u01(double a) { return cl(a); }
+@@ -138,6 +138,55 @@
+  double a=surface(X,Z),b=surface(X,Z+.5),c=surface(X+.5,Z+.5),d=surface(X+.5,Z);
+  return v>=u?a*(1-v)+b*(v-u)+c*u:a*(1-u)+d*(u-v)+c*v;
+ }
++
++// Diagnostic 0.78 m screen, normal toward +Z. Local accumulation is transferred
++// between two equal-area translated kernels. The comparison adds no ground support.
++const double screenX=-5.80,screenZ=-9.0;
++double window(double t){return abs(t)>=1.?0.:.5+.5*cos(TAU*.5*t);}
++double transport(double x,double z){return .045*window((x-screenX)/1.05)
++  *(window((z-screenZ-.85)/.8)-window((z-screenZ+.85)/.8));}
++bool trialGround(int m){return m==GRASS||m==DIRT||m==STONE||m==BEACHPEBBLE||m==SAND||m==LICHEN;}
++double snowAmount(double x,double z){
++ if(mode=="bare" || shelter(x,z) || renderedBed(x,z)<w.level+.05)return 0.;
++ return .055+(mode=="after"&&view!="control"?transport(x,z):0.);
++}
++// Bed grains and little grass stems emerge through shallow snow. All sampling
++// coordinates use the world's continuous meter grid, including on tile borders.
++double grainRelief(double x,double z){
++ return .016+.008*sin(x*5.5+1.6*cos(z*3.2))+.005*sin(z*8.3+x*1.1);
++}
++struct Corner {double x,z,amount,distance;};
++Corner snowCorner(double x,double z){
++ double a=snowAmount(x,z);
++ return {x,z,a,a-grainRelief(x,z)};
++}
++V raised(Corner p){return {p.x,renderedBed(p.x,p.z)+p.amount,p.z};}
++void emitClipped(Corner a,Corner b,Corner c){
++ Corner source[3]={a,b,c};vector<Corner> polygon;
++ for(int i=0;i<3;i++){
++  Corner p=source[i],q=source[(i+1)%3];
++  if(p.distance>0)polygon.push_back(p);
++  if((p.distance>0)!=(q.distance>0)){
++   double t=p.distance/(p.distance-q.distance);
++   polygon.push_back({p.x+t*(q.x-p.x),p.z+t*(q.z-p.z),p.amount+t*(q.amount-p.amount),0.});
++  }
++ }
++ for(size_t i=1;i+1<polygon.size();i++)face(raised(polygon[0]),raised(polygon[i]),raised(polygon[i+1]),SNOWMAT);
++}
++void trialSnow(){
++ if(view!="control"){
++  double x=screenX-1.05;
++  for(int i=0;i<7;i++){
++   double xx=x+i*.30,base=renderedBed(xx+.15,screenZ);
++   box(xx,base-.04,screenZ-.035,.298,.82,.07,PLANK);
++  }
++ }
++ if(mode=="old"||mode=="bare")return;
++ for(double x=-31;x<34;x+=.25)for(double z=-15;z<57;z+=.25){
++  auto a=snowCorner(x,z), b=snowCorner(x,z+.25),c=snowCorner(x+.25,z+.25),d=snowCorner(x+.25,z);
++  emitClipped(a,b,c);emitClipped(a,c,d);
++ }
++}
+ struct Cam{V eye,fwd,right,up;double fov;};
+ Cam camera(){
+  double x=-2.68,z=-4.0;V target{3.1,.58,8.6};double dy=1.62,fov=72;
+@@ -149,6 +198,7 @@
+  if(view=="water"){x=land==Quay?2.0:land==Flat?6.4:5.1;z=land==Quay?8.45:land==Flat?5.6:6.3;dy=0;target=land==Quay?V{-3.03,.91,4.35}:land==Flat?V{-2.5,1.,-2}:V{-3.5,.87,1.1};}
+  if(view=="enter"){x=.12;z=3.75;target={4.7,-.3,8.0};}
+  if(view=="ford"){x=2.70;z=5.3;target={5.86,-.04,9.3};}
++ if(view=="test"||view=="control"){x=-10.30;z=-9.65;target={-5.80,renderedBed(-5.80,-9.0)+.08,-9.0};fov=61;}
+  double ey=dy==0?w.level+.50:renderedBed(x,z)+dy;V eye{x,ey,z};V f=unit(target-eye),ri=unit(cross({0,1,0},f));return {eye,f,ri,cross(f,ri),fov};
+ }
+ int mod(int a,int m){return (a%m+m)%m;}
+@@ -159,6 +209,11 @@
+  return land==Inlet?.02:mode=="low"?.10:.27;
+ }
+ V baseColor(int m,const Tri&t,V p,V n){
++ if(m==SNOWMAT){
++  int i=mod(int(floor(p.x*16)),16),j=mod(int(floor(p.z*16)),16);
++  double val=textures[STONE][0][i+16*j]/128.;
++  return V{219,229,231}*(.97+.03*val);
++ }
+  int U=floor(p.x*16),T=floor(p.z*16);if(abs(n.y)<.59){U=abs(n.x)>.6?T:U;T=floor(-p.y*16);}
+  int u=mod(U,16),v=mod(T,16),i=v*16+u;
+  V pal[]={{207,191,145},{115,145,70},{111,88,66},{145,147,140},{59,68,70},{117,122,71},{102,83,61},{84,127,65},{119,150,81},{153,142,122},{120,151,80},{155,145,71},{91,142,64},{143,111,75},{140,148,143},{178,185,178},{106,130,67},{91,69,44},{172,71,47},{228,225,205},{102,83,66},{142,180,192},{215,225,229}};
+@@ -175,7 +230,7 @@
+  if(m==TUFT||m==LEAF||m==REED)c=mix(c,{82,124,78},w.wet*.12);
+  if(w.wet&&exposed&&n.y>.21&&m!=LEAF)c=c*(1-.30*w.wet);
+  if(w.frost&&exposed&&n.y>.57&&m!=MARKWHITE){double grain=r(U,T,29);if(grain>.30||m==TUFT)c=mix(c,{207,222,223},w.frost*(.35+.47*grain));}
+- if(w.deposit>0&&exposed&&n.y>.52&&p.y>w.level-.01){
++ if((mode=="old"||!trialGround(m))&&w.deposit>0&&exposed&&n.y>.52&&p.y>w.level-.01){
+  double h=r(U,T,71)+.34*sin(p.x*.85)*sin(p.z*.61);if(h>1.-w.deposit*.91)c=mix(c,{218,228,232},.86);
+  }
+  if(w.freeze>0&&exposed&&n.y>.78&&p.y>w.level&&p.y<2.2&&m!=PLANK&&m!=LEAF){double q=.45+.4*cos(.22*U+.24*T+sin(.05*T));c=mix(c,{167,198,205},w.freeze*(.28+.30*q));}
+@@ -191,6 +246,8 @@
+  return c;
+ }
+ void setup(){
++ // These offline views isolate the ground with fixed light, air and geometry.
++ w.over=.74;w.fog=75;w.deposit=mode=="bare"?0.:.66;w.level=0;w.snow=0.;
+  if(mode=="clear")w.over=.03;
+  if(mode=="cloud"){w.over=.93;w.fog=74;}
+  if(mode=="fog"){w.over=.86;w.fog=8.4;}
+@@ -264,4 +321,4 @@
+  }
+  P.write((char*)rgb.data(),rgb.size());P.close(); ofstream G(dest+".z",ios::binary);G.write((char*)depth.data(),depth.size()*sizeof(float));G.close(); ofstream M(dest+".cam"); M<<setprecision(12);for(auto v:{cam.eye,cam.fwd,cam.right,cam.up})M<<v.x<<" "<<v.y<<" "<<v.z<<"\n";M<<cam.fov<<" "<<w.wind<<" "<<w.rain<<" "<<w.snow<<" "<<w.hail<<" "<<w.pellets<<" "<<w.level<<" "<<w.flash<<"\n";
+ }
+-int main(int argc,char**argv){if(argc<5)return 2;env=argv[1];mode=argv[2];view=argv[3];land=env=="marsh"?Marsh:env=="junction"?Junction:env=="flat"?Flat:env=="quay"?Quay:Inlet;setup();terrain();envObjects();tracers();build(0,tri.size());draw(argv[4]);}
++int main(int argc,char**argv){if(argc<5)return 2;env=argv[1];mode=argv[2];view=argv[3];land=env=="marsh"?Marsh:env=="junction"?Junction:env=="flat"?Flat:env=="quay"?Quay:Inlet;setup();terrain();envObjects();tracers();trialSnow();build(0,tri.size());draw(argv[4]);}

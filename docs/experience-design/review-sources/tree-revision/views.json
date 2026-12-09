@@ -1,0 +1,123 @@
+{
+  "coordinate_system": "X east, Y up, Z south. 1 block = 1 m = 16 model units.",
+  "geometry_sources": {
+    "before": "../../phase-02-tree-source.zip#specimens/T076-121.npz",
+    "after": "T076-121.bbmodel",
+    "ground": "../../../progress/09.1-01/futaiwa/terrain/basin.npz"
+  },
+  "material_source_before": "09.1-02 verified RGB atlas, 91-page revision alpha as specified in phase-02-tree-source.zip/prepare_leaf_atlas.py",
+  "new_leaf_lighting": "Both faces visible. Sheet normal oriented upward for canopy response. falloff = 0.70 + 0.34 × max(0, normal dot [-0.31,0.79,-0.41]). Same global light and raster pipeline in paired views.",
+  "terrain": "Original cell corners and split bank faces. Selected standing specimen and ground only. Neighbour stems and meadow hidden in both photographs.",
+  "cameras": {
+    "eye": {
+      "eye_world_m": [
+        86.6,
+        78.7825,
+        105.2
+      ],
+      "target_world_m": [
+        76.5,
+        82.3375,
+        121.5
+      ],
+      "horizontal_fov_degrees": 58,
+      "near_plane_m": 0.06
+    },
+    "side": {
+      "eye_world_m": [
+        60.2,
+        80.9875,
+        111.4
+      ],
+      "target_world_m": [
+        76.5,
+        82.3375,
+        121.5
+      ],
+      "horizontal_fov_degrees": 58,
+      "near_plane_m": 0.06
+    },
+    "up": {
+      "eye_world_m": [
+        74.0,
+        75.33875,
+        118.5
+      ],
+      "target_world_m": [
+        76.5,
+        83.1375,
+        121.5
+      ],
+      "horizontal_fov_degrees": 78,
+      "near_plane_m": 0.06
+    },
+    "root": {
+      "eye_world_m": [
+        73.15,
+        78.7175,
+        119.3
+      ],
+      "target_world_m": [
+        76.5,
+        77.7875,
+        121.5
+      ],
+      "horizontal_fov_degrees": 37,
+      "near_plane_m": 0.06
+    }
+  },
+  "A_plate": {
+    "source": "../../../progress/09.1-02/futaiwa/review/revision-3/images/up-A.png",
+    "source_sha256": "b3261bb85c0f9a72c0e38617c7c965590aa15ebd99d28885ee760a0c41c7a838",
+    "original_camera": {
+      "eye": [
+        40.7,
+        null,
+        81.24
+      ],
+      "target": [
+        44.55,
+        76.5,
+        79.4
+      ]
+    },
+    "target_a_and_revised_vfov_deg": 70,
+    "revised_eye_world_m": [
+      74.0,
+      75.33875,
+      118.5
+    ],
+    "revised_target_world_m": [
+      76.5,
+      83.1375,
+      121.5
+    ]
+  },
+  "D02": {
+    "wind_frame_times_s": [
+      0,
+      0.8,
+      1.8
+    ],
+    "wind_amplitudes_m": [
+      0,
+      1.05,
+      0.14
+    ],
+    "deformation": "h=clamp((localY-1.6)/7.4,0,1)^1.7 × (0.76+0.24 sin(0.45 localZ+0.21 localX)); localX += amplitude × h; localY -= abs(amplitude) × 0.08 × h",
+    "snow_neighbour_radius_m": 0.58,
+    "snow_relief_scale_m": 1.45,
+    "snow": "At each leaf triangle centroid, D is the tallest neighbouring leaf centroid minus this centroid height. Exposure=[0.90 × clamp(1-D/1.45,0,1) × clamp((normalY-0.19)/0.54,0,1)]^0.6. The alpha cutout remains active. Coherent patches on exposed surfaces.",
+    "snow_display_factors": [
+      0,
+      1,
+      0.39
+    ],
+    "wind_amplitudes_in_snow_row": [
+      0,
+      0,
+      0.14
+    ],
+    "owner": "D02 design preview. Shear and redistribution are review conditions; no measured weather/load/dynamics."
+  }
+}

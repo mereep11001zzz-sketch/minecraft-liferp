@@ -57,3 +57,14 @@
 - D02 薄氷　[94頁](owner-reviews/d02.pdf#page=94)・[判定票と残作業](owner-reviews/d02.md#wet-ice)。柱・降水・濡れた範囲・光を固定し、通常距離と寄りで光沢・透け・氷の縁を比較。初見での判別、荷重、滑りと融解は未確認。次は上陸の足順。
 
 - D02 上陸　[95–97頁](owner-reviews/d02.pdf#page=95)・[判定票と残作業](owner-reviews/d02.md#landing-steps)。固定目線で砂底から岸まで8歩。右足⑦が先に水面上、左足⑧が続く。岸草での遮蔽、目印を外した初見の出口判断、実際の荷重移動は保留。
+
+## 2026年12月9日　D05-V　溶岩と古い岩棚の接触縁
+
+開始時の先頭は [51c1ae5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/51c1ae56eb6d6f584551ddd0ca49af8bbd331eaa)。D02は上陸まで97頁。D05-Vは5頁で、統合版83頁は担当冊3頁にある。前回の未登録原本を[468361aで回収](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/468361ab29d6c3b4aacc36dc5ee7fea33b10af85)。
+
+| 見る頁 | この版で保存したもの | 残る判定 |
+|---|---|---|
+| [6頁　同じ岩棚の接触縁](owner-reviews/d05-v.pdf#page=6) ／ [7頁　両縁の高さ](owner-reviews/d05-v.pdf#page=7) | 旧83頁②・③を同じ西側の立点から通常／発光オフで比較。Z = 2 mの同じ97点で、③は両縁の隣接点の高低差が0。 | 無印・発光オフで、割れた外皮と東棚まで続く固化面を初見で指し分けられるか。 |
+| [8頁　退路・横断](owner-reviews/d05-v.pdf#page=8) ／ [9頁　外皮・内部](owner-reviews/d05-v.pdf#page=9) | 旧83頁の広角立点に戻り、西側に残る退路と③の横断候補を同時に表示。断面は同じ地盤・同じ上面データに内部の状態を重ねた。 | 設計は[部位別の採用待ち](owner-reviews/d05-v.md#released-edge)。支持荷重・接触温度・下面残流・有効幅と実際の横断・引き返しはI07-Vで未検証。 |
+
+[設計書](phase-05-volcanic.md) ／ [編集原本・固定条件](owner-reviews/supplement/d05-v/README.md) ／ [D02・水側の参照](owner-reviews/d02.md#contact-water)。

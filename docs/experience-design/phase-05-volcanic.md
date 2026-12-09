@@ -30,3 +30,7 @@
 今回の比較　[支流の接触前後](phase-02-comparison.pdf#page=84) ／ [溶岩の採用票](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
 
 [火口と既存岩棚](phase-02-comparison.pdf#page=82) ／ [流動・冷却・固化と断面](phase-02-comparison.pdf#page=83) ／ [水接触の拡大対照](phase-02-comparison.pdf#page=84) ／ [作図原本](phase-02-volcanic-access-source.zip?raw=true)。
+
+## 岩棚の取り付きの追加比較
+
+西側の既存棚に固定した目線から、旧83頁②の冷却中と③の放熱後の同じ横断線Dを比較する。冷却中は浮いた舌端の厚みと裂け目があり、外皮への横断を閉じる。放熱後の候補では舌端が沈み、両岸の固定岩へ上面が連続する。Z = 2 m の同一断面で、西と東の境をまたいだ高さの差を比較する。通行を開くには、連続した幅・温度・荷重支持・下面の残流を照合する。静止図での輪郭と支持の実機判定はそれぞれ別に記録する。[立点をそろえた4コマ・6頁](owner-reviews/d05-v.pdf#page=6) ／ [横断線Dの高さ・7頁](owner-reviews/d05-v.pdf#page=7) ／ [旧退路と新しい横断・8頁](owner-reviews/d05-v.pdf#page=8) ／ [外皮と内部・9頁](owner-reviews/d05-v.pdf#page=9) ／ [判定票](owner-reviews/d05-v.md#released-edge) ／ [編集原本・固定条件・数値](owner-reviews/supplement/d05-v/README.md) ／ [D02の水側反応](owner-reviews/d02.md#contact-water)。

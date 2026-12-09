@@ -1,0 +1,1743 @@
+{
+ "meta": {
+  "format_version": "4.10",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "D18・台車と扉の有効開口",
+ "resolution": {
+  "width": 32,
+  "height": 32
+ },
+ "elements": [
+  {
+   "name": "A 左壁",
+   "type": "cube",
+   "from": [
+    -23.68,
+    0,
+    -1.92
+   ],
+   "to": [
+    -8.32,
+    31.2,
+    0
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      15.36,
+      31.2
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      15.36,
+      31.2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      15.36,
+      1.92
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      15.36,
+      1.92
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "85d1d561-b252-56f5-a575-0a83ec430a21",
+   "box_uv": false
+  },
+  {
+   "name": "A 右戸当たり",
+   "type": "cube",
+   "from": [
+    6.72,
+    0,
+    -1.92
+   ],
+   "to": [
+    22.72,
+    31.2,
+    0
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16.0,
+      31.2
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16.0,
+      31.2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16.0,
+      1.92
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16.0,
+      1.92
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "3afc866c-a3b5-53f6-9c99-844a8d5ff72b",
+   "box_uv": false
+  },
+  {
+   "name": "A 開き戸（面が幅の左端）",
+   "type": "cube",
+   "from": [
+    -8.32,
+    0,
+    0
+   ],
+   "to": [
+    -7.68,
+    30.4,
+    13.12
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      30.4
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      30.4
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      13.12,
+      30.4
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      13.12,
+      30.4
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      13.12
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      13.12
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "a31b73b7-7acf-5b16-9d94-113e9c580f23",
+   "box_uv": false
+  },
+  {
+   "name": "A 台車荷台",
+   "type": "cube",
+   "from": [
+    -6.88,
+    1.6,
+    16.96
+   ],
+   "to": [
+    5.92,
+    2.48,
+    25.12
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      0.88
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      0.88
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      8.16,
+      0.88
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      8.16,
+      0.88
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      8.16
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      8.16
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "29da61ce-2b9e-5735-acd9-561f9d974f91",
+   "box_uv": false
+  },
+  {
+   "name": "A 車輪 -1_1.13",
+   "type": "cube",
+   "from": [
+    -6.24,
+    0,
+    17.44
+   ],
+   "to": [
+    -5.28,
+    1.584,
+    18.72
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "c8765688-44f8-595c-aedb-dd277b5b52dd",
+   "box_uv": false
+  },
+  {
+   "name": "A 車輪 -1_1.48",
+   "type": "cube",
+   "from": [
+    -6.24,
+    0,
+    23.04
+   ],
+   "to": [
+    -5.28,
+    1.584,
+    24.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "21025535-ecee-55bb-a07e-e6f8c1b299c3",
+   "box_uv": false
+  },
+  {
+   "name": "A 余白マーク -1",
+   "type": "cube",
+   "from": [
+    -8.48,
+    0.032,
+    19.36
+   ],
+   "to": [
+    -6.88,
+    0.08,
+    22.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    }
+   },
+   "uuid": "59842cb2-b4bf-571e-8a69-2ce8c18223e0",
+   "box_uv": false
+  },
+  {
+   "name": "A 車輪 1_1.13",
+   "type": "cube",
+   "from": [
+    4.32,
+    0,
+    17.44
+   ],
+   "to": [
+    5.28,
+    1.584,
+    18.72
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "4ad94c78-db10-5992-b7f5-eba0cecc3457",
+   "box_uv": false
+  },
+  {
+   "name": "A 車輪 1_1.48",
+   "type": "cube",
+   "from": [
+    4.32,
+    0,
+    23.04
+   ],
+   "to": [
+    5.28,
+    1.584,
+    24.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "dca0396a-002c-5018-a164-005dd7f746b1",
+   "box_uv": false
+  },
+  {
+   "name": "A 余白マーク 1",
+   "type": "cube",
+   "from": [
+    5.92,
+    0.032,
+    19.36
+   ],
+   "to": [
+    7.52,
+    0.08,
+    22.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    }
+   },
+   "uuid": "dd454c8c-7739-5ebe-82dc-b2b2ddf91223",
+   "box_uv": false
+  },
+  {
+   "name": "B 左壁",
+   "type": "cube",
+   "from": [
+    34.72,
+    0,
+    -1.92
+   ],
+   "to": [
+    47.68,
+    31.2,
+    0
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      12.96,
+      31.2
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      12.96,
+      31.2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      12.96,
+      1.92
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      12.96,
+      1.92
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "41d6819f-e452-555f-bb4f-9f6b960f172a",
+   "box_uv": false
+  },
+  {
+   "name": "B 右戸当たり",
+   "type": "cube",
+   "from": [
+    67.52,
+    0,
+    -1.92
+   ],
+   "to": [
+    81.12,
+    31.2,
+    0
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      13.6,
+      31.2
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      13.6,
+      31.2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      31.2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      13.6,
+      1.92
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      13.6,
+      1.92
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "3a53bcc9-4598-5c71-bea1-04a675299222",
+   "box_uv": false
+  },
+  {
+   "name": "B 開き戸（面が幅の左端）",
+   "type": "cube",
+   "from": [
+    47.68,
+    0,
+    0
+   ],
+   "to": [
+    48.32,
+    30.4,
+    13.12
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      30.4
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      30.4
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      13.12,
+      30.4
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      13.12,
+      30.4
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      13.12
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      13.12
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "702136de-4032-5898-843e-952a4dc0ed28",
+   "box_uv": false
+  },
+  {
+   "name": "B 台車荷台",
+   "type": "cube",
+   "from": [
+    51.52,
+    1.6,
+    16.96
+   ],
+   "to": [
+    64.32,
+    2.48,
+    25.12
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      0.88
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      0.88
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      8.16,
+      0.88
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      8.16,
+      0.88
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      8.16
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      12.8,
+      8.16
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "778948e4-5dfb-5c86-89d9-2837d0a6a7cf",
+   "box_uv": false
+  },
+  {
+   "name": "B 車輪 -1_1.13",
+   "type": "cube",
+   "from": [
+    52.16,
+    0,
+    17.44
+   ],
+   "to": [
+    53.12,
+    1.584,
+    18.72
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "2733863f-d818-5d51-b0ec-8ff615036833",
+   "box_uv": false
+  },
+  {
+   "name": "B 車輪 -1_1.48",
+   "type": "cube",
+   "from": [
+    52.16,
+    0,
+    23.04
+   ],
+   "to": [
+    53.12,
+    1.584,
+    24.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "0aa7fb85-35e3-5c25-92a5-d4cba5f4e1a3",
+   "box_uv": false
+  },
+  {
+   "name": "B 余白マーク -1",
+   "type": "cube",
+   "from": [
+    49.92,
+    0.032,
+    19.36
+   ],
+   "to": [
+    51.52,
+    0.08,
+    22.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    }
+   },
+   "uuid": "9f0850e3-66d3-5250-b7c7-ebacbbd81128",
+   "box_uv": false
+  },
+  {
+   "name": "B 車輪 1_1.13",
+   "type": "cube",
+   "from": [
+    62.72,
+    0,
+    17.44
+   ],
+   "to": [
+    63.68,
+    1.584,
+    18.72
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "a9d9a27b-38a7-5928-9686-3e5cdd76c0c9",
+   "box_uv": false
+  },
+  {
+   "name": "B 車輪 1_1.48",
+   "type": "cube",
+   "from": [
+    62.72,
+    0,
+    23.04
+   ],
+   "to": [
+    63.68,
+    1.584,
+    24.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.584
+     ],
+     "texture": 3
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.28,
+      1.584
+     ],
+     "texture": 3
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      1.28
+     ],
+     "texture": 3
+    }
+   },
+   "uuid": "f8d7d194-a975-5103-99cc-e5ba513608f5",
+   "box_uv": false
+  },
+  {
+   "name": "B 余白マーク 1",
+   "type": "cube",
+   "from": [
+    64.32,
+    0.032,
+    19.36
+   ],
+   "to": [
+    65.92,
+    0.08,
+    22.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      0.048
+     ],
+     "texture": 4
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.048
+     ],
+     "texture": 4
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.6,
+      3.2
+     ],
+     "texture": 4
+    }
+   },
+   "uuid": "4209e9b2-f8b6-5e54-a115-693b1de98784",
+   "box_uv": false
+  }
+ ],
+ "outliner": [
+  "85d1d561-b252-56f5-a575-0a83ec430a21",
+  "3afc866c-a3b5-53f6-9c99-844a8d5ff72b",
+  "a31b73b7-7acf-5b16-9d94-113e9c580f23",
+  "29da61ce-2b9e-5735-acd9-561f9d974f91",
+  "c8765688-44f8-595c-aedb-dd277b5b52dd",
+  "21025535-ecee-55bb-a07e-e6f8c1b299c3",
+  "59842cb2-b4bf-571e-8a69-2ce8c18223e0",
+  "4ad94c78-db10-5992-b7f5-eba0cecc3457",
+  "dca0396a-002c-5018-a164-005dd7f746b1",
+  "dd454c8c-7739-5ebe-82dc-b2b2ddf91223",
+  "41d6819f-e452-555f-bb4f-9f6b960f172a",
+  "3a53bcc9-4598-5c71-bea1-04a675299222",
+  "702136de-4032-5898-843e-952a4dc0ed28",
+  "778948e4-5dfb-5c86-89d9-2837d0a6a7cf",
+  "2733863f-d818-5d51-b0ec-8ff615036833",
+  "0aa7fb85-35e3-5c25-92a5-d4cba5f4e1a3",
+  "9f0850e3-66d3-5250-b7c7-ebacbbd81128",
+  "a9d9a27b-38a7-5928-9686-3e5cdd76c0c9",
+  "f8d7d194-a975-5103-99cc-e5ba513608f5",
+  "4209e9b2-f8b6-5e54-a115-693b1de98784"
+ ],
+ "textures": [
+  {
+   "id": "0",
+   "uuid": "74b17f25-1577-5b27-a222-137b8947bc59",
+   "name": "wall.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADLUlEQVR4nF2WQQ7sKAxE+chCiAvOKWbzD4+sCFmzeMkb1Fml08YuVxWGP//8/fec03vPzDGGL8/z9N4j4pwzxqiq1lpE8PI8T1XNOavqnBMRREZEay0zCVtrdZa11sYYEfE8D9lba3NO/uq9A2LvDYKq6r333ol8nmfvfc4x+5yT+BAvcXPO1hpJW2vnnKoihqQUBkdmrrUIo4O9N9nk4wVYVXfoWmvvDV7Lm+WnKnTR61pL+MTEGANQACdu7w2/EAIVxOy9TaQYsCEHmUmNMUbwAyARQS6h0R8gzG6K1hrZq2qMcc6Zc55zIIDvnTi6ViIklXGyZyZeIPKcwxfAgoa1hM0511ovUwSREbz0sdYiC9/RA7NqWfhca0FvVdFoZmbm61/+eJ4HqXng16QygIxQUVWgZrugPFpiik52ahpKN3RA3ogYYxBmr+jPLgMQ8eCD23dn6RZdpFVuHliDTjCmmJAMJ5gK2YM1+l2Do6FOdTfwaFOnBTS68xW16zNa698jXh/NipF8SMr2VjkJfMeZvobxGylUyAPm0VosBx8LpSQiMjPM5RppIeOPMXihXkSgAdNQim6d3wEJp3gAh1BGCzC/LMM7w27OybZi1c+g7ZiXBXjjtpD+M4UdYFy9AHB1VdqOeUmNLEwS0IFCDRTwPoI4Rdo1KKW99x4QotoUh3Tp8vxSqtvWThQPDPdpVQXAKU7vZHRg8dOVVmIy3ycdAQhpry+bWrh9Z5mEsCf4AiGSfhtGazkNcWA4St3A5JJT+tWsUmxVqYM0nf3CdUAKB9vhM76oDe5yu+y9nVdmtzZHb1fxn4NFEto3JtkKNzloq2zAunf4S5F8eVjfDFj1PiPJRX+QDr3sZwC9FiBUYTPzeZ57cN5jnL8U4/aem1HZM/Oc8/8Rb5u4RV8x7G553PnuJm8O1FODMUZ3Oq619DJyCVb/kZGS7Ru93mvu2Wf5uO8TKsH4dULc97XbDm6xn3rtu4hmZsdMJPV0BBE29VpHmAa1XXqVtPseVVXdvmBfq912wvtcb3ER9tca7bsd3QP4vZ66Rdt3O5cBpzF0UeZ2p8ZTKvoGLiz9B4z+l7JRp5f2AAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "1",
+   "uuid": "8491ad1b-b24e-542a-80f4-7c544f4aad80",
+   "name": "wood.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAACd0lEQVR4nHWWW67bMAxEWYLQ6rqgLqdrDALDMAThfoxzPGJafwSyQvExM6T86++f31W11oqItVZVzTkzU6+ZmZna0assqyoi5pzY66xOxedZa9UYY86pd1nIu17XWjopF209xpA9jwfIzJK17EhQprLzHQIrIb0271RPfiUE9K6SvUAScTSUVqtblmMM0L7B9AoEF+k4Ab6DX8+aNblqsxwH/cK5Frk/aIEqlbVSgSHC13meTgCLqrquyxMEpao6z9Pl5A8M3QEoGRCIL9MGIB6VuBJyGNxszrmpBaLw2ErWX1UFLOxQAVTjoRzTRqmDpn15dLi9+7xXyOyhi96BIjQKkuCDTMEEEc85KTFJs/l16BqTFE1P0NIsEGS9Xi/FhHo6pfHPvm/6IiJcXTdcDkV8DYzcx0MbZyRBla7mTabNO1hBMtICJReFx7sb2GBM0vdfAjd6wzq8yXeM8fQXnQzujhKsODH4dcToR9eFxyjKSZtrNOQ3PUjTi3BWWd+5XtfVxlGLhwvYi33Qfh88jgMwH4gavl6svzrbPm5jv3GfvwDhf13DYPHZ8CRYjw5lqfnzlIU2sCMpZj3DoFGtOuAjPqM37ZasNrNcVO2CRSrMO+9Ed+qNUs0FjwdzVbgK/6nLpqV6v9+tiRBMRBzHQRi8s6kjfr34l4O0tFVAcAcq9ksYZHwAO2EUjXCeCweP27TaG/gbH/8WaRqbcybyin2YaN1uRC5RFLLs28mnG2k930ywn19TxTvIBRqf68zz4Pi9iaO0sYWQmpbY99Zx6NN6/iZJkgjr/uu6cO2T1YnhSNNSi3Tn18BBA54d9PAXvhxhbwgF/gHvaCUr1oDkswAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "2",
+   "uuid": "5e121bfa-11c3-57b6-b1ed-819c02d8810d",
+   "name": "teal.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADRklEQVR4nE2WUaolKwxF7RBEHNYb15tBz1eCiPTHqruu9VHU8cRkZ2cn+ue/v//fe/fevffW2r03M6uK7znnWisi7r28MYuIqppzttbWWmMMDc457efpvcc5B3ettb13RPDHvddtYwziRURmYvM+rFfV3jszxxi99957VeUXJ4L4996qYuXNjHdrDTRjDOBjzEYiAWXvDayICIADWTgYCY114mXmWuucAznnnIjgnZl77703QMcYsfcWGv/xc84JtHMO2yhJa+1lmZoB3/IAFIo+4EST8bVWVUXEnBNouKPg8BMRuCCMwcjvt2b4VTN4oQZSTFoCryrk5IoyO+ecc6S6tZZYZCZIBYtTTCEaG9CMMSRTS2iAADlMLFAVKFzhG9ckDtI5J0mMMSJircWKXFHCLzk2IBgriVTwwja4QuOs4B1fWFIYakN73XsTjFb4bTo7doxBErh+yUTNpgUN6ru19pHwuiY7gMAm/YlrhVtVKI1U7DUESsPfe9PqKWQUAkBFTSR+skWZYU8wGpgxhaLSTsEI+t6WcXJYagtI0gxEFqmWem2tpa2kfgCCdvmAIt4KhonWfqYpbzX92yLnHL0gVowgAX4pl70maf5EIFR7raUcWmsBKCUPcIVUVeoHG/wSGBwMMVmFanSVmQFraIDqvyeEHUsYtUsfYPl2BiipGU6+8noeya+pOEEdFYRxCx723riGMd5VFez57YufB0d7bwWKrzkn5NLwUI80AMokRmNjjE/m8GhLExI4JOsQdHjgSOVYavv/G7GmjOyos/MZSUgdUDgnTFS6WcGPNUvHiMW0ZdhjWvQnurL7aDES+g6ATDD9cs4e0hS7hXonMJyQZVV52GFMDV7v37i2IVmCFnlURfq1NhD70uiA4snM70rhQO29e9migNaWbjJLPpCmhzmz1mP4G9e2u+mTE6bvBQDX9ColUaOqgGwozL33uzfg3bElxfYnZwPfzGTHMlqinvKpk98jHiOuFO3nVOBfPqDOSqhaREX2ay02EmnOGR7le2/goDMHOC7sAGaGokDsnhAU35zWWkmJvGhiB0wmOVR4d3uPM9/O/HjuzmSctu6c00GPqO0s70Jqw0ngxdmx6NmJz39HM6Pf6nS3LgAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "3",
+   "uuid": "a3886204-e79b-5705-a817-e93a01eb99fa",
+   "name": "iron.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADMElEQVR4nF2WXY7dIAxGXWQhxA67hXb/KEIW6sPJPUNvHmZyE7Dx92Pn1+8/f8cYz/P03jOTm9baOeec01p7nicixhjcn3PGGBHxPM+cMyJYmZlVtfd25RjjnNP4zRXXtfdurfGXy9BmXWuxMjPJ0Xvfe5OVlRkRVXU+1xhjrdVaIxZ/q2qt1XuPiN57VZmPxZyd6K21tRbFrbWSg/O3qqpKrDLTglgAgMTiJylFmMQiHBGNf+ecqrJGEBRWCuImIuacxGqtzTmJSD4e7r0J2Ht/jw8U3oPpWsvnwM22qgJ6j5mZlPU8D4eT0ZQTkhNIAqoKNOec0GDu1lrvXTLVHqVwA/9v8qpCeWy2IMjITDJxGsKxTDVD/i16njSi997nnDwSlrWW1MkWKLMAkijRXfL8CryqMAXgEkvGCAfDCFoTwbaZbiIh45yTgM4epQl2ek03eC4p9ZiZbygAkOcXR16DldX03tH7WovcmpbnGkUrWJNstzEGauEpFgNQY8GYDNsqbCH85JTI14KS0JxIhWA6QpxztJjyBWIEor2Jg3hYds5pdxR9RMTneVQIJcMEhJFMuJCAsn6Pn9nAxF4ELHPOVwOZRDQ6C+7OzF6dpBohrxH9brZQMsbgpzTc/dw0t94VhQD03l8HuRRMOYvuVbVE1wQCYr/JTNBDUe884GhE+fIk/ZKUtzZYpsMpyEEWn04eET/ioyGrCrsKC/beJNYBFE13McjdB9+aOKDoO7kcPrwVRpIJNClv59MZnd7N9i2yoCGl1kFHsggkzwnEmdJ19Tkn79ZG7WQiFnXYwx0vMoQuGII3XNqiuY2ltgR4I5nOcgBYoswRkaAG2Xs3sEMSqo2CnGI2r/hMx1sXIgz6X60hmSfKC4sCH4q0v8Z1aU/RoCbVxas5Z97TlaXoKj6Tdu/tdw4mJ4o9WCkT9B47EZH6wlmqlZS8PpLDL3OwRQr5HHmb4H+u+wSyQcbnu8+Ob3vXH7yac1JrXP08ItJm8DPhPmw7rrmHcKlSezzhrejD/FqrOcsoGZLdRk03Yl4eRUjjM+/Es/f+821q23L/1+cpnc79rLn1pksEYO/9D7ojkHoeXuClAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "4",
+   "uuid": "0eb42aee-bf22-5f30-9e5d-f8f90e475174",
+   "name": "brass.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADM0lEQVR4nF2WYc4bIQxEXctCiCP2fL1ML4RWCKH+eJsX+uVHtNmAPR7PGH79/fO7qvbee+/e+/M8VRUREbHW4k1E9N4z85wT1yczI2LOyb9zztYa23nOzMrM53nOOa01lj7Pk5mtNXKw7pxDpszsvQOotUbKtZYgiBYRe++IyHNO732MUVUgGmOwlBxVRUpeUq7VkCYiWmtrrTdoZu+dyLX3XmuxITN9AG9rzT0k23uzMyJ42HtXFbUCBUys+cJsrcGSDEbE8zzinXOyGWYoCHxEhyXi+qlzzhgDOKLwu6rsIc2wE2wEKUUDDpJ52HsnJQMWFBBlFHpoCDazEsjnHHCwcYwBaa/Sbv2xAvigIy71QYspeQ/pKooFAHqbqp6Iy99jDNqA/lQOP5EZ7YVxVQtL4nie56siAtkuCzrnCJBvOCEuuUlDP9ZavEQ1uffGBGBHJzaWnYRDLZRC58h9/v/gJ/gp4sIMtFAaNbIfb0MLlSkH1aICCU0zKCjdCX1OhTd/FS2x26iAWuecCgHg9gkQc86iw3Bnc/QBVDoKJYHSUaSeVyC84fkVEmnRMgOV91RNM9imvVlPe7AkLMEzW+acSdMpAjYJcXcV4JqTWGrPgShq3qC6r04EeHsV6owFRn723sHLSl12q3bv/Z1izimHB1Zy6lEo5bOLZYBVNpbOstLx0A1jzolbjkBjAckUgs4ipf3PzA9THzY9DIhCM+M6Ah0t0mjPSfDjxE1nurMBotEfOYiOWDUgJOBBVUAmpDHGWGulWMikjfUEKIBDbtrL+q9jMxmipHwboIphkyhwd6NG0RYunw6GG+Wc8z6Gy9EhP8hcyQNKpKhZMzvafswbAkZEOZMdElTqHckDzhuNlgQNC+yzKN+B5hRzYMCY4yw+V4rbAQ4Sj+h7gZaec74bUL3qvgeR1x5UiCfoMz1TFDLDvywr1aqH78n6Xv8+d0upoD2eqWaV6i97+kidqGjJhQdL9IroCIIAL41qRG99e5CfqxXVQBfbMI4gwMtQQXhIy9PpNa9WwB3eooxCVqQlIjXqkeCBim9sZ3keoA1PVxx338bOdXd3FOoMh4QXLzD9A1mBv98e8oEwAAAAAElFTkSuQmCC"
+  }
+ ]
+}

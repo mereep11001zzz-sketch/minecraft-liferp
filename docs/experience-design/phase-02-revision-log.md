@@ -24,6 +24,25 @@
 - PDF内リンク185件の行き先と外部リンク11件を確認した。55頁から分野別の判定票5枚へ移動でき、59–86頁は各図と判定票の間を往復できる。別紙の判定票から現行PDFへ向かう99件の頁指定も照合した。
 - 木・波・自然環境・火山の編集用ZIPは、固定コミットの4ファイルと前回の編集元が一致した。新規案の状態は全件「採用待ち」。
 
+## 2026年12月9日　木と斜面の差戻し・判定票の移管
+
+出発点は91頁の保存と検証を記録した [0fdad9e](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/0fdad9e9506437215c50fa129f11feecb2974863)。統合PDFは当時の内容で比較履歴に残した。
+
+| 区切り | 保存したもの |
+|---|---|
+| [代表原本の初回保存](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/6ee517b4c4acd6bb20e8f40b184c35f86062e34c) | 双岩沢の樹木4個体と斜面・岸の編集原本。材・UVとモデルをBlockbenchで再読込。 |
+| [R3の地表材を反映](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/6b8d309b177f8af6ce47fb0d2d6cf0bca937839a)・[同位置の比較](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/8cf554d2245a0f7a6ca38c997370f57bc3d7effd) | 元の支持面上の2地点、形・UV・陰影の切り分け、海と各担当が共有する図。 |
+| [樹皮の最終修正](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3cae1e03706b1ba89cee9f440e6d0b229a532386)・[保存原本から再撮影](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/2af375db05dabf65dca190271656cf6a9b3ef17e) | 幹のUV方向、1–2画素の割れ。A原図、3視点、接点、根元J、樹種と段階、風雪を含む10図。 |
+| [担当別レビュー](phase-reviews.md) | 9冊187頁と担当票41行。旧版の全91頁と旧票49行は[対応表](owner-reviews/coverage.md)から追跡できる。D05-VはD05内の枝。 |
+
+採用済みの基準は、双岩沢の地形・道・支持面、草花C・根元J、1ブロック＝1 m。新規造形と地表材は代表見本を修正済み、担当別資料は分冊済み。部位別の採否は本人の判断待ち。実装・実機試験は別工程。
+
+### 会話上限後の回収
+
+開始時の設計ブランチは `2af375d`。関連PRに後続差分はなかった。前回書き出した9組のPDF・判定票を照合し、未登録分を回収した。D02の86頁では現行図と日本語の文字・しおり・内部リンクを保持し、歴史比較のうち紙面上の解像度が高いJPEGのみ125 dpiを目安に収録し直した。旧図の原寸は固定91頁版で開ける。3.45秒の暗帯と地面の積雪、柱元の着氷、上陸の接地点、溶岩と岩棚の縁、地形の横移動は、この区切りでは比較保留。
+
 ## 2026年12月9日　担当別分冊の再開点
 
 `3fe2a48` のブランチ実体と関連PRを照合。D01・D03・D05・D05-V・D09・D19・D23・D25のPDFと判定票は保存済み。D02専用PDF・判定票、旧91頁の図別移管表、担当別索引の更新は未保存。前回作業のD02原稿・比較図と編集用データを回収した。次に `owner-reviews/d02.pdf` と `owner-reviews/d02.md` を照合して保存し、その後 `owner-reviews/coverage.md`、`phase-reviews.md` の順で保存する。D01・D02・D05-Vの追加比較は担当ごとに記録する。実機の動きと採用判断は保留。
+
+- D02担当冊の回収版（86頁）、判定票、見本の割付原本を保存。追補の比較は別段階。次は91頁の移管表。

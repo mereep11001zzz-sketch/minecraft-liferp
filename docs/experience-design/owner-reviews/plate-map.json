@@ -1,0 +1,149 @@
+{
+  "d01": [
+    {
+      "file": "../review-sources/tree-revision/d01-eye.jpg",
+      "title": "歩く高さから、幹と枝の間の空を見る",
+      "caption": "マツT076-121。双岩沢の同じ立点から、91頁版と保存し直した木を比較する。",
+      "criterion": "一番下の枝を先までたどり、樹冠の手前と奥に残る空の位置を指す。",
+      "targets": [
+        "tree"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d01-side.jpg",
+      "title": "真横で枝に残る葉の厚み",
+      "caption": "カメラを木の横へ回す。前後の二枚では立点、画角、地盤、照明をそろえた。",
+      "criterion": "片側から板が細くなるところで、別の向きの葉とその付け根を追う。",
+      "targets": [
+        "tree"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d01-up.jpg",
+      "title": "下から見上げる枝の分かれ目",
+      "caption": "下の太枝から上方の葉群を見る。同じ木の同じ枝を左右で見つける。",
+      "criterion": "枝が段ごとに空を切る位置と、手前の葉群に隠れる奥の枝を指す。",
+      "targets": [
+        "tree"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d01-joint.jpg",
+      "title": "木部から最初の葉までを拡大する",
+      "caption": "同じ枝先の木部と、透過葉面を表示した接合部。印の位置で軸と面の根元を照合する。",
+      "criterion": "枝を固定する面と葉軸の付け根を区別し、間に背景が抜ける位置があれば記録する。",
+      "targets": [
+        "tree"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d01-root.jpg",
+      "title": "根元Jと地面の接点",
+      "caption": "双岩沢の同じ根張り・角度で幹元を比較。幹の輪郭に沿って前後を照合する。",
+      "criterion": "根張りが土に入る端と、斜面が幹に隠れる端を指す。",
+      "targets": [
+        "root"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d01-leaf-a.jpg",
+      "title": "葉の比較基準Aと今回の樹冠",
+      "caption": "保存されたA案と今回の樹冠。両方とも垂直画角70°。立点の違いは画像内に記し、葉量と空の抜けを定性的に比較する。",
+      "criterion": "幹が見える隙間と、ひとまとまりに見える枝先の葉量を別々に確認する。",
+      "targets": [
+        "tree"
+      ]
+    },
+    {
+      "file": "../review-sources/terrain-revision/slope-front.jpg",
+      "title": "斜面を正面から見る",
+      "caption": "双岩沢の元の地盤へ代表パーツを戻し、同じ立点で材の分布と露岩の輪郭を比べる。",
+      "criterion": "斜面を横切る等幅の帯が途切れる場所と、岩段の縁が続く場所を指す。",
+      "targets": [
+        "slope",
+        "edge"
+      ]
+    },
+    {
+      "file": "../review-sources/terrain-revision/slope-feet.jpg",
+      "title": "足元で支える面と模様を見分ける",
+      "caption": "正面の比較と同じ斜面の寄り。土粒・砂礫は面上のテクスチャに置いた。",
+      "criterion": "土と草の境を指でたどり、色の変わる位置と岩段の位置を見分ける。",
+      "targets": [
+        "slope",
+        "edge"
+      ]
+    },
+    {
+      "file": "../review-sources/terrain-revision/slope-oblique.jpg",
+      "title": "斜めから、斜面の継ぎ目を追う",
+      "caption": "斜光で見える材の切り替わりと、本物の岩段の手前の輪郭を比較する。",
+      "criterion": "土面に隙間が生じていないか、残した岩段まで一続きに追えるかを見る。",
+      "targets": [
+        "slope",
+        "edge"
+      ]
+    },
+    {
+      "file": "../review-sources/terrain-revision/bank-comparison.jpg",
+      "title": "岸で湿った土と砂礫が交わる場所",
+      "caption": "双岩沢の岸の同じ12 m四方。前後それぞれの視点・光・地形を固定した。",
+      "criterion": "乾いた足場から湿った岸へ移るにつれ、材の幅と向きがどこで変わるかを指す。",
+      "targets": [
+        "edge"
+      ]
+    },
+    {
+      "file": "../review-sources/terrain-revision/terrain-diagnosis.jpg",
+      "title": "形状、UV、陰影を切り分ける",
+      "caption": "元の双岩沢に登録した代表区画を使い、支持面が変わる位置と、見た目だけが変わる位置を照合する。",
+      "criterion": "見かけの帯を生む要因と、保護した露岩の段を別々に特定する。",
+      "targets": [
+        "slope",
+        "edge"
+      ]
+    }
+  ],
+  "d02": [
+    {
+      "file": "../review-sources/tree-revision/d02-wind.jpg",
+      "title": "突風を受ける同じ一本",
+      "caption": "D01で編集したマツを無風・突風・戻りの三時点で比較。根元の位置をそろえた。",
+      "criterion": "幹元の位置と梢の移動をそれぞれ指し、葉が取り付け枝についてくるかを見る。",
+      "targets": [
+        "tree-load",
+        "storm"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d02-snow.jpg",
+      "title": "雪を受ける葉と、下に残る空",
+      "caption": "同じ枝で無着雪・着雪・脱落を比較する。白い部分と葉の透けを横にたどる。",
+      "criterion": "枝上面と下面の差、落ちた後に緑が戻る位置を指す。",
+      "targets": [
+        "tree-load",
+        "snow"
+      ]
+    }
+  ],
+  "d03": [
+    {
+      "file": "../review-sources/tree-revision/d03-species.jpg",
+      "title": "同じ縮尺で見るマツとハンノキ",
+      "caption": "元の個体T076-121とT061-094。成木同士で幹・主枝の分岐と枝の伸びる向きを比べる。",
+      "criterion": "幹の色を使わず、主枝の段と二股の位置から両個体を見分ける。",
+      "targets": [
+        "species"
+      ]
+    },
+    {
+      "file": "../review-sources/tree-revision/d03-age.jpg",
+      "title": "マツ三個体の成長段階",
+      "caption": "実生・若木・成木の足元と縮尺を合わせ、幹の太さ、高さ、分岐の数を見る。",
+      "criterion": "短い枝が幹から出る位置と、成木に増えた枝段を指す。比較は異なる三個体。",
+      "targets": [
+        "stage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+record,old_S0,normal_A_expected,interrupted_B_expected,rollback_expected
+L1 owner,shop,shop,shop,shop
+loan X receipt count,1,1,1,1
+room capacity/occupancy,1/1,1/1,1/1,1/1
+origin of Y,missing,unknown,unknown,missing
+private knowledge,P only,P only,P only,P only
+world run tick,4100,4100,4100,4100

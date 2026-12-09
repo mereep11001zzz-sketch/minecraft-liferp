@@ -1,0 +1,7 @@
+event,operating_tick,id,expected_version,new_version,holder,support,owner,quantity,unique_receipts
+before,100,C7,3,3,farm,table,farm,8,0
+pickup,110,H1,3,4,carrier,cart,farm,8,1
+accept,140,H2,4,5,shop,counter,farm,8,2
+reply-lost-repeat,141,H2,4,5,shop,counter,farm,8,2
+same-id-different-quantity,141,H2,4,5,shop,counter,farm,8,2
+other-actor-stale,142,H3,4,5,shop,counter,farm,8,2

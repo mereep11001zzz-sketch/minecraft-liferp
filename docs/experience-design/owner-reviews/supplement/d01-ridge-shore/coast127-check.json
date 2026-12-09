@@ -1,0 +1,11 @@
+{
+  "world_origin_m": [
+    -4.8,
+    1.7084464530902739,
+    10.0
+  ],
+  "same_primary_timber_triangles": 110,
+  "previous_triangles": 1390,
+  "candidate_triangles": 1262,
+  "unit": "metre, Blockbench 16 units per metre"
+}

@@ -1,0 +1,60 @@
+{
+  "normal": {
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "aim_m": [
+      76.3,
+      82.3,
+      121.5
+    ],
+    "horizontal_FOV": 80,
+    "size": [
+      960,
+      540
+    ]
+  },
+  "far": {
+    "eye_m": [
+      56.0,
+      64.745,
+      120.5
+    ],
+    "aim_m": [
+      76.5,
+      82.6,
+      121.5
+    ],
+    "horizontal_FOV": 80,
+    "size": [
+      960,
+      540
+    ]
+  },
+  "detail": {
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "aim_m": [
+      76.0,
+      74.8,
+      117.0
+    ],
+    "horizontal_FOV": 56,
+    "size": [
+      960,
+      540
+    ]
+  },
+  "source_corners_sha256": "2391c72d44a4129c91cbbbf29340d7a4a929ba23e773708cfec37053d88c7286",
+  "visual_shell_triangles": 76,
+  "support_changed_vertices": 0,
+  "grass_flower_geometry_sha256": {
+    "grass": "93c9ba2d69bf730b91eec3d658f6b1b658c1ee0f937d96df56bc99fd12d9424b",
+    "flowers": "7e3ab465e0097459cb62eec8de8ad25355d672b1cd44de6b507ff48209c7d83c"
+  }
+}

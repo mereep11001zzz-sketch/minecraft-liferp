@@ -1,6 +1,6 @@
 # LifeRP 単体版の体験と設計
 
-> **現行の進行順は[設計・実装の進行順](phase-sequence.md)。新しい設計01は人体・基本動作。** 前の設計01「地形・地表・歩行」は現行14に継承。[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [原本・刊行記録](design-01/README.md)。設計採用・実機検証・他冊への反映の状態は変わらない。
+> **現行の進行順は[設計・実装の進行順](phase-sequence.md)。新しい設計01は[人体・内面・全身動作](phase-01-person.md)。** 前の設計01「地形・地表・歩行」は現行14に継承。[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [原本・刊行記録](design-01/README.md)。設計採用・実機検証・他冊への反映の状態は変わらない。
 
 [全フェーズ再編・設計分冊の進捗と再開点](rebaseline/README.md)
 

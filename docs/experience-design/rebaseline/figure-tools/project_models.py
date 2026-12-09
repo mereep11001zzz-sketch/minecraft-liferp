@@ -49,7 +49,7 @@ def project(phase, stem, title):
     right /= np.linalg.norm(right)
     up = np.cross(direction, right)
     surfaces = []
-    for element in model["elements"]:
+    for part, element in enumerate(model["elements"]):
         if any(element.get("rotation", [])):
             raise ValueError("These unrotated fixtures use model-space coordinates.")
         for coordinates, texture in material_polygons(element):
@@ -60,7 +60,10 @@ def project(phase, stem, title):
             rgb = np.clip(colors[texture] * shade, 0, 255).astype(int)
             tint = "#" + "".join(f"{component:02x}" for component in rgb)
             screen = np.stack((vertices @ right, -vertices @ up), axis=1)
-            surfaces.append((np.mean(vertices @ direction), screen, tint))
+            # In the top-marked fixtures, draw each layer on its substrate.
+            # Sorting whole, nearly coplanar polygons by centre hides narrow markings.
+            layer = part if phase in ("D13", "D17") else 0
+            surfaces.append(((layer, np.mean(vertices @ direction)), screen, tint))
 
     points = np.concatenate([xy for _, xy, _ in surfaces])
     lower, upper = points.min(axis=0), points.max(axis=0)

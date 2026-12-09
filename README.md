@@ -6,7 +6,7 @@ NPCの暮らしが続く街に住民の一人として入り、学校へ通う�
 
 | 読みたいもの | 開く文書 |
 |---|---|
-| 各フェーズの設計と採用待ちをレビューする | [設計書・比較PDF・下書きと再開位置](docs/experience-design/phase-reviews.md) |
+| 各フェーズの設計と採用待ちをレビューする | [全30冊の設計PDF・原本・次の判定](docs/experience-design/rebaseline/progress.md) ／ [以前の比較冊子と履歴](docs/experience-design/phase-reviews.md) |
 | 次に設計する範囲と、体験ごとの実装着手条件 | [設計フェーズ表](docs/experience-design/design-roadmap.md) ／ [実装フェーズ表](docs/experience-design/implementation-roadmap.md) ／ [旧ID対応表](docs/experience-design/old-id-map.md) |
 | 今回見つけた重要な要素・設計方針・原本の状態 | [体験から組み直した設計](docs/experience-design/README.md) ／ [確認した原本と未決](docs/experience-design/sources.md) |
 | 普通の日・予定が崩れた日・不在や再参加 | [一日を前後まで追う](docs/experience-design/journeys.md) |

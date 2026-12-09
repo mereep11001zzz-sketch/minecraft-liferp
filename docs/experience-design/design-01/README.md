@@ -2,13 +2,14 @@
 
 版 **P01-R2-20261210**。比較冊子の刊行再開点は [`9b9851a`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/9b9851a1d64f3a247dfcacd42060a130520883f5)。R1→R2のUV修正はその保存点までに完了した比較候補であり、元のR1基準点は [`0dd5b28`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/0dd5b28df4de311a0827138527cef2e1ef78d4bd)。
 
-**設計候補・64頁比較冊子を検版中。採用未判定、MOD未実装、Minecraft実機未実施。** 回収した42頁仮PDFと、さらに進んだ64頁組版を引き継ぐ。原本・画像を再作成せず、UV前後・全景・足元・根元・背景・断面を同じR2候補の資料へそろえる。
+**64頁比較冊子は検版済み・GitHub保存と再取得照合済み。設計は候補のまま、採用未判定、MOD未実装、Minecraft実機未実施。** 前回の全64頁目視検版に結び付くPDF本体と記録をそのまま回収し、[固定版 `275ee74`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/275ee748df0e246d8cbbdfe3327de1bdecd5387b)へ保存した。再生成・圧縮変更は行っていない。固定URLからPDF・組版・検版記録の計9ファイルを再取得し、すべて回収元とバイト一致。PDFは64頁・33,225,954 bytes、SHA-256 `906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2`。[保存・再取得の記録](proof/publication-verification.json)。
 
 ## 現在の入口
 
 | 内容 | 参照 |
 |---|---|
-| 比較資料 | [比較PDF](review.pdf) ／ [編集HTML](review.html) ／ [頁索引](page-map.json) |
+| 比較資料 | [64頁比較PDF・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [編集HTML](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.html) ／ [頁索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/page-map.json) |
+| 刊行確認 | [全64頁の検版記録](proof/README.md) ／ [保存後の再取得・SHA照合](proof/publication-verification.json) |
 | UV修正の方法・限界 | [UV技術記録](uv-repair.md) ／ [位相と密度の測定](uv-continuity-check.json) |
 | R1→R2の形・材の保全 | [今回の差分検証](revision-validation.json) ／ [原本索引](model-manifest.json) |
 | 4立地の同条件比較 | [画像・カメラ・断面・SHA](uv-render-manifest.json) |

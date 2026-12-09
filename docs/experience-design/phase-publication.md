@@ -22,6 +22,7 @@
 
 ## 現在の状態
 
+- 2026-12-10・刊行完了：設計01の[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)を変更せず保存し、固定版から再取得して64頁・SHA-256一致を確認。[刊行監査](design-01/publication-audit.md) ／ [再取得の証拠](design-01/proof/publication-verification.json)。設計採用・実機・他冊の未反映は従来の状態を維持する。
 - [現行のフェーズ順](phase-sequence.md)は反映済み。設計01の[旧資料索引](phase-01-source-index.md)の整理と、現在の[P01-R2比較資料](design-01/README.md)を区別する。R2は設計候補で、採用確定ではない。
 - [旧30冊の固定版・検版記録](rebaseline/progress.md)は旧構成の比較資料。現行31フェーズの最新版一式ではない。個別の旧採用記録は継承するが、旧冊の完成表示を新構成の進行度に流用しない。
-- 2026-12-10：`9b9851a`から、保存済みR1/R2と回収した64頁組版を引き継いで設計01のP01-R2比較資料を検版中。[全31+5の影響表](design-01/phase-impact.md)では保存済みUV差分と、従来の地形再設計から残る後続26設計行・実装5セットの更新待ちを区別する。旧39冊は比較履歴として保持。01の全頁描画・保存後再取得が済んだ固定版を[刊行記録](design-01/publication-audit.md)へ追記する。他冊の未反映を完了とは扱わない。
+- 2026-12-10・刊行前の履歴：`9b9851a`から、保存済みR1/R2と回収した64頁組版を引き継いで設計01のP01-R2比較資料を検版中。[全31+5の影響表](design-01/phase-impact.md)では保存済みUV差分と、従来の地形再設計から残る後続26設計行・実装5セットの更新待ちを区別する。旧39冊は比較履歴として保持。01の全頁描画・保存後再取得が済んだ固定版を[刊行記録](design-01/publication-audit.md)へ追記する。他冊の未反映を完了とは扱わない。

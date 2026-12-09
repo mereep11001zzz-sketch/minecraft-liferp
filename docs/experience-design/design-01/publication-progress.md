@@ -1,5 +1,14 @@
 # 設計01 比較冊子の出版進捗
 
+## 2026-12-10 JST：検版済み本体を保存・再取得確認
+
+- [PDF固定版 `275ee74`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)：64頁、33,225,954 bytes。
+- SHA-256：`906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2`。回収元、目視検版記録3本、GitHubからの再取得本体が一致。
+- 本体・組版・検版記録を新規生成せず回収保存し、計9ファイルの再取得・全バイト一致を確認。[検版記録](proof/README.md) ／ [再取得記録](proof/publication-verification.json)。
+- 一時的な転送用ワークフローは本体の保存コミットで削除済み。今回の作業はここで終了。採用未判定・実機未実施・後続資料の更新待ちは維持。
+
+以下は刊行前の回収保存時点の履歴。
+
 ## 2026-12-10 JST：組版原本の回収保存
 
 - 出発点 `9b9851a1d64f3a247dfcacd42060a130520883f5` と対象ブランチを照合し、後続0コミットを確認。

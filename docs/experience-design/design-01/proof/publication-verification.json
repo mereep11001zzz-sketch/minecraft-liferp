@@ -1,0 +1,117 @@
+{
+  "version": "P01-R2-20261210",
+  "checked_at_jst": "2026-12-10T05:34:08.343735+09:00",
+  "repository": "mereep11001zzz-sketch/minecraft-liferp",
+  "branch": "design/18-phases-terrain",
+  "source_checkpoint": "e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169",
+  "publication_commit": "275ee748df0e246d8cbbdfe3327de1bdecd5387b",
+  "pdf_fixed_url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf",
+  "pdf_page_count": 64,
+  "parsed_page_structures": 64,
+  "pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "pdf_git_blob_sha": "89321553373e720637b61cf5a0447d1656fc956d",
+  "pdf_bytes": 33225954,
+  "download_source": "GitHub raw URL pinned to publication commit",
+  "downloaded_artifacts": [
+    {
+      "path": "docs/experience-design/design-01/review.pdf",
+      "bytes": 33225954,
+      "sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+      "git_blob_sha": "89321553373e720637b61cf5a0447d1656fc956d",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf"
+    },
+    {
+      "path": "docs/experience-design/design-01/review.html",
+      "bytes": 130130,
+      "sha256": "a91286ec7e7f83cd2de539bf6aab532c221512874593f381473d25db9afcc3f8",
+      "git_blob_sha": "1891040d32152f32f1521324eb58e431f959bba3",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.html"
+    },
+    {
+      "path": "docs/experience-design/design-01/page-map.json",
+      "bytes": 120782,
+      "sha256": "c2185f0e71a4a5fc8617216f7cdda8d5d25f69cec425b2dd95f2207515eedd09",
+      "git_blob_sha": "45724a196b9f9b7f5f662a3863dc230e031dc017",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/page-map.json"
+    },
+    {
+      "path": "docs/experience-design/design-01/pdf-layout-check.json",
+      "bytes": 58703,
+      "sha256": "544df1ac0f4859bff7f02983f309234e2ce20d62e6bbad35c326c1950144cb92",
+      "git_blob_sha": "29441ec52ecbebb55d507a02c86e7f2f98ae684c",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/pdf-layout-check.json"
+    },
+    {
+      "path": "docs/experience-design/design-01/tools/verify_review.py",
+      "bytes": 4366,
+      "sha256": "04f32bf561a99d384aec45c8c7e45ecf45b636d1fe2249b41f4f36d3665a75aa",
+      "git_blob_sha": "806717e925147968558f9ffac39d5562a56e8629",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/tools/verify_review.py"
+    },
+    {
+      "path": "docs/experience-design/design-01/proof/qa-01-22.json",
+      "bytes": 16776,
+      "sha256": "beaa568b520ed1a28a8397745d527a843ac87c9808fd418c45b8af83a15d8b6b",
+      "git_blob_sha": "c4a8480582e6b3d0277f011cba080d8cce1ead1d",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/proof/qa-01-22.json"
+    },
+    {
+      "path": "docs/experience-design/design-01/proof/qa-23-44.json",
+      "bytes": 6502,
+      "sha256": "17bd0005a0f56adf83846a8890d92179f2a9302d199e43233bf8ba6e6d81fad2",
+      "git_blob_sha": "09d055aeb2f4fa9d4ab2b40923c57bd401e196bf",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/proof/qa-23-44.json"
+    },
+    {
+      "path": "docs/experience-design/design-01/proof/qa-45-64.json",
+      "bytes": 7587,
+      "sha256": "61bf28734dd79ea6dcd7977da348d1cb5361184f767f780ba4117c0e00a38914",
+      "git_blob_sha": "00c19f4dd052b08f2865289bde605d2d77954bf7",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/proof/qa-45-64.json"
+    },
+    {
+      "path": "docs/experience-design/design-01/proof/render-manifest.json",
+      "bytes": 9576,
+      "sha256": "79d840985b7de6ed57692c611660002ac0e2319abf03fc018125112f1e2d7e00",
+      "git_blob_sha": "dd78cf728b399a699120efea5a13bb34ea181373",
+      "recovered_bytes_equal": true,
+      "raw_url": "https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/proof/render-manifest.json"
+    }
+  ],
+  "proof_scope": {
+    "inherited_visual_review_pages": [
+      1,
+      64
+    ],
+    "records": [
+      "proof/qa-01-22.json",
+      "proof/qa-23-44.json",
+      "proof/qa-45-64.json"
+    ],
+    "pdf_hash_matches_all_records": true,
+    "coverage_missing_or_duplicate_pages": 0,
+    "visual_review_repeated": false,
+    "pdf_regenerated": false,
+    "model_or_figure_regenerated": false,
+    "adoption_decided": false,
+    "minecraft_or_codex_started": false
+  },
+  "transport": {
+    "method": "Three byte-preserving Git blobs restored to the canonical blob by a temporary blob-only workflow",
+    "transfer_commit": "796ef1fe9f4d477bdb410d7991d3797dbe93cc24",
+    "workflow_run_id": 48398553274,
+    "workflow_run_url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp/actions/runs/48398553274",
+    "workflow_result": "success after one transient HTTP 500 retry",
+    "workflow_removed_in_commit": "275ee748df0e246d8cbbdfe3327de1bdecd5387b",
+    "temporary_chunk_files_committed": false
+  },
+  "historical_layout_record_preserved": true
+}

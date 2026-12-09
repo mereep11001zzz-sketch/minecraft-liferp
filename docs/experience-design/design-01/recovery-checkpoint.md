@@ -1,5 +1,7 @@
 # 設計01 回収チェックポイント
 
+> 現在地：検版済み64頁PDFの保存・再取得照合まで完了。[PDF固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [刊行監査](publication-audit.md)。以下の元チェックポイントと「次の作業」は当時の履歴として保持する。
+
 版 **P01-R2-20261210**。今回の出発点：[`0dd5b28df4de311a0827138527cef2e1ef78d4bd`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/0dd5b28df4de311a0827138527cef2e1ef78d4bd)。開始時にGitHub比較を実行し、後続0コミット・同一HEADを確認した。
 
 ## この一区切りで保存したもの
@@ -39,3 +41,9 @@
 | estuary-r1.bbmodel | 2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb |
 | coast-r1.bbmodel | 8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de |
 | volcano-r1.bbmodel | a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a |
+
+## 2026-12-10 JST：PDF保存の完了
+
+`e44b651` から再開し、前の作業環境に残っていた検版済み本体と検版記録を回収した。[固定版 `275ee74`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)として保存し、GitHubから再取得して64頁・SHA-256 `906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2`・33,225,954 bytesの一致を確認した。
+
+[前回の全64頁検版](proof/README.md)と[今回の再取得結果](proof/publication-verification.json)を分けて保存。PDF・HTML・頁索引・機械検査・既存検証スクリプト・目視記録3本・描画台帳の9ファイルは回収元と同一。モデル・図版・設計・採否は変更していない。この回の依頼は保存で完了し、Codex・MOD実装・設計02へ進まない。

@@ -1,6 +1,6 @@
 # LifeRP：設計と実装の進行順
 
-> **2026-12-10 設計01：P01-R2・64頁比較資料を検版中。** [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
+> **2026-12-10 設計01：P01-R2・64頁比較PDFは検版済み・GitHub保存と再取得照合済み。** [64頁PDFの固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [保存・再取得の記録](design-01/publication-audit.md) [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
 
 > **最新版の扱い**：[全フェーズの仕様・PDF・進捗を揃えるルール](phase-publication.md)。どの変更も全フェーズへの影響を確認し、影響先の版が揃うまで全体更新は完了としない。
 

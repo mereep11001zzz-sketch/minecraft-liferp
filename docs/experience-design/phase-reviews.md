@@ -1,6 +1,6 @@
 # フェーズごとの詳細設計と比較PDF
 
-> **2026-12-10 設計01：P01-R2・64頁比較資料を検版中。** [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
+> **2026-12-10 設計01：P01-R2・64頁比較PDFは検版済み・GitHub保存と再取得照合済み。** [64頁PDFの固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [保存・再取得の記録](design-01/publication-audit.md) [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
 
 > **現行の順番とPDFの扱い**：[フェーズ順](phase-sequence.md) ／ [更新・検版ルール](phase-publication.md)。下の資料は既存の採否をたどるための入口で、新構成全体の最新PDF一覧ではない。
 
@@ -10,11 +10,11 @@
 
 **全フェーズの判定単位は、背景を含む画面全体。** [画面全体の共通レビュー基準](whole-frame-review.md) ／ [今回の通覧結果と他冊の差し替え](owner-reviews/whole-frame-results.md)。各冊の判定票に残す部位別の観察は、一画面の可否を決める根拠として使う。
 
-現行設計01は、保存済みR1/R2を使う64頁比較冊子を検版中。旧49頁・47頁案は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jを引き継ぐ。
+現行設計01は、保存済みR1/R2を使う[64頁比較冊子の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)を保存し、再取得後の頁数・SHA-256一致を確認済み。旧49頁・47頁案は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jを引き継ぐ。
 
 | 現行の比較候補 | 資料と原本 | 状態 |
 |---|---|---|
-| 設計01 地形・地表・歩行 / P01-R2 | [比較PDF](design-01/review.pdf) ／ [編集HTML](design-01/review.html) ／ [頁索引](design-01/page-map.json) ／ [R1/R2原本](design-01/README.md#原本) | 64頁の組版を引継ぎ、全頁描画・GitHub保存後の再取得は最終確認待ち。[刊行記録](design-01/publication-audit.md) ／ [後続への影響](design-01/phase-impact.md)。設計採用・実機合格は未判定。 |
+| 設計01 地形・地表・歩行 / P01-R2 | [64頁比較PDF・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [編集HTML](design-01/review.html) ／ [頁索引](design-01/page-map.json) ／ [R1/R2原本](design-01/README.md#原本) | 前回の全64頁目視検版記録を継承し、PDFを変更せず保存。固定版から再取得して64頁・SHA-256一致を確認済み。[刊行記録](design-01/publication-audit.md) ／ [後続への影響](design-01/phase-impact.md)。設計採用・実機合格は未判定。 |
 
 以下の旧D01担当資料は[旧判定票](owner-reviews/d01.md)と[旧A/Bの全景比較計画](owner-reviews/supplement/d01-blockbench/integrated-scene.md)をたどる履歴。A・Bの部分候補や旧計画の未確認を、上の現行R2資料の所在と混同しない。
 

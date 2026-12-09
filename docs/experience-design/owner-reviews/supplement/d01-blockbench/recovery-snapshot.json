@@ -1,0 +1,750 @@
+{
+  "head": "5e64799c01a7f074705c5aeb6e30cf7c382a0a1c",
+  "files": [
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/.gitignore",
+      "size": 43,
+      "sha256": "6361835d493416b5014de13ec13db1472147ec40bfbcb161b93b10bf391ddbb7",
+      "git_sha": "78371c6f9befed0e20aeb9bef6d4dd867ddfa762"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/README.md",
+      "size": 2571,
+      "sha256": "433c80572d46447daa7e2a670299b918da85a79e79d71e78dd96a2cd2613fdaa",
+      "git_sha": "17b596e627e642c2e4cff86153ec3aa2f724652b"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/references.md",
+      "size": 7786,
+      "sha256": "98aa601543e9d4bacb94d2f605ac3c7fcb65f4da4e38eec98d3b3b4c0e021e5f",
+      "git_sha": "8d8ddb9354870152064ec843fdbee6c9f694de45"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/references-terrain.md",
+      "size": 19292,
+      "sha256": "43f1a0da19075cfd886cd9594d0e9e476267309b482d2b2a08228e7ce27b058f",
+      "git_sha": "45b1267c68a0f483c20391a010b6f938d1d2ee00"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/references-vegetation.md",
+      "size": 24771,
+      "sha256": "e896b27f1d76da2bd4bd2a38b23db2bf17bf36079ecd4c00dcdc86655f78832b",
+      "git_sha": "612c1ad0ead8a10346cab0860ab126be503d98ff"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/baseline-audit.md",
+      "size": 13133,
+      "sha256": "cf8573013ca082ad13f0a009a472cd52d545275d8d815d782a38eae44862e836",
+      "git_sha": "90bede2d13f303e195364309e67014772f02c992"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/history-inputs.py",
+      "size": 10567,
+      "sha256": "3cd6d3b69e44252aaebfb15bdb6149f91ef78c58c921b4f1cae5fd1befcdf667",
+      "git_sha": "85c13d1112fc67f78bd2a441052ef5346f383101"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/history-reconstruction.json",
+      "size": 10688,
+      "sha256": "a0881d6464601140368f9e5b2e734a5bb7cbe22f22a6ec85d82e35406b127809",
+      "git_sha": "5196321b6b237e195d3cb8872e533b1b47693cb4"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/material-kit.py",
+      "size": 23377,
+      "sha256": "5326612355c7960a146455e7399ea254425c39491c1870f4998db2bc810906b2",
+      "git_sha": "a4b2b5f3ebb5c8c65fc405906651e237469fb601"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/.gitignore",
+      "size": 73,
+      "sha256": "f6e70b0e7dd160dc81b3c3e819f85e95d64c225392bd060cc6a21fbbaf54e576",
+      "git_sha": "bfe8c6d5d3b48f13166e0563f98b98b192109064"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/README.md",
+      "size": 4319,
+      "sha256": "485d501ef478b8c5654761cf6194393761d7ef6cad4f9aed8b5dc60f053f2aee",
+      "git_sha": "070f17dd940fe4bf1d8b9f05b2be2705e1bd9ede"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/material-manifest.json",
+      "size": 27895,
+      "sha256": "cbd09cedb883842797a1aaeb0c00cd0d05c1e474a36101d78a5bb6c4aabe9fa7",
+      "git_sha": "9430cccc8df6da811c54be082846bfe2cd4865a3"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/masks/exposed_rock_hard_edge.png",
+      "size": 655,
+      "sha256": "8e8a8b2c71f4b0fc6d818db2b12cefa37ef4bee4dbd044ffb5d13837ed85a134",
+      "git_sha": "775621c8cefa821019f48952e42922913993af8c"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/masks/grass_into_soil_pocket.png",
+      "size": 795,
+      "sha256": "03aff68d74a49509ef963295304fb4451b666bc883e69b643ac26818042ae058",
+      "git_sha": "8f3d8b9a41c76f05caf42a4fecd092d72754eece"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/masks/trampling_grass_clusters.png",
+      "size": 823,
+      "sha256": "c73901ef4209b1369cb5730da25de9103b7200dd3a1d5c6f140cb73f7b2bfff8",
+      "git_sha": "8a132becef4a8bcb42f0af9897c0e09d14fceae0"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/material-reference-board.png",
+      "size": 218456,
+      "sha256": "70aa7c838df3a40fdff8d219b7dfc3a6a57c368bd55889d3fd4135f5ca247401",
+      "git_sha": "3721c0864dc369dd298327ac193cdce66e59cd10"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/materials/boundary-control-board.png",
+      "size": 304111,
+      "sha256": "60bd57e95b052fb364152a1240b4627f372b3c23d613f0b1f22a97db1689099e",
+      "git_sha": "1047c99b733ef790982a6b7b19cb25a20ae1b2e4"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/render-review.py",
+      "size": 8945,
+      "sha256": "ec568f1d534531852a28e3755b9941717cf6d1e1af1a899d6d2638d38a717476",
+      "git_sha": "5d92a11e3fb7d491d78030555f9a029e1d60ee79"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/raster.cpp",
+      "size": 3455,
+      "sha256": "e825fea2a65ef27aedc4a43673cd618f45976d953ba3ee6ebd6718e361ed6e92",
+      "git_sha": "6f614f54c0ea4835711ef0f83b37b7103b4ddc9b"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/.gitignore",
+      "size": 20,
+      "sha256": "c757d41aae922b4787586229ea75422c5870179eb8f0222bbfb4f2cf0ad02710",
+      "git_sha": "cbf42118ed6369db0fb69897735d3356af318b65"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/README.md",
+      "size": 6155,
+      "sha256": "90e27667a78a4ccf7a71ce1c76c5aebd50bc81a63d8da05b9c43a5d5e359066b",
+      "git_sha": "a1899e1e08c30c9d4140ddbde6f3740cc81cd103"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/architecture.json",
+      "size": 44810,
+      "sha256": "77d9cb8c644d5dac76132c1bfa0182119dba07ffc0ee4c3e05532ccd27fbb3d0",
+      "git_sha": "f33a42e8b32870bca71f2ecf45dbdb87611964eb"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/build_flora.py",
+      "size": 17240,
+      "sha256": "4e199a39b8eec7d71f9b3e9c415de2035e41c2bfdff9b8793303aab9a4ddc413",
+      "git_sha": "d570bd692ee2b7e1a8ed1e787d59ca4b77aad1c8"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/hydrate_flora_textures.py",
+      "size": 4880,
+      "sha256": "1e5a6bbc82afe9eb5d90b9360e91af86d49adc3aad3ed92f5f97df33de0da6a4",
+      "git_sha": "e1893809dfcfa54de4b83379d9a2ea64cc1b11ce"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/make_architecture.py",
+      "size": 6125,
+      "sha256": "09a2c89da1d1167e4651099813653e740b67560e518f0254e1f0960257068121",
+      "git_sha": "625f62fd68bded2fbd7680bbb6ab56f05f291023"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/mass-uv.json",
+      "size": 12836,
+      "sha256": "db4db6554ec09a72a8d70b0031e7a15af00209eff6da85fef711050e92041e3a",
+      "git_sha": "508ec5c97b5cd344be2f4bbe8ff726d4c148a84a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/model-manifest.json",
+      "size": 991637,
+      "sha256": "35667f6348d762881dd2723bb97f2c3c2eb7389783d6937876b4225b2099c603",
+      "git_sha": "df7d29d400df81a07b90a7b907bef9acfdca8c5a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/render_flora.py",
+      "size": 3375,
+      "sha256": "7e6c5f1392dd3cbc3da4b8c743fc78f0b2aadac2d98e0b208eff4d2a24dfb236",
+      "git_sha": "fd9fd6fc353dee9aba42970488c336d615589c68"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/texture-provenance.json",
+      "size": 67400,
+      "sha256": "edb094de65993f8ceccb4be1575c243a608a35d2f348e181d8e4cdbeecf950c3",
+      "git_sha": "0a3b1aad3644fadd23c6a875fde22457680d7afd"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-a-mass.bbmodel",
+      "size": 292413,
+      "sha256": "417b55926dbc4d0792fa769164ae06113b3df6c4d20a0cc2922d954a8e721452",
+      "git_sha": "3fdc2ea2ffbc6e2697fd13f8ce89c7e335827c07"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-a-planes.bbmodel",
+      "size": 255101,
+      "sha256": "e467ae02c72d20c009d1d78ec73deb18cc6ce33f48bb75dddb8ce543b7bfa316",
+      "git_sha": "b656f032a6f8d41862e984c4c7deb7dae432f937"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-b-mass.bbmodel",
+      "size": 334153,
+      "sha256": "3b0fa47af5e94b3ad3b3c155840ef8e340ee236e19ba24bbbed8512388e11ce8",
+      "git_sha": "0d3105160f9693fd3109edc01288a3d06e81c4b8"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-b-planes.bbmodel",
+      "size": 291091,
+      "sha256": "e3d0edff93e7a3d681ac11c2ebbc36457de7a11b85fa97cdf1b11eed96c396a0",
+      "git_sha": "d72701f344fd39f30f9dd149de25c31bf43f7b80"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-c-mass.bbmodel",
+      "size": 253525,
+      "sha256": "2b8857ccd2428843bba5ba39ccf72922ad843ee01e34a4104bc99fdb2dcbf6cf",
+      "git_sha": "7a0c4a1706654de4f2dc0d7b0b3ccd176af96bbc"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/alder-bank-c-planes.bbmodel",
+      "size": 221403,
+      "sha256": "2369ff14123f280e9fbd5bc570c6aed97e607bd3863cb140a06e13b858dde153",
+      "git_sha": "acd544a972ab4415c0ce52420aac409be4a4f000"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-a-mass.bbmodel",
+      "size": 177780,
+      "sha256": "e49a97a0283cf7e75f1915f02d2e098914856d1f5836a9d4fb8009601bd633a2",
+      "git_sha": "20f7371ccfad4fa56debfbc604e0b99beb8e6e1f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-a-planes.bbmodel",
+      "size": 156412,
+      "sha256": "7ce2c1baed3d0257366f431d7e9265de8316ee17f8a17a38dd71958847fcb063",
+      "git_sha": "8163f5b2a295333b066bb7990ea480c1f405cd59"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-b-mass.bbmodel",
+      "size": 218241,
+      "sha256": "6ac42e054385ea229a613b15f4b509a3774dc95318b0742b7845441fd3826866",
+      "git_sha": "ea85bb8a34e7348800ab5110231ccabf4467e61e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-b-planes.bbmodel",
+      "size": 191516,
+      "sha256": "a45ed77ac45e22e9fb7250b0558e0af61cd30b7d5fbec0c7695c375357ec3cf0",
+      "git_sha": "0cdcfc10357e313f02c3be1e068640af7b65283a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-c-mass.bbmodel",
+      "size": 178217,
+      "sha256": "a0853b3de9d778f2cf35141b85f10328fa2a72a4aef5bd3af24f38000ec6eb42",
+      "git_sha": "f0aeb0b87fb48e0fbed2c4af06b0d4c0f02822a7"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/coast-pine-c-planes.bbmodel",
+      "size": 156716,
+      "sha256": "e3b3e4dabe409276272b0e3a0e5ac33fb8d5b1a989faaaa04d73ca5c7537dac6",
+      "git_sha": "9cbc6776f842aff9b5fc66e367c74a0176066286"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/deadwood.bbmodel",
+      "size": 9815,
+      "sha256": "3372b8729dd2d0f065d95ccce20fd5ca45cbbe99e84fc08bc7a3a3a2cd9f267b",
+      "git_sha": "261ae6a4edebd789c423a278d838d9f909a2c712"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/ridge-pine-mass.bbmodel",
+      "size": 467199,
+      "sha256": "23b5b4b6a1748904310124319b040ea72ba092da3eef9d79cba45461a1841d70",
+      "git_sha": "ef20ee33f9c93e3969130dd4aea32b1727fbc379"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/ridge-pine-planes.bbmodel",
+      "size": 426461,
+      "sha256": "f58326724a814d75af33398fc85750aab46c71ca9066224640d9b27c6be1594c",
+      "git_sha": "a3767628d73dd4b84f86d100c531c663ae39a445"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/shrub-mass.bbmodel",
+      "size": 82581,
+      "sha256": "44e761dbf92f6e9582f2b0b1576820792a8c96c886ee74fce951fbaf7118ba7f",
+      "git_sha": "d9eacbc647b22275bd5f09a4a90256a567bd8327"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/shrub-planes.bbmodel",
+      "size": 72290,
+      "sha256": "a4771baecf40cb744aefeae7249a154912d1090ba77ed5431ee3e91ec3cef892",
+      "git_sha": "f67451ada3c4fdb9fbda03e38fbcea9a495bd8c2"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-a-mass.bbmodel",
+      "size": 286173,
+      "sha256": "b103f1cca44d0abe42fd009b8d3fafb2f52d95142e99085fb1e8d2429bcfc8c2",
+      "git_sha": "2d8f6d448cd66b12da6fa4989f9d44d5db30bd9f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-a-planes.bbmodel",
+      "size": 251225,
+      "sha256": "0b5860be817998e1182950811c6a3026992ad8a4a483d86321df786ae0a549ae",
+      "git_sha": "41dc99ad6d7126e7b086389715b751f07642c9ce"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-b-mass.bbmodel",
+      "size": 333369,
+      "sha256": "5646629bb79a7302e3b4ae63c787c6e67398899c6d6120cc2bf881202d389c0c",
+      "git_sha": "7fa841613b608166a3f06ce94e774130497afc1a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-b-planes.bbmodel",
+      "size": 292249,
+      "sha256": "d8cc0fad9f3ca69bb01261fb5db7f042c3a9fd45d68cba4fd61a79f8fa387e9b",
+      "git_sha": "b940ff58ea578a2d68ae030ac1a1911db7953bf6"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-c-mass.bbmodel",
+      "size": 252700,
+      "sha256": "9e6d50362b91130045aad573c0d4c49ef19123ed675d492f32bc7c98158062f3",
+      "git_sha": "c09cb4765d5f1f3139f39a0f0bdd097b5cc90465"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/young-pine-c-planes.bbmodel",
+      "size": 221883,
+      "sha256": "0632edb12fb02a64955ae7498be6e70107e493444be71601be36bacd163f13e9",
+      "git_sha": "42820bae47bc39141e56fe205c4bf2f01af0e9b4"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-comparison.jpg",
+      "size": 366439,
+      "sha256": "b415e57eebe03dbb9677c833664444850235e15909b57ec9160e7c9e19473a5a",
+      "git_sha": "86e7a373cbc5e6f89359be7588ce96c8ffdbb849"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-mass-clay.json",
+      "size": 3422,
+      "sha256": "859270eac91a731c0af14a427d55e509c6e5b67a413285395344f4fff08fd10e",
+      "git_sha": "814d1e40c482868904440f3a6db8f1779d109349"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-mass-clay.png",
+      "size": 11222,
+      "sha256": "5610a3f9ebdd0e5197e9ca587017108911463f9f1a85f274666a864351499343",
+      "git_sha": "fd7942befc09c0fe2a88c3806b92eb0f2bab2ee0"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-mass-textured.json",
+      "size": 3430,
+      "sha256": "2b238892f4ed37748001f050e409f19299f1b6805f92765c7a3bf3602a7e289e",
+      "git_sha": "7b756206de65073c682b0d11732a83589c93b4cb"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-mass-textured.png",
+      "size": 35634,
+      "sha256": "cfd9f539093e0203c7fd8939bc8a64d71c7572a12c7fa4db7e045736ecb499bf",
+      "git_sha": "0193a18e36d20d28e5fe532eb343af21ffc6d705"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-planes-clay.json",
+      "size": 3426,
+      "sha256": "4426c6154def4784f843b5aa8d79ee32d6ffab74fd9b9c3fbcea2400de4fbcf7",
+      "git_sha": "abbb87808c8201cda55115564b0c8a21c2517e59"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-planes-clay.png",
+      "size": 9551,
+      "sha256": "c4a43dc02ab77fdb0ba1993b2de99409f7a407f6d01c635e44930a2e701850c5",
+      "git_sha": "bf41c6ff223f60fb85492eef52be6e192f959011"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-planes-textured.json",
+      "size": 3434,
+      "sha256": "e237ae1c4497d7dbd69285d2e02de061ccc665bf73848c8676d41d41342c6279",
+      "git_sha": "d644acccca35f2dd36fb9c2ccf7e7b99fd9ccb37"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-side-planes-textured.png",
+      "size": 19040,
+      "sha256": "acdcea168ea8ffd8e76b764927a6861e79d592665824a9989cd236903ed71d09",
+      "git_sha": "c59eff3c2343553c1b197e97873d9a84f76b872e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-mass-clay.json",
+      "size": 3408,
+      "sha256": "54f84c1b67a728ee6c9bd88997b73343154beed3005b45c712ce652a7273cfc5",
+      "git_sha": "f2965d21f5e0e5c2f96f3c1bd24f3448f58f13dc"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-mass-clay.png",
+      "size": 12228,
+      "sha256": "d9437f20be5594bc8a5590451118d0818fd72cde741bfdbc9a579055bfb88d8a",
+      "git_sha": "deb279be681aee90ab3cd3e4d6bc6b122250b739"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-mass-textured.json",
+      "size": 3416,
+      "sha256": "018ac7dbdca655cfad5995521ea8b29041cdae78a8e1e1e3ff55c1c3a2a3ca1d",
+      "git_sha": "e204d2e281944143776c7c264944fdc568eedbbc"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-mass-textured.png",
+      "size": 41882,
+      "sha256": "f996a1ff45729b2f595d85b93c9b161c33a5fbf581aabec9b443b73ebffd1378",
+      "git_sha": "2b704ed1d7990ab868bc5e78ea5fa2b148c6627c"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-planes-clay.json",
+      "size": 3412,
+      "sha256": "a0184fb7652e23a11401c02b3030acd12aa0a5ac514d3c55ed5b177354d9a64a",
+      "git_sha": "01940a8479b77f8e3ce86d6863a0aa0d96a58666"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-planes-clay.png",
+      "size": 10811,
+      "sha256": "b4725594a9f95bbd4d024d8bf30e0b3c70ff0d81ed6890edf160e72595891c34",
+      "git_sha": "a8f2401c630e9cbe1304c1f78d9c55531138b4b5"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-planes-textured.json",
+      "size": 3420,
+      "sha256": "62e74394941e2ea87b0fbf645e60b732e898e65479f48c55f14198425bdf5055",
+      "git_sha": "2a0cedaefeeb27f87e8ceef111f3704810046715"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/alder-bank-a-under-planes-textured.png",
+      "size": 21837,
+      "sha256": "d8ccebb5ae2e45550e05c5a4a653e0c1a1fb3eb3f3ba767580d8c9d726250751",
+      "git_sha": "73e51fa2a34cd0c679d767d67e5733543c7df427"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-comparison.jpg",
+      "size": 296497,
+      "sha256": "986f1ae4b4fae6c4898959a8861b9878e4d574fa70bfc074306f6e9a40729751",
+      "git_sha": "11ca2ad5bdd7a8233a0a487d623c551809d73044"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-mass-clay.json",
+      "size": 4152,
+      "sha256": "3af14692b99bc1c39fba3c64bdc9f4f5ff45e930944962f6c2c747c64624a280",
+      "git_sha": "637787867d807d87a136af1c09451509dbff599a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-mass-clay.png",
+      "size": 6667,
+      "sha256": "7a3ba64925b153f8bdef4b89ee1663866a0dbc029d9bd3a582dee26abb804b93",
+      "git_sha": "0cf42b5869dcb0898acc2cc402d927a91b7362d2"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-mass-textured.json",
+      "size": 4160,
+      "sha256": "22e99301a18d07b124f1b459fb30261fb3996c472f9d54fae739ee9929122129",
+      "git_sha": "d2777e96542c78ad44787d65877fa1d5d6f64979"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-mass-textured.png",
+      "size": 19569,
+      "sha256": "ce8dcdc2bc1ecb9bfc120c4236619af02652f914bf66097bf521035d6744a40a",
+      "git_sha": "8f1c3810a7e1b75fdff8effdfd7c6ea584c3e572"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-planes-clay.json",
+      "size": 4156,
+      "sha256": "feb528e4c145d4089ce2d52dd4d345457361303102c485b099f59d3319cb8245",
+      "git_sha": "cb510be7e75fb7e8f8f80e23a9c0bcb747272b2a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-planes-clay.png",
+      "size": 6364,
+      "sha256": "e7a3f4a6225343f2a4825c1b50dad6a8191af555b1f36f753105e405b4fe8e1b",
+      "git_sha": "ab8a26c1a1886b585e92318c54bd947e2ca860c8"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-planes-textured.json",
+      "size": 4164,
+      "sha256": "6768ae67a3380d911370df4b6638dfe9f5873458a34104cbcc59d9f817305702",
+      "git_sha": "b973b5fdf63028ed268b6dafbf3c00808b495e76"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-side-planes-textured.png",
+      "size": 14774,
+      "sha256": "eec08a9929214c62f4caa87f6c05e2d727d9b4f7da6fae479638fd5fd87c8906",
+      "git_sha": "7d577f3ae89fa3e7af1305302a5085b8c3ec59c1"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-mass-clay.json",
+      "size": 4142,
+      "sha256": "5e2dd4083779f184e9e5552acb194db86f910bb0ec85ca4b00f66100285f1939",
+      "git_sha": "2412cfc16e73d6bd6e1da405b8cd41143af1e7fe"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-mass-clay.png",
+      "size": 7899,
+      "sha256": "f65937aedcd0857a034184390467bc78f71e064dd65f8648c4a023e2f0f2ac2c",
+      "git_sha": "5f5acda20953eb338843bbd186596c0d1af0b342"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-mass-textured.json",
+      "size": 4150,
+      "sha256": "7063bfc56274d4b961593f8bf4b837e5240373a2142a7cf40bbbe237e366a59e",
+      "git_sha": "6207ccd17555a743799a1ad244220eb72e7a158a"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-mass-textured.png",
+      "size": 27950,
+      "sha256": "a44ebbc41aa86b5f53204d0b40f05516b5701b88116c8779b506029027886bd8",
+      "git_sha": "521b0544bd99c7a98e9b0e0d3dde689792e7ea52"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-planes-clay.json",
+      "size": 4146,
+      "sha256": "7b148622664ce1e7d2bfeb05b71253f6e111d422e45b6c046a1c5f631c726045",
+      "git_sha": "44b80d9623b98b74ce7e227c47d5fb4e2e9a6b04"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-planes-clay.png",
+      "size": 7423,
+      "sha256": "9a3fc936dca2a99592af6395ab245db68f7cf13e6f32edf0896a82b228fc2e31",
+      "git_sha": "a166238d2f052582e26a27d7fbda2b03d4a925ae"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-planes-textured.json",
+      "size": 4154,
+      "sha256": "88e76116d33a776192974d3e565f57438299eca82ec0348ab70a90a78817a94a",
+      "git_sha": "7144fd8e1fd7a8e30b246885786138f7b43bc003"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/coast-pine-a-under-planes-textured.png",
+      "size": 17970,
+      "sha256": "b33d7ee42e2ab55a742d6923798dbc4ee86a03474366273a6e03df8ca87f3d37",
+      "git_sha": "0f1e0acf092facfdb433ca3ade79bdb61c6b398d"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/index.json",
+      "size": 4290,
+      "sha256": "364be38da8ed997c1190966c5d57fbad583949db244ff89391bd716cfbe0dcac",
+      "git_sha": "3c0c66ff2b9f0c86247879eed019444a161dacf7"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-comparison.jpg",
+      "size": 418940,
+      "sha256": "05cb76876d6cb411b17dcf6e977bcee0550e24e68b26b43b995be7016776c053",
+      "git_sha": "24139e8023d70f5aeab82beaecb4d2525db505f0"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-mass-clay.json",
+      "size": 2140,
+      "sha256": "36201e7e52755307f614fd3106f5efe67cf6698647a0d0ccfed495c7d66968d0",
+      "git_sha": "f0ab991547a7c3e1aae387f0f10c6b02871da21f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-mass-clay.png",
+      "size": 11273,
+      "sha256": "45ca71988dae6680334530c96eb1735e13c94834879321f14c30b0901d2e4464",
+      "git_sha": "1008e93e089eae0066a52ce4e8d69caa3abe6011"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-mass-textured.json",
+      "size": 2148,
+      "sha256": "40eda3a6298b044b35dff36601b47019047b731631699c292123d7fe84d27172",
+      "git_sha": "54ab6e015147d46cda387699fcb22e06fcb51e7b"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-mass-textured.png",
+      "size": 36894,
+      "sha256": "c03e5a0cfc80569cd35f94701c4f21c8487746ff08d2469502277f7f87100782",
+      "git_sha": "d3df5fda4f5fd58fb6713a7b6df872c66659147e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-planes-clay.json",
+      "size": 2144,
+      "sha256": "f5656d4a018383fccb3df7aa33746f87d7abdbd979d0893f28a99ede33cfad0e",
+      "git_sha": "fd77901c66295d99218603c2173f3129ff423c42"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-planes-clay.png",
+      "size": 10554,
+      "sha256": "a32985b3b14fcf079faefb82a1b84f17747d243648716854791d469aa857eae5",
+      "git_sha": "16939f6ce4d149fafe17362686c10cba652a6624"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-planes-textured.json",
+      "size": 2152,
+      "sha256": "c69c2fa63ec68d8432faa05cc72439e25335f3af13faafe1b7f88d2f60503b2b",
+      "git_sha": "3d8fcf2b022d3757894c8b98b4e3fad3f64a3670"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-side-planes-textured.png",
+      "size": 27392,
+      "sha256": "99988d488467becfdb04bf3b8bf0c1d70805894b585e476a4cb669c9f5c86f02",
+      "git_sha": "d6a590f6bc33b166431645a265e465245f291ed4"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-mass-clay.json",
+      "size": 2128,
+      "sha256": "8d330dde79b5e6655c8b3780e314b989c0ca39abc3f78625c305725b2e79a23c",
+      "git_sha": "6c449b6ac3badee21abc899ffc779f93a9593352"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-mass-clay.png",
+      "size": 15133,
+      "sha256": "f1833b95616fd38e455d2fee1e48d23ca497ea162d302f74f4ad45027ec0503c",
+      "git_sha": "b2cccbb826ee0caf7ea122f215131cfb94241be8"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-mass-textured.json",
+      "size": 2136,
+      "sha256": "cade4dc04ad246f3b380968b1cabf17ba2ba3381f065d6c8495c31fd34e67462",
+      "git_sha": "966b736b645273c11f557eb3825f364056bad3fd"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-mass-textured.png",
+      "size": 54371,
+      "sha256": "52b6c922dca266ba04dabfc1ba87b5e88758f8e4b2cbbac5a90b8b78df1d331c",
+      "git_sha": "13a59786a55baa51c6fecb3c8ef30d64813996bb"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-planes-clay.json",
+      "size": 2132,
+      "sha256": "9fab8958bb7214a35e73044fba2e3e910371a8b5b7f99fa7a341fb88d764103b",
+      "git_sha": "6df73b700f72d1f2a9559ab6716a5a1072bf8378"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-planes-clay.png",
+      "size": 12758,
+      "sha256": "c8ebb24f6e026d4bd9cdda0e3840a02b16f09c8f8d0a31060b6d987e4bd9ba94",
+      "git_sha": "a7dd79ac8bea0b931cd378ddca58bce7d0576e11"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-planes-textured.json",
+      "size": 2140,
+      "sha256": "bef44b438b66809f7bda86f9e7642db963cf51f7279a11911c2f5de02a939cc8",
+      "git_sha": "cc4a0023459084b271da7e60e0bc1a82e1bd35d9"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/ridge-pine-under-planes-textured.png",
+      "size": 34138,
+      "sha256": "de98d5f3ff71ff573533895a1afe7c2bdfd32cb1432d5113b35e79fc13ff3d14",
+      "git_sha": "8bf85013c51e0cd15841a226e80d932855ee38c9"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-comparison.jpg",
+      "size": 326774,
+      "sha256": "3b614ea59a6296c9866ba1e3bc053945192673f8fd02a60b2b20ec309997877a",
+      "git_sha": "30ceae6df7047c1144100369e177d6e9fd1d7a61"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-mass-clay.json",
+      "size": 2513,
+      "sha256": "38311fe0d44be8fab15c3a27b4b97c4f6f5a4a162a2637bcbcb0c7f969e2f5ff",
+      "git_sha": "44500ff49f45fbf32fd70127e737682cefc4375e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-mass-clay.png",
+      "size": 9287,
+      "sha256": "79d8f895a4583f81fcfb57bf8c8fbc8659cbfe311a9ecf94950d31baf8f751e9",
+      "git_sha": "a2dffbb00c1fc5ecb677b759bc76ecf8c1c693d9"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-mass-textured.json",
+      "size": 2521,
+      "sha256": "3887c69ad14e6058e954ba21ded957b829741aca3874d9c7dded1e5c5a781813",
+      "git_sha": "3f968b6dd088e282a0a5f29ca42c5fe1db47773b"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-mass-textured.png",
+      "size": 22412,
+      "sha256": "52baa44fd1248f562e1f2a793997e93e1faabae31b2b60f13f0d9c8c07909caa",
+      "git_sha": "f745ec832496eb1a3d674a82d1cd24229ca3bf34"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-planes-clay.json",
+      "size": 2517,
+      "sha256": "b394a09285e4edbb6f9ff3e61670f0e232a6c9421edb01fa99fa05f6764f014e",
+      "git_sha": "0f2952e15af348429f000a4b68401c5c0e931787"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-planes-clay.png",
+      "size": 8346,
+      "sha256": "51a730380c38d74bf918163310e692a0f97a0cf8b1b34992200674ee4f49a82a",
+      "git_sha": "38e0cd2c2fab38e33c8fabd02a94ce0363be2b4f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-planes-textured.json",
+      "size": 2525,
+      "sha256": "077ef4547481cfb2d3025b54f01e1140c16d4c7a528ecf578aea6cb7c4567a6f",
+      "git_sha": "3d5c4e9b62d7754e0eedf4b4dbd596a07e7df656"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-side-planes-textured.png",
+      "size": 14306,
+      "sha256": "81b9ae1f5fdaeb5ab7be998a1a91ac03006621c1226a967b6ef9b2832a72f9a0",
+      "git_sha": "f7d44661b84211f97b136839ef066ea7b8a022ee"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-mass-clay.json",
+      "size": 2500,
+      "sha256": "08c37048e719e2c17032dbf4588fc1c712eb271c21db0ab465d6fa612cd9f4c3",
+      "git_sha": "a28f6090c3d17e21fa5aeae83aafb2f9f1fdfe8b"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-mass-clay.png",
+      "size": 11716,
+      "sha256": "0aac134e41a059b30802214cbcad68d187cab6cb9b9470b5262bb42a2b0f33a8",
+      "git_sha": "3635ec30b83173d26fc1b8ebaafdf9e0c927eeb5"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-mass-textured.json",
+      "size": 2508,
+      "sha256": "4c71cd75109a39463bd80e1cd17b55caddd7ac171d1f28a4a1bd0cae73978245",
+      "git_sha": "8076bf75367b07b06882b49cc38abc57af997535"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-mass-textured.png",
+      "size": 32133,
+      "sha256": "2e1d32a78581763ae9bd0a6b6db43dc79db586072a3da22d2263daf0fa43caf8",
+      "git_sha": "5728dfea6702d8e9b550e31bf4e334bdeebd2d1f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-planes-clay.json",
+      "size": 2504,
+      "sha256": "967c24aa9440a4a70a45164c3efcb189015410b0c09d97eef28af8943d5cf7dd",
+      "git_sha": "6b3befbddc7488e0ae935d30638df5fdd9b8175f"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-planes-clay.png",
+      "size": 10659,
+      "sha256": "17541044a46bd6fa40be33674a944c307548c2a5f7c7f8a7caf7c4fd7e1e1d3b",
+      "git_sha": "5539c267b3c3dddbe0b9d471bcb275ec5603dd61"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-planes-textured.json",
+      "size": 2512,
+      "sha256": "9bb8445dafdd7ef6d3b7bf4fc92ba042398b64c58262ddfa27cbd197746cba5c",
+      "git_sha": "c8a298483e5e96d0de824c5b971a6b0798231895"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/figures/young-pine-a-under-planes-textured.png",
+      "size": 18984,
+      "sha256": "25822fe73cb18f17848521d0acabe075e77e026862a62ed0b07ac2f343955816",
+      "git_sha": "ed23d9fde8598b539bf0b177c81120dc5f3aad7e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/terrain/build_terrain.py",
+      "size": 14718,
+      "sha256": "978c8395bc7e521cf6ec95bb578880c4ece2baba7644f42b450391d29fcc2773",
+      "git_sha": "ee4bb5d628b9c565a82eb250f0645d5280aa9156"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-blockbench/terrain/protected-anchors.json",
+      "size": 241256,
+      "sha256": "2cb50c79f149bfbf9522ccd85fde56492e3e554f6ba45bd94228a472ed419205",
+      "git_sha": "8050974616a63f02b06c6bfa5be83a5e24ebf430"
+    }
+  ],
+  "mismatches": [],
+  "verified_on": "2026-12-09 Asia/Tokyo",
+  "status": "Recovered existing files without regeneration; local Git blobs and SHA256 match fetched fixed commit.",
+  "blockbench_editor": "Web 5.2.4 failed to create WebGL context; editor opening unverified",
+  "adoption": "pending",
+  "in_game": "not run",
+  "next_step": "Continue unfinished terrain parameters and candidate geometry, then full-scene and section review; keep recovered flora originals and figures frozen."
+}

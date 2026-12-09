@@ -1,0 +1,484 @@
+{
+  "estuary": {
+    "archive": "phase-02-nature-source.zip",
+    "archive_sha256": "437125382fb2f0f3a4f7534832eba3bf15cdf9387645cf012490a1499652ceb6",
+    "members_sha256": {
+      "natural-environment/nature.cpp": "c9ea0da4810a222939be79ee4fd95ed9e36cd97ce92169c1e9e7a04e30ea7940",
+      "natural-environment/textures.h": "20f4020c9c681ee8a8a2f3be2f31ac627848434d77a3dbd978bce932048c706d",
+      "natural-environment/cutouts.h": "ad92105c635ea6b15e54dbefbb8cc38d326bd6811f3f669a9e83430cfff06a81",
+      "natural-environment/grasscolor.h": "8bbe026cf418d0846d37f9fc4e4cddfbaa05bd6631de1739e6e3496c044af8ea",
+      "natural-environment/raster-base.hpp": "672886d79cbadf64fd51d9abc5d31d897047b1b9348803094fd5e3af05545630"
+    },
+    "routine": "land=Inlet;terrain();",
+    "source_extent_xyz_m": [
+      [
+        -31.0,
+        -2.8125,
+        -15.0
+      ],
+      [
+        34.0,
+        7.75,
+        57.0
+      ]
+    ],
+    "translation_m": [
+      62.9,
+      60,
+      94.4
+    ],
+    "rotation_matrix": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "scale": 1,
+    "triangles": 37440,
+    "world_extent_xyz_m": [
+      [
+        28.9,
+        57.1875,
+        37.400000000000006
+      ],
+      [
+        93.9,
+        67.75,
+        109.4
+      ]
+    ],
+    "geometry_sha256": "6d21f9b7feb7bcbdfc97f5b602e4e90340392e6de3b8c5da90722b2df8dbdff7",
+    "status": "terrain-only source-domain comparison",
+    "dynamic_water_included": false,
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          28.899999618530273,
+          57.1875,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          67.75,
+          109.4000015258789
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          57.8,
+          -48.0
+        ],
+        [
+          160.0,
+          66.75000000000001,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 37440,
+      "new_triangles": 9910,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    }
+  },
+  "coast-sand": {
+    "archive": "phase-02-wave-source.zip",
+    "archive_sha256": "841b6c85ce8787061842f2de6f1ae2cf2e057429dc4a5f8796fdcb53adfd95bb",
+    "members_sha256": {
+      "source/terrain.hpp": "0ad5752119fa8bd92adde764285fce6fc3bcfb8ec772cef6abe5b8c59113591f",
+      "source/textures.h": "20f4020c9c681ee8a8a2f3be2f31ac627848434d77a3dbd978bce932048c706d",
+      "source/cutouts.h": "ad92105c635ea6b15e54dbefbb8cc38d326bd6811f3f669a9e83430cfff06a81",
+      "source/grasscolor.h": "8bbe026cf418d0846d37f9fc4e4cddfbaa05bd6631de1739e6e3496c044af8ea"
+    },
+    "routine": "newland=true;rockscene=false;beachMesh();",
+    "source_extent_xyz_m": [
+      [
+        -12.0,
+        -2.9893925189971924,
+        -23.0
+      ],
+      [
+        17.5,
+        3.532611608505249,
+        89.0
+      ]
+    ],
+    "translation_m": [
+      39,
+      60,
+      76
+    ],
+    "rotation_matrix": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "scale": 1,
+    "triangles": 13216,
+    "world_extent_xyz_m": [
+      [
+        -50.0,
+        57.01060748100281,
+        64.0
+      ],
+      [
+        62.0,
+        63.53261160850525,
+        93.5
+      ]
+    ],
+    "geometry_sha256": "78ca70d25e5f79fcc106a639629dff2a1336aee2b38c676d959e6ef1efd8b3e7",
+    "status": "terrain-only source-domain comparison",
+    "dynamic_water_included": false,
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          -50.0,
+          57.0106086730957,
+          64.0
+        ],
+        [
+          62.0,
+          63.53261184692383,
+          93.5
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 13157,
+      "new_triangles": 4323,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    }
+  },
+  "coast-rock": {
+    "archive": "phase-02-wave-source.zip",
+    "archive_sha256": "841b6c85ce8787061842f2de6f1ae2cf2e057429dc4a5f8796fdcb53adfd95bb",
+    "members_sha256": {
+      "source/terrain.hpp": "0ad5752119fa8bd92adde764285fce6fc3bcfb8ec772cef6abe5b8c59113591f",
+      "source/textures.h": "20f4020c9c681ee8a8a2f3be2f31ac627848434d77a3dbd978bce932048c706d",
+      "source/cutouts.h": "ad92105c635ea6b15e54dbefbb8cc38d326bd6811f3f669a9e83430cfff06a81",
+      "source/grasscolor.h": "8bbe026cf418d0846d37f9fc4e4cddfbaa05bd6631de1739e6e3496c044af8ea"
+    },
+    "routine": "newland=true;rockscene=true;rockMesh();",
+    "source_extent_xyz_m": [
+      [
+        -13.0,
+        -2.5,
+        -19.0
+      ],
+      [
+        24.0,
+        3.0,
+        79.0
+      ]
+    ],
+    "translation_m": [
+      94,
+      60,
+      54
+    ],
+    "rotation_matrix": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "scale": 1,
+    "triangles": 40050,
+    "world_extent_xyz_m": [
+      [
+        15.0,
+        57.5,
+        41.0
+      ],
+      [
+        113.0,
+        63.0,
+        78.0
+      ]
+    ],
+    "geometry_sha256": "07fc5b2a90040b9ef2b72377b557cdb25ae862fb3e195e5e12660a60312f63f8",
+    "status": "terrain-only source-domain comparison",
+    "dynamic_water_included": false,
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          15.0,
+          57.5,
+          41.0
+        ],
+        [
+          113.0,
+          63.0,
+          78.0
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 40050,
+      "new_triangles": 7964,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    }
+  },
+  "volcano": {
+    "archive_metadata": "../terrain/volcano-native-old-source.json",
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          12.0,
+          58.250064849853516,
+          8.0
+        ],
+        [
+          99.9375,
+          77.73619842529297,
+          95.9375
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          55.592,
+          -48.0
+        ],
+        [
+          160.0,
+          77.6048342781511,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 3959298,
+      "new_triangles": 16192,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    }
+  }
+}

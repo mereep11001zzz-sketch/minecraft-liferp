@@ -1,0 +1,1132 @@
+{
+  "source_inputs_unchanged": {
+    "terrain/landforms.py": true,
+    "terrain/landform-inputs.json": true,
+    "render/render.py": true,
+    "render/raster.cpp": true,
+    "flora/build_flora.py": true,
+    "flora/architecture.json": true,
+    "flora/alder-bank.bbmodel": true,
+    "flora/alder.bbmodel": true,
+    "flora/coast127.bbmodel": true,
+    "flora/forest-pine-a.bbmodel": true,
+    "flora/forest-pine-b.bbmodel": true,
+    "flora/forest-pine.bbmodel": true,
+    "flora/ridge-pine.bbmodel": true,
+    "flora/shrub-edge.bbmodel": true,
+    "flora/shrub.bbmodel": true
+  },
+  "sources_verified": 15,
+  "new_tree_source_sha_verified": true,
+  "new_tree_instances_original_scale": true,
+  "flat_and_interpolated_positions_identical": true,
+  "registered_and_full_scene_source_hashes_match_snapshot": true,
+  "registered_common_domains_match": true,
+  "registered_compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+  "registered_common_domains_xz_m": {
+    "estuary-registered-clay-old.jpg": [
+      [
+        28.899999618530273,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        109.4000015258789
+      ]
+    ],
+    "estuary-registered-clay-new.jpg": [
+      [
+        28.899999618530273,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        109.4000015258789
+      ]
+    ],
+    "estuary-registered-textured-old.jpg": [
+      [
+        28.899999618530273,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        109.4000015258789
+      ]
+    ],
+    "estuary-registered-textured-new.jpg": [
+      [
+        28.899999618530273,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        109.4000015258789
+      ]
+    ],
+    "coast-sand-registered-clay-old.jpg": [
+      [
+        -48.0,
+        64.0
+      ],
+      [
+        62.0,
+        93.5
+      ]
+    ],
+    "coast-sand-registered-clay-new.jpg": [
+      [
+        -48.0,
+        64.0
+      ],
+      [
+        62.0,
+        93.5
+      ]
+    ],
+    "coast-sand-registered-textured-old.jpg": [
+      [
+        -48.0,
+        64.0
+      ],
+      [
+        62.0,
+        93.5
+      ]
+    ],
+    "coast-sand-registered-textured-new.jpg": [
+      [
+        -48.0,
+        64.0
+      ],
+      [
+        62.0,
+        93.5
+      ]
+    ],
+    "coast-rock-registered-clay-old.jpg": [
+      [
+        15.0,
+        41.0
+      ],
+      [
+        113.0,
+        78.0
+      ]
+    ],
+    "coast-rock-registered-clay-new.jpg": [
+      [
+        15.0,
+        41.0
+      ],
+      [
+        113.0,
+        78.0
+      ]
+    ],
+    "coast-rock-registered-textured-old.jpg": [
+      [
+        15.0,
+        41.0
+      ],
+      [
+        113.0,
+        78.0
+      ]
+    ],
+    "coast-rock-registered-textured-new.jpg": [
+      [
+        15.0,
+        41.0
+      ],
+      [
+        113.0,
+        78.0
+      ]
+    ],
+    "volcano-registered-clay-old.jpg": [
+      [
+        12.0,
+        8.0
+      ],
+      [
+        99.9375,
+        95.9375
+      ]
+    ],
+    "volcano-registered-clay-new.jpg": [
+      [
+        12.0,
+        8.0
+      ],
+      [
+        99.9375,
+        95.9375
+      ]
+    ],
+    "volcano-registered-textured-old.jpg": [
+      [
+        12.0,
+        8.0
+      ],
+      [
+        99.9375,
+        95.9375
+      ]
+    ],
+    "volcano-registered-textured-new.jpg": [
+      [
+        12.0,
+        8.0
+      ],
+      [
+        99.9375,
+        95.9375
+      ]
+    ]
+  },
+  "images": [
+    {
+      "filename": "coast-overview-clay.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "72ec866d1e7e8f3d5aa5800f5a22e9c16e56aa2f7937423c900306c4f9e665f4",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "coast-overview-textured.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "d583d9c27d4bc4a707a108faa7930b7ff9c558564c9b72fbadca751a516069ab",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "db94a72145c7d37be30055c399341e4ee6b08ec2f64d4bed237755ffe3ea5ca8",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "6bc3e1313c3672873d19b40edb5ee7003119ac141f8930acaa1662f87b121bb3",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-clay.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "0be0c68116db2ddd65cbad8edfd167e1d83b3499a0ace9336aa76bc9d4d5f8e8",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "631b2eba1a7dd29425fce618fd8b51d06e6924b08523fd10f172ae3427d48088",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "aae9008fca503ffdef3e7b1e725d4ba12e2833ee65d4579dd44494268486ebed",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-rock-registered-textured.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "f1448792f104bb965fe3bf19f1a92a84b0b2fe68a059ed8c3a84ef2c75cf09e7",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "02ed9a3954d29ff56137331e501ac1af788b063cfb84a55c4876ecb84d7621f3",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "36b43deb3a933b236a84fcc17b460001ea563cba56f0408fead514f8bb993c60",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-clay.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "f137eff3e2dacd432b219b43d071bc8d5c6adfac7c44035bc5f457f77c24fca1",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "37909313268e0e769f5121028de4055f1b9a1e9ab5e1392fbef66c06d70f840e",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "c12c22c5f21cfb7a0a071fd1fd7cfd4c65d259707fe58431176ee88c3e7d8582",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "coast-sand-registered-textured.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "d7ab4dfac1b5ff1687d001f73e32c8412f58b350d1cba3024a91f2915d8bd656",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-overview-clay.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "894fc3dc44b100dede527cb7baf0e65c37677dc3cf98dd03d479e088b57c0bf0",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "estuary-overview-textured.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "d912940204265d145eb5d018f164b669ea8fd9411c5e591e542b7f2bf8962c6e",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "47b8c94a166b7a800ec3f35d0923d1608b809530568a2e5340effec48ef346f4",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "b852597034b0a3b0cc9b9c598817e1d0cb672d37f24f8b3b4098d8af8de79669",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-clay.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "6909e20236381c42276a5162091927eb03fd28f163316fdbb2601b04f92a12ef",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "9f3ec5c815f6efaab775d391d894ff2cc577f6c3d515679dd9af79c3f5bfb4a6",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "724a6f6e29ab70e51f6cb3b69d05e0220b12d470f0e99d66f0df9391d924799d",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "estuary-registered-textured.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "1d9dd5d2ae89d5945232310d4aec78033f89f8308a173b948d0e1863f2f836e2",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "5fbc709b9c8cd02704d52c7bb67ac1e1a4a1ae6c6c69cd5a36886028c91caad5",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "4e69688f1ccc353cd40b2f54d340f4a33c7a8af3a413799c38d45149fc2f3fb0",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "118205ab49cf17eaad42250f442f16f56603711b7b99dd79c175fdfbd3ca0b71",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "8536be142f96e04a37aeab60bcfc29f1efbd6a13bdc8a634d94fafe918d3ef02",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "957b21bda5f03b3926d3635c80c79bdcf179b7c0e3c5e92967ec91275dfcddfc",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-bank-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "ee0472ceb0dc8565441a2e11d0160737d272fe569a2bc32400927b71e71e125a",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "7bab65a7fa95b79771bb713f7fedb3c52d87a808090dd19ec575297d4fb04062",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "288ffd9a30ff908facbde571d479769d9fb7f87149ed7e4c10671fe66b0aa676",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "cb55366332450c07ebe00ed688deb0bb856a09747a3028606dae33eb8b742690",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "10fad3d3db8d57addfa3162d17b072fd634122b10cc5801f9b74a8c292061ff1",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "bbc5010f24afdf4ddfcba106e5a7460dbf391c941717866f369c75450eebdcdd",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-far-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "37d7776a2243e8d79bcfe3e85a59fc7f109e26c062f96cb0c87c7f66a76fbb23",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "c9ab0694a5cab2c88fb3ab453ad90a6af2e0a3ce124137eb4ccf42f42f4dfedd",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "9fcf14f2aa43ceec5f89ebdedf4eda3ef15cc225799208bf06ffc90cbf8d3811",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "f17251d99324474f83225f92ece22a01684bacff4f186d26784a62a47e16fd20",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "8d47cfc5606ff8ab5df3cf1c9bc8093d3e216347e9e45d824a80430e267abd88",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "4c727c67cf2a6c50edea326360fff627f35df34f9ef5682859bc2bf1a82002ec",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-floor-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "c886e9307afe6310860f25eee28c49032b7dc7e5b98c5fd5089c4dbe9c60be68",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "e44d47c548fb82c0780ef4ecc0674e50f372d0a4a18844321ea1bd567c124917",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "f762d99f4e32a772a83ebd55989f989984538639127050e7c88fd7ef07fc18c7",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "770fc674ee738f52d04aee6cda0d56c6cdd133fea597341a6893e97f2af1980d",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "7333df4251aa9ce3aa8449a58a7a9b19891f028c270865a2492b97ac9c543884",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "1e7c57f2fd8d3ff38de2dce494301e4e06838a71261d66478af16a9a39b30a24",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-foot-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "15a1e9a726d8c95cad209a7c9048edfb2647b78ac89c815ded6ca8b70fd104eb",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "709ee3b0227796f472f4cf90014fe1af25875f8da1e395c528527ef996bbf084",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "112e7f4b200f3e376a2328bf2a82fa97c325239b77d8b9432aebb6560a098917",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "0ddcab15826b78f2a76cdcbfc057ed138f8ea2208f7d42b6c844380505c156c4",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "9843dbbd7d7898f2ab8b304e146e26649b0d2085ec726e5c3292f83dfe1065cd",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "02646598348c175e54f6debe8ea7df2c2ec9da380939aaf529209384f0a5daa8",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-normal-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "4965066be23257e50e419d9cf7498ea410e6842a1c213c25b7a4d2e55a826b9c",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "9779a90ffd6b06ec59d904d1adbbdc9ac497896b0410b6a68338a0c1777dc2fd",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "d1a4fa34fd517c9eb18379b32ce1b1717663371f8c76e8340b53934469c3f268",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "2ff6d7f3205eb4f15bf1fbb493eb93d21adfb2fca3c2b2cb35d740a1bc8e8e3d",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-flat-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "6f6fe120547caff45ca079d09b096a96d9376886ed0f497f408a78ba48b73f21",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-flat-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "1323bd27bd2063b742cf5f8220e03f8be9107ade5a73b487378a9e7acde55624",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-flat.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "bc44e792f95e09c9907099cbdf80022b687dcdf2f40c5ddaf2833930b32340e1",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "a500ca7b885bc71125377fc05695c9a12c24631b5c3c8898a782eec22581556c",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "403898faebbd071dc2fb63d278b19a25ac5b5e47bc963f9a3bbd781ae8585a09",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-overview-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "065e7e5d14128523c977f88a556e1d570c7d7c08f1bc67deaf8d3c1420381c66",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "359d8323e8cde195e278bd79caad9d92e65d7033ee84f90925de0c1587ec3248",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "92749578814fbcec67106e6125466b0e429894ed1af8652c73d51cb6a46ed53c",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-clay.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "b7fa1a82b93972983936f69849357340e1b239416e733da96f9a3bf0589d1a1e",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "b38c094e32c00a0f2f0f4ba0c3f47047da86759b78fc6cff48bfeb0dec31eb14",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "d06c807c3fcaef0a30009269b4546eddda05708612619f22a274b434525ba4e4",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "futaiwa-ridge-reference-textured.jpg",
+      "size_px": [
+        1920,
+        640
+      ],
+      "sha256": "83fd9aa6d7a86c715ed344eb47c76c2693b5642339817ab076f15bec44c014de",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-bank-00.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "03551c4fe29c34fe80416c2f1c07059285e40ba039eaf996ddc831e99c4efb29",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-bank-30.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "500c2c62ea27db06e5e805e1eb22e0adf82dbf55e9bcdd03126154ec08c456e1",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-bank-59.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "e198d59f891cddc72157f4d46c7ac1f2f42ef1daca0d453cbd85c99018031cee",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-floor-00.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "461b8d09e9c04a4148afeac767f63740ec791772d6cc049196538d86f6001cb5",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-floor-30.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "5763c0e96e6d88bace8432e3d72a1c565d7c444a8faf624bd0c3986c62b8a4d0",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-floor-59.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "4b79debdf78ae9e8faf449bfc508f21a8cc0edb6c1709769e0c413cf974043ed",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-normal-00.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "03ea68b22dbccbee8353d5ac91e89cde0fd064633bcc5d78936663c950f95cac",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-normal-30.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "7761a404f3704618ef3ef7ee5c54514bcf2f552c1d01c836a6079da1c1dabb58",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-normal-59.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "f8d91f951ee4d98c7456970bb82f778b746918c19c81ad58772185797f97a9ad",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-overview-00.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "cbac5beec345fefb59823a684f257ce68799041e9332f7f23f2e63c210efad6f",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-overview-30.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "789e527f5dfd44ecb63ccc2c970fc611b37cfd57f48253cba4963b6390965234",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "motion-overview-59.jpg",
+      "size_px": [
+        1440,
+        500
+      ],
+      "sha256": "7b3b198b8737a35062d99074a96e9e759d9f837123e6d6aaeaeae0d9de7f44ac",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "volcano-overview-clay.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "1780887ac9b16728c6a57d1d9db94050890f2df18178bba0a6bf8814192b895a",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "volcano-overview-textured.jpg",
+      "size_px": [
+        1440,
+        810
+      ],
+      "sha256": "e6fa3680a9ded4755364ea11de71917a4703c616ff1e9b9db62239c1b6eb0a75",
+      "role": "design-study",
+      "metadata_source": "shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-clay-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "915cb0a296a72661b58074ee6b9661df4cef6cac0c027a18d2b5a2c43972c2ab",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-clay-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "de575802629313a6bfb5a082019bb6000ae436bd18bb2e88feb08b96ad4ab623",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-clay.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "902b1c1c4a4f07a4d2c565984262d75165afcb30356cbc02d6dc19414ff8cd3f",
+      "role": "design-study",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-textured-new.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "c2feb9d4e105604d7da61420a0d90976dbe28d567fa62f26276cfc1e0aa9d24e",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-textured-old.jpg",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "486cefdad73332899edafbc0fce8cc7104629f5aaac2a6ab58f34eafa3f71a0f",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    },
+    {
+      "filename": "volcano-registered-textured.jpg",
+      "size_px": [
+        1920,
+        660
+      ],
+      "sha256": "221cc3f47a7f5f3df1e84f27ca14474d38911a3c9b5511fb1c5a18e1c44f4ab7",
+      "role": "draft-material-registration",
+      "metadata_source": "registered-shot-manifest.json"
+    }
+  ],
+  "video": {
+    "width": 1440,
+    "height": 500,
+    "avg_frame_rate": "15/1",
+    "duration": "16.000000",
+    "nb_frames": "240",
+    "sha256": "36a7ada0a402f42fe936d72ca755b12510685be4e320fe440f78c2f896123fa1",
+    "decoded_frames": 240,
+    "decoded_rgb_sha256": "eece9420652219362a148d7f580ff37c502b212cee775df683a5a4d43f69c2a0",
+    "minimum_image_standard_deviation": 28.603425979614258,
+    "mean_interframe_difference": 4.6163818856163505,
+    "cuts": {
+      "overview": {
+        "frames": 60,
+        "eye_span_xyz_m": [
+          4.30954548712856,
+          0.0,
+          3.5760058297449575
+        ],
+        "fixed_fov_deg": 52,
+        "fixed_target_m": [
+          55.0,
+          75.0,
+          74.0
+        ]
+      },
+      "normal": {
+        "frames": 60,
+        "eye_span_xyz_m": [
+          0.5297228621002859,
+          0.2714217308781457,
+          1.187178878420724
+        ],
+        "fixed_fov_deg": 82,
+        "fixed_target_m": [
+          78.0,
+          77.0,
+          57.0
+        ]
+      },
+      "floor": {
+        "frames": 60,
+        "eye_span_xyz_m": [
+          0.8553050865268546,
+          0.06578960354271146,
+          0.9790062354047109
+        ],
+        "fixed_fov_deg": 72,
+        "fixed_target_m": [
+          60.8,
+          65.8,
+          88.5
+        ]
+      },
+      "bank": {
+        "frames": 60,
+        "eye_span_xyz_m": [
+          0.5069913741784831,
+          0.010488859774980597,
+          1.1970629668102788
+        ],
+        "fixed_fov_deg": 78,
+        "fixed_target_m": [
+          62.5,
+          65.7,
+          90.4
+        ]
+      }
+    },
+    "audio_tracks": 0
+  },
+  "runtime_game_verification": "pending"
+}

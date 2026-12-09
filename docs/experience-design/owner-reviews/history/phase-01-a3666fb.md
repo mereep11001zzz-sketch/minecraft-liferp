@@ -1,17 +1,19 @@
 # 地形・地表・植生 ｜ フェーズ1詳細設計
 
+この文書は49頁版の保存時の比較履歴。49頁版は今回の指示で不採用。本文の判定語は当時の記録として読み、参照リンクは固定版a3666fbの同じ位置へつないだ。
+
 **担当レビュー**　木4個体・双岩沢の斜面と岸を原本で修正。根元J・草花C・支持面との接合、固定火山地形の退路を部位別に判定。
 
-[担当の比較PDF](owner-reviews/d01.pdf) ／ [部位別の判定票](owner-reviews/d01.md) ／ [木・UV・テクスチャ](review-sources/tree-revision/) ／ [斜面・岸・元座標](review-sources/terrain-revision/) ／ [固定火山地形](phase-02-volcanic-access-source.zip)
+[担当の比較PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf) ／ [部位別の判定票](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.md) ／ [木・UV・テクスチャ](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/review-sources/tree-revision/) ／ [斜面・岸・元座標](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/review-sources/terrain-revision/) ／ [固定火山地形](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-02-volcanic-access-source.zip)
 
 代表マツT076-121は枝先の木質部から新梢を出し、その軸に葉先の透過面を取り付けた。葉の手前・奥・傾きの差を3視点と接点拡大で見る。A案を葉量と空の抜けの比較元に、Jを幹元の座標の照合元に使う。
 
 地形は斜面（X39–51、Z49–61 m）と岸（X57–69、Z80–92 m）の12 m四方を双岩沢から切り出し、既存のR3材マスクを下地にした。土粒・礫は面の画素に置き、斜面のUV密度を面の実長に合わせる。全頂点を元座標で照合し、支持面を変える修正の採否は今回の判定から独立させる。
 
 <a id="d01-extra"></a>
-**横から見た枝と地表。** 尾根のマツは通常目線・横・見上げ・枝先接点で、手前の葉と奥の枝を照合する。若いマツは下から見上げると葉が詰まるため、同じ枝から内向きの葉だけを間引いた候補を並べた。地表は西側斜面と洗い場をそれぞれ1.20 m横切り、同じ立点で前後を比較する。洗い場では乾いた踏み面の両縁に直線が残る。道芯と足を置く高さを保ったまま、砂礫側と短草側それぞれの見え方を判定する。[成木3視点と接点・2–5頁](owner-reviews/d01.pdf#page=2) ／ [4個体・若木・横移動・36–39頁](owner-reviews/d01.pdf#page=36) ／ [追加判定票](owner-reviews/d01.md#additional) ／ [比較図と編集原本](owner-reviews/supplement/d01/README.md)
+**横から見た枝と地表。** 尾根のマツは通常目線・横・見上げ・枝先接点で、手前の葉と奥の枝を照合する。若いマツは下から見上げると葉が詰まるため、同じ枝から内向きの葉だけを間引いた候補を並べた。地表は西側斜面と洗い場をそれぞれ1.20 m横切り、同じ立点で前後を比較する。洗い場では乾いた踏み面の両縁に直線が残る。道芯と足を置く高さを保ったまま、砂礫側と短草側それぞれの見え方を判定する。[成木3視点と接点・2–5頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf#page=2) ／ [4個体・若木・横移動・36–39頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf#page=36) ／ [追加判定票](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.md#additional) ／ [比較図と編集原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/supplement/d01/README.md)
 
-**初版の設計と比較**　[18行のフェーズ表](roadmap-18.md) ／ [旧要素IDを引く](inventory.md) ／ [初版の比較PDF](phase-01-comparison.pdf)
+**初版の設計と比較**　[18行のフェーズ表](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/roadmap-18.md) ／ [旧要素IDを引く](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/inventory.md) ／ [初版の比較PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-01-comparison.pdf)
 
 ## 今決める範囲と証拠の境界
 
@@ -25,7 +27,7 @@
 | 未検証 | R4.2での地表・植生の品質採用、全経路の接地回帰、踏み跡4状態の保存、足元急落の原因・改善、別土地での再現。路肩で靴底が浮く指摘を接地側の比較に残す。 |
 | 今回の設計案 | 個別の見本に共通の配置優先順を与え、別の土地での反証条件と実機採用票を定める。葉の量、成木の形、倒木の継ぎ目、斜面の帯を個別に判断する。 |
 
-指定の[地形記録の開始版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e1ab0a95a0eda0529045552cedf83d6b2ae5fe00/docs/progress/09.1-01.md)には後日の判断がまだない。先頭に加筆された[地形の採用記録](../progress/09.1-01.md)と[植生記録](../progress/09.1-02.md)の採用欄を優先する。[R4.2の試験対象と映像](../progress/09.1-02/futaiwa/trial/revision-4/R4.2-handoff.md)
+指定の[地形記録の開始版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e1ab0a95a0eda0529045552cedf83d6b2ae5fe00/docs/progress/09.1-01.md)には後日の判断がまだない。先頭に加筆された[地形の採用記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-01.md)と[植生記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02.md)の採用欄を優先する。[R4.2の試験対象と映像](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/trial/revision-4/R4.2-handoff.md)
 
 ## 支持面から地表を決める
 
@@ -40,7 +42,7 @@
 
 ## 環境から生育・配置を決める
 
-地域が提供する入力は地盤、傾斜と凹凸、日照、湿り、土の保持量、道と踏まれやすさ、基準水面。まず水域・通行面・作業立点を除外し、次に土と水分が支えられる候補を選び、その中で日照と踏圧に応じて種・丈・密度を選ぶ。木が落とす陰と木部の占有面を下草の判定へ渡す。競合したら保護域、支持面、既存の所有株の順を優先する。同じ地域・種・母群・位置から同じ配置を復元し、再入場時は保存済みの生育・踏圧を引き継ぐ。[草花Cの適性場と元データ](../progress/09.1-02/futaiwa/meadow/README.md)
+地域が提供する入力は地盤、傾斜と凹凸、日照、湿り、土の保持量、道と踏まれやすさ、基準水面。まず水域・通行面・作業立点を除外し、次に土と水分が支えられる候補を選び、その中で日照と踏圧に応じて種・丈・密度を選ぶ。木が落とす陰と木部の占有面を下草の判定へ渡す。競合したら保護域、支持面、既存の所有株の順を優先する。同じ地域・種・母群・位置から同じ配置を復元し、再入場時は保存済みの生育・踏圧を引き継ぐ。[草花Cの適性場と元データ](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/meadow/README.md)
 
 | 対象 | 置く条件と形 | 除外・接触 |
 |---|---|---|
@@ -54,9 +56,9 @@
 
 ## 通常目線と描画負荷を同じ場所で見る
 
-1 m当たり16画素を材の基準にする。土粒・小礫・樹皮・密着した苔はテクスチャ。草花・細い葉先・浮いた落ち葉は少数の透過平面。岩棚・幹・太枝・倒木の太さや樹冠の外形は立体で作る。斜面にも同じ実効画素密度を保ち、少数色のまとまりで材を分ける。葉を厚くする時は枝間の空と梢を残し、板の重ね過ぎと箱状の下面を見上げで確認する。距離で簡略化する場合も株ID、通行面、幹の接触範囲は同一とし、切替時のちらつきを横移動で見る。[Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/) ／ [既存の画づくり](../progress/09.1-01/futaiwa/art-direction.md)
+1 m当たり16画素を材の基準にする。土粒・小礫・樹皮・密着した苔はテクスチャ。草花・細い葉先・浮いた落ち葉は少数の透過平面。岩棚・幹・太枝・倒木の太さや樹冠の外形は立体で作る。斜面にも同じ実効画素密度を保ち、少数色のまとまりで材を分ける。葉を厚くする時は枝間の空と梢を残し、板の重ね過ぎと箱状の下面を見上げで確認する。距離で簡略化する場合も株ID、通行面、幹の接触範囲は同一とし、切替時のちらつきを横移動で見る。[Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/) ／ [既存の画づくり](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-01/futaiwa/art-direction.md)
 
-葉はAを好むという記録を起点に、A・控えめM・厚いHを見比べる。成木はIDごとに根張り・主軸・幹径を選ぶ。斜面の波状帯は画面位置・姿勢を固定して材のみ、影、面陰影の順に照合する。路肩や林床を一律にぼかす修正は、岩角と踏み面を隠すので差し戻す。[葉・倒木・地表の比較条件](../progress/09.1-02/futaiwa/review/revision-3/README.md) ／ [成木5本と幹径の原寸比較](../progress/09.1-02/futaiwa/review/revision-4/README.md)
+葉はAを好むという記録を起点に、A・控えめM・厚いHを見比べる。成木はIDごとに根張り・主軸・幹径を選ぶ。斜面の波状帯は画面位置・姿勢を固定して材のみ、影、面陰影の順に照合する。路肩や林床を一律にぼかす修正は、岩角と踏み面を隠すので差し戻す。[葉・倒木・地表の比較条件](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/review/revision-3/README.md) ／ [成木5本と幹径の原寸比較](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/review/revision-4/README.md)
 
 ## 実ゲームで採用する条件
 
@@ -68,11 +70,11 @@
 | 足元性能 | 正常な基準機を先に固定。1080p、FOV70、描画16／演算12、通常材・影・密度、VSync OFF・上限解除。同じセーブの林縁と砂礫で旧版・指摘版・修正候補を60秒以上暖機、各5組。静止と等速飛行それぞれ正面→足元85°→正面で各15秒の提示フレーム時間を採る。 |
 | 性能判定 | 全地点・全試行・全姿勢で通常設定のp95 ≤ 8.33 ms。p50・p95と足元差・正面復帰差は旧版反復幅を含む既存基準内。p99、最大、引っかかったフレームと模様の位置も保存。超過はその区間を不合格。指摘版で未再現・端末未確定・欠測は保留。密度低下や診断モードの値で合格にしない。現在は未計測。 |
 
-地面に照準を合わせると細かい模様が広く動きFPSが急落したという観察を出発点に、照準判定と枠を独立に切り替える。残差は画面外の描画提出、地表材、草葉の重なり、影参照を一つずつ比較する。見た目の帯と処理遅延は同じframe IDで突き合わせ、原因は実測まで保留。端末・座標・順序・旧版幅の計算法は[既存の120 FPS試験票](../progress/09.1-02/futaiwa/review/revision-4/FPS-120.md)に従う。
+地面に照準を合わせると細かい模様が広く動きFPSが急落したという観察を出発点に、照準判定と枠を独立に切り替える。残差は画面外の描画提出、地表材、草葉の重なり、影参照を一つずつ比較する。見た目の帯と処理遅延は同じframe IDで突き合わせ、原因は実測まで保留。端末・座標・順序・旧版幅の計算法は[既存の120 FPS試験票](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/review/revision-4/FPS-120.md)に従う。
 
 ## 土の斜面から岩場へ入る
 
-**設計下書き・部位別に採用待ち。** 普段の道を歩くときは、既存の土道と薄い岩舌を足幅の範囲で連続して踏める。そこから岩場へ寄ると、先の棚に足を置く、背の高い割れ段を避ける、転石の間を抜けて平らな砂礫に戻るという選択が生まれる。[比較PDFの9〜12頁](phase-01-comparison.pdf#page=9)
+**設計下書き・部位別に採用待ち。** 普段の道を歩くときは、既存の土道と薄い岩舌を足幅の範囲で連続して踏める。そこから岩場へ寄ると、先の棚に足を置く、背の高い割れ段を避ける、転石の間を抜けて平らな砂礫に戻るという選択が生まれる。[比較PDFの9〜12頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-01-comparison.pdf#page=9)
 
 | 地形 | 成り立ちと見分け方 | 立てる面・通り方 |
 |---|---|---|
@@ -83,7 +85,7 @@
 
 ### 土・草・苔の置き分け
 
-生成順は **保護域 → 岩の層と露出 → 割れと堆積 → 土と水分の保持 → 植生**。道芯・道肩・作業立点・岸への接続、既存の採用株Cと根元Jの占有面を先に確保する。候補の全外形（当たりを含む）が干渉するならその候補を棄却する。道端の採用済みの薄い唇（双岩沢で0〜0.125 m）は比較原本のまま使う。[地形の数値原本と道の幅](../progress/09.1-01/futaiwa/terrain/measurements.md)
+生成順は **保護域 → 岩の層と露出 → 割れと堆積 → 土と水分の保持 → 植生**。道芯・道肩・作業立点・岸への接続、既存の採用株Cと根元Jの占有面を先に確保する。候補の全外形（当たりを含む）が干渉するならその候補を棄却する。道端の採用済みの薄い唇（双岩沢で0〜0.125 m）は比較原本のまま使う。[地形の数値原本と道の幅](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-01/futaiwa/terrain/measurements.md)
 
 - **土**は上向きの割れ目・奥に引いた棚・裾のくぼみに残す。張り出した鼻先と垂直面は露岩のまま。色だけで段差を作らない。
 - **草**は土が連続して根を支えられ、Cの適性場で光・湿り・踏まれ方が合う割れ目に限る。浅い石目や裸の岩角は候補外。比較図の草は割れ目の説明用で、採用株の再配置を示すものではない。
@@ -93,11 +95,11 @@
 
 ### 見える面・支持面・材
 
-既存の四隅高と三角面を地盤の正本にする。追加する棚・割れ段・大きな転石だけに少数の上面と側面を与え、表示と衝突を同じ輪郭から取る。大きな欠けで足が通るなら当たりも欠く。浅い割れ、石目、苔、平らな砂礫は既存密度の約16画素/mで材へ。割れ目の草の葉先は少数の透過平面で描き、歩行を止めない。材境界と足元の高さは独立して記録する。[既存の画づくり](../progress/09.1-01/futaiwa/art-direction.md) ／ [Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/)
+既存の四隅高と三角面を地盤の正本にする。追加する棚・割れ段・大きな転石だけに少数の上面と側面を与え、表示と衝突を同じ輪郭から取る。大きな欠けで足が通るなら当たりも欠く。浅い割れ、石目、苔、平らな砂礫は既存密度の約16画素/mで材へ。割れ目の草の葉先は少数の透過平面で描き、歩行を止めない。材境界と足元の高さは独立して記録する。[既存の画づくり](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-01/futaiwa/art-direction.md) ／ [Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/)
 
 ### 比較地点と読む順
 
-例は西の岩鼻の西縁。Aは[既存地形の四隅高・材区分](../progress/09.1-01/futaiwa/terrain/basin.npz)を比較用材で再描画した設計見本。Bは同じ地盤での形状案。9頁は通常の歩行目線、10頁は接近、11頁は両者の同縮尺断面、12頁はBの立点と迂回の平面図。各対では視点、照準、縦画角70°、光源、画素密度を固定した。植生全体とゲームの影は省略している。既存実ゲーム画像は7頁に収録。新しい岩場の接地・歩行・負荷はすべて未検証。
+例は西の岩鼻の西縁。Aは[既存地形の四隅高・材区分](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-01/futaiwa/terrain/basin.npz)を比較用材で再描画した設計見本。Bは同じ地盤での形状案。9頁は通常の歩行目線、10頁は接近、11頁は両者の同縮尺断面、12頁はBの立点と迂回の平面図。各対では視点、照準、縦画角70°、光源、画素密度を固定した。植生全体とゲームの影は省略している。既存実ゲーム画像は7頁に収録。新しい岩場の接地・歩行・負荷はすべて未検証。
 
 断面はZ64.50 m。現行のX32境界は低い側が約Y80.09、高い側が約Y81.59。候補は西側に天端約Y79.99の張り出しと約Y81.05の割れ段を置く。立点候補はX30.85・Z64.50、転石の天端はX29.46付近で約Y79.50。これらは設計図の寸法で、別土地への配置指定には使わない。南（+Z）の低い縁から棚へ入り、高い側面が続く東側を避けて南の裾へ戻る線を試験対象にする。
 
@@ -116,36 +118,36 @@
 
 まず比較PDFを開き、葉量・木の形・地表・倒木・岩場の各対象に「対象IDまたは場所／採用・部分採用・差戻し・保留／理由／判定者・日付／固定SHA」を記入する。**現在、今回の候補は全項目が本人の判断待ち、実機性能は未判定。** 設計判断とGitHub固定版を確認してからDotsへ戻り、選んだ対象と未検証の試験を次の指示にする。
 
-フェーズ2へ渡す記録は、基準水面と地盤の交線、乾いた棚の立点、岸へ至る歩行支持面、陸側の植生除外域、比較カメラ、歩行・性能の判定。水位が変わった時に再判定すべき範囲がこの境界から分かること。旧18行表では、ここで実機採用と性能判定を待つ順序だった。[現行の岸の引き渡し条件](design-roadmap.md#resume)では、確定済みの陸側条件を使ってD02の比較を進める。
+フェーズ2へ渡す記録は、基準水面と地盤の交線、乾いた棚の立点、岸へ至る歩行支持面、陸側の植生除外域、比較カメラ、歩行・性能の判定。水位が変わった時に再判定すべき範囲がこの境界から分かること。旧18行表では、ここで実機採用と性能判定を待つ順序だった。[現行の岸の引き渡し条件](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/design-roadmap.md#resume)では、確定済みの陸側条件を使ってD02の比較を進める。
 
 <a id="tree-form"></a>
 ## 木の配置・造形を同じ原本で直す
 
-植栽点、支持する地盤、個体ID、親枝、幹・枝・根の立体と葉群の取り付け位置はD01が保持する。双岩沢は草花C・根元Jを固定する。元の枝順・葉群の重心とばらつきに照合してから、両面に同じ透過UVを持つ平面を枝先に向けて置く。横から見た一面が細くなる場所では、別方向を向く隣の葉群と、枝間に残る空が同時に見えること。輪郭に必要な葉量・葉先位置を原本で決め、撮影場所別に葉を足さない。[D03の樹種・成長段階](phase-03.md#tree-life)と[D02の風・雪](phase-02.md)に原本版と個体IDを渡す。
+植栽点、支持する地盤、個体ID、親枝、幹・枝・根の立体と葉群の取り付け位置はD01が保持する。双岩沢は草花C・根元Jを固定する。元の枝順・葉群の重心とばらつきに照合してから、両面に同じ透過UVを持つ平面を枝先に向けて置く。横から見た一面が細くなる場所では、別方向を向く隣の葉群と、枝間に残る空が同時に見えること。輪郭に必要な葉量・葉先位置を原本で決め、撮影場所別に葉を足さない。[D03の樹種・成長段階](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-03.md#tree-life)と[D02の風・雪](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-02.md)に原本版と個体IDを渡す。
 
 <a id="volcanic-land"></a>
 ## 火口・溶岩原を歩く
 
-独立した火山試験地に、火口の縁、火口側の段差、溶岩の流れ下る溝、前回の噴出で冷えた岩棚、土と灰の堆積地を置く。各面に支持高・斜度・有効幅・退路側の連結先を持たせる。火口縁から溝を見通せる手前の岩棚を、全時点・全画質で確保する。元の面と新たに固まった部分は別版。D05-Vから確定した面IDと版を受けてから経路に接続する。熱い外皮上に仮の歩行面を焼き込まない。流れを迂回する→再訪→新しい面で対岸へ渡る順で同じ座標を照合する。[溶岩側の引渡し](phase-05-volcanic.md)
+独立した火山試験地に、火口の縁、火口側の段差、溶岩の流れ下る溝、前回の噴出で冷えた岩棚、土と灰の堆積地を置く。各面に支持高・斜度・有効幅・退路側の連結先を持たせる。火口縁から溝を見通せる手前の岩棚を、全時点・全画質で確保する。元の面と新たに固まった部分は別版。D05-Vから確定した面IDと版を受けてから経路に接続する。熱い外皮上に仮の歩行面を焼き込まない。流れを迂回する→再訪→新しい面で対岸へ渡る順で同じ座標を照合する。[溶岩側の引渡し](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-05-volcanic.md)
 
 
 ### D01　配置・木の造形（D02レビューから）
 
-同じ木はディメンション・個体ID・植栽座標・編集原本の版で識別する。双岩沢の地形・道・足場、草花C、根元Jを基準とする。幹・枝・根を立体で持ち、D03の種・成長段階から読んだ枝先ごとに、向きと奥行きの異なる両面の葉を固定する。各葉の貼り付け辺を原本に拘束し、カメラを回しても向きは変えない。A原本の形を参照し、複数の葉群を枝先一枚にまとめる変換は外した。幹越しの空が残るかを同一個体の正面、真横、斜面に立った目線で選ぶ。根の立面検査と地面での接地検査は別に行う。スタジオの緑の断片は縮尺を示す地表の切り抜きで、接地は担当冊の[実配置・6頁](owner-reviews/d01.pdf#page=6)で照合する。[形状の比較・2–5頁](owner-reviews/d01.pdf#page=2)・[現行の木4原本](review-sources/tree-revision/README.md)・[統合時の編集履歴](phase-02-tree-source.zip?raw=true)・[採用された根元の設計](../progress/09.1-02/futaiwa/foot/Futaiwa-Foot-Design.md)。
+同じ木はディメンション・個体ID・植栽座標・編集原本の版で識別する。双岩沢の地形・道・足場、草花C、根元Jを基準とする。幹・枝・根を立体で持ち、D03の種・成長段階から読んだ枝先ごとに、向きと奥行きの異なる両面の葉を固定する。各葉の貼り付け辺を原本に拘束し、カメラを回しても向きは変えない。A原本の形を参照し、複数の葉群を枝先一枚にまとめる変換は外した。幹越しの空が残るかを同一個体の正面、真横、斜面に立った目線で選ぶ。根の立面検査と地面での接地検査は別に行う。スタジオの緑の断片は縮尺を示す地表の切り抜きで、接地は担当冊の[実配置・6頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf#page=6)で照合する。[形状の比較・2–5頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf#page=2)・[現行の木4原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/review-sources/tree-revision/README.md)・[統合時の編集履歴](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-02-tree-source.zip?raw=true)・[採用された根元の設計](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/progress/09.1-02/futaiwa/foot/Futaiwa-Foot-Design.md)。
 
 造形・画素密度・色と陰影の照合元。[Blockbench Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/)
 
 
-統合版作成時の比較履歴　[火口と固定の岩棚](phase-02-comparison.pdf#page=82) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
+統合版作成時の比較履歴　[火口と固定の岩棚](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-02-comparison.pdf#page=82) ／ [担当と採用条件の対応表](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/phase-02-review-actions.md)。
 
 <a id="ridge-shore"></a>
 ## 尾根、岸の陸側、固定した火山地形
 
-採用前の比較は[担当冊40–49頁](owner-reviews/d01.pdf#page=40)と[今回の判定票](owner-reviews/d01.md#ridge-shore)に記録した。以後も[画面全体の共通基準](whole-frame-review.md)を使い、同じ個体・地盤が他冊に映る場合は撮影条件と編集原本を照合する。
+採用前の比較は[担当冊40–49頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.pdf#page=40)と[今回の判定票](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d01.md#ridge-shore)に記録した。以後も[画面全体の共通基準](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/whole-frame-review.md)を使い、同じ個体・地盤が他冊に映る場合は撮影条件と編集原本を照合する。
 
 | 場所と担当 | 制作する面と材 | 接地・状態・採用条件 |
 |---|---|---|
 | 双岩沢の尾根 T076-121／D01 | 23頁の立点2か所を再登録。土の保持と湿り、小さな窪みに集まる草、岩鼻の下の礫を16画素/mのまとまりでつなぐ。露岩の4か所だけに手前へ出る形と側面を置く。草花Cの株、根元J、周囲の森林は両列で固定。 | 1 m＝1ブロック、X東・Y上・Z南。表示だけの岩鼻は歩行支持面に加えない。40頁の同じ草・露岩と42頁の手前縁を指せること。41頁左の稜線は南側の測域端まで見えており全景は下書き。 |
 | 海岸木127、水辺のハンノキ、尾根のマツ／D01 | 海岸木の幹・根・低い主枝を保存し、中ほどと先端から立体の小枝を分ける。葉は二面に分かれた透過房。向きと側方への張りを変え、水平・見上げで枝の前後を見る。川辺の高い分岐、マツの主幹と段を保つ。 | 個体127の元位置と大枝を維持。37頁でOKが付いた若マツが枝間の比較基準。43頁の低い前枝と44頁の樹種差を照合。草花は49頁でC本体の輪郭・根と土の位置を確認する。生育経過はD03。 |
 | 川岸、砂浜、岩礁／D01・D02 | 川岸は踏み面を保護した砂礫、砂浜は波で洗われる裸砂と高所の土、岩礁は裸の段鼻と割れ目背後の堆積。日射・水位・波位相の同一対を両冊で共有。 | D01は固定地形・陸上の材境・植生の支持地点を所有。濡れ、膜、水面反射、泡、引き波はD02が同じ岸を参照する。45–47頁で岸上の株と水面からの上陸口が一致するか記録。 |
-| 火口、元の退路、支流／D01 | 旧地表だけの同一広角図を48頁とD05-V 15頁へ収録。左上は谷の影響が遠くまで及ぶ切断面。西にも段の反復がある。 | 固定地形は採用待ち。支流の影響範囲を限定する[D05-V 16頁の別提案](owner-reviews/d05-v.pdf#page=16)は地表高を変えるため別判定。付加される溶岩・外皮・固化面と横断候補はD05-V。 |
+| 火口、元の退路、支流／D01 | 旧地表だけの同一広角図を48頁とD05-V 15頁へ収録。左上は谷の影響が遠くまで及ぶ切断面。西にも段の反復がある。 | 固定地形は採用待ち。支流の影響範囲を限定する[D05-V 16頁の別提案](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca/docs/experience-design/owner-reviews/d05-v.pdf#page=16)は地表高を変えるため別判定。付加される溶岩・外皮・固化面と横断候補はD05-V。 |

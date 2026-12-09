@@ -1,5 +1,7 @@
 # 画面全体の照合　地形・植生・水辺・空・溶岩
 
+D01の現行は[全景再設計の判定票](d01.md)と[新比較冊子](d01-landscape.pdf)。以下のD01の頁・映像・観察は `a3666fb` までの49頁版の比較履歴として保存する。今回の全頁・全カットは[原本と検版](supplement/d01-landscape/README.md)、他担当への差替えは[引渡し表](supplement/d01-landscape/handoff.md)を参照する。
+
 旧分冊の出発点は[3301c22](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3301c22bca498cd1b86d4e422cd4f809310d1ad0)。2026年12月9日に再開した時点で、ブランチ先頭は[原本・図・映像の保存版 0009fff](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/0009fff1bf29e52e76d1e368729b1e5145707bfc)。提出物の状態は比較用・採用待ち。下表の「下書き」は、指摘部位が一部でも残るカット全体にかかる。[共通の確認方法](../whole-frame-review.md) ／ [全PDFと映像の版・頁数・フレーム数](supplement/shared-views/media-inventory.tsv)
 
 ## 開く順番と同じ原本の行き先

@@ -1,0 +1,1858 @@
+{
+  "estuary-registered-clay-old.jpg": {
+    "eye_m": [
+      101.0,
+      103.0,
+      128.0
+    ],
+    "target_m": [
+      58.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 53,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 37440,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "6d21f9b7feb7bcbdfc97f5b602e4e90340392e6de3b8c5da90722b2df8dbdff7",
+    "site": "estuary",
+    "version": "old",
+    "source_domain_m": [
+      [
+        28.899999618530273,
+        57.1875,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        67.75,
+        109.4000015258789
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          28.899999618530273,
+          57.1875,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          67.75,
+          109.4000015258789
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          57.8,
+          -48.0
+        ],
+        [
+          160.0,
+          66.75000000000001,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 37440,
+      "new_triangles": 9910,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "estuary-registered-clay-new.jpg": {
+    "eye_m": [
+      101.0,
+      103.0,
+      128.0
+    ],
+    "target_m": [
+      58.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 53,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 9910,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "9c0a18574e615366de04f1c37dd3b45fa184c7e06cc73f930b1ae63927c6f730",
+    "site": "estuary",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        57.8,
+        -48.0
+      ],
+      [
+        160.0,
+        66.75000000000001,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          28.899999618530273,
+          57.1875,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          67.75,
+          109.4000015258789
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          57.8,
+          -48.0
+        ],
+        [
+          160.0,
+          66.75000000000001,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 37440,
+      "new_triangles": 9910,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "estuary-registered-textured-old.jpg": {
+    "eye_m": [
+      101.0,
+      103.0,
+      128.0
+    ],
+    "target_m": [
+      58.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 53,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 37440,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "6d21f9b7feb7bcbdfc97f5b602e4e90340392e6de3b8c5da90722b2df8dbdff7",
+    "site": "estuary",
+    "version": "old",
+    "source_domain_m": [
+      [
+        28.899999618530273,
+        57.1875,
+        37.400001525878906
+      ],
+      [
+        93.9000015258789,
+        67.75,
+        109.4000015258789
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          28.899999618530273,
+          57.1875,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          67.75,
+          109.4000015258789
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          57.8,
+          -48.0
+        ],
+        [
+          160.0,
+          66.75000000000001,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 37440,
+      "new_triangles": 9910,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "estuary-registered-textured-new.jpg": {
+    "eye_m": [
+      101.0,
+      103.0,
+      128.0
+    ],
+    "target_m": [
+      58.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 53,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 9910,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "9c0a18574e615366de04f1c37dd3b45fa184c7e06cc73f930b1ae63927c6f730",
+    "site": "estuary",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        57.8,
+        -48.0
+      ],
+      [
+        160.0,
+        66.75000000000001,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          28.899999618530273,
+          57.1875,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          67.75,
+          109.4000015258789
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          57.8,
+          -48.0
+        ],
+        [
+          160.0,
+          66.75000000000001,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          28.899999618530273,
+          37.400001525878906
+        ],
+        [
+          93.9000015258789,
+          109.4000015258789
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 37440,
+      "new_triangles": 9910,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-sand-registered-clay-old.jpg": {
+    "eye_m": [
+      58.0,
+      87.0,
+      117.0
+    ],
+    "target_m": [
+      27.0,
+      61.0,
+      81.0
+    ],
+    "hfov_deg": 54,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 13157,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "1ad4d67d827d97aba019898a58d796f9ba1cef8492a2d2e4b477073d2cd1721f",
+    "site": "coast",
+    "version": "old",
+    "source_domain_m": [
+      [
+        -50.0,
+        57.0106086730957,
+        64.0
+      ],
+      [
+        62.0,
+        63.53261184692383,
+        93.5
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          -50.0,
+          57.0106086730957,
+          64.0
+        ],
+        [
+          62.0,
+          63.53261184692383,
+          93.5
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 13157,
+      "new_triangles": 4323,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-sand-registered-clay-new.jpg": {
+    "eye_m": [
+      58.0,
+      87.0,
+      117.0
+    ],
+    "target_m": [
+      27.0,
+      61.0,
+      81.0
+    ],
+    "hfov_deg": 54,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 4323,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "2cd922372ac68a117ea851d0b559d9d7d54204027803b6f61eedd38294dab7d2",
+    "site": "coast",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        56.5,
+        -48.0
+      ],
+      [
+        160.0,
+        92.3675,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          -50.0,
+          57.0106086730957,
+          64.0
+        ],
+        [
+          62.0,
+          63.53261184692383,
+          93.5
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 13157,
+      "new_triangles": 4323,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-sand-registered-textured-old.jpg": {
+    "eye_m": [
+      58.0,
+      87.0,
+      117.0
+    ],
+    "target_m": [
+      27.0,
+      61.0,
+      81.0
+    ],
+    "hfov_deg": 54,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 13157,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "1ad4d67d827d97aba019898a58d796f9ba1cef8492a2d2e4b477073d2cd1721f",
+    "site": "coast",
+    "version": "old",
+    "source_domain_m": [
+      [
+        -50.0,
+        57.0106086730957,
+        64.0
+      ],
+      [
+        62.0,
+        63.53261184692383,
+        93.5
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          -50.0,
+          57.0106086730957,
+          64.0
+        ],
+        [
+          62.0,
+          63.53261184692383,
+          93.5
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 13157,
+      "new_triangles": 4323,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-sand-registered-textured-new.jpg": {
+    "eye_m": [
+      58.0,
+      87.0,
+      117.0
+    ],
+    "target_m": [
+      27.0,
+      61.0,
+      81.0
+    ],
+    "hfov_deg": 54,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 4323,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "2cd922372ac68a117ea851d0b559d9d7d54204027803b6f61eedd38294dab7d2",
+    "site": "coast",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        56.5,
+        -48.0
+      ],
+      [
+        160.0,
+        92.3675,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          -50.0,
+          57.0106086730957,
+          64.0
+        ],
+        [
+          62.0,
+          63.53261184692383,
+          93.5
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          -48.0,
+          64.0
+        ],
+        [
+          62.0,
+          93.5
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 13157,
+      "new_triangles": 4323,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-rock-registered-clay-old.jpg": {
+    "eye_m": [
+      112.0,
+      93.0,
+      106.0
+    ],
+    "target_m": [
+      84.0,
+      64.0,
+      61.0
+    ],
+    "hfov_deg": 51,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 40050,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "07fc5b2a90040b9ef2b72377b557cdb25ae862fb3e195e5e12660a60312f63f8",
+    "site": "coast",
+    "version": "old",
+    "source_domain_m": [
+      [
+        15.0,
+        57.5,
+        41.0
+      ],
+      [
+        113.0,
+        63.0,
+        78.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          15.0,
+          57.5,
+          41.0
+        ],
+        [
+          113.0,
+          63.0,
+          78.0
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 40050,
+      "new_triangles": 7964,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-rock-registered-clay-new.jpg": {
+    "eye_m": [
+      112.0,
+      93.0,
+      106.0
+    ],
+    "target_m": [
+      84.0,
+      64.0,
+      61.0
+    ],
+    "hfov_deg": 51,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 7964,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "bc84a53c5a5ff9fda141791a3fb6012ad51e0930252dfc65d1095e650715e7f0",
+    "site": "coast",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        56.5,
+        -48.0
+      ],
+      [
+        160.0,
+        92.3675,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          15.0,
+          57.5,
+          41.0
+        ],
+        [
+          113.0,
+          63.0,
+          78.0
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 40050,
+      "new_triangles": 7964,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-rock-registered-textured-old.jpg": {
+    "eye_m": [
+      112.0,
+      93.0,
+      106.0
+    ],
+    "target_m": [
+      84.0,
+      64.0,
+      61.0
+    ],
+    "hfov_deg": 51,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 40050,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "07fc5b2a90040b9ef2b72377b557cdb25ae862fb3e195e5e12660a60312f63f8",
+    "site": "coast",
+    "version": "old",
+    "source_domain_m": [
+      [
+        15.0,
+        57.5,
+        41.0
+      ],
+      [
+        113.0,
+        63.0,
+        78.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          15.0,
+          57.5,
+          41.0
+        ],
+        [
+          113.0,
+          63.0,
+          78.0
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 40050,
+      "new_triangles": 7964,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "coast-rock-registered-textured-new.jpg": {
+    "eye_m": [
+      112.0,
+      93.0,
+      106.0
+    ],
+    "target_m": [
+      84.0,
+      64.0,
+      61.0
+    ],
+    "hfov_deg": 51,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 7964,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "bc84a53c5a5ff9fda141791a3fb6012ad51e0930252dfc65d1095e650715e7f0",
+    "site": "coast",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        56.5,
+        -48.0
+      ],
+      [
+        160.0,
+        92.3675,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          15.0,
+          57.5,
+          41.0
+        ],
+        [
+          113.0,
+          63.0,
+          78.0
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          56.5,
+          -48.0
+        ],
+        [
+          160.0,
+          92.3675,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          15.0,
+          41.0
+        ],
+        [
+          113.0,
+          78.0
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 40050,
+      "new_triangles": 7964,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "volcano-registered-clay-old.jpg": {
+    "eye_m": [
+      96.0,
+      100.0,
+      109.0
+    ],
+    "target_m": [
+      53.0,
+      66.0,
+      65.0
+    ],
+    "hfov_deg": 57,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 3959298,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "4939cb89b383d82e2945b6162f1f656b4f8ca6d577aed702f863a3ecc6c254f2",
+    "site": "volcano",
+    "version": "old",
+    "source_domain_m": [
+      [
+        12.0,
+        58.250064849853516,
+        8.0
+      ],
+      [
+        99.9375,
+        77.73619842529297,
+        95.9375
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          12.0,
+          58.250064849853516,
+          8.0
+        ],
+        [
+          99.9375,
+          77.73619842529297,
+          95.9375
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          55.592,
+          -48.0
+        ],
+        [
+          160.0,
+          77.6048342781511,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 3959298,
+      "new_triangles": 16192,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "volcano-registered-clay-new.jpg": {
+    "eye_m": [
+      96.0,
+      100.0,
+      109.0
+    ],
+    "target_m": [
+      53.0,
+      66.0,
+      65.0
+    ],
+    "hfov_deg": 57,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 16192,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "b5ad4a2508d31bcaa5b8ac03efb3ccb7a4c78018877be00bf1eb6925464b6974",
+    "site": "volcano",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        55.592,
+        -48.0
+      ],
+      [
+        160.0,
+        77.6048342781511,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          12.0,
+          58.250064849853516,
+          8.0
+        ],
+        [
+          99.9375,
+          77.73619842529297,
+          95.9375
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          55.592,
+          -48.0
+        ],
+        [
+          160.0,
+          77.6048342781511,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 3959298,
+      "new_triangles": 16192,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "shape-comparable",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "volcano-registered-textured-old.jpg": {
+    "eye_m": [
+      96.0,
+      100.0,
+      109.0
+    ],
+    "target_m": [
+      53.0,
+      66.0,
+      65.0
+    ],
+    "hfov_deg": 57,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 3959298,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "4939cb89b383d82e2945b6162f1f656b4f8ca6d577aed702f863a3ecc6c254f2",
+    "site": "volcano",
+    "version": "old",
+    "source_domain_m": [
+      [
+        12.0,
+        58.250064849853516,
+        8.0
+      ],
+      [
+        99.9375,
+        77.73619842529297,
+        95.9375
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          12.0,
+          58.250064849853516,
+          8.0
+        ],
+        [
+          99.9375,
+          77.73619842529297,
+          95.9375
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          55.592,
+          -48.0
+        ],
+        [
+          160.0,
+          77.6048342781511,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 3959298,
+      "new_triangles": 16192,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  },
+  "volcano-registered-textured-new.jpg": {
+    "eye_m": [
+      96.0,
+      100.0,
+      109.0
+    ],
+    "target_m": [
+      53.0,
+      66.0,
+      65.0
+    ],
+    "hfov_deg": 57,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": true,
+    "triangles": 16192,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "b5ad4a2508d31bcaa5b8ac03efb3ccb7a4c78018877be00bf1eb6925464b6974",
+    "site": "volcano",
+    "version": "new",
+    "source_domain_m": [
+      [
+        -48.0,
+        55.592,
+        -48.0
+      ],
+      [
+        160.0,
+        77.6048342781511,
+        176.0
+      ]
+    ],
+    "comparison_registration": {
+      "compare_code": "render/compare_sites.py",
+      "compare_code_sha256": "d9620c3917336ed228d5c10bb3aac7b5d3fb37495363f3f03b850f5362b6bff4",
+      "old_source_extent_xyz_m": [
+        [
+          12.0,
+          58.250064849853516,
+          8.0
+        ],
+        [
+          99.9375,
+          77.73619842529297,
+          95.9375
+        ]
+      ],
+      "new_source_extent_xyz_m": [
+        [
+          -48.0,
+          55.592,
+          -48.0
+        ],
+        [
+          160.0,
+          77.6048342781511,
+          176.0
+        ]
+      ],
+      "common_domain_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "old_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "new_display_extent_xz_m": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          99.9375,
+          95.9375
+        ]
+      ],
+      "maximum_domain_difference_m": 0.0,
+      "old_removed_margin_xz_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "old_triangles": 3959298,
+      "new_triangles": 16192,
+      "scale": 1,
+      "source_geometry_reauthored": false
+    },
+    "registration": "rigid transform and common-domain crop, scale one",
+    "status": "draft-pigment-and-background-registration",
+    "fixed_reference": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca"
+  }
+}

@@ -1,0 +1,1010 @@
+{
+  "futaiwa-overview-flat-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 28956,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "49bd743f988b8eb672e2642a042c421dc3ce432760d4d3226c78251254fd478b"
+  },
+  "futaiwa-overview-flat-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 33180,
+    "flat_normals": true,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "399c2735fad11aa31de5f9ff0e2f66c7bd999f12cbba0a9a129a37e011ab9d47"
+  },
+  "futaiwa-overview-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 28956,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "49bd743f988b8eb672e2642a042c421dc3ce432760d4d3226c78251254fd478b"
+  },
+  "futaiwa-overview-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 33180,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "399c2735fad11aa31de5f9ff0e2f66c7bd999f12cbba0a9a129a37e011ab9d47"
+  },
+  "futaiwa-overview-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-overview-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      94.0,
+      119.0,
+      121.0
+    ],
+    "target_m": [
+      55.0,
+      75.0,
+      74.0
+    ],
+    "hfov_deg": 52,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-normal-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      37.79566,
+      74.29566,
+      74.9393
+    ],
+    "target_m": [
+      78.0,
+      77.0,
+      57.0
+    ],
+    "hfov_deg": 82,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-normal-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      37.79566,
+      74.29566,
+      74.9393
+    ],
+    "target_m": [
+      78.0,
+      77.0,
+      57.0
+    ],
+    "hfov_deg": 82,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-normal-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      37.79566,
+      74.29566,
+      74.9393
+    ],
+    "target_m": [
+      78.0,
+      77.0,
+      57.0
+    ],
+    "hfov_deg": 82,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-normal-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      37.79566,
+      74.29566,
+      74.9393
+    ],
+    "target_m": [
+      78.0,
+      77.0,
+      57.0
+    ],
+    "hfov_deg": 82,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-floor-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      58.03,
+      67.75,
+      86.08
+    ],
+    "target_m": [
+      60.8,
+      65.8,
+      88.5
+    ],
+    "hfov_deg": 72,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-floor-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      58.03,
+      67.75,
+      86.08
+    ],
+    "target_m": [
+      60.8,
+      65.8,
+      88.5
+    ],
+    "hfov_deg": 72,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-floor-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      58.03,
+      67.75,
+      86.08
+    ],
+    "target_m": [
+      60.8,
+      65.8,
+      88.5
+    ],
+    "hfov_deg": 72,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-floor-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      58.03,
+      67.75,
+      86.08
+    ],
+    "target_m": [
+      60.8,
+      65.8,
+      88.5
+    ],
+    "hfov_deg": 72,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-ridge-reference-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.3,
+      82.3,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-ridge-reference-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.3,
+      82.3,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-ridge-reference-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.3,
+      82.3,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-ridge-reference-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.3,
+      82.3,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-far-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      56.0,
+      64.745,
+      120.5
+    ],
+    "target_m": [
+      76.5,
+      82.6,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-far-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      56.0,
+      64.745,
+      120.5
+    ],
+    "target_m": [
+      76.5,
+      82.6,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-far-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      56.0,
+      64.745,
+      120.5
+    ],
+    "target_m": [
+      76.5,
+      82.6,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-far-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      56.0,
+      64.745,
+      120.5
+    ],
+    "target_m": [
+      76.5,
+      82.6,
+      121.5
+    ],
+    "hfov_deg": 80,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-foot-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.0,
+      74.8,
+      117.0
+    ],
+    "hfov_deg": 66,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-foot-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.0,
+      74.8,
+      117.0
+    ],
+    "hfov_deg": 66,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-foot-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.0,
+      74.8,
+      117.0
+    ],
+    "hfov_deg": 66,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-foot-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      70.5,
+      69.87,
+      112.0
+    ],
+    "target_m": [
+      76.0,
+      74.8,
+      117.0
+    ],
+    "hfov_deg": 66,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-bank-clay-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      71.0,
+      64.97,
+      86.8
+    ],
+    "target_m": [
+      62.5,
+      65.7,
+      90.4
+    ],
+    "hfov_deg": 78,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-bank-clay-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      71.0,
+      64.97,
+      86.8
+    ],
+    "target_m": [
+      62.5,
+      65.7,
+      90.4
+    ],
+    "hfov_deg": 78,
+    "width": 960,
+    "height": 540,
+    "mode": "clay",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "futaiwa-bank-textured-old.jpg": {
+    "site": "futaiwa",
+    "version": "old",
+    "eye_m": [
+      71.0,
+      64.97,
+      86.8
+    ],
+    "target_m": [
+      62.5,
+      65.7,
+      90.4
+    ],
+    "hfov_deg": 78,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 1827276,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "523ac12741ab227136fc2bc8a8ce6c55937e2dad52be8ce6615a17ae72f4507d"
+  },
+  "futaiwa-bank-textured-new.jpg": {
+    "site": "futaiwa",
+    "version": "new",
+    "eye_m": [
+      71.0,
+      64.97,
+      86.8
+    ],
+    "target_m": [
+      62.5,
+      65.7,
+      90.4
+    ],
+    "hfov_deg": 78,
+    "width": 960,
+    "height": 540,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 509884,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "59c0d8897e71348a823dd9025a045a3f91df2f86ff66c081433b3a6e993070cb"
+  },
+  "estuary-overview-clay.jpg": {
+    "site": "estuary",
+    "version": "new",
+    "eye_m": [
+      102.0,
+      91.0,
+      133.0
+    ],
+    "target_m": [
+      55.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 62,
+    "width": 1440,
+    "height": 810,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 33064,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "848eb0b91a0d2b28619ad026d90f97f7207529ea80f065434afdf8425020ab53"
+  },
+  "estuary-overview-textured.jpg": {
+    "site": "estuary",
+    "version": "new",
+    "eye_m": [
+      102.0,
+      91.0,
+      133.0
+    ],
+    "target_m": [
+      55.0,
+      61.0,
+      74.0
+    ],
+    "hfov_deg": 62,
+    "width": 1440,
+    "height": 810,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 323030,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "c17754144a1803cac3d90bc2555617a0779f425a21c88274e34128870ef65725"
+  },
+  "coast-overview-clay.jpg": {
+    "site": "coast",
+    "version": "new",
+    "eye_m": [
+      107.0,
+      88.0,
+      122.0
+    ],
+    "target_m": [
+      53.0,
+      63.0,
+      58.0
+    ],
+    "hfov_deg": 67,
+    "width": 1440,
+    "height": 810,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 33064,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "6696d09630320ded1fc59571865369544ae787d159bed57ae90a086818878958"
+  },
+  "coast-overview-textured.jpg": {
+    "site": "coast",
+    "version": "new",
+    "eye_m": [
+      107.0,
+      88.0,
+      122.0
+    ],
+    "target_m": [
+      53.0,
+      63.0,
+      58.0
+    ],
+    "hfov_deg": 67,
+    "width": 1440,
+    "height": 810,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 218647,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "4c491f37cd825ea34762a8554cb98d215450f5a2e92c01e8bcbcff83e26ee937"
+  },
+  "volcano-overview-clay.jpg": {
+    "site": "volcano",
+    "version": "new",
+    "eye_m": [
+      96.0,
+      95.0,
+      110.0
+    ],
+    "target_m": [
+      52.0,
+      67.0,
+      66.0
+    ],
+    "hfov_deg": 62,
+    "width": 1440,
+    "height": 810,
+    "mode": "clay",
+    "terrain_only": true,
+    "triangles": 33064,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "4291b7f52a815d10d7f7d69a9d0b65c69ad07bdd58daf5477cfa0c53fc7404d5"
+  },
+  "volcano-overview-textured.jpg": {
+    "site": "volcano",
+    "version": "new",
+    "eye_m": [
+      96.0,
+      95.0,
+      110.0
+    ],
+    "target_m": [
+      52.0,
+      67.0,
+      66.0
+    ],
+    "hfov_deg": 62,
+    "width": 1440,
+    "height": 810,
+    "mode": "textured",
+    "terrain_only": false,
+    "triangles": 33064,
+    "flat_normals": false,
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    },
+    "positions_sha256": "4291b7f52a815d10d7f7d69a9d0b65c69ad07bdd58daf5477cfa0c53fc7404d5"
+  }
+}

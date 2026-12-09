@@ -1,0 +1,3405 @@
+{
+  "futaiwa-old": {
+    "triangles": 1827276,
+    "geometry_sha256": "87ade75631e85f7e27120b88d823d7da36f973ad7c1885632ac3ac2a170284c0",
+    "tree_instances": [],
+    "source_kind": "49-page archived reconstruction",
+    "tree_source_mix": "archived only",
+    "support_source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    }
+  },
+  "futaiwa-new": {
+    "triangles": 509884,
+    "geometry_sha256": "51aed9942988efe2ebd510f38af6f6541a8f0b4b4ab60b70e9855257e9507999",
+    "tree_instances": [
+      {
+        "id": "futaiwa-pine-west-north-000",
+        "community": "pine-west-north",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          16.59904272423129,
+          91.97212396178912,
+          26.546823527116977
+        ],
+        "rotation_y_deg": -159.0845832030024,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2098357239802724,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-west-north-001",
+        "community": "pine-west-north",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          20.043721619019628,
+          92.63104838223799,
+          29.613660996362288
+        ],
+        "rotation_y_deg": 83.33798817295752,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.22163923540902886,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-pine-soil-shoulder-002",
+        "community": "pine-soil-shoulder",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          19.08398796163466,
+          81.65505779732771,
+          58.02205562521159
+        ],
+        "rotation_y_deg": 155.4039893194158,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.16101961515385027,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-valley-west-003",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          24.16724249401622,
+          79.574047843792,
+          110.52210527241795
+        ],
+        "rotation_y_deg": -164.25402048386033,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.20219818747468865,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-valley-west-004",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          24.39993439908852,
+          79.53484812537192,
+          100.39638325044824
+        ],
+        "rotation_y_deg": 76.15184396815494,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.14484700434086553,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-pine-valley-west-005",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          19.161527080344193,
+          78.40222293749021,
+          106.91024208005545
+        ],
+        "rotation_y_deg": 25.862805388579915,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.21427345357902539,
+        "triangles": 748
+      },
+      {
+        "id": "futaiwa-pine-valley-west-006",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          25.74096109530572,
+          79.79778638185992,
+          105.90562132315414
+        ],
+        "rotation_y_deg": 11.813113002601568,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.08665255958591002,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-valley-west-007",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          20.88412152896764,
+          78.80116146577537,
+          102.90313397572476
+        ],
+        "rotation_y_deg": 0.45846842847214475,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2189637658935885,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-pine-valley-west-008",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          47.232609854042614,
+          66.33960082171721,
+          98.72777344883487
+        ],
+        "rotation_y_deg": -151.37167202309053,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.14508948113939368,
+        "triangles": 748
+      },
+      {
+        "id": "futaiwa-pine-valley-west-009",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          20.363347485949273,
+          80.13027046522602,
+          87.42170516178
+        ],
+        "rotation_y_deg": 40.89101524654464,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.13686985683468575,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-valley-west-010",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          29.152277045296163,
+          80.14167104090795,
+          113.55692712752803
+        ],
+        "rotation_y_deg": -24.39157617016363,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.13937075617129052,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-pine-valley-west-011",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          21.468938926886487,
+          79.81903911340005,
+          93.11451101102712
+        ],
+        "rotation_y_deg": -74.63336221424565,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.048531586331781736,
+        "triangles": 748
+      },
+      {
+        "id": "futaiwa-pine-valley-west-012",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          23.655538798905337,
+          79.55354479540146,
+          96.47533895973994
+        ],
+        "rotation_y_deg": -96.82079357280682,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.27144809883813537,
+        "triangles": 1126
+      },
+      {
+        "id": "futaiwa-pine-valley-west-013",
+        "community": "pine-valley-west",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          20.443038483385642,
+          78.70932168365627,
+          111.2505805454647
+        ],
+        "rotation_y_deg": 68.71583314377023,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2436493544819598,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-alder-water-90-014",
+        "community": "alder-water-90",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          56.79136139533456,
+          66.40070177682276,
+          89.47504749664276
+        ],
+        "rotation_y_deg": 73.68615816175165,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.1602908473437523,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-alder-water-53-015",
+        "community": "alder-water-53",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          51.69105094205774,
+          70.34723759659278,
+          46.90602764709855
+        ],
+        "rotation_y_deg": -145.41289490937828,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.23261674318450787,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-alder-water-53-016",
+        "community": "alder-water-53",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          52.33876221271,
+          68.49079112715074,
+          64.72686846171608
+        ],
+        "rotation_y_deg": -104.51621141218209,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2269944489970328,
+        "triangles": 828
+      },
+      {
+        "id": "futaiwa-alder-water-53-017",
+        "community": "alder-water-53",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          52.45445018853582,
+          68.43572402934879,
+          59.73659415111026
+        ],
+        "rotation_y_deg": -124.8719797088203,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.11114128650626798,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-alder-water-53-018",
+        "community": "alder-water-53",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          49.30494557265632,
+          71.01048620703466,
+          43.244822272965706
+        ],
+        "rotation_y_deg": -135.4817961523562,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.13907234808225155,
+        "triangles": 828
+      },
+      {
+        "id": "futaiwa-alder-water-53-019",
+        "community": "alder-water-53",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          50.67191589395779,
+          70.2982213899138,
+          50.62119429186647
+        ],
+        "rotation_y_deg": 49.183559504978405,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.20521020762374986,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-registered-J-020",
+        "community": "registered-J",
+        "model": "flora/ridge-pine.bbmodel",
+        "model_sha256": "8a36ff028f6c5ea685d866c0c2d992fe574272482117b98e2c2ef2396aa713f7",
+        "xyz_m": [
+          76.5,
+          77.9375,
+          121.5
+        ],
+        "rotation_y_deg": 0.0,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": true,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 1548
+      },
+      {
+        "id": "futaiwa-registered-alder-021",
+        "community": "registered-alder",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          61.5,
+          64.14259942880176,
+          94.5
+        ],
+        "rotation_y_deg": 0.0,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.1962892265738981,
+        "triangles": 956
+      },
+      {
+        "id": "futaiwa-shrub-community-1-022",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          50.92602119899068,
+          66.33842362551269,
+          95.02534095738372
+        ],
+        "rotation_y_deg": 173.12651656444984,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "futaiwa-shrub-community-1-023",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          53.27298405390375,
+          66.51608513009252,
+          90.5109474157052
+        ],
+        "rotation_y_deg": 63.311925523919996,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "futaiwa-shrub-community-1-024",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          49.915691431758546,
+          66.19270011352386,
+          96.8773605322676
+        ],
+        "rotation_y_deg": -103.65408204806566,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "futaiwa-shrub-community-1-025",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          51.35823405281736,
+          65.78792245211956,
+          100.21541770892713
+        ],
+        "rotation_y_deg": -35.43837505720376,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "futaiwa-shrub-community-1-026",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          52.50209046917195,
+          65.81412665642823,
+          97.7115036785289
+        ],
+        "rotation_y_deg": 89.68644686236098,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "futaiwa-shrub-community-1-027",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          52.50577386159795,
+          67.31725081326528,
+          87.08337915561353
+        ],
+        "rotation_y_deg": -176.99359600488984,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      }
+    ],
+    "source_kind": "candidate terrain and rebuilt tree sources",
+    "tree_source_mix": "new flora models only; accepted J in its registered origin",
+    "support_source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    }
+  },
+  "estuary-new": {
+    "triangles": 323030,
+    "geometry_sha256": "763cbefb782b6ca59d27fb0f34d6c25364490b1e8409c79a4c661c2e5008d643",
+    "tree_instances": [
+      {
+        "id": "estuary-west-floodplain-000",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          22.552033674967483,
+          63.55256192510351,
+          43.35537356847115
+        ],
+        "rotation_y_deg": -149.96736279940586,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03376504555760951,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-001",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          28.95247138694239,
+          63.28150284263114,
+          51.09991878196765
+        ],
+        "rotation_y_deg": -71.8455748346028,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.02753129679800241,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-002",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          37.77534712344613,
+          63.642034791179086,
+          34.781026497923165
+        ],
+        "rotation_y_deg": -43.053936237778345,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05032663594042315,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-003",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          19.864153270762838,
+          63.75903332036526,
+          37.45619084670676
+        ],
+        "rotation_y_deg": -46.645346570512686,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.023698103162889336,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-004",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          28.013406164693873,
+          63.57682911135515,
+          42.662025389852886
+        ],
+        "rotation_y_deg": -131.55901715959254,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03682446678929043,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-005",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          26.013627137091433,
+          64.12361712345789,
+          27.02102978773876
+        ],
+        "rotation_y_deg": 157.924386561223,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.024413441512095346,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-006",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          35.32884708534454,
+          63.23975398390593,
+          55.89955850922584
+        ],
+        "rotation_y_deg": 131.2540014926035,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05219575700556769,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-007",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          33.89844283689411,
+          63.85741369055809,
+          29.61558015180484
+        ],
+        "rotation_y_deg": 71.81016609190718,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03415545057311675,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-008",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          36.362012559690996,
+          63.393050790473,
+          50.674531399005076
+        ],
+        "rotation_y_deg": -146.28539640620878,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04481419003457941,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-009",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          31.921069138932232,
+          63.48883680672658,
+          45.176091236383506
+        ],
+        "rotation_y_deg": 120.13453393392746,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.026340456454554406,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-010",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          34.692881864486615,
+          63.60729304626213,
+          41.3216081420584
+        ],
+        "rotation_y_deg": 113.12631335549611,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03457489990530294,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-011",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          20.464487236838103,
+          64.24107568725606,
+          23.68355179268407
+        ],
+        "rotation_y_deg": 114.64222282588662,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.027032962221824886,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-012",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          31.594440362966893,
+          63.076254820114265,
+          56.4086363705862
+        ],
+        "rotation_y_deg": -130.27844929901397,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04381499724256836,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-013",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          29.913870576771924,
+          63.76445755253813,
+          37.30121278462479
+        ],
+        "rotation_y_deg": -48.43585166688251,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.024133248505474453,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-014",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          23.205024165426973,
+          64.0339102881456,
+          29.60256319584007
+        ],
+        "rotation_y_deg": -169.6542882096179,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03197467393630404,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-015",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          24.000575206549822,
+          63.77315931003911,
+          37.05259114173971
+        ],
+        "rotation_y_deg": 165.29751048064264,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.026244866069383477,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-016",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          37.354657626733236,
+          63.849830578827714,
+          21.096089786387942
+        ],
+        "rotation_y_deg": -149.3987506303651,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05790567965001969,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-floodplain-017",
+        "community": "west-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          40.89852183452248,
+          63.431031395881206,
+          39.659266474873284
+        ],
+        "rotation_y_deg": 54.5660345262074,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03856842661822668,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-floodplain-018",
+        "community": "west-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          36.89068534169674,
+          63.431205751333835,
+          46.625812682675914
+        ],
+        "rotation_y_deg": 39.646154271445425,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.033295861642805846,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-019",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          91.42647339261326,
+          63.514479078559454,
+          37.615944029685735
+        ],
+        "rotation_y_deg": -128.88849470443606,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06898655615636394,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-020",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          90.7500476230751,
+          63.12475597082563,
+          46.3175916627322
+        ],
+        "rotation_y_deg": -127.13798936484454,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04323630290191978,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-021",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          85.50596883635393,
+          62.635906993492064,
+          58.653052293785755
+        ],
+        "rotation_y_deg": 26.853911172858176,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05102194140802957,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-022",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          79.31179119136043,
+          63.10679721575531,
+          37.52153009742133
+        ],
+        "rotation_y_deg": 60.85360488742572,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.028920326357522542,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-023",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          88.96070597000967,
+          62.728444288648554,
+          63.116205576915206
+        ],
+        "rotation_y_deg": 65.3811963102685,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.050380981628474084,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-024",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          86.67560577883337,
+          63.59580782101591,
+          32.582391071737334
+        ],
+        "rotation_y_deg": 32.74212075479602,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06320847242156266,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-025",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          101.78211778573711,
+          63.51582564396747,
+          44.40498160092948
+        ],
+        "rotation_y_deg": 95.96091642765083,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.035306747633860484,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-026",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          84.64291808760784,
+          62.73836131931472,
+          50.98217313761157
+        ],
+        "rotation_y_deg": 13.740881112663232,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03345934986755764,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-027",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          97.4413544503217,
+          63.549664000948766,
+          41.91620638273411
+        ],
+        "rotation_y_deg": 162.9598363424995,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04388243150443311,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-028",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          89.39442489907533,
+          62.891320969099745,
+          54.19981158614334
+        ],
+        "rotation_y_deg": -31.288081688511653,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04345320605263443,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-029",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          84.35482084118513,
+          62.97969956097015,
+          42.58087727321087
+        ],
+        "rotation_y_deg": 76.57724084237122,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04693498855303342,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-030",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          93.87049284825747,
+          63.16798767110383,
+          50.40677103371641
+        ],
+        "rotation_y_deg": -47.416535831654244,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0358182393458917,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-031",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          82.94704867855626,
+          63.37026789841026,
+          33.48693887885159
+        ],
+        "rotation_y_deg": -117.91213330701403,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.07447349000774317,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-032",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          76.58705105132188,
+          62.51036104583614,
+          54.561112976110316
+        ],
+        "rotation_y_deg": 143.83880024988235,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.02166733169429591,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-033",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          75.93734515125192,
+          62.785542150132585,
+          46.69879571049786
+        ],
+        "rotation_y_deg": 176.46757141455595,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03489480436570602,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-034",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          91.56573495213999,
+          64.15782557675286,
+          25.740341195057418
+        ],
+        "rotation_y_deg": -155.00354995542986,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03505231167946843,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-035",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          89.10348323150046,
+          63.88929758336914,
+          29.703534530947337
+        ],
+        "rotation_y_deg": -145.73308533343737,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.07646659143969226,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-036",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          95.47130217284914,
+          63.84376487340213,
+          34.278839621566604
+        ],
+        "rotation_y_deg": 59.82181148937292,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03659571462274071,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-east-floodplain-037",
+        "community": "east-floodplain",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          77.64982635477566,
+          63.514871275150064,
+          27.558605950191986
+        ],
+        "rotation_y_deg": -157.1108139711068,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05844299399422172,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-east-floodplain-038",
+        "community": "east-floodplain",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          92.88416701521427,
+          64.294025772786,
+          22.17064507975464
+        ],
+        "rotation_y_deg": 146.02903716231816,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.022367267828911963,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-039",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          26.602362661125163,
+          62.37322725869352,
+          73.44386983626502
+        ],
+        "rotation_y_deg": -26.039524196201967,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.07834791342356291,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-040",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          16.2871930416185,
+          61.94856383086751,
+          89.18389054664247
+        ],
+        "rotation_y_deg": 65.29541298193234,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.02823806937171799,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-041",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          18.445252785530062,
+          62.407282117495555,
+          76.0772715286625
+        ],
+        "rotation_y_deg": 40.521148808091056,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.035973503775359496,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-042",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          18.926219064383183,
+          62.59196706367193,
+          70.8009410379448
+        ],
+        "rotation_y_deg": 20.691113447829338,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.02767654629856426,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-043",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          20.51431803781101,
+          62.0901361703165,
+          83.61149102718433
+        ],
+        "rotation_y_deg": -134.1653863610788,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0390669935322947,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-044",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          20.012057055886423,
+          62.74683677195494,
+          66.37609222985877
+        ],
+        "rotation_y_deg": -85.59250873161929,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.027623789327113717,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-045",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          21.83186821804942,
+          61.7573565451801,
+          93.66877702325336
+        ],
+        "rotation_y_deg": 107.53499610989462,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.036952567720426724,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-046",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          31.343233960348464,
+          62.2664534648982,
+          71.82259620643497
+        ],
+        "rotation_y_deg": 123.74073398676165,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0644810691409686,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-047",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          25.784199017963687,
+          62.09414157920165,
+          78.7369882871096
+        ],
+        "rotation_y_deg": 140.22207727475137,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.07264081712998077,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-048",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          18.29833948345521,
+          62.253713679926435,
+          80.31835615153022
+        ],
+        "rotation_y_deg": -133.27556807317467,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03207438489068318,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-west-levee-049",
+        "community": "west-levee",
+        "model": "flora/alder.bbmodel",
+        "model_sha256": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+        "xyz_m": [
+          13.784187648859369,
+          61.8371643220603,
+          92.36673365541999
+        ],
+        "rotation_y_deg": 87.57041049925749,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03246840060039927,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-west-levee-050",
+        "community": "west-levee",
+        "model": "flora/alder-bank.bbmodel",
+        "model_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+        "xyz_m": [
+          27.208140987124114,
+          62.57233054053525,
+          69.65405918251984
+        ],
+        "rotation_y_deg": 51.480352451249246,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.051279459108046106,
+        "triangles": 828
+      },
+      {
+        "id": "estuary-inland-wood-051",
+        "community": "inland-wood",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          39.1031385155339,
+          64.29717880415912,
+          8.913014846543208
+        ],
+        "rotation_y_deg": -171.26844515069956,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06564212374202327,
+        "triangles": 1126
+      },
+      {
+        "id": "estuary-inland-wood-052",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          27.50139547913666,
+          64.71942604839347,
+          9.656392440725442
+        ],
+        "rotation_y_deg": 25.645107510469416,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03285132097832639,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-inland-wood-053",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          31.905607515396003,
+          64.33862219980217,
+          15.152997942586714
+        ],
+        "rotation_y_deg": 40.91040107115586,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0429591065110938,
+        "triangles": 748
+      },
+      {
+        "id": "estuary-inland-wood-054",
+        "community": "inland-wood",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          19.323981125878902,
+          64.76264887468164,
+          8.781460723381514
+        ],
+        "rotation_y_deg": 49.33222341504788,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.034002766429528944,
+        "triangles": 1126
+      },
+      {
+        "id": "estuary-inland-wood-055",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          48.44583170337765,
+          64.11535905938649,
+          8.608448036320805
+        ],
+        "rotation_y_deg": -64.106804785986,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06608161434413874,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-inland-wood-056",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          26.50137621656463,
+          64.8673838613373,
+          5.789032533220311
+        ],
+        "rotation_y_deg": -22.05904091152982,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.023461686005659236,
+        "triangles": 748
+      },
+      {
+        "id": "estuary-inland-wood-057",
+        "community": "inland-wood",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          43.15102116791603,
+          64.14583093574112,
+          9.007872610855788
+        ],
+        "rotation_y_deg": -140.47794671805613,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.037956945483500704,
+        "triangles": 1126
+      },
+      {
+        "id": "estuary-inland-wood-058",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          38.732085469147016,
+          64.12086299091894,
+          12.87870497190001
+        ],
+        "rotation_y_deg": -146.77788372190292,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05440280105909778,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-inland-wood-059",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          34.06970894639285,
+          64.09741545605574,
+          18.534737025437096
+        ],
+        "rotation_y_deg": 15.60777412211445,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04665912320531618,
+        "triangles": 748
+      },
+      {
+        "id": "estuary-inland-wood-060",
+        "community": "inland-wood",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          35.07133633819153,
+          64.72264629625032,
+          4.742359730172797
+        ],
+        "rotation_y_deg": 32.761625709511236,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06585460377679908,
+        "triangles": 1126
+      },
+      {
+        "id": "estuary-inland-wood-061",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          42.71006970947826,
+          63.865215606976705,
+          16.2268276744286
+        ],
+        "rotation_y_deg": -169.28335147971322,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.034051510958761355,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-inland-wood-062",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-b.bbmodel",
+        "model_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+        "xyz_m": [
+          31.667244527394164,
+          64.72989581094907,
+          7.108632800989408
+        ],
+        "rotation_y_deg": 159.15340538791742,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05189222772646929,
+        "triangles": 748
+      },
+      {
+        "id": "estuary-inland-wood-063",
+        "community": "inland-wood",
+        "model": "flora/forest-pine.bbmodel",
+        "model_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+        "xyz_m": [
+          44.139827509936154,
+          64.28893810778995,
+          5.393276955758372
+        ],
+        "rotation_y_deg": -57.73397450914514,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05020074331424504,
+        "triangles": 1126
+      },
+      {
+        "id": "estuary-inland-wood-064",
+        "community": "inland-wood",
+        "model": "flora/forest-pine-a.bbmodel",
+        "model_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+        "xyz_m": [
+          25.134478508433013,
+          64.44346556205714,
+          17.757022233615263
+        ],
+        "rotation_y_deg": -105.1411383860138,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.029055274337231735,
+        "triangles": 956
+      },
+      {
+        "id": "estuary-shrub-community-0-065",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          24.45863780699858,
+          63.335389655862485,
+          49.56029554678622
+        ],
+        "rotation_y_deg": -121.77005135820204,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-066",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          31.88524463536458,
+          63.277439007430246,
+          51.18956595328471
+        ],
+        "rotation_y_deg": -118.59070466518546,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-067",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          29.208079658833192,
+          63.4137863947767,
+          47.320388720665804
+        ],
+        "rotation_y_deg": -68.32255498062464,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-068",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          24.793453009814655,
+          63.21092734046444,
+          53.11636170101611
+        ],
+        "rotation_y_deg": -130.03490968858193,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-069",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          31.156150747964418,
+          63.190688349719,
+          53.640670874189105
+        ],
+        "rotation_y_deg": -6.0282375719006325,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-070",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          28.20149044997444,
+          63.043643148835905,
+          57.89583997774788
+        ],
+        "rotation_y_deg": -33.736956740957,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-071",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          26.178966378935815,
+          63.15187524966575,
+          54.803564295264536
+        ],
+        "rotation_y_deg": 116.61678537856216,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-072",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          31.28413018792915,
+          63.36679742407207,
+          48.6629307407981
+        ],
+        "rotation_y_deg": -88.56900836194632,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-073",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          34.434971581047776,
+          63.69566423286973,
+          38.50709408546127
+        ],
+        "rotation_y_deg": 106.80949586284169,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-074",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          33.763327540265834,
+          63.34280003170492,
+          48.999552221573296
+        ],
+        "rotation_y_deg": -16.294302054822822,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-075",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          26.967914872365412,
+          63.36051576825038,
+          48.842406621417794
+        ],
+        "rotation_y_deg": 63.13028630750239,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-0-076",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          38.879622974775586,
+          63.49054480326696,
+          49.28111192372545
+        ],
+        "rotation_y_deg": 23.7403561513523,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-077",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          84.62703528445219,
+          62.43091280535309,
+          72.416666455798
+        ],
+        "rotation_y_deg": 57.69896491510707,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-078",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          85.19063752107988,
+          62.54811401903722,
+          63.68737275693412
+        ],
+        "rotation_y_deg": -137.73644763663134,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-079",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          92.41248994635633,
+          62.51576987670608,
+          72.97800352268348
+        ],
+        "rotation_y_deg": -12.992471149252111,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-080",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          91.02620302476213,
+          62.40376419747338,
+          76.17816578647489
+        ],
+        "rotation_y_deg": 120.39173460313197,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-081",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          81.57850719494708,
+          62.34237455053945,
+          65.81206752723051
+        ],
+        "rotation_y_deg": -14.592109192892792,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-082",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          93.79997520092695,
+          62.252708335490794,
+          80.49404755740589
+        ],
+        "rotation_y_deg": 104.36019252374962,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-083",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          92.89874718469588,
+          62.64436605393665,
+          69.30382703038143
+        ],
+        "rotation_y_deg": 71.49003246854267,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-084",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          90.98513576381107,
+          62.673318943966656,
+          68.20364247953519
+        ],
+        "rotation_y_deg": 35.12850352379857,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-085",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          88.78244584400994,
+          62.332737705098644,
+          78.20749414003886
+        ],
+        "rotation_y_deg": 5.337144499607859,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-086",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          88.11884395755187,
+          62.532468705465476,
+          72.05577203653898
+        ],
+        "rotation_y_deg": 152.20948750360645,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "estuary-shrub-community-1-087",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          81.66082027515503,
+          62.17041544990034,
+          81.29914260132809
+        ],
+        "rotation_y_deg": -166.4294939175922,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      }
+    ],
+    "source_kind": "candidate terrain and rebuilt tree sources",
+    "tree_source_mix": "new flora models only; accepted J in its registered origin",
+    "support_source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    }
+  },
+  "coast-new": {
+    "triangles": 218647,
+    "geometry_sha256": "b116f14a69b9e649928fc5502b1e1b7660833e1130d482cf3115dd7b6ea2c85e",
+    "tree_instances": [
+      {
+        "id": "coast-sheltered-dune-wood-000",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          28.37971275246177,
+          65.04874797867578,
+          33.83873929209855
+        ],
+        "rotation_y_deg": -74.25201393530233,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2121652537310581,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-001",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          24.759044972531743,
+          64.77120006756115,
+          46.931710984154776
+        ],
+        "rotation_y_deg": -76.30533683913953,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.09983288661935319,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-002",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          35.83633174815546,
+          65.93451418420032,
+          26.32456510039017
+        ],
+        "rotation_y_deg": -62.71439253995125,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2471370451737016,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-003",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          16.398921525327943,
+          67.72003227167104,
+          23.277182754535204
+        ],
+        "rotation_y_deg": -77.93740432161039,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.25443906150086093,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-004",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          33.579734408383146,
+          68.99635237539476,
+          13.166090695731839
+        ],
+        "rotation_y_deg": -67.19161437425697,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2903308663623676,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-005",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          23.296362998219838,
+          68.09648832024234,
+          20.076090593087024
+        ],
+        "rotation_y_deg": -76.90908585366603,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.26154408061674417,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-006",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          37.45148000441606,
+          67.13388036220326,
+          19.539263362238884
+        ],
+        "rotation_y_deg": -60.53702840800528,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2756408756525843,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-007",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          32.901575820930184,
+          67.13780587359982,
+          21.73127177657536
+        ],
+        "rotation_y_deg": -68.90246995890465,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.25699474847782255,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-008",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          10.29550011483844,
+          67.8647117080493,
+          23.87978416790529
+        ],
+        "rotation_y_deg": -78.87406287254977,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2562411576986108,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-009",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          17.84839842003489,
+          65.21255483494929,
+          35.42937625083986
+        ],
+        "rotation_y_deg": -77.97223703010386,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.21156649501908475,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-010",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          28.3021008816841,
+          65.82942529317043,
+          29.666889405260523
+        ],
+        "rotation_y_deg": -74.30414706538367,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.22669358932826356,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-011",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          38.90965078612564,
+          66.12118016397011,
+          23.64810524057973
+        ],
+        "rotation_y_deg": -59.223720843465195,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.26000108436173264,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-012",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          15.493732553286659,
+          66.52332167940571,
+          29.12947989109606
+        ],
+        "rotation_y_deg": -77.98362065697917,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.23497695618225123,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-013",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          22.07004273890284,
+          66.14237864400847,
+          29.614540066961187
+        ],
+        "rotation_y_deg": -77.31246300697752,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.22916330113697825,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-014",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          14.63897423490353,
+          65.06048016082818,
+          41.181186218142315
+        ],
+        "rotation_y_deg": -78.11898889029302,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.034069078930967944,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-015",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          22.151865894583295,
+          69.00479833758493,
+          16.40566855085376
+        ],
+        "rotation_y_deg": -77.2884913689914,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.27468006581435134,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-016",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          10.801800593768956,
+          65.55807961475405,
+          35.030831607490654
+        ],
+        "rotation_y_deg": -78.78023701422724,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.21766665404085472,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-017",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          43.749583453958884,
+          66.39001017888836,
+          19.336885834118362
+        ],
+        "rotation_y_deg": -58.86200242231711,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.266554174913864,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-018",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          34.82791302786156,
+          64.52891148533034,
+          38.028774300364994
+        ],
+        "rotation_y_deg": -64.49494881013608,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.11294838288357932,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-019",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          37.99092390151668,
+          64.2101796922882,
+          41.36650433215677
+        ],
+        "rotation_y_deg": -59.98203306256443,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.134899125474018,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-020",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          25.831213789492484,
+          66.83154106700273,
+          25.313310984310856
+        ],
+        "rotation_y_deg": -75.77921207570758,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.24233557410147455,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-021",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          32.74681734863746,
+          64.69502307779352,
+          43.03952505554971
+        ],
+        "rotation_y_deg": -69.31835371877705,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0879803044056785,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-022",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          29.71904624153298,
+          67.81948517361815,
+          19.634307018284495
+        ],
+        "rotation_y_deg": -73.29833079123507,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.2616196288835795,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-023",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          11.058552649233963,
+          66.8636409883108,
+          28.388367731767694
+        ],
+        "rotation_y_deg": -78.73324469345611,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.24010022983699741,
+        "triangles": 830
+      },
+      {
+        "id": "coast-sheltered-dune-wood-024",
+        "community": "sheltered-dune-wood",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          48.23539292274785,
+          63.9940826187108,
+          30.687567883038614
+        ],
+        "rotation_y_deg": -64.15831448433191,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.18381971031484312,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-025",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          70.04878078608448,
+          68.88431972041151,
+          13.154728539917732
+        ],
+        "rotation_y_deg": -57.83917419892491,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.05648257903784781,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-026",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          82.60638688909174,
+          69.09479127721079,
+          20.859066482556628
+        ],
+        "rotation_y_deg": -94.03831398475936,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.1274089631561527,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-027",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          81.99369576136463,
+          69.39924576018907,
+          28.496884352751167
+        ],
+        "rotation_y_deg": -89.79123869606006,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.09668819677266453,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-028",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          71.85350821229326,
+          68.3639585550869,
+          22.931304702596957
+        ],
+        "rotation_y_deg": -56.02296481794792,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06386950637420341,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-029",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          88.86124060219218,
+          69.60922385041115,
+          23.245104117316064
+        ],
+        "rotation_y_deg": -118.2427396549709,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.08100724719492036,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-030",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          77.01069893228403,
+          68.65409571981152,
+          14.129776340412855
+        ],
+        "rotation_y_deg": -62.16340710159833,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0664208013152745,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-031",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          89.94334996522981,
+          69.18147685073518,
+          5.290334987187395
+        ],
+        "rotation_y_deg": -119.61713660250348,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06760866868447124,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-032",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          81.0064003104875,
+          68.53558798156418,
+          15.009860534430842
+        ],
+        "rotation_y_deg": -82.30904255502543,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.059081675868299044,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-033",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          89.95891672950268,
+          68.75708280927874,
+          13.460435856409262
+        ],
+        "rotation_y_deg": -119.63204000231154,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06762092682160414,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-034",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          74.53189315305269,
+          68.4810544769509,
+          18.940639378334648
+        ],
+        "rotation_y_deg": -57.01650986862666,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0696726661309981,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-035",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          70.87570548363522,
+          69.19236268707415,
+          7.43032067899092
+        ],
+        "rotation_y_deg": -56.74892504520431,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0622307618130975,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-036",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          92.5251663212262,
+          68.9887304586366,
+          10.502460249901294
+        ],
+        "rotation_y_deg": -120.29956985537292,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06736898571955408,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-037",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          86.63724213459159,
+          68.80615926538783,
+          15.509116898530813
+        ],
+        "rotation_y_deg": -113.1244794606967,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.13282956158272224,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-038",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          88.16464688620712,
+          68.91618277819768,
+          9.429044508646065
+        ],
+        "rotation_y_deg": -116.98911264132278,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06616889369497869,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-039",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          88.4981382311401,
+          69.78267155417353,
+          28.283297024391736
+        ],
+        "rotation_y_deg": -117.62675770287134,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04442281106733407,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-040",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          92.31592794925037,
+          69.72984193948476,
+          24.82347615742427
+        ],
+        "rotation_y_deg": -120.37650631995311,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.04922432539670751,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-041",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          65.15555913479253,
+          68.34760773835707,
+          15.938012560485491
+        ],
+        "rotation_y_deg": -72.19948861707896,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.1448689569366481,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-042",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          93.41156772263446,
+          69.81799452598511,
+          28.369777832157453
+        ],
+        "rotation_y_deg": -119.71182125233862,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.03768577093214276,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-043",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          63.2884328000942,
+          68.65663382780103,
+          9.797745267353047
+        ],
+        "rotation_y_deg": -74.6223031471221,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.11774859559837125,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-044",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          104.13186661098324,
+          68.64908423833286,
+          21.719772745616428
+        ],
+        "rotation_y_deg": -106.52478241792164,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.0608365623395315,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-045",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          76.61651656452864,
+          68.93132034959945,
+          9.01881593709765
+        ],
+        "rotation_y_deg": -61.03196533818494,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.06687685117270803,
+        "triangles": 830
+      },
+      {
+        "id": "coast-lee-of-headland-046",
+        "community": "lee-of-headland",
+        "model": "flora/coast127.bbmodel",
+        "model_sha256": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+        "xyz_m": [
+          78.30271536865395,
+          68.69817310874863,
+          20.71259851263975
+        ],
+        "rotation_y_deg": -66.84266355735552,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": true,
+        "root_max_y_adjustment_m": 0.12416354432682336,
+        "triangles": 830
+      },
+      {
+        "id": "coast-shrub-community-0-047",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          17.21367030851077,
+          64.99832831438482,
+          43.91174944672661
+        ],
+        "rotation_y_deg": 162.5097061033726,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-048",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          27.738781104770972,
+          64.48834872223757,
+          48.91914390908977
+        ],
+        "rotation_y_deg": 55.332223370369746,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-049",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          19.795945291695457,
+          64.81448632944374,
+          46.69068326362202
+        ],
+        "rotation_y_deg": 133.57024374853137,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-050",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          23.131015438068324,
+          64.33358077991403,
+          50.736967102983
+        ],
+        "rotation_y_deg": -99.30839966450053,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-051",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          22.727604879721106,
+          65.146073443763,
+          39.84881578248965
+        ],
+        "rotation_y_deg": -11.199224585436383,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-052",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          29.875190733192394,
+          64.89787344345467,
+          42.05215123484915
+        ],
+        "rotation_y_deg": -32.66353399992019,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-053",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          25.768951623144517,
+          64.21864942901203,
+          51.29541198034583
+        ],
+        "rotation_y_deg": -145.59038329167535,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-054",
+        "community": "shrub-community-0",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          21.238188206259846,
+          65.05209945118231,
+          43.51182818015752
+        ],
+        "rotation_y_deg": -89.76964180010727,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-055",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          29.786214740361473,
+          64.1757177334404,
+          50.756941641774965
+        ],
+        "rotation_y_deg": -44.86074864804456,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-056",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          31.7181813198075,
+          64.81750290953194,
+          40.193186183159824
+        ],
+        "rotation_y_deg": 147.16591800961788,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-0-057",
+        "community": "shrub-community-0",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          14.141859996480306,
+          64.75573974955034,
+          46.14170193487849
+        ],
+        "rotation_y_deg": -140.9740315887156,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-058",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          70.75799926082959,
+          68.15104935532082,
+          27.114687395898446
+        ],
+        "rotation_y_deg": 4.925647210784689,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-059",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          72.17169980907967,
+          68.09363750396571,
+          36.60754792696648
+        ],
+        "rotation_y_deg": -136.0228206130761,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-060",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          59.12718591853758,
+          66.2303786575758,
+          26.91179301770352
+        ],
+        "rotation_y_deg": -6.545263908987181,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-061",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          58.18752096999686,
+          65.45919719245926,
+          32.06032394690515
+        ],
+        "rotation_y_deg": 87.18250246612638,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-062",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          72.75798403600125,
+          68.31759365766514,
+          33.630272513167874
+        ],
+        "rotation_y_deg": -25.32600723132356,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-063",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          71.71885735067139,
+          68.19743236154886,
+          31.08066583274444
+        ],
+        "rotation_y_deg": 147.4631187290604,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-064",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          66.17756875938473,
+          67.81686823684562,
+          25.548940752562533
+        ],
+        "rotation_y_deg": -150.40888559839277,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-065",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          63.082178653983185,
+          67.04452033561226,
+          28.021577150337787
+        ],
+        "rotation_y_deg": 63.68626586393046,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-066",
+        "community": "shrub-community-1",
+        "model": "flora/shrub.bbmodel",
+        "model_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+        "xyz_m": [
+          68.16202160429292,
+          67.8858168611188,
+          28.831554757725232
+        ],
+        "rotation_y_deg": 98.63934820601537,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-067",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          67.82971880266771,
+          67.54191512745275,
+          34.079443471145005
+        ],
+        "rotation_y_deg": 116.23330710148542,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      },
+      {
+        "id": "coast-shrub-community-1-068",
+        "community": "shrub-community-1",
+        "model": "flora/shrub-edge.bbmodel",
+        "model_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+        "xyz_m": [
+          76.13265624273028,
+          68.80406011208588,
+          27.409513727930477
+        ],
+        "rotation_y_deg": 56.86290026906704,
+        "scale": 1.0,
+        "leaf_uv_scale": 1.0,
+        "registered_j": false,
+        "root_lower_vertices_follow_land": false,
+        "root_max_y_adjustment_m": 0.0,
+        "triangles": 324
+      }
+    ],
+    "source_kind": "candidate terrain and rebuilt tree sources",
+    "tree_source_mix": "new flora models only; accepted J in its registered origin",
+    "support_source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    }
+  },
+  "volcano-new": {
+    "triangles": 33064,
+    "geometry_sha256": "29e66fb0150d80ba288499bb2b0f3baa93643f0570b0bb064649846d77e57d75",
+    "tree_instances": [],
+    "source_kind": "candidate terrain and rebuilt tree sources",
+    "tree_source_mix": "new flora models only; accepted J in its registered origin",
+    "support_source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "source_code_hashes": {
+      "terrain/landforms.py": "dc692b58645ae8d0af25e311593139640456c000e3f5e1659448e1bcebdeda9b",
+      "terrain/landform-inputs.json": "882ed88ae72988a61f088c6d7e7dc9b8468c902f162fb3a6640ed4cdc556b90b",
+      "render/raster.cpp": "824d0d1a711f42a0e2b42697206d3d76973adc83001a1805b11dc2d60019e090",
+      "render/render.py": "1f7df23d56916ebf574b566e0326e1e446bc8471c5c97fcd06caa4296729282c"
+    }
+  }
+}

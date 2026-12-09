@@ -1,0 +1,359 @@
+{
+  "futaiwa": {
+    "tree_cores": [
+      [
+        "pine-west-north",
+        [
+          27,
+          26
+        ],
+        [
+          13,
+          18
+        ],
+        18,
+        [
+          "forest-pine",
+          "forest-pine-a",
+          "forest-pine-b"
+        ]
+      ],
+      [
+        "pine-soil-shoulder",
+        [
+          32,
+          54
+        ],
+        [
+          14,
+          18
+        ],
+        20,
+        [
+          "forest-pine",
+          "forest-pine-a",
+          "forest-pine-b"
+        ]
+      ],
+      [
+        "pine-valley-west",
+        [
+          32,
+          99
+        ],
+        [
+          18,
+          18
+        ],
+        22,
+        [
+          "forest-pine",
+          "forest-pine-a",
+          "forest-pine-b"
+        ]
+      ],
+      [
+        "pine-south-shoulder",
+        [
+          48,
+          116
+        ],
+        [
+          13,
+          9
+        ],
+        12,
+        [
+          "forest-pine",
+          "forest-pine-a",
+          "forest-pine-b"
+        ]
+      ],
+      [
+        "alder-water-90",
+        [
+          62.5,
+          90
+        ],
+        [
+          9,
+          16
+        ],
+        15,
+        [
+          "alder",
+          "alder-bank"
+        ]
+      ],
+      [
+        "alder-water-53",
+        [
+          55.0,
+          53
+        ],
+        [
+          9,
+          14
+        ],
+        14,
+        [
+          "alder",
+          "alder-bank"
+        ]
+      ]
+    ],
+    "shrub_cores": [
+      [
+        [
+          40,
+          55
+        ],
+        [
+          8,
+          11
+        ],
+        11
+      ],
+      [
+        [
+          47,
+          95
+        ],
+        [
+          10,
+          12
+        ],
+        10
+      ],
+      [
+        [
+          53,
+          113
+        ],
+        [
+          9,
+          7
+        ],
+        8
+      ],
+      [
+        [
+          60,
+          82
+        ],
+        [
+          6,
+          8
+        ],
+        6
+      ]
+    ],
+    "rejected_candidates": {
+      "outside-domain": 0,
+      "bare-or-wet": 1250,
+      "root-footprint": 2213,
+      "route-clearance": 0,
+      "spacing": 205
+    },
+    "seed": 33021,
+    "tree_minimum_spacing_m": 3.7,
+    "root_footprint_radius_m": 1.7,
+    "root_max_height_range_m": 0.9,
+    "route_tree_clearance_m": 2.5,
+    "route_shrub_clearance_m": 3.2
+  },
+  "estuary": {
+    "tree_cores": [
+      [
+        "west-floodplain",
+        [
+          31,
+          39
+        ],
+        [
+          17,
+          22
+        ],
+        19,
+        [
+          "alder",
+          "alder-bank"
+        ]
+      ],
+      [
+        "east-floodplain",
+        [
+          88,
+          43
+        ],
+        [
+          15,
+          24
+        ],
+        20,
+        [
+          "alder",
+          "alder-bank"
+        ]
+      ],
+      [
+        "west-levee",
+        [
+          22,
+          81
+        ],
+        [
+          13,
+          20
+        ],
+        12,
+        [
+          "alder",
+          "alder-bank"
+        ]
+      ],
+      [
+        "inland-wood",
+        [
+          32,
+          12
+        ],
+        [
+          22,
+          10
+        ],
+        14,
+        [
+          "forest-pine",
+          "forest-pine-a",
+          "forest-pine-b"
+        ]
+      ]
+    ],
+    "shrub_cores": [
+      [
+        [
+          31,
+          50
+        ],
+        [
+          10,
+          13
+        ],
+        12
+      ],
+      [
+        [
+          86,
+          73
+        ],
+        [
+          11,
+          14
+        ],
+        11
+      ]
+    ],
+    "rejected_candidates": {
+      "outside-domain": 0,
+      "bare-or-wet": 0,
+      "root-footprint": 0,
+      "route-clearance": 0,
+      "spacing": 99
+    },
+    "seed": 9910,
+    "tree_minimum_spacing_m": 3.7,
+    "root_footprint_radius_m": 1.7,
+    "root_max_height_range_m": 0.9,
+    "route_tree_clearance_m": 2.5,
+    "route_shrub_clearance_m": 3.2
+  },
+  "coast": {
+    "tree_cores": [
+      [
+        "sheltered-dune-wood",
+        [
+          27,
+          29
+        ],
+        [
+          22,
+          20
+        ],
+        25,
+        [
+          "coast127"
+        ]
+      ],
+      [
+        "lee-of-headland",
+        [
+          82,
+          17
+        ],
+        [
+          24,
+          17
+        ],
+        22,
+        [
+          "coast127"
+        ]
+      ]
+    ],
+    "shrub_cores": [
+      [
+        [
+          24,
+          46
+        ],
+        [
+          14,
+          9
+        ],
+        11
+      ],
+      [
+        [
+          68,
+          29
+        ],
+        [
+          15,
+          9
+        ],
+        11
+      ]
+    ],
+    "rejected_candidates": {
+      "outside-domain": 0,
+      "bare-or-wet": 0,
+      "root-footprint": 0,
+      "route-clearance": 0,
+      "spacing": 56
+    },
+    "seed": 127,
+    "tree_minimum_spacing_m": 3.7,
+    "root_footprint_radius_m": 1.7,
+    "root_max_height_range_m": 0.9,
+    "route_tree_clearance_m": 2.5,
+    "route_shrub_clearance_m": 3.2
+  },
+  "volcano": {
+    "tree_cores": [],
+    "shrub_cores": [],
+    "rejected_candidates": {
+      "outside-domain": 0,
+      "bare-or-wet": 0,
+      "root-footprint": 0,
+      "route-clearance": 0,
+      "spacing": 0
+    },
+    "seed": 506,
+    "tree_minimum_spacing_m": 3.7,
+    "root_footprint_radius_m": 1.7,
+    "root_max_height_range_m": 0.9,
+    "route_tree_clearance_m": 2.5,
+    "route_shrub_clearance_m": 3.2
+  }
+}

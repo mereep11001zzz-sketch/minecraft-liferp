@@ -1,6 +1,7 @@
 """Build and check review PDFs. Run from any directory in the checkout."""
 import argparse
 import html
+import mimetypes
 import re
 import shutil
 import subprocess
@@ -57,7 +58,14 @@ def build(browser, directory, revision, output, draft):
                         + f'<span>{number} / {len(sections)}</span></footer></article>')
     page = browser.new_page()
     try:
-        page.goto((directory / "book.html").as_uri())
+        def supply_asset(route):
+            asset = (ROOT / unquote(urlsplit(route.request.url).path.lstrip("/"))).resolve()
+            if asset.is_relative_to(ROOT) and asset.is_file() and ".git" not in asset.parts:
+                route.fulfill(body=asset.read_bytes(), content_type=mimetypes.guess_type(asset.name)[0] or "application/octet-stream")
+            else:
+                route.abort()
+        page.route("https://liferp.invalid/**", supply_asset)
+        page.goto("https://liferp.invalid/" + quote((directory / "book.html").relative_to(ROOT).as_posix()))
         page.set_content('<!doctype html><html lang="ja"><meta charset="utf-8"><title>LifeRP '
                          + directory.name + '</title><style>' + (HERE / "layout.css").read_text()
                          + '</style><body>' + ''.join(articles) + '</body></html>', wait_until="load")

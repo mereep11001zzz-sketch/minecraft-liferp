@@ -1,5 +1,6 @@
 """Typeset the assigned original acceptance rows into the responsible book."""
 import html
+import math
 import os
 import re
 from pathlib import Path
@@ -32,9 +33,12 @@ def conditions(directory):
 def review_appendix(directory):
     rows = conditions(directory)
     sections = []
-    for i in range(0, len(rows), 5):
+    pages = math.ceil(len(rows) / 6)
+    for number in range(pages):
+        i = number * len(rows) // pages
+        end = (number + 1) * len(rows) // pages
         table = []
-        for identifier, label, url, results in rows[i:i+5]:
+        for identifier, label, url, results in rows[i:end]:
             values = []
             for field in results:
                 field = re.sub(r'\[([^\]]*)\]\([^)]+\)', r'\1', field)
@@ -42,7 +46,7 @@ def review_appendix(directory):
             table.append(f'<tr><th colspan="3"><a href="{url}">{identifier}</a>　{label}</th></tr>'
                          + '<tr>' + ''.join(f'<td>{v}</td>' for v in values) + '</tr>')
         body = ('<section><h1>引き継ぐ要素の判定条件</h1>'
-                + f'<p>{directory.name} 主担当　{i+1}–{min(i+5,len(rows))} / {len(rows)} 件。'
+                + f'<p>{directory.name} 主担当　{i+1}–{end} / {len(rows)} 件。'
                 + '比較の前に同じ対象・初期状態を用意し、各行の通常・失敗・復帰を照合する。元IDから担当者・前提・出典を開ける。</p>'
                 + '<table style="table-layout:fixed"><thead><tr><th>通常</th><th>失敗・取消</th><th>復帰・再入場</th></tr></thead><tbody>'
                 + ''.join(table) + '</tbody></table>'

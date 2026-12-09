@@ -1,0 +1,54 @@
+{
+  "models": [
+    {
+      "path": "futaiwa-new.bbmodel",
+      "size_bytes": 5457420,
+      "sha256": "f52f99463f694345e2c18f26c7f8d08a74964624c148bc62a3c4facb66713749",
+      "vertices": 16696,
+      "triangles": 33169,
+      "zero_area_triangles_omitted": 11,
+      "max_geometry_roundtrip_error_m": 3.4991856523447495e-08,
+      "max_uv_edge_length_error_px": 8.668621376273222e-13,
+      "pixels_per_metre": 16
+    },
+    {
+      "path": "estuary-new.bbmodel",
+      "size_bytes": 5107299,
+      "sha256": "d208e9493d8301fa069bff593bc41e4af2a53823a54098385fe534c80bc6c0ef",
+      "vertices": 16641,
+      "triangles": 33064,
+      "zero_area_triangles_omitted": 0,
+      "max_geometry_roundtrip_error_m": 3.498783485156309e-08,
+      "max_uv_edge_length_error_px": 4.511946372076636e-13,
+      "pixels_per_metre": 16
+    },
+    {
+      "path": "coast-new.bbmodel",
+      "size_bytes": 5218815,
+      "sha256": "f0bfbcc2ee66a780b770f22560e2843d45833178814d7790c28e8726aa7fac1a",
+      "vertices": 16641,
+      "triangles": 33064,
+      "zero_area_triangles_omitted": 0,
+      "max_geometry_roundtrip_error_m": 3.494157851946511e-08,
+      "max_uv_edge_length_error_px": 5.044853423896711e-13,
+      "pixels_per_metre": 16
+    },
+    {
+      "path": "volcano-new.bbmodel",
+      "size_bytes": 5339629,
+      "sha256": "ad72f13dc6b9f463bb5d32f37c012897e48d44a09dfccb783dd5e2c2e571c5e8",
+      "vertices": 16641,
+      "triangles": 33064,
+      "zero_area_triangles_omitted": 0,
+      "max_geometry_roundtrip_error_m": 3.496856493256928e-08,
+      "max_uv_edge_length_error_px": 6.394884621840902e-13,
+      "pixels_per_metre": 16
+    }
+  ],
+  "root_origin_m": [
+    0,
+    60,
+    0
+  ],
+  "blockbench_ui_opened": false
+}

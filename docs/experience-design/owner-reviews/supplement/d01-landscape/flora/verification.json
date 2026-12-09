@@ -65,28 +65,6 @@
     "Blockbench_UI": "unverified",
     "Minecraft_runtime": "unverified"
   },
-  "forest-pine": {
-    "bbmodel_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
-    "saved_texture_pixels_unchanged": true,
-    "triangles_on_export": 1126,
-    "leaf_planes": 201,
-    "leaf_anchor_opaque_texels": 201,
-    "leaf_uv_density_min_max": [
-      15.999999880122656,
-      16.000000137444175
-    ],
-    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
-      23.844897863545647,
-      48.76121808002081,
-      69.54329750376404
-    ],
-    "retained_source_wood_triangles": 0,
-    "exact_J_root_faces": 0,
-    "source_model": "review-sources/tree-revision/T076-121.bbmodel",
-    "reopened_in": "JSON reader and design rasterizer",
-    "Blockbench_UI": "unverified",
-    "Minecraft_runtime": "unverified"
-  },
   "shrub": {
     "bbmodel_sha256": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
     "saved_texture_pixels_unchanged": true,
@@ -105,6 +83,116 @@
     "retained_source_wood_triangles": 0,
     "exact_J_root_faces": 0,
     "source_model": "review-sources/tree-revision/T061-094.bbmodel",
+    "reopened_in": "JSON reader and design rasterizer",
+    "Blockbench_UI": "unverified",
+    "Minecraft_runtime": "unverified"
+  },
+  "forest-pine-a": {
+    "bbmodel_sha256": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+    "saved_texture_pixels_unchanged": true,
+    "triangles_on_export": 956,
+    "leaf_planes": 170,
+    "leaf_anchor_opaque_texels": 170,
+    "leaf_uv_density_min_max": [
+      15.999999878885008,
+      16.00000013412294
+    ],
+    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
+      24.213156395352108,
+      54.79315852238406,
+      69.3233447592722
+    ],
+    "retained_source_wood_triangles": 0,
+    "exact_J_root_faces": 0,
+    "source_model": "review-sources/tree-revision/T076-121.bbmodel",
+    "reopened_in": "JSON reader and design rasterizer",
+    "Blockbench_UI": "unverified",
+    "Minecraft_runtime": "unverified"
+  },
+  "forest-pine-b": {
+    "bbmodel_sha256": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+    "saved_texture_pixels_unchanged": true,
+    "triangles_on_export": 748,
+    "leaf_planes": 132,
+    "leaf_anchor_opaque_texels": 132,
+    "leaf_uv_density_min_max": [
+      15.999999885996475,
+      16.000000148471607
+    ],
+    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
+      29.624799908225633,
+      53.88594429391809,
+      72.21354289701138
+    ],
+    "retained_source_wood_triangles": 0,
+    "exact_J_root_faces": 0,
+    "source_model": "review-sources/tree-revision/T076-121.bbmodel",
+    "reopened_in": "JSON reader and design rasterizer",
+    "Blockbench_UI": "unverified",
+    "Minecraft_runtime": "unverified"
+  },
+  "alder-bank": {
+    "bbmodel_sha256": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+    "saved_texture_pixels_unchanged": true,
+    "triangles_on_export": 828,
+    "leaf_planes": 146,
+    "leaf_anchor_opaque_texels": 146,
+    "leaf_uv_density_min_max": [
+      15.999999854182452,
+      16.000000157398564
+    ],
+    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
+      13.334628676272509,
+      34.14683270174366,
+      61.658243457272135
+    ],
+    "retained_source_wood_triangles": 0,
+    "exact_J_root_faces": 0,
+    "source_model": "review-sources/tree-revision/T061-094.bbmodel",
+    "reopened_in": "JSON reader and design rasterizer",
+    "Blockbench_UI": "unverified",
+    "Minecraft_runtime": "unverified"
+  },
+  "shrub-edge": {
+    "bbmodel_sha256": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+    "saved_texture_pixels_unchanged": true,
+    "triangles_on_export": 324,
+    "leaf_planes": 58,
+    "leaf_anchor_opaque_texels": 58,
+    "leaf_uv_density_min_max": [
+      15.99999988451373,
+      16.000000133859306
+    ],
+    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
+      5.769389848517763,
+      32.644910786208165,
+      49.57777117436165
+    ],
+    "retained_source_wood_triangles": 0,
+    "exact_J_root_faces": 0,
+    "source_model": "review-sources/tree-revision/T061-094.bbmodel",
+    "reopened_in": "JSON reader and design rasterizer",
+    "Blockbench_UI": "unverified",
+    "Minecraft_runtime": "unverified"
+  },
+  "forest-pine": {
+    "bbmodel_sha256": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e",
+    "saved_texture_pixels_unchanged": true,
+    "triangles_on_export": 1126,
+    "leaf_planes": 201,
+    "leaf_anchor_opaque_texels": 201,
+    "leaf_uv_density_min_max": [
+      15.999999880122656,
+      16.000000137444175
+    ],
+    "leaf_plane_tilt_from_horizontal_degrees_p10_p50_p90": [
+      23.844897863545647,
+      48.76121808002081,
+      69.54329750376404
+    ],
+    "retained_source_wood_triangles": 0,
+    "exact_J_root_faces": 0,
+    "source_model": "review-sources/tree-revision/T076-121.bbmodel",
     "reopened_in": "JSON reader and design rasterizer",
     "Blockbench_UI": "unverified",
     "Minecraft_runtime": "unverified"

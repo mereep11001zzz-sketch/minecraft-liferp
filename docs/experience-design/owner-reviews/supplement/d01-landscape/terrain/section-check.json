@@ -1,0 +1,132 @@
+{
+  "route": {
+    "route_length_m": 75.6942827,
+    "samples": 305,
+    "footprint_width_m": 0.6,
+    "max_new_visible_minus_old_support_m": 0.0,
+    "accepted_csv_rounding_and_algorithm_difference_m": 3.424715430355718e-06,
+    "definition": "Maximum height of each original/new triangle clipped to the axis-aligned 0.6 m square footprint",
+    "runtime_walk_checked": false
+  },
+  "shoreline": {
+    "intersection_endpoints": 336,
+    "max_old_new_intersection_y_difference_m": 0.0,
+    "dry_bank_guard_removed": true,
+    "fixed_domain": "Saved wet-cell span vertices and islands inside that span",
+    "dynamic_water_verified": false
+  },
+  "sections": [
+    {
+      "label": "A",
+      "name": "採用道と広い土の肩",
+      "site": "futaiwa",
+      "z_m": 62.2,
+      "x_range_m": [
+        14,
+        39
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": -7.9039935175674,
+      "max_difference_x_m": 39.0
+    },
+    {
+      "label": "B",
+      "name": "南稜の岩鼻と根元J",
+      "site": "futaiwa",
+      "z_m": 121.5,
+      "x_range_m": [
+        65,
+        88
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": 6.557376607179194,
+      "max_difference_x_m": 88.0
+    },
+    {
+      "label": "C",
+      "name": "洗い場と川岸",
+      "site": "futaiwa",
+      "z_m": 86.5,
+      "x_range_m": [
+        60,
+        77
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": -0.7101720329704051,
+      "max_difference_x_m": 77.0
+    },
+    {
+      "label": "D",
+      "name": "火山の古い棚と溝",
+      "site": "volcano",
+      "z_m": 30,
+      "x_range_m": [
+        48,
+        64
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": 1.7884982641935778,
+      "max_difference_x_m": 52.25
+    },
+    {
+      "label": "E",
+      "name": "陸側の侵食端と背後斜面",
+      "site": "futaiwa",
+      "z_m": 57,
+      "x_range_m": [
+        62,
+        73
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": -3.5470045241395525,
+      "max_difference_x_m": 73.0
+    },
+    {
+      "label": "F",
+      "name": "岸の低い堆積棚と土斜面",
+      "site": "futaiwa",
+      "z_m": 98,
+      "x_range_m": [
+        54,
+        65
+      ],
+      "vertical_exaggeration": 1,
+      "max_visible_minus_support_m": -1.4442837912217072,
+      "max_difference_x_m": 57.0
+    }
+  ],
+  "volcano_retreat": {
+    "route_source": "docs/experience-design/owner-reviews/supplement/d05-v/build_routes.py/RETREAT_PATH",
+    "native_vertices": [
+      [
+        -0.625,
+        2.0
+      ],
+      [
+        -1.25,
+        2.375
+      ],
+      [
+        -1.625,
+        2.875
+      ],
+      [
+        -2.375,
+        3.4375
+      ],
+      [
+        -3.125,
+        3.9375
+      ]
+    ],
+    "scene_translation_xyz_m": [
+      56,
+      60,
+      28
+    ],
+    "length_m": 3.1927568057216598,
+    "max_old_support_new_visible_difference_m": 0.7081039898008896,
+    "runtime_verified": false
+  },
+  "candidate_support_status": "All proposals remain separate from the saved accepted support. Runtime validation pending."
+}

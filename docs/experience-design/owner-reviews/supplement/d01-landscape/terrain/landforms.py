@@ -9,10 +9,11 @@ import hashlib
 import importlib.util
 import json
 from types import SimpleNamespace
+from tempfile import gettempdir
 from zipfile import ZipFile
 import numpy as np
 from scipy.interpolate import PchipInterpolator, RBFInterpolator
-from scipy.ndimage import distance_transform_edt, map_coordinates
+from scipy.ndimage import map_coordinates
 from scipy.spatial import cKDTree, Delaunay
 
 HERE = Path(__file__).resolve().parent
@@ -85,10 +86,15 @@ def old_support(x, z):
 
 
 _wet = BASIN["water_kind"] > 0
-_dry_distance = distance_transform_edt(~_wet)
 _channel_z = np.flatnonzero(_wet.any(axis=1))
 _channel_x = np.array([np.flatnonzero(_wet[row]).mean() + .5 for row in _channel_z])
 _channel_y = np.array([np.nanmedian(BASIN["water"][row]) for row in _channel_z])
+_bank_left = np.array([np.flatnonzero(_wet[row])[0] for row in _channel_z], dtype=float)
+_bank_right = np.array([np.flatnonzero(_wet[row])[-1] + 1 for row in _channel_z], dtype=float)
+_shore_vertices = np.zeros((129, 113), dtype=float)
+for _row in _channel_z:
+    _columns = np.flatnonzero(_wet[_row])
+    _shore_vertices[_row:_row + 2, _columns[0]:_columns[-1] + 2] = 1.
 
 
 def river_reference(z):
@@ -116,8 +122,9 @@ def preservation_weight(x, z):
     for ax, az, radius, outer in control["retained_anchors"]:
         distance = np.hypot(x - ax, z - az)
         weight = np.minimum(weight, smooth((distance - radius) / (outer - radius)))
-    # Keep the existing wetted surface and its immediate land-side junction.
-    river_weight = smooth((sample(_dry_distance, x - .5, z - .5) - .75) / 2.25)
+    # Only original wet-cell vertices and the dry islands inside the same channel
+    # are fixed. The adjacent dry bank is redesigned from its own cut and bar controls.
+    river_weight = 1. - sample(_shore_vertices, x, z)
     return np.minimum(weight, river_weight)
 
 
@@ -130,9 +137,13 @@ def futaiwa_macro_shape(x, z):
     east_height = futaiwa_curve("east_divide_above_water", z)
     center, level = river_reference(z)
     toe = center + futaiwa_curve("east_rock_toe_offset", z)
-    exposure = np.maximum.reduce([np.maximum(0, 1 - ((z - 31) / 18) ** 2),
-                                  np.maximum(0, 1 - ((z - 60) / 9) ** 2),
-                                  np.maximum(0, 1 - ((z - 105) / 16) ** 2)])
+    north_exposure = smooth((z - 13) / 7) * (1 - smooth((z - 35) / 7))
+    middle_exposure = smooth((z - 50) / 4) * (1 - smooth((z - 63) / 6))
+    south_exposure = smooth((z - 89) / 7) * (1 - smooth((z - 109) / 9))
+    exposure = np.maximum.reduce([north_exposure, middle_exposure, south_exposure])
+    toe += north_exposure * (.20 * (z - 29) - .7)
+    toe += middle_exposure * (-.25 * (z - 59) + .4)
+    toe += south_exposure * (.10 * (z - 104) + 1.)
     rock_height = futaiwa_curve("east_rock_height", z) * exposure
     left_positions = [0 * x - 48, 0 * x, west - 4, west, west + .24 * (center - west),
                       west + .61 * (center - west), center - 5, center - 2, center]
@@ -153,7 +164,51 @@ def futaiwa_macro_shape(x, z):
     hx, hz, width, length, rise = control["southern_promontory"]
     ellipse = ((x - hx) / width) ** 2 + ((z - hz) / length) ** 2
     shape += rise * np.maximum(0, 1 - ellipse) ** 2
+    for cap in control["outcrop_caps"]:
+        cx, cz = cap["center_xz"]
+        half_width, half_length = cap["half_width_length"]
+        axis = np.asarray(cap["axis_xz"], dtype=float)
+        axis /= np.linalg.norm(axis)
+        across = axis[0] * (x - cx) + axis[1] * (z - cz)
+        along = -axis[1] * (x - cx) + axis[0] * (z - cz)
+        envelope = smooth((half_width - np.abs(across)) / 1.7) * smooth((half_length - np.abs(along)) / 2.1)
+        plane = level + cap["height_above_water"] + cap["slope_xz"][0] * (x - cx) + cap["slope_xz"][1] * (z - cz)
+        shape -= np.maximum(0., shape - plane) * envelope
+    fault = control["oblique_fracture"]
+    fx, fz = fault["center_xz"]
+    axis_x, axis_z = fault["cross_axis_xz"]
+    across = axis_x * (x - fx) + axis_z * (z - fz)
+    along = -axis_z * (x - fx) + axis_x * (z - fz)
+    cleft = np.maximum(0., 1 - np.abs(across) / fault["half_width"])
+    cleft *= smooth((fault["half_length"] - np.abs(along)) / 2.5)
+    shape -= fault["depth"] * cleft
+    shape = bank_shapes(x, z, shape, level)
     return shape
+
+
+def bank_shapes(x, z, land_height, level):
+    """A cut bank and a wide depositional bar have independent land-side profiles."""
+    left = np.interp(z, _channel_z, _bank_left)
+    right = np.interp(z, _channel_z, _bank_right)
+    controls = INPUT["futaiwa"]["bank_cuts"]
+    cut = controls["east_erosion"]
+    influence = curve(cut["z"], cut["influence"], z)
+    crest = curve(cut["z"], cut["crest_offset"], z)
+    rise = curve(cut["z"], cut["crest_height"], z)
+    back = curve(cut["z"], cut["back_width"], z)
+    distance = x - right
+    cut_top = level + rise * smooth((distance - np.maximum(.1, crest - .75)) / .75)
+    cut_top += .12 * np.maximum(distance - crest, 0)
+    influence *= smooth(distance / .45) * (1 - smooth((distance - crest - 1.2) / np.maximum(1., back - crest - 1.2)))
+    land_height = land_height * (1 - influence) + cut_top * influence
+    bar = controls["west_deposit"]
+    influence = curve(bar["z"], bar["influence"], z)
+    width = curve(bar["z"], bar["shelf_width"], z)
+    rise = curve(bar["z"], bar["shelf_rise"], z)
+    distance = left - x
+    bar_top = level + rise * smooth(distance / np.maximum(.5, width))
+    influence *= smooth(distance / .5) * (1 - smooth((distance - width) / 3.0))
+    return land_height * (1 - influence) + bar_top * influence
 
 
 @lru_cache(maxsize=1)
@@ -296,6 +351,16 @@ def surface(site, version, x, z):
             material = np.where(ellipse < .65, "earth", material)
             material = np.where(ellipse < .15, "silt", material)
         material = np.where((h - level < 1.5) & (slope < .45), "gravel", material)
+        cut = INPUT["futaiwa"]["bank_cuts"]["east_erosion"]
+        cut_distance = x - np.interp(z, _channel_z, _bank_right)
+        cut_crest = curve(cut["z"], cut["crest_offset"], z)
+        cut_active = curve(cut["z"], cut["influence"], z) > .15
+        material = np.where(cut_active & (cut_distance > .3) & (cut_distance < cut_crest + 1.4), "earth", material)
+        bar = INPUT["futaiwa"]["bank_cuts"]["west_deposit"]
+        bar_distance = np.interp(z, _channel_z, _bank_left) - x
+        bar_width = curve(bar["z"], bar["shelf_width"], z)
+        bar_active = curve(bar["z"], bar["influence"], z) > .15
+        material = np.where(bar_active & (bar_distance > .1) & (bar_distance < bar_width + 1.), "gravel", material)
         distance = ROUTE_TREE.query(np.column_stack([x.ravel(), z.ravel()]))[0].reshape(x.shape)
         material = np.where(distance < .7, "trail", material)
         material = np.where(preservation_weight(x, z) < .001, surface(site, "old", x, z), material)
@@ -386,7 +451,7 @@ def build_adjacent(site):
 @lru_cache(maxsize=1)
 def native_volcano():
     """Read the saved 1/16 m fixed support and the exact current R2 visible skin."""
-    output = HERE / "volcano-native-old.npz"
+    output = Path(gettempdir()) / "liferp-d01-landscape-volcano-a3666fb.npz"
     if output.exists():
         return dict(np.load(output))
     archive = REPO / "docs/experience-design/phase-02-volcanic-access-source.zip"

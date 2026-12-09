@@ -9,8 +9,8 @@
     },
     "futaiwa-new": {
       "triangle_count": 33180,
-      "min_y_m": 57.79967955245192,
-      "max_y_m": 96.24902472385872
+      "min_y_m": 57.799694500736585,
+      "max_y_m": 96.24896595978582
     },
     "estuary-new": {
       "triangle_count": 33064,
@@ -29,9 +29,9 @@
     }
   },
   "visible_surface_change": {
-    "changed_corners": 52986,
+    "changed_corners": 52590,
     "total_corners": 57344,
-    "max_lowering_m": -11.764674547105685,
-    "max_raising_m": 32.18769243975797
+    "max_lowering_m": -11.764853848068611,
+    "max_raising_m": 32.1876442985767
   }
 }

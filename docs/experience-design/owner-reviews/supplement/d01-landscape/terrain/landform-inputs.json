@@ -156,8 +156,8 @@
       [
         59.24725,
         90.13315,
-        1.0,
-        2.5
+        1.5,
+        3.2
       ]
     ],
     "river_water_reference": "docs/progress/09.1-01/futaiwa/terrain/basin.npz/water",
@@ -251,7 +251,149 @@
       8,
       10,
       3.7
-    ]
+    ],
+    "bank_cuts": {
+      "east_erosion": {
+        "z": [
+          38,
+          46,
+          57,
+          69,
+          78
+        ],
+        "influence": [
+          0,
+          0.65,
+          1,
+          0.7,
+          0
+        ],
+        "crest_offset": [
+          2.8,
+          2.2,
+          1.2,
+          2.4,
+          3.4
+        ],
+        "crest_height": [
+          0.8,
+          1.5,
+          2.1,
+          1.4,
+          0.7
+        ],
+        "back_width": [
+          7,
+          6,
+          5,
+          7,
+          9
+        ]
+      },
+      "west_deposit": {
+        "z": [
+          74,
+          84,
+          98,
+          112,
+          123
+        ],
+        "influence": [
+          0,
+          0.8,
+          1,
+          0.7,
+          0
+        ],
+        "shelf_width": [
+          2.2,
+          3,
+          4.2,
+          2.6,
+          1.5
+        ],
+        "shelf_rise": [
+          0.15,
+          0.35,
+          0.45,
+          0.3,
+          0.15
+        ]
+      }
+    },
+    "outcrop_caps": [
+      {
+        "center_xz": [
+          85,
+          29
+        ],
+        "half_width_length": [
+          9,
+          13
+        ],
+        "axis_xz": [
+          0.94,
+          0.34
+        ],
+        "height_above_water": 15.0,
+        "slope_xz": [
+          0.1,
+          -0.12
+        ]
+      },
+      {
+        "center_xz": [
+          82,
+          59
+        ],
+        "half_width_length": [
+          8,
+          8
+        ],
+        "axis_xz": [
+          0.82,
+          -0.57
+        ],
+        "height_above_water": 11.8,
+        "slope_xz": [
+          -0.08,
+          -0.18
+        ]
+      },
+      {
+        "center_xz": [
+          80,
+          104
+        ],
+        "half_width_length": [
+          7,
+          12
+        ],
+        "axis_xz": [
+          0.97,
+          0.24
+        ],
+        "height_above_water": 10.8,
+        "slope_xz": [
+          0.33,
+          0.05
+        ]
+      }
+    ],
+    "oblique_fracture": {
+      "center_xz": [
+        82,
+        59
+      ],
+      "cross_axis_xz": [
+        0.7,
+        0.7141428429
+      ],
+      "half_width": 2.8,
+      "half_length": 9,
+      "depth": 0.9
+    },
+    "shoreline_registration": "Retain vertices of existing wet-cell span only; remove the former 0.75-to-3m dry-land guard. Existing water/land intersections remain identical."
   },
   "estuary": {
     "river_axis_knots_z": [

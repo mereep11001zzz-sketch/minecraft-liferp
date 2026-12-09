@@ -1,0 +1,103 @@
+{
+  "base_commit": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca",
+  "models": {
+    "coast127": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+    "alder": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+    "ridge-pine": "8a36ff028f6c5ea685d866c0c2d992fe574272482117b98e2c2ef2396aa713f7",
+    "shrub": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+    "forest-pine-a": "9220b9054c8220cad7f4586f25b03485017d39855a5519e232f8cb87209f399e",
+    "forest-pine-b": "2fb48cb27da14af0edd884e8760edd3ffe11e4959f154fce6f2cd9f95d558f67",
+    "alder-bank": "6214f964c0ff2e68276f6e710945285e0063ed559775850c7627f156bf188f31",
+    "shrub-edge": "9cbe047f7c70019be5641edf05d48f3b28bab077a7921a8792c0d53b635dc692",
+    "forest-pine": "7489126988d1f2b9516ca231f177ca992546436961920c0e3c51cde9a29a1a3e"
+  },
+  "images": {
+    "coast-form.jpg": {
+      "sha256": "4e3461ebcb8034c62a41a9ddc74ebd9b96521f8243cf5048e1c7c9831124ae5e",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "coast-material.jpg": {
+      "sha256": "4cef792d3658dcdf522650109f9fd297cd87231a2445f973358eea927a706003",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "pine-form.jpg": {
+      "sha256": "924aa69b48b480dccd1d2da9dbda8acd64fc0d7e2b4fd437162b063089c0b375",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "alder-form.jpg": {
+      "sha256": "31044d9eba58a5955c0f020cb45efcf9e77adf296f48181ceb9e223cd4aa01d7",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "ridge-pine-material.jpg": {
+      "sha256": "10de063eac8cd572bfc70fc7342b128d3d2508acb43ca387a99850013f22c6b3",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "alder-material.jpg": {
+      "sha256": "234ca6a3e022955ff3b58e2d7731f92596125ef414a908687b1821c6de1cf63a",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "coast127-alpha.jpg": {
+      "sha256": "a41028a75417d59f0670940dbe1aef05656c1c2124ef4a1da87078a304476edf",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "ridge-pine-alpha.jpg": {
+      "sha256": "ee4807d73692f87eff6d1b4c98b1900200c2621efc31b027ec51f4cf456d2a8f",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "alder-alpha.jpg": {
+      "sha256": "19a21430d0ae11e5e3becfbda7a38a797fb4e589d211c330fc9c798db45216b7",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "shrub-structure.jpg": {
+      "sha256": "8610362ab68ed3ca5b33db9bcbf1aaee38f21cd21277b6a83c63a86b7fd2b2d2",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "species.jpg": {
+      "sha256": "d2552cf0c1783117fc533ab86d7f4031e61bc2091326ab1bab45f920cdc8e282",
+      "capture_record": "plate-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "J-root-contact.jpg": {
+      "sha256": "2666ac28bb2ac14ffd293b639e388c2d0bc5990b8632b88946ac6810dffe1f04",
+      "capture_record": "J-contact-provenance.json",
+      "inputs_match_current_files": true,
+      "adoption": "pending"
+    },
+    "C-registered.jpg": {
+      "sha256": "8502f14ce1dbd3bb5308bde02e8b531cdcee0a6efe13fcbfecef48b0b773e81f",
+      "capture_record": "C-contact-verification.json",
+      "inputs_match_current_files": true,
+      "adoption": "retained C, current combination pending"
+    },
+    "C-contact.jpg": {
+      "sha256": "5eac4b49fb0adb2ac5ec8eebfdcd6f3ee5206c51eae055669ca4769c36cc21d5",
+      "capture_record": "C-contact-verification.json",
+      "inputs_match_current_files": true,
+      "adoption": "retained C, current combination pending"
+    }
+  },
+  "image_count": 14,
+  "model_count": 9,
+  "runtime_verified": false
+}

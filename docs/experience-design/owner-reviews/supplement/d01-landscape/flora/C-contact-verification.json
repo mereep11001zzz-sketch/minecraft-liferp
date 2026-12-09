@@ -1,0 +1,45 @@
+{
+  "samples_sha256": "98893137ababd3d95c2e4d5d8d63668cab3d70c49ec35006b0d773cb012b5435",
+  "native_pixels_retained": true,
+  "ground_inputs": {
+    "futaiwa-old.npz": "344c002411fc34b15f2a832a57e0bf7ab481f806a2ef2474b2539cc04d1bc407",
+    "futaiwa-new.npz": "809d2185e9c53647c9836ebda7d47302deeeb4125f750034196d948db9768f34"
+  },
+  "registrations": [
+    {
+      "plant": "束草949",
+      "x": 77.79200399096125,
+      "z": 120.22357291816859,
+      "support_old_m": 78.22755687732001,
+      "visible_new_m": 78.22755687732001,
+      "height_difference_m": 0.0,
+      "original_vertices_unchanged": true,
+      "height_m": 0.7761001586914062
+    },
+    {
+      "plant": "束草4249",
+      "x": 59.475154812122994,
+      "z": 88.60532749014607,
+      "support_old_m": 66.09104630318201,
+      "visible_new_m": 66.09104630318201,
+      "height_difference_m": 0.0,
+      "original_vertices_unchanged": true,
+      "height_m": 0.25969696044921875
+    },
+    {
+      "plant": "輪花367",
+      "x": 59.24725469412963,
+      "z": 90.13314752052028,
+      "support_old_m": 66.10904288640256,
+      "visible_new_m": 66.10904288640256,
+      "height_difference_m": 0.0,
+      "original_vertices_unchanged": true,
+      "height_m": 0.869598388671875
+    }
+  ],
+  "image_sha256": {
+    "C-registered.jpg": "8502f14ce1dbd3bb5308bde02e8b531cdcee0a6efe13fcbfecef48b0b773e81f",
+    "C-contact.jpg": "5eac4b49fb0adb2ac5ec8eebfdcd6f3ee5206c51eae055669ca4769c36cc21d5"
+  },
+  "runtime": "unverified"
+}

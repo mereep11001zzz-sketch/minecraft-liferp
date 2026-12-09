@@ -1,0 +1,27 @@
+{
+  "source_archive_sha256": "0a139d0675c00db23a84892946b93150b0cd550e0dee9499d227b95cc6c4628d",
+  "source_member": "volcano/study.py",
+  "source_member_sha256": "5fc64a669456d7403c717b37a07a3f5ddce3fa2bb731e79c8573d5485f6c82c9",
+  "visible_source": "docs/experience-design/owner-reviews/supplement/d05-v/surface-r2/render.py",
+  "visible_source_sha256": "0108bc75d04b91ef25d1a7211608aa8f904998407d31daca7f756472e0ad1737",
+  "support_sha256": "92c89e0dee3b86f78ba34bd13f66122b01a45e7b0e3cbdf2b2b9d68531b048f4",
+  "visible_sha256": "286861cf17eb4d5f477cb204d8d12a3253557ea52c7dfddbc0ee0146c047996d",
+  "sample_step_m": 0.0625,
+  "native_field_shape": [
+    1408,
+    1408
+  ],
+  "scene_translation_xyz": [
+    56,
+    60,
+    28
+  ],
+  "scene_xz_domain": [
+    12,
+    99.9375,
+    8,
+    95.9375
+  ],
+  "dynamic_lava_included": false,
+  "material_status": "old full-resolution shape is exact; albedo assignment awaits original R2 color registration"
+}

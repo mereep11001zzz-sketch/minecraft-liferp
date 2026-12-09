@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "owner-reviews/supplement/d01-landscape/flora/ridge-pine.bbmodel": "8a36ff028f6c5ea685d866c0c2d992fe574272482117b98e2c2ef2396aa713f7",
+    "owner-reviews/supplement/d01-landscape/terrain/futaiwa-old.npz": "344c002411fc34b15f2a832a57e0bf7ab481f806a2ef2474b2539cc04d1bc407",
+    "owner-reviews/supplement/d01-landscape/terrain/futaiwa-new.npz": "809d2185e9c53647c9836ebda7d47302deeeb4125f750034196d948db9768f34"
+  },
+  "outputs": {
+    "J-root-contact.jpg": "2666ac28bb2ac14ffd293b639e388c2d0bc5990b8632b88946ac6810dffe1f04"
+  }
+}

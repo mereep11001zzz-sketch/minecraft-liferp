@@ -1,0 +1,110 @@
+--- sea.cpp
++++ sea.cpp
+@@ -18,6 +18,7 @@
+  double u=fmod(t+.21*sin(.55*(z-9))+12.,6.); 
+  return state.swash*(.90+.10*cos((z-9)*.36))*smooth(2.25,4.07,u)*(1.-smooth(4.07,5.89,u));
+ }
++bool foam=true, spray=true;
+ double bandNoise(double x,double z){return .42*sin(.30*z+.088*x)+.28*sin(.62*z-.091*x)+.14*cos(.93*z-.064*x);}
+ // A Lagrangian strip may turn over along x at a shallow crest. It remains part of the water mesh.
+ struct Sample {V p,n; double crest=0,breaking=0,lip=0;};
+@@ -25,6 +26,10 @@
+  double d=u-edge(z);
+  double offshore=smooth(2.,11.,d);
+  double phase=tau*((u-15.2+.08*(z-9)+bandNoise(u,z))/state.wavelength+frameSeconds/state.period);
++ // Arriving shallow crests refract and collapse in packets along the shore.
++ double shoreWeight=(1.-smooth(3.,13.,d))*smooth(-1.2,1.6,d);
++ double along= .93*sin(.53*z+.16*frameSeconds)+.54*sin(.97*z-.29*frameSeconds);
++ phase+=tau/state.wavelength*shoreWeight*along;
+  double local=remainder(phase,tau);
+  double shallow=smooth(-.25,2.7,d)*(1.-smooth(4.,14.,d));
+  double envelope=state.height*(.76+.24*modulation(z))*(1.+.20*sin(.12*u+.19*z-.31*frameSeconds));
+@@ -36,7 +41,9 @@
+  double crest=exp(-sqr(local/(local<0?.72:1.15)));
+  double h=shoal*(cos(phase)+.24*cos(2*phase)-.06*cos(3*phase))+.11*envelope*offshore*sin(.49*u+.18*z+.91*frameSeconds);
+  double steep=cl((state.height-.11)/.66);
+- double fold=shallow*steep*modulation(z);
++ double strength=.21+.79*smooth(-.64,.72,sin(.74*z-.30*frameSeconds)+.44*cos(1.09*z+.2));
++ double fold=shallow*steep*modulation(z)*strength;
++ shoal*=1.+.12*shoreWeight*(strength-.5);
+  double x=u- .43*shoal*sin(phase)-(rockscene?1.35:1.14)*shoal*fold*exp(-sqr((local-.23)/.42));
+  h+=.23*shoal*fold*exp(-sqr((local+.10)/.56));
+  double bed=ground(x,z);
+@@ -88,7 +95,7 @@
+  V shade(const Pixel&q,V p,V n,double crest,double breaking,double lip,double d){
+  double bed=ground(p.x,p.z),depth=max(0.,p.y-bed);
+  double angle=cl(abs(dot(n,q.dir)));
+- bool under=n.y<0;
++ double under=1.-smooth(-.34,.19,n.y);
+  double shoreF=1.-smooth(.17,1.34,depth);
+  V cyan=mix({29,112,139},{55,161,163},shoreF);
+  V deep=mix({26,77,113},{21,100,113},shoreF);
+@@ -97,7 +104,7 @@
+  V c=mix(deep,cyan,ramp);
+  double grazing=pow(1.-angle,2.45);
+  c=mix(c,reflected,cl(.12+.42*grazing+.28*max(0.,n.x)+.11*max(0.,n.z)));
+- if(under)c=mix(c,{19,66,90},.65); 
++ c=mix(c,{35,91,114},.34*under); 
+  double trans=cl(exp(-depth*(1.13/(.19+.81*angle)))*(.85-.14*grazing),0.,.91);
+  if(q.m<0)trans=0.;
+  V groundColor=q.m<0?V{40,87,106}:q.col*.81;
+@@ -116,7 +123,7 @@
+  if(bed>tide-.05&&edgeGap>0&&edgeGap<.25&&uFilm>.09)
+   filmFoam=.77*(1.-smooth(.04,.24,edgeGap))*(.52+.48*modulation(p.z));
+  double white=max(br,filmFoam)*(low?.44:.93);
+- if(fleck+white*.51>.85&&white>.25&&!(rockscene&&p.x>=3.0&&p.x<5.0&&p.z>=5.0&&p.z<6.5)){V f=mix({164,204,192},{230,235,214},cl((fleck-.42)*2.3));c=mix(c,f,cl((fleck+white*.51-.82)*7.2,.28,.94));}
++ if(foam&&fleck+white*.51>.85&&white>.25&&!(rockscene&&p.x>=3.0&&p.x<5.0&&p.z>=5.0&&p.z<6.5)){V f=mix({164,204,192},{230,235,214},cl((fleck-.42)*2.3));c=mix(c,f,cl((fleck+white*.51-.82)*7.2,.28,.94));}
+  if(depth<.15&&bed>tide-.1&&edgeGap>0)c=mix(c,{156,198,181},.10);
+  if(d>48)c=mix(c,{91,141,161},.64*smooth(48,129,d));
+  return c;
+@@ -139,6 +146,34 @@
+   double crest=a.s.crest*h+b.s.crest*k+c.s.crest*l,br=a.s.breaking*h+b.s.breaking*k+c.s.breaking*l,lip=a.s.lip*h+b.s.lip*k+c.s.lip*l;
+   Z[idx]=z;output[idx]=shade(q,p,n,crest,br,lip,z);
+  }}
++
++ // Ballistic droplets originate at the local wet breaking lip. The normal water pass
++ // already occupies Z, so foam and droplets can be switched off independently.
++ void drawSpray(){
++  if(!spray)return;
++  const double now=frameSeconds;
++  for(int lane=0;lane<2300;lane++){
++   double z=-2.+42.*r(lane,1,71);
++   double age=.52*r(lane,2,71);
++   frameSeconds=now-age;
++   double u=15.2-state.wavelength*frameSeconds/state.period-.08*(z-9);
++   Sample start=surface(u,z);
++   if(start.breaking<.12 || start.p.y<ground(start.p.x,z)+.13)continue;
++   double vy=(.72+2.0*r(lane,3,71))*(.63+.8*start.breaking);
++   double dy=vy*age-4.905*age*age;
++   if(dy<.055)continue;
++   start.p=start.p+V{-(.25+1.55*r(lane,4,71))*age,dy,(r(lane,5,71)-.5)*.72*age};
++   auto v=project(start);
++   if(v.w<=.1||v.px<0||v.px>=W||v.py<0||v.py>=H)continue;
++   int side=max(1,min(5,int(.023*H/v.w)));
++   for(int yy=int(v.py); yy<min(H,int(v.py)+side); yy++)
++    for(int xx=int(v.px); xx<min(W,int(v.px)+side); xx++){
++     int idx=xx+yy*W;
++     if(v.w<Z[idx]){output[idx]=mix(output[idx],{203,230,223},.66);Z[idx]=v.w;}
++    }
++  }
++  frameSeconds=now;
++ }
+  void draw(){
+  begin();
+  vector<double> X,Zs;
+@@ -151,7 +186,7 @@
+  }
+  for(int j=1;j<nz-2;j++)for(int i=1;i<nx-2;i++){
+  int k=i+j*nx;triangle(v[k],v[k+nx],v[k+1]);triangle(v[k+nx],v[k+1+nx],v[k+1]);
+- }}
++ }drawSpray();}
+  void save(const string&fn){ofstream o(fn,ios::binary);o<<"P6\n"<<W<<" "<<H<<"\n255\n";for(auto c:output){unsigned char bytes[3]={(unsigned char)round(cl(c.x,0,255)),(unsigned char)round(cl(c.y,0,255)),(unsigned char)round(cl(c.z,0,255))};o.write((char*)bytes,3);}}
+ };
+ int main(int argc,char**argv){
+@@ -166,5 +201,5 @@
+  scene(rockscene);build(0,tri.size());
+  string view=argv[2];int W=atoi(argv[3]),H=atoi(argv[4]);string path=argv[5];
+  Frame frame(W,H,makeCamera(view));ifstream script(argv[6]);string name;int s,l;
+- while(script>>name>>s>>frameSeconds>>l>>tide){state=states[s];low=l;frame.draw();frame.save(path+name+".ppm");}
++ while(script>>name>>s>>frameSeconds>>l>>tide){state=states[s];low=false;foam=!(l&1);spray=!(l&2);frame.draw();frame.save(path+name+".ppm");}
+ }

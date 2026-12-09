@@ -4,6 +4,10 @@
 
 [担当の比較PDF](owner-reviews/d02.pdf) ／ [部位別の判定票](owner-reviews/d02.md) ／ [風雪に使う木](review-sources/tree-revision/) ／ [海岸の一波](phase-02-wave-source.zip) ／ [気象・水辺](phase-02-nature-source.zip) ／ [断面・比較図](owner-reviews/sources/)
 
+## 担当冊の追加比較
+
+- [3.45秒の波頭・87–91頁](owner-reviews/d02.pdf#page=87)　同一の立点と潮位で、旧波面・修正案の水面泡と空中飛沫を別々に切り替える。[判定票](owner-reviews/d02.md#crest-band)
+
 ## 木・水・気象の比較条件
 
 D01のマツT076-121の同じ編集原本を3時点で使う。風では根元を固定して枝と葉の付け根を一緒に動かし、着雪では上向きの葉群が雪を受けて脱落後に緑が現れる場所を照合する。位置と樹形はD01、樹種・成長段階の差はD03で記録する。

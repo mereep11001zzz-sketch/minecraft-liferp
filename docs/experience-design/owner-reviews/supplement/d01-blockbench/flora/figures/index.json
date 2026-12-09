@@ -1,0 +1,178 @@
+[
+  {
+    "specimen": "ridge-pine",
+    "sheet": "ridge-pine-comparison.jpg",
+    "cameras": {
+      "side": {
+        "eye": [
+          11.152080297470093,
+          6.391414833068848,
+          19.28470778465271
+        ],
+        "target": [
+          0.15208029747009277,
+          4.691414833068848,
+          0.28470778465270996
+        ],
+        "ortho": 16.0,
+        "fov": 60
+      },
+      "under": {
+        "eye": [
+          2.1520802974700928,
+          1.62,
+          8.784708023071289
+        ],
+        "target": [
+          0.15208029747009277,
+          4.691414833068848,
+          0.28470778465270996
+        ],
+        "ortho": null,
+        "fov": 70
+      }
+    },
+    "images": [
+      "ridge-pine-side-planes-clay.png",
+      "ridge-pine-side-mass-clay.png",
+      "ridge-pine-side-planes-textured.png",
+      "ridge-pine-side-mass-textured.png",
+      "ridge-pine-under-planes-clay.png",
+      "ridge-pine-under-mass-clay.png",
+      "ridge-pine-under-planes-textured.png",
+      "ridge-pine-under-mass-textured.png"
+    ]
+  },
+  {
+    "specimen": "young-pine-a",
+    "sheet": "young-pine-a-comparison.jpg",
+    "cameras": {
+      "side": {
+        "eye": [
+          10.859277129173279,
+          4.822018575668335,
+          19.107401192188263
+        ],
+        "target": [
+          -0.1407228708267212,
+          3.122018575668335,
+          0.10740119218826294
+        ],
+        "ortho": 16.0,
+        "fov": 60
+      },
+      "under": {
+        "eye": [
+          1.8592771291732788,
+          1.62,
+          8.607400894165039
+        ],
+        "target": [
+          -0.1407228708267212,
+          3.122018575668335,
+          0.10740119218826294
+        ],
+        "ortho": null,
+        "fov": 70
+      }
+    },
+    "images": [
+      "young-pine-a-side-planes-clay.png",
+      "young-pine-a-side-mass-clay.png",
+      "young-pine-a-side-planes-textured.png",
+      "young-pine-a-side-mass-textured.png",
+      "young-pine-a-under-planes-clay.png",
+      "young-pine-a-under-mass-clay.png",
+      "young-pine-a-under-planes-textured.png",
+      "young-pine-a-under-mass-textured.png"
+    ]
+  },
+  {
+    "specimen": "alder-bank-a",
+    "sheet": "alder-bank-a-comparison.jpg",
+    "cameras": {
+      "side": {
+        "eye": [
+          11.18148124217987,
+          5.204122257232666,
+          19.254643619060516
+        ],
+        "target": [
+          0.1814812421798706,
+          3.504122257232666,
+          0.25464361906051636
+        ],
+        "ortho": 16.0,
+        "fov": 60
+      },
+      "under": {
+        "eye": [
+          2.18148136138916,
+          1.62,
+          8.754643440246582
+        ],
+        "target": [
+          0.1814812421798706,
+          3.504122257232666,
+          0.25464361906051636
+        ],
+        "ortho": null,
+        "fov": 70
+      }
+    },
+    "images": [
+      "alder-bank-a-side-planes-clay.png",
+      "alder-bank-a-side-mass-clay.png",
+      "alder-bank-a-side-planes-textured.png",
+      "alder-bank-a-side-mass-textured.png",
+      "alder-bank-a-under-planes-clay.png",
+      "alder-bank-a-under-mass-clay.png",
+      "alder-bank-a-under-planes-textured.png",
+      "alder-bank-a-under-mass-textured.png"
+    ]
+  },
+  {
+    "specimen": "coast-pine-a",
+    "sheet": "coast-pine-a-comparison.jpg",
+    "cameras": {
+      "side": {
+        "eye": [
+          8.783729314804077,
+          4.144823503494263,
+          19.172096014022827
+        ],
+        "target": [
+          -2.216270685195923,
+          2.4448235034942627,
+          0.17209601402282715
+        ],
+        "ortho": 16.0,
+        "fov": 60
+      },
+      "under": {
+        "eye": [
+          -0.21627068519592285,
+          1.62,
+          8.672096252441406
+        ],
+        "target": [
+          -2.216270685195923,
+          2.4448235034942627,
+          0.17209601402282715
+        ],
+        "ortho": null,
+        "fov": 70
+      }
+    },
+    "images": [
+      "coast-pine-a-side-planes-clay.png",
+      "coast-pine-a-side-mass-clay.png",
+      "coast-pine-a-side-planes-textured.png",
+      "coast-pine-a-side-mass-textured.png",
+      "coast-pine-a-under-planes-clay.png",
+      "coast-pine-a-under-mass-clay.png",
+      "coast-pine-a-under-planes-textured.png",
+      "coast-pine-a-under-mass-textured.png"
+    ]
+  }
+]

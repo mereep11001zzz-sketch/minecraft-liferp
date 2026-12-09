@@ -1,0 +1,45 @@
+{
+  "base_commit": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca",
+  "branch": "design/18-phases-terrain",
+  "comparison": "identical at start",
+  "world_axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "metres_per_block": 1,
+  "pixels_per_metre": 16,
+  "sources": [
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/basin.npz",
+      "bytes": 300541,
+      "sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a"
+    },
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/route.csv",
+      "bytes": 16155,
+      "sha256": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d01.pdf",
+      "bytes": 12378945,
+      "sha256": "b551a24be954a26d4dc0d82bd140d592cc695d3aa2cc5778766ff11d90fa0bb2"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01/T043-010-crown.bbmodel",
+      "bytes": 631784,
+      "sha256": "54b43f12cd92257281689f0cc6d8620d0db3e2ee28885835efb9954e5eb9f7e0"
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/supplement/d01-ridge-shore/coast127.bbmodel",
+      "bytes": 221905,
+      "sha256": "4420e3dd58f678db67580ef2783556eee3e69f05d43708c56f6b409d33840c66"
+    }
+  ],
+  "stages": [
+    "untextured",
+    "textured",
+    "eye-wide-feet-lateral"
+  ],
+  "status": "design in progress"
+}

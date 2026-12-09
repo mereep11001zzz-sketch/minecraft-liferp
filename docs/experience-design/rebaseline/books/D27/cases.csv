@@ -1,0 +1,6 @@
+case,participants,districts,conversation_pairs,receipt_id,checkpoint,expected_effect_count
+concentrated,100,1,50,U42,after-ack,1
+distributed,100,10,50,U42,after-ack,1
+before-commit,2,1,0,U42,not-received,0
+after-commit-lost-ack,2,1,0,U42,durable-before-notice,1
+different-payload,2,1,0,U42,repeat-modified,1

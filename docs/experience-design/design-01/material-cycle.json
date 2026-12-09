@@ -1,0 +1,1047 @@
+{
+  "schema_version": "design-01.material-cycle/1",
+  "document_state": "設計候補・数量例。MOD実装と実機試験は未実施。",
+  "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+  "units": {
+    "coordinate": "m",
+    "mass": "dry_solids_mg",
+    "mass_storage": "signed_int64_checked; JSON decimal strings; never float",
+    "kg_per_mg": "0.000001",
+    "texture_pixels_per_m": 16,
+    "blockbench_units_per_m": 16
+  },
+  "normative_proposal": {
+    "conservation": "For each material species: original_ground + loose_in_world + inventory + backfilled_ground = initial_mass + imported_mass - exported_mass. No unexplained sink.",
+    "location_exclusive": true,
+    "water_mass_separate": true,
+    "visual_lod_does_not_modify_mass": true,
+    "negative_balance_allowed": false,
+    "reentry_generation_allowed": false,
+    "commit_scope": [
+      "source_balances",
+      "destination_balances",
+      "ground_geometry_revision",
+      "collision_revision",
+      "support_revision",
+      "transaction_id"
+    ],
+    "idempotency_key": "transaction_id",
+    "mass_rounded_only_once_on_new_source_creation": true,
+    "fractional_remainder_policy": "Keep a persistent rational numerator/remainder at the source when deriving mass from continuous volume. Never round every dig separately."
+  },
+  "example_geometry": {
+    "meaning": "数量を照合する局所試験柱。自然な側壁の崩れ角を決める標本とは別。",
+    "axis": "X east / Y up / Z south",
+    "local_ground_top_y_m": 0,
+    "accounted_source_column": {
+      "x": [
+        0,
+        1
+      ],
+      "y": [
+        -1,
+        0
+      ],
+      "z": [
+        0,
+        1
+      ],
+      "volume_m3": 1
+    },
+    "removed_source_reference_box": {
+      "x": [
+        0,
+        1
+      ],
+      "y": [
+        -0.5,
+        0
+      ],
+      "z": [
+        0,
+        1
+      ],
+      "volume_m3": 0.5
+    },
+    "hole_floor_y_m": -0.5,
+    "backfill_plan_area_m2": 1,
+    "loose_pile_location": {
+      "id": "pile-01",
+      "center_xz_m": [
+        1.75,
+        0.5
+      ],
+      "footprint_m2": 1,
+      "shape": "closed triangular prism; height=2*volume/footprint; amount fixed by ledger"
+    },
+    "held_material_location": {
+      "id": "player-01/container-01",
+      "representation": "数量ラベルと容器。容器サイズを質量の根拠にしない。"
+    },
+    "natural_edge_rule": "Unrestrained sidewall collapse transfers extra mass from the surrounding source lot to a loose or settled lot in the same transaction; recompute all affected surfaces and support. Do not assert this accounting prism is a stable natural vertical sand wall.",
+    "camera_policy": "all five states: identical view/light/scale; local specimen, not protected Futaiwa route",
+    "geometry_volume_tolerance_m3": 1e-06,
+    "geometry_volume_tolerance_status": "設計見本の数値検査候補。衝突格子の採用値とは別。"
+  },
+  "density_notice": "All densities below are explicitly illustrative candidate inputs for accounting/render comparison, not measured properties, not adopted game balancing, and not a geological classification. Phase 05/20/21 must resolve material composition/packing before adoption.",
+  "materials": [
+    {
+      "material_id": "soil_dry",
+      "label_ja": "乾いた土",
+      "source_lot_id": "D01-LOT-soil_dry",
+      "density_kg_per_m3": {
+        "original_ground": 1400,
+        "loose": 1000,
+        "backfill": 1200
+      },
+      "initial_dry_solids_mg": "1400000000",
+      "excavated_dry_solids_mg": "700000000",
+      "cut_face_design": "表土と下層の厚み、土塊の欠け。根や有機層を色だけで復活させない。",
+      "support_design": "連続した戻し面の上面。締固めと耐荷重は21の確認待ち。",
+      "backfilled_surface_kind": "soil",
+      "states": [
+        {
+          "state_id": "before",
+          "label_ja": "掘る前",
+          "expected_revision": 0,
+          "balances_mg": {
+            "original_ground": "1400000000",
+            "loose_in_world": "0",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 1400.0,
+            "loose_in_world": 0.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1400000000",
+          "loose_pile_volume_m3": 0.0,
+          "loose_pile_triangular_prism_height_m": 0.0,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": 0,
+          "unfilled_depth_m": 0,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 0,
+          "collision_revision": 0,
+          "support_revision": 0,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "excavated",
+          "label_ja": "掘った直後",
+          "expected_revision": 1,
+          "balances_mg": {
+            "original_ground": "700000000",
+            "loose_in_world": "700000000",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 700.0,
+            "loose_in_world": 700.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1400000000",
+          "loose_pile_volume_m3": 0.7,
+          "loose_pile_triangular_prism_height_m": 1.4,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 1,
+          "collision_revision": 1,
+          "support_revision": 1,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "collected",
+          "label_ja": "回収後",
+          "expected_revision": 2,
+          "balances_mg": {
+            "original_ground": "700000000",
+            "loose_in_world": "175000000",
+            "inventory": "525000000",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 700.0,
+            "loose_in_world": 175.0,
+            "inventory": 525.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1400000000",
+          "loose_pile_volume_m3": 0.175,
+          "loose_pile_triangular_prism_height_m": 0.35,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 2,
+          "collision_revision": 2,
+          "support_revision": 2,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "backfilled",
+          "label_ja": "埋め戻し後",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "700000000",
+            "loose_in_world": "175000000",
+            "inventory": "175000000",
+            "backfilled_ground": "350000000"
+          },
+          "balances_kg": {
+            "original_ground": 700.0,
+            "loose_in_world": 175.0,
+            "inventory": 175.0,
+            "backfilled_ground": 350.0
+          },
+          "sum_mg": "1400000000",
+          "loose_pile_volume_m3": 0.175,
+          "loose_pile_triangular_prism_height_m": 0.35,
+          "backfill_volume_m3": 0.2916666666666667,
+          "backfill_thickness_m": 0.2916666666666667,
+          "surface_y_in_test_column_m": -0.20833333333333331,
+          "unfilled_depth_m": 0.20833333333333331,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "reentered",
+          "label_ja": "再入場の期待状態",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "700000000",
+            "loose_in_world": "175000000",
+            "inventory": "175000000",
+            "backfilled_ground": "350000000"
+          },
+          "balances_kg": {
+            "original_ground": 700.0,
+            "loose_in_world": 175.0,
+            "inventory": 175.0,
+            "backfilled_ground": 350.0
+          },
+          "sum_mg": "1400000000",
+          "loose_pile_volume_m3": 0.175,
+          "loose_pile_triangular_prism_height_m": 0.35,
+          "backfill_volume_m3": 0.2916666666666667,
+          "backfill_thickness_m": 0.2916666666666667,
+          "surface_y_in_test_column_m": -0.20833333333333331,
+          "unfilled_depth_m": 0.20833333333333331,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "再入場時の期待状態の再描画。実保存・実復帰の証拠ではない。"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "dig-soil_dry",
+          "kind": "dig",
+          "from": "original_ground",
+          "to": "loose_in_world",
+          "quantity_mg": "700000000",
+          "geometry_revision_before": 0,
+          "geometry_revision_after": 1
+        },
+        {
+          "id": "collect-soil_dry",
+          "kind": "collect",
+          "from": "loose_in_world",
+          "to": "inventory",
+          "quantity_mg": "525000000",
+          "geometry_revision_before": 1,
+          "geometry_revision_after": 2
+        },
+        {
+          "id": "fill-soil_dry",
+          "kind": "backfill",
+          "from": "inventory",
+          "to": "backfilled_ground",
+          "quantity_mg": "350000000",
+          "geometry_revision_before": 2,
+          "geometry_revision_after": 3
+        }
+      ],
+      "full_fill_variant": {
+        "target_volume_m3": 0.5,
+        "mass_to_reach_original_surface_at_candidate_backfill_density_mg": "600000000",
+        "warning": "元の高さを満たす量と元の岩/土の構造を復元する量は別。余剰は消さず残置/所持に残す。必要量が不足する場合は目標面未到達のまま確定する。石はこの変種でも砕石地盤である。"
+      }
+    },
+    {
+      "material_id": "sand",
+      "label_ja": "砂",
+      "source_lot_id": "D01-LOT-sand",
+      "density_kg_per_m3": {
+        "original_ground": 1600,
+        "loose": 1450,
+        "backfill": 1500
+      },
+      "initial_dry_solids_mg": "1600000000",
+      "excavated_dry_solids_mg": "800000000",
+      "cut_face_design": "個々の細粒を立体化しない。崩れた裾と低い堆積面を形にする。",
+      "support_design": "再配置した連続砂面。急な無支持壁を恒久足場としない。",
+      "backfilled_surface_kind": "sand",
+      "states": [
+        {
+          "state_id": "before",
+          "label_ja": "掘る前",
+          "expected_revision": 0,
+          "balances_mg": {
+            "original_ground": "1600000000",
+            "loose_in_world": "0",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 1600.0,
+            "loose_in_world": 0.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1600000000",
+          "loose_pile_volume_m3": 0.0,
+          "loose_pile_triangular_prism_height_m": 0.0,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": 0,
+          "unfilled_depth_m": 0,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 0,
+          "collision_revision": 0,
+          "support_revision": 0,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "excavated",
+          "label_ja": "掘った直後",
+          "expected_revision": 1,
+          "balances_mg": {
+            "original_ground": "800000000",
+            "loose_in_world": "800000000",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 800.0,
+            "loose_in_world": 800.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1600000000",
+          "loose_pile_volume_m3": 0.5517241379310345,
+          "loose_pile_triangular_prism_height_m": 1.103448275862069,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 1,
+          "collision_revision": 1,
+          "support_revision": 1,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "collected",
+          "label_ja": "回収後",
+          "expected_revision": 2,
+          "balances_mg": {
+            "original_ground": "800000000",
+            "loose_in_world": "200000000",
+            "inventory": "600000000",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 800.0,
+            "loose_in_world": 200.0,
+            "inventory": 600.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1600000000",
+          "loose_pile_volume_m3": 0.13793103448275862,
+          "loose_pile_triangular_prism_height_m": 0.27586206896551724,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 2,
+          "collision_revision": 2,
+          "support_revision": 2,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "backfilled",
+          "label_ja": "埋め戻し後",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "800000000",
+            "loose_in_world": "200000000",
+            "inventory": "200000000",
+            "backfilled_ground": "400000000"
+          },
+          "balances_kg": {
+            "original_ground": 800.0,
+            "loose_in_world": 200.0,
+            "inventory": 200.0,
+            "backfilled_ground": 400.0
+          },
+          "sum_mg": "1600000000",
+          "loose_pile_volume_m3": 0.13793103448275862,
+          "loose_pile_triangular_prism_height_m": 0.27586206896551724,
+          "backfill_volume_m3": 0.26666666666666666,
+          "backfill_thickness_m": 0.26666666666666666,
+          "surface_y_in_test_column_m": -0.23333333333333334,
+          "unfilled_depth_m": 0.23333333333333334,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "reentered",
+          "label_ja": "再入場の期待状態",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "800000000",
+            "loose_in_world": "200000000",
+            "inventory": "200000000",
+            "backfilled_ground": "400000000"
+          },
+          "balances_kg": {
+            "original_ground": 800.0,
+            "loose_in_world": 200.0,
+            "inventory": 200.0,
+            "backfilled_ground": 400.0
+          },
+          "sum_mg": "1600000000",
+          "loose_pile_volume_m3": 0.13793103448275862,
+          "loose_pile_triangular_prism_height_m": 0.27586206896551724,
+          "backfill_volume_m3": 0.26666666666666666,
+          "backfill_thickness_m": 0.26666666666666666,
+          "surface_y_in_test_column_m": -0.23333333333333334,
+          "unfilled_depth_m": 0.23333333333333334,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "再入場時の期待状態の再描画。実保存・実復帰の証拠ではない。"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "dig-sand",
+          "kind": "dig",
+          "from": "original_ground",
+          "to": "loose_in_world",
+          "quantity_mg": "800000000",
+          "geometry_revision_before": 0,
+          "geometry_revision_after": 1
+        },
+        {
+          "id": "collect-sand",
+          "kind": "collect",
+          "from": "loose_in_world",
+          "to": "inventory",
+          "quantity_mg": "600000000",
+          "geometry_revision_before": 1,
+          "geometry_revision_after": 2
+        },
+        {
+          "id": "fill-sand",
+          "kind": "backfill",
+          "from": "inventory",
+          "to": "backfilled_ground",
+          "quantity_mg": "400000000",
+          "geometry_revision_before": 2,
+          "geometry_revision_after": 3
+        }
+      ],
+      "full_fill_variant": {
+        "target_volume_m3": 0.5,
+        "mass_to_reach_original_surface_at_candidate_backfill_density_mg": "750000000",
+        "warning": "元の高さを満たす量と元の岩/土の構造を復元する量は別。余剰は消さず残置/所持に残す。必要量が不足する場合は目標面未到達のまま確定する。石はこの変種でも砕石地盤である。"
+      }
+    },
+    {
+      "material_id": "gravel",
+      "label_ja": "礫",
+      "source_lot_id": "D01-LOT-gravel",
+      "density_kg_per_m3": {
+        "original_ground": 1800,
+        "loose": 1500,
+        "backfill": 1600
+      },
+      "initial_dry_solids_mg": "1800000000",
+      "excavated_dry_solids_mg": "900000000",
+      "cut_face_design": "細粒の充填と、輪郭を変える粗い石を分ける。粒径差は20へ保持。",
+      "support_design": "粒の平均面だけでなく足が当たる突出石を含む上面。",
+      "backfilled_surface_kind": "gravel",
+      "states": [
+        {
+          "state_id": "before",
+          "label_ja": "掘る前",
+          "expected_revision": 0,
+          "balances_mg": {
+            "original_ground": "1800000000",
+            "loose_in_world": "0",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 1800.0,
+            "loose_in_world": 0.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1800000000",
+          "loose_pile_volume_m3": 0.0,
+          "loose_pile_triangular_prism_height_m": 0.0,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": 0,
+          "unfilled_depth_m": 0,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 0,
+          "collision_revision": 0,
+          "support_revision": 0,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "excavated",
+          "label_ja": "掘った直後",
+          "expected_revision": 1,
+          "balances_mg": {
+            "original_ground": "900000000",
+            "loose_in_world": "900000000",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 900.0,
+            "loose_in_world": 900.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1800000000",
+          "loose_pile_volume_m3": 0.6,
+          "loose_pile_triangular_prism_height_m": 1.2,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 1,
+          "collision_revision": 1,
+          "support_revision": 1,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "collected",
+          "label_ja": "回収後",
+          "expected_revision": 2,
+          "balances_mg": {
+            "original_ground": "900000000",
+            "loose_in_world": "225000000",
+            "inventory": "675000000",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 900.0,
+            "loose_in_world": 225.0,
+            "inventory": 675.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "1800000000",
+          "loose_pile_volume_m3": 0.15,
+          "loose_pile_triangular_prism_height_m": 0.3,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 2,
+          "collision_revision": 2,
+          "support_revision": 2,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "backfilled",
+          "label_ja": "埋め戻し後",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "900000000",
+            "loose_in_world": "225000000",
+            "inventory": "225000000",
+            "backfilled_ground": "450000000"
+          },
+          "balances_kg": {
+            "original_ground": 900.0,
+            "loose_in_world": 225.0,
+            "inventory": 225.0,
+            "backfilled_ground": 450.0
+          },
+          "sum_mg": "1800000000",
+          "loose_pile_volume_m3": 0.15,
+          "loose_pile_triangular_prism_height_m": 0.3,
+          "backfill_volume_m3": 0.28125,
+          "backfill_thickness_m": 0.28125,
+          "surface_y_in_test_column_m": -0.21875,
+          "unfilled_depth_m": 0.21875,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "reentered",
+          "label_ja": "再入場の期待状態",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "900000000",
+            "loose_in_world": "225000000",
+            "inventory": "225000000",
+            "backfilled_ground": "450000000"
+          },
+          "balances_kg": {
+            "original_ground": 900.0,
+            "loose_in_world": 225.0,
+            "inventory": 225.0,
+            "backfilled_ground": 450.0
+          },
+          "sum_mg": "1800000000",
+          "loose_pile_volume_m3": 0.15,
+          "loose_pile_triangular_prism_height_m": 0.3,
+          "backfill_volume_m3": 0.28125,
+          "backfill_thickness_m": 0.28125,
+          "surface_y_in_test_column_m": -0.21875,
+          "unfilled_depth_m": 0.21875,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "再入場時の期待状態の再描画。実保存・実復帰の証拠ではない。"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "dig-gravel",
+          "kind": "dig",
+          "from": "original_ground",
+          "to": "loose_in_world",
+          "quantity_mg": "900000000",
+          "geometry_revision_before": 0,
+          "geometry_revision_after": 1
+        },
+        {
+          "id": "collect-gravel",
+          "kind": "collect",
+          "from": "loose_in_world",
+          "to": "inventory",
+          "quantity_mg": "675000000",
+          "geometry_revision_before": 1,
+          "geometry_revision_after": 2
+        },
+        {
+          "id": "fill-gravel",
+          "kind": "backfill",
+          "from": "inventory",
+          "to": "backfilled_ground",
+          "quantity_mg": "450000000",
+          "geometry_revision_before": 2,
+          "geometry_revision_after": 3
+        }
+      ],
+      "full_fill_variant": {
+        "target_volume_m3": 0.5,
+        "mass_to_reach_original_surface_at_candidate_backfill_density_mg": "800000000",
+        "warning": "元の高さを満たす量と元の岩/土の構造を復元する量は別。余剰は消さず残置/所持に残す。必要量が不足する場合は目標面未到達のまま確定する。石はこの変種でも砕石地盤である。"
+      }
+    },
+    {
+      "material_id": "stone",
+      "label_ja": "硬い岩",
+      "source_lot_id": "D01-LOT-stone",
+      "density_kg_per_m3": {
+        "original_ground": 2600,
+        "loose": 1700,
+        "backfill": 1700
+      },
+      "initial_dry_solids_mg": "2600000000",
+      "excavated_dry_solids_mg": "1300000000",
+      "cut_face_design": "層と節理に沿う破断、厚い硬い壁と割れ口。",
+      "support_design": "母岩の切断面と戻した砕石を区別。砕石を母岩に自動接着しない。",
+      "backfilled_surface_kind": "stone_rubble",
+      "states": [
+        {
+          "state_id": "before",
+          "label_ja": "掘る前",
+          "expected_revision": 0,
+          "balances_mg": {
+            "original_ground": "2600000000",
+            "loose_in_world": "0",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 2600.0,
+            "loose_in_world": 0.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "2600000000",
+          "loose_pile_volume_m3": 0.0,
+          "loose_pile_triangular_prism_height_m": 0.0,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": 0,
+          "unfilled_depth_m": 0,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 0,
+          "collision_revision": 0,
+          "support_revision": 0,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "excavated",
+          "label_ja": "掘った直後",
+          "expected_revision": 1,
+          "balances_mg": {
+            "original_ground": "1300000000",
+            "loose_in_world": "1300000000",
+            "inventory": "0",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 1300.0,
+            "loose_in_world": 1300.0,
+            "inventory": 0.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "2600000000",
+          "loose_pile_volume_m3": 0.7647058823529411,
+          "loose_pile_triangular_prism_height_m": 1.5294117647058822,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 1,
+          "collision_revision": 1,
+          "support_revision": 1,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "collected",
+          "label_ja": "回収後",
+          "expected_revision": 2,
+          "balances_mg": {
+            "original_ground": "1300000000",
+            "loose_in_world": "325000000",
+            "inventory": "975000000",
+            "backfilled_ground": "0"
+          },
+          "balances_kg": {
+            "original_ground": 1300.0,
+            "loose_in_world": 325.0,
+            "inventory": 975.0,
+            "backfilled_ground": 0.0
+          },
+          "sum_mg": "2600000000",
+          "loose_pile_volume_m3": 0.19117647058823528,
+          "loose_pile_triangular_prism_height_m": 0.38235294117647056,
+          "backfill_volume_m3": 0.0,
+          "backfill_thickness_m": 0.0,
+          "surface_y_in_test_column_m": -0.5,
+          "unfilled_depth_m": 0.5,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 2,
+          "collision_revision": 2,
+          "support_revision": 2,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "backfilled",
+          "label_ja": "埋め戻し後",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "1300000000",
+            "loose_in_world": "325000000",
+            "inventory": "325000000",
+            "backfilled_ground": "650000000"
+          },
+          "balances_kg": {
+            "original_ground": 1300.0,
+            "loose_in_world": 325.0,
+            "inventory": 325.0,
+            "backfilled_ground": 650.0
+          },
+          "sum_mg": "2600000000",
+          "loose_pile_volume_m3": 0.19117647058823528,
+          "loose_pile_triangular_prism_height_m": 0.38235294117647056,
+          "backfill_volume_m3": 0.38235294117647056,
+          "backfill_thickness_m": 0.38235294117647056,
+          "surface_y_in_test_column_m": -0.11764705882352944,
+          "unfilled_depth_m": 0.11764705882352944,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "オフライン設計見本。実機操作の記録ではない。"
+        },
+        {
+          "state_id": "reentered",
+          "label_ja": "再入場の期待状態",
+          "expected_revision": 3,
+          "balances_mg": {
+            "original_ground": "1300000000",
+            "loose_in_world": "325000000",
+            "inventory": "325000000",
+            "backfilled_ground": "650000000"
+          },
+          "balances_kg": {
+            "original_ground": 1300.0,
+            "loose_in_world": 325.0,
+            "inventory": 325.0,
+            "backfilled_ground": 650.0
+          },
+          "sum_mg": "2600000000",
+          "loose_pile_volume_m3": 0.19117647058823528,
+          "loose_pile_triangular_prism_height_m": 0.38235294117647056,
+          "backfill_volume_m3": 0.38235294117647056,
+          "backfill_thickness_m": 0.38235294117647056,
+          "surface_y_in_test_column_m": -0.11764705882352944,
+          "unfilled_depth_m": 0.11764705882352944,
+          "locations": {
+            "original_ground": "region-01/native",
+            "loose_in_world": "region-01/pile-01",
+            "inventory": "player-01/container-01",
+            "backfilled_ground": "region-01/fill-01"
+          },
+          "view_surface_revision": 3,
+          "collision_revision": 3,
+          "support_revision": 3,
+          "status": "再入場時の期待状態の再描画。実保存・実復帰の証拠ではない。"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "dig-stone",
+          "kind": "dig",
+          "from": "original_ground",
+          "to": "loose_in_world",
+          "quantity_mg": "1300000000",
+          "geometry_revision_before": 0,
+          "geometry_revision_after": 1
+        },
+        {
+          "id": "collect-stone",
+          "kind": "collect",
+          "from": "loose_in_world",
+          "to": "inventory",
+          "quantity_mg": "975000000",
+          "geometry_revision_before": 1,
+          "geometry_revision_after": 2
+        },
+        {
+          "id": "fill-stone",
+          "kind": "backfill",
+          "from": "inventory",
+          "to": "backfilled_ground",
+          "quantity_mg": "650000000",
+          "geometry_revision_before": 2,
+          "geometry_revision_after": 3
+        }
+      ],
+      "full_fill_variant": {
+        "target_volume_m3": 0.5,
+        "mass_to_reach_original_surface_at_candidate_backfill_density_mg": "850000000",
+        "warning": "元の高さを満たす量と元の岩/土の構造を復元する量は別。余剰は消さず残置/所持に残す。必要量が不足する場合は目標面未到達のまま確定する。石はこの変種でも砕石地盤である。"
+      }
+    }
+  ],
+  "handoff": {
+    "05": [
+      "source_region_id",
+      "source_lot_id",
+      "material_species",
+      "composition",
+      "dry_solids_mg",
+      "remaining_mg",
+      "permitted_removal_shape",
+      "source_revision"
+    ],
+    "20": [
+      "lot_id",
+      "composition",
+      "grain_class",
+      "dry_solids_mg",
+      "dimensions_if_functionally_relevant",
+      "input_output_residue_balances",
+      "provenance"
+    ],
+    "21": [
+      "destination_region_id",
+      "ground_revision",
+      "fill_lot_ids",
+      "fill_mass_mg",
+      "placement_geometry",
+      "packing_state",
+      "support_proposal",
+      "passage_status"
+    ],
+    "30": [
+      "committed_transaction_ids",
+      "all_quantity_balances",
+      "locations",
+      "terrain_edits",
+      "geometry_collision_support_revision_set",
+      "material_lot_provenance",
+      "schema_version"
+    ]
+  },
+  "acceptance_expected": {
+    "quantity_error_mg": "0",
+    "duplicate_transaction_effect_mg": "0",
+    "reentry_geometry_hash_equal_to_saved": true,
+    "reentry_actual_test": "未実施",
+    "fps_actual_test": "未測定"
+  },
+  "source_evidence": [
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/basin.npz",
+      "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+      "sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a"
+    },
+    {
+      "path": "docs/progress/09.1-01/futaiwa/terrain/route.csv",
+      "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+      "sha256": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e"
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/foot/wood/model/foot.npy",
+      "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+      "sha256": "a8b2e585795a11cfa2a8ca0093ae26d035a40741632b1f3708b2914bd3ed783b"
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/meadow/Futaiwa-Meadow-Design.md",
+      "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+      "sha256": "5681d3f154f03cb4be69cdf59b36665c263d8e80cb452fd07ac38848755eb62d"
+    },
+    {
+      "path": "docs/progress/09.1-02/futaiwa/foot/Futaiwa-Foot-Design.md",
+      "baseline_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+      "sha256": "7e3fb73151e4f3c2007fea5803443b16974b26f9b7a7b5cef05da36c4d54a8c5"
+    }
+  ]
+}

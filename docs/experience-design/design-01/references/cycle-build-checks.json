@@ -1,0 +1,190 @@
+{
+  "models": 20,
+  "max_volume_error_m3": 3.6764705724223745e-09,
+  "duplicate_faces": 0,
+  "mass_conservation": "20/20 exact integer mg",
+  "reentered_expected_geometry": "4/4 identical to backfilled; no actual save/load run",
+  "figure_source": "20 saved BBMODEL meshes; analytical cut Z=.5m",
+  "checks": [
+    {
+      "model": "cycle-soil_dry-before",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.9999999999999999,
+      "pile_model_volume_m3": 0,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "2f2dc70e0607d5b08c1d4f7f98bcdb5d9ec1e921662bc037cbb758f919ca448e"
+    },
+    {
+      "model": "cycle-soil_dry-excavated",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.6999999999999998,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "17ffa20dfae85e14ee8a6f94be2982be79935f06a1d9f66c83a9537e72f3b521"
+    },
+    {
+      "model": "cycle-soil_dry-collected",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.17499999999999996,
+      "max_volume_error_m3": 5.551115123125783e-17,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "52a17ab3c44d052adee4954dcb9db61682c16096c8cc9d2038d8f225bedbcb7d"
+    },
+    {
+      "model": "cycle-soil_dry-backfilled",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.7916666687499998,
+      "pile_model_volume_m3": 0.17499999999999996,
+      "max_volume_error_m3": 2.0833330616198964e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "6ecc3e8fbaa9caf5ece366a9af2ab53b8c0f65bb6676a7dc448fbd5afd07041f"
+    },
+    {
+      "model": "cycle-soil_dry-reentered",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.7916666687499998,
+      "pile_model_volume_m3": 0.17499999999999996,
+      "max_volume_error_m3": 2.0833330616198964e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "6ecc3e8fbaa9caf5ece366a9af2ab53b8c0f65bb6676a7dc448fbd5afd07041f"
+    },
+    {
+      "model": "cycle-sand-before",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.9999999999999999,
+      "pile_model_volume_m3": 0,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "c0eb7e42ca8b5c0a858f003260c4d7d7829a9f1fc73a30d26de17dc9279b5c74"
+    },
+    {
+      "model": "cycle-sand-excavated",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.551724140625,
+      "max_volume_error_m3": 2.693965495126349e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "df2b4176330220d689c61b517cf73133479108845c4ecdc6dd11d1e15ef246be"
+    },
+    {
+      "model": "cycle-sand-collected",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.137931034375,
+      "max_volume_error_m3": 1.077586075926007e-10,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "1611a6cc5218b3afd878a14edbb48126b9aff9f4c6074c35080d7d544724bf5e"
+    },
+    {
+      "model": "cycle-sand-backfilled",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.7666666687499999,
+      "pile_model_volume_m3": 0.137931034375,
+      "max_volume_error_m3": 2.0833332836645013e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "c88a2f31dd22321aab23a8086e47574b1705eb4e8f2aa1c86168c26bc908ff17"
+    },
+    {
+      "model": "cycle-sand-reentered",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.7666666687499999,
+      "pile_model_volume_m3": 0.137931034375,
+      "max_volume_error_m3": 2.0833332836645013e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "c88a2f31dd22321aab23a8086e47574b1705eb4e8f2aa1c86168c26bc908ff17"
+    },
+    {
+      "model": "cycle-gravel-before",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.9999999999999999,
+      "pile_model_volume_m3": 0,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "87022fe69413efc350b063a24e7d145d7cecbe2d83c22ef7b208e7bb7fe99649"
+    },
+    {
+      "model": "cycle-gravel-excavated",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.5999999999999999,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "85dbc7dc6485495455912c6856693eef4252a55ac0ebd304229cf6a8b04f995b"
+    },
+    {
+      "model": "cycle-gravel-collected",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.14999999999999997,
+      "max_volume_error_m3": 5.551115123125783e-17,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "ea4c9895cdca9d7bf6b3a3bbdf8b4cbebca65989a1be297bfa414ab1bd49be94"
+    },
+    {
+      "model": "cycle-gravel-backfilled",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.78125,
+      "pile_model_volume_m3": 0.14999999999999997,
+      "max_volume_error_m3": 2.7755575615628914e-17,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "60d30f764babdb8306d1cb3be85e2b66f6b3236b96c59ff1304c809b81068d9d"
+    },
+    {
+      "model": "cycle-gravel-reentered",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.78125,
+      "pile_model_volume_m3": 0.14999999999999997,
+      "max_volume_error_m3": 2.7755575615628914e-17,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "60d30f764babdb8306d1cb3be85e2b66f6b3236b96c59ff1304c809b81068d9d"
+    },
+    {
+      "model": "cycle-stone-before",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.9999999999999999,
+      "pile_model_volume_m3": 0,
+      "max_volume_error_m3": 1.1102230246251565e-16,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "c599351bce97e00ad7812e46ccbd5f01bd5b6b1bb09db5b465f6b695d4bbf794"
+    },
+    {
+      "model": "cycle-stone-excavated",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.7647058812500002,
+      "max_volume_error_m3": 1.1029409607843377e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "f4e2d455e573002c42994ef0db677b9721c7027c956d585719d719ccac51263e"
+    },
+    {
+      "model": "cycle-stone-collected",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.49999999999999994,
+      "pile_model_volume_m3": 0.19117646875,
+      "max_volume_error_m3": 1.8382352862111873e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "1ff4c7eb977b036234da5729edb8fd03be389f513441b4a36729b5c2feea73ec"
+    },
+    {
+      "model": "cycle-stone-backfilled",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.8823529375,
+      "pile_model_volume_m3": 0.19117646875,
+      "max_volume_error_m3": 3.6764705724223745e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "ed0cf433bb92403e821c094504d5550bd3967c140807fa7ad6bd0a7ba3c1ee88"
+    },
+    {
+      "model": "cycle-stone-reentered",
+      "issues": [],
+      "source_plus_fill_model_volume_m3": 0.8823529375,
+      "pile_model_volume_m3": 0.19117646875,
+      "max_volume_error_m3": 3.6764705724223745e-09,
+      "duplicate_external_faces": 0,
+      "saved_geometry_sha256": "ed0cf433bb92403e821c094504d5550bd3967c140807fa7ad6bd0a7ba3c1ee88"
+    }
+  ]
+}

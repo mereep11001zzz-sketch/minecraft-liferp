@@ -1,0 +1,31 @@
+{
+  "commit": "e5b02f66564d203c82efb092b08c4498bf709be9",
+  "base_commit": "4fc663488ed408c5f566ad4baba47644d3d55a86",
+  "branch": "design/18-phases-terrain",
+  "verified_date_jst": "2026-12-10",
+  "new_01_01_local_files_matched_to_git_tree": 321,
+  "files": [
+    {
+      "path": "docs/experience-design/design-person/01-01/review.pdf",
+      "bytes": 1330374,
+      "sha256": "a3c2887e92745fef16ffddac9f7645221fb62916aba05809de752c3116ff8a50",
+      "byte_identical_to_local": true,
+      "git_blob_sha": "0f80ca0bbf803e323086c771c84a1c319f35749c",
+      "pages": 30
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/P01-01-R1-editable-source.zip",
+      "bytes": 1038947,
+      "sha256": "205e36c689fd5d6f8f7af26a5b20c19ae6f742cad090d4b160ab6937d8b841e2",
+      "byte_identical_to_local": true,
+      "git_blob_sha": "0259e372f7d42d011170290555d57be8795534d3",
+      "archive_files": 309
+    }
+  ],
+  "changed_paths_count": 324,
+  "changed_scope": "new 01-01 directory and three source/index entrances only",
+  "unexpected_paths": [],
+  "old_design_01_changed": false,
+  "all_sources_match": true,
+  "note": "PDF retrieved through git show at fixed commit to a separate path; exact byte match with the fully rendered and visually checked PDF."
+}

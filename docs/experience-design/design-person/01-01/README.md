@@ -9,7 +9,7 @@
 
 ## 比較PDFと現在の状態
 
-**[成人15案の比較PDF・30頁](review.pdf) — P01-01-R1、全頁の表示検版済み。** [表紙の一覧](review-overview.png) ／ [判定票](review-record.md) ／ [刊行・保存記録](publication-audit.md)。採用済みの人物やゲーム共通寸法を表すものではない。
+**[成人15案の比較PDF・30頁](review.pdf) — P01-01-R1、全頁の表示検版・GitHub保存・再取得照合済み。** [表紙の一覧](review-overview.png) ／ [判定票](review-record.md) ／ [刊行・保存記録](publication-audit.md)。採用済みの人物やゲーム共通寸法を表すものではない。
 
 | 最初に見る頁 | 判断すること |
 |---|---|

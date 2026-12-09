@@ -1,0 +1,376 @@
+{
+ "meta": {
+  "format_version": "4.10",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "D17・長材Aと欠損マークB",
+ "resolution": {
+  "width": 32,
+  "height": 32
+ },
+ "elements": [
+  {
+   "name": "A規格材",
+   "type": "cube",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    28.8,
+    0.4,
+    3.2
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      0.4
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      0.4
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.4
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.4
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      3.2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      3.2
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "c83acfd8-a67e-58ed-bf62-8de6fb290c49",
+   "box_uv": false
+  },
+  {
+   "name": "B規格材",
+   "type": "cube",
+   "from": [
+    0,
+    0,
+    5.76
+   ],
+   "to": [
+    28.8,
+    0.4,
+    8.96
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      0.4
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      0.4
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.4
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.4
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      3.2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      28.8,
+      3.2
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "7557779e-9bc1-5451-b78a-1ea8ac5dfd53",
+   "box_uv": false
+  },
+  {
+   "name": "B欠損帯",
+   "type": "cube",
+   "from": [
+    12.0,
+    0.4,
+    5.76
+   ],
+   "to": [
+    12.96,
+    0.416,
+    8.96
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      0.016
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      0.016
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.016
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.016
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      3.2
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.96,
+      3.2
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "510c1f72-e581-5c7a-a304-50eb7bc25354",
+   "box_uv": false
+  },
+  {
+   "name": "A鋸代幅",
+   "type": "cube",
+   "from": [
+    22.4,
+    0.4,
+    0
+   ],
+   "to": [
+    22.448,
+    0.416,
+    3.2
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.048,
+      0.016
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.048,
+      0.016
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.016
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      0.016
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.048,
+      3.2
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.048,
+      3.2
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "07505821-5720-5736-bc86-b19a5d47b7a6",
+   "box_uv": false
+  }
+ ],
+ "outliner": [
+  "c83acfd8-a67e-58ed-bf62-8de6fb290c49",
+  "7557779e-9bc1-5451-b78a-1ea8ac5dfd53",
+  "510c1f72-e581-5c7a-a304-50eb7bc25354",
+  "07505821-5720-5736-bc86-b19a5d47b7a6"
+ ],
+ "textures": [
+  {
+   "id": "0",
+   "uuid": "2c4667b0-45c0-53a3-a416-ed664b4ee7c3",
+   "name": "wood.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAACd0lEQVR4nHWWW67bMAxEWYLQ6rqgLqdrDALDMAThfoxzPGJafwSyQvExM6T86++f31W11oqItVZVzTkzU6+ZmZna0assqyoi5pzY66xOxedZa9UYY86pd1nIu17XWjopF209xpA9jwfIzJK17EhQprLzHQIrIb0271RPfiUE9K6SvUAScTSUVqtblmMM0L7B9AoEF+k4Ab6DX8+aNblqsxwH/cK5Frk/aIEqlbVSgSHC13meTgCLqrquyxMEpao6z9Pl5A8M3QEoGRCIL9MGIB6VuBJyGNxszrmpBaLw2ErWX1UFLOxQAVTjoRzTRqmDpn15dLi9+7xXyOyhi96BIjQKkuCDTMEEEc85KTFJs/l16BqTFE1P0NIsEGS9Xi/FhHo6pfHPvm/6IiJcXTdcDkV8DYzcx0MbZyRBla7mTabNO1hBMtICJReFx7sb2GBM0vdfAjd6wzq8yXeM8fQXnQzujhKsODH4dcToR9eFxyjKSZtrNOQ3PUjTi3BWWd+5XtfVxlGLhwvYi33Qfh88jgMwH4gavl6svzrbPm5jv3GfvwDhf13DYPHZ8CRYjw5lqfnzlIU2sCMpZj3DoFGtOuAjPqM37ZasNrNcVO2CRSrMO+9Ed+qNUs0FjwdzVbgK/6nLpqV6v9+tiRBMRBzHQRi8s6kjfr34l4O0tFVAcAcq9ksYZHwAO2EUjXCeCweP27TaG/gbH/8WaRqbcybyin2YaN1uRC5RFLLs28mnG2k930ywn19TxTvIBRqf68zz4Pi9iaO0sYWQmpbY99Zx6NN6/iZJkgjr/uu6cO2T1YnhSNNSi3Tn18BBA54d9PAXvhxhbwgF/gHvaCUr1oDkswAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "1",
+   "uuid": "25285eae-b869-59d7-a929-fb61d45265b3",
+   "name": "check.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADI0lEQVR4nF2WUa4cIQwEHWQhxHFyjxw2l0MjC6F81GwtefvFMmC7m27Dr79/fp9z9t4Rcc6Zc55zGO+9zzm994horVXVGON5nnMOg4iICBZk5vM8zvfeq+qcky6qqtYa0auKHGMMJpmPiDEGf3vvZN17Z+Zaa4zBrt47aVprjeTurCoqjesHGqKstQhK9Hs7i1trrbXeO2RkVZGQ2ariwzmH2kHKTgBJDj/ozczW2t4bZNLeCDTnZCnJDMEM5TAD0ezKzDFG7z0zQUMdd+LGiG33ofE3M4m1964ql4ED0kApOUijqkjfQERRwGQ11Ek3J8F+QhNdZFInAgrKzAQLxzDGIM2tWgIR8T/4H67nnIBDC9T06vvWJUFRtBKkLiLeA0Aw2HtDnaqF24hIV7PIiGut3jvVnXMAe2uRQECHqJsx4Tb8JVjSoA2JUj8SzZjElAUt+FygY4wGLi3DHpDG5XhUYLHQqC60Qu+dMxN6IwolUxdHHZ/+o+P0CqBvcykevSarKY+k0Z+3ZqiUv8iXcGstqrmlrC1eJ1GObdIEYwzEh9qYeRvkJ5kiZo3+d2VEJCwrJAgx35xTtdx1EZEOCiBS0qzi0wGrqjGiR7KCGQp0qR3brgDXmpZxVXHCnt/bx9W1DNoJYEAp31cNW2jA6FXtejYpKB3kDaXpCCEV9FEq4BNFyDsrX3Uhed2x1qIoOZ1zGlevevdhLogVKPJNO4aLSO6lqkaZhFkvS63k7URQXP31isL6oTMKVEts1jFsJqVtkdx+5erNWwZ31fJAywPr3cmpEdNqWHhHOLjh9Tf7bcV2JyTAqXivxefB8RX7pwna6r3yUqT2AIlyLA4qIIfPFp9St73ZkpnvQ+G2D8rhYG1QSlkbElRbsAzn66TneV5n8RnuBEuOOefbeK8cglMdHjuY4nq3fTuP4vFevW8YHwMCuvugB0YQ36JpA1A5MuCt5P0FrT9kdj8MMaMNNCIazyyKVeavhDPtxhbrJeGj2I0EhR9k2lpLCpRQPpMjM73NlYC2Z4Fu8FHs8b4ILEcreNXRvH7Ym2UKV5fYRG0eHMw/Yv52Vi0RWYcAAAAASUVORK5CYII="
+  }
+ ]
+}

@@ -84,6 +84,8 @@ def check(name, bark):
 
 
 if __name__=="__main__":
-    result={n:check(n,b) for n,b in [("coast127","coast"),("alder","alder"),("ridge-pine","pine"),("forest-pine","pine"),("shrub","alder")]}
+    plan=json.loads((HERE/"architecture.json").read_text())
+    result={n:check(n,spec["bark"]) for n,spec in plan.items() if n!="coordinates"}
+    result["forest-pine"]=check("forest-pine","pine")
     (HERE/"verification.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps({k:{n:v[n] for n in ("triangles_on_export","leaf_planes","retained_source_wood_triangles")} for k,v in result.items()}))

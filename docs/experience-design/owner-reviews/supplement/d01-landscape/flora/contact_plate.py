@@ -1,5 +1,6 @@
 """Show the J-root join from oblique sides, including the original local terrain."""
 import ctypes
+import hashlib
 import json
 import subprocess
 import tempfile
@@ -71,6 +72,11 @@ def main():
     text(board,(18,board.height-38),"幹の共有輪郭と土への入りを図で照合。斜面反対側の全周・靴底接地・実際の遮蔽は実機検証へ。",21,MUTED)
     board.save(HERE/"J-root-contact.jpg",quality=95,subsampling=0)
     (HERE/"J-contact-cameras.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
+    inputs=[SAVED["ridge-pine"],HERE/"ridge-pine.bbmodel"]
+    inputs += [HERE.parent/"terrain"/("futaiwa-"+v+".npz") for v in ("old","new")]
+    provenance={"inputs":{str(p.relative_to(DESIGN)):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs},
+                "outputs":{"J-root-contact.jpg":hashlib.sha256((HERE/"J-root-contact.jpg").read_bytes()).hexdigest()}}
+    (HERE/"J-contact-provenance.json").write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+"\n")
 
 
 if __name__=="__main__":

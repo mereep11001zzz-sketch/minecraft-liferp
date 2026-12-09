@@ -283,6 +283,260 @@
     "adoption": "review pending",
     "runtime_validation": "not run"
   },
+  "forest-pine-a": {
+    "source": "review-sources/tree-revision/T076-121.bbmodel",
+    "source_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "new_bbox_m": [
+      [
+        -3.5335178,
+        -0.22,
+        -3.365898775
+      ],
+      [
+        3.83328134375,
+        9.20518779375,
+        3.3909433375
+      ]
+    ],
+    "main_branch_attachments_m": [
+      [
+        0.08947368421052632,
+        1.8,
+        0.07052631578947369
+      ],
+      [
+        0.26052631578947366,
+        3.1,
+        0.02947368421052631
+      ],
+      [
+        0.255,
+        3.85,
+        -0.017500000000000005
+      ],
+      [
+        0.18500000000000003,
+        4.55,
+        -0.0758333333333333
+      ],
+      [
+        0.02285714285714295,
+        5.6,
+        -0.10428571428571431
+      ],
+      [
+        -0.08642857142857141,
+        6.05,
+        -0.07535714285714287
+      ],
+      [
+        -0.2800000000000001,
+        6.9,
+        6.938893903907228e-17
+      ]
+    ],
+    "branch_elevation_degrees": [
+      26.849037995108567,
+      7.072933557161726,
+      7.02944593433812,
+      4.0629797294954955,
+      10.47831823548625,
+      22.757348147332138,
+      24.675134456616938
+    ],
+    "mesh_elements": 4,
+    "wood_faces": 308,
+    "leaf_planes": 170,
+    "source_texture_sha256": [
+      "4d813a6ed64fbb090933a5c29fdd3cf0f3bdff4539af94a688f9957b48b7f207",
+      "b3768eeeddcaa2493bbf009a163003f0709ef5bd43acf76e85b87de5ac0159ce"
+    ],
+    "retained_J_root_faces": 0,
+    "leaf_uv_density_px_per_m": 16,
+    "minimum_new_twig_diameter_m": 0.0625,
+    "adoption": "review pending",
+    "runtime_validation": "not run"
+  },
+  "forest-pine-b": {
+    "source": "review-sources/tree-revision/T076-121.bbmodel",
+    "source_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "new_bbox_m": [
+      [
+        -3.04649709375,
+        -0.2,
+        -2.713299825
+      ],
+      [
+        2.95160988125,
+        7.514714725,
+        2.8928092
+      ]
+    ],
+    "main_branch_attachments_m": [
+      [
+        0.052258064516129035,
+        2.4,
+        -0.1993548387096774
+      ],
+      [
+        -0.02516129032258066,
+        3.2,
+        -0.3129032258064517
+      ],
+      [
+        -0.1785714285714285,
+        3.9,
+        -0.29214285714285715
+      ],
+      [
+        -0.3157142857142856,
+        4.5,
+        -0.26642857142857146
+      ],
+      [
+        -0.44353741496598637,
+        5.2,
+        -0.18142857142857144
+      ]
+    ],
+    "branch_elevation_degrees": [
+      8.888765424457775,
+      10.719365532298152,
+      24.445914268438926,
+      11.956778882459691,
+      18.098839381062408
+    ],
+    "mesh_elements": 4,
+    "wood_faces": 242,
+    "leaf_planes": 132,
+    "source_texture_sha256": [
+      "4d813a6ed64fbb090933a5c29fdd3cf0f3bdff4539af94a688f9957b48b7f207",
+      "b3768eeeddcaa2493bbf009a163003f0709ef5bd43acf76e85b87de5ac0159ce"
+    ],
+    "retained_J_root_faces": 0,
+    "leaf_uv_density_px_per_m": 16,
+    "minimum_new_twig_diameter_m": 0.0625,
+    "adoption": "review pending",
+    "runtime_validation": "not run"
+  },
+  "alder-bank": {
+    "source": "review-sources/tree-revision/T061-094.bbmodel",
+    "source_sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
+    "new_bbox_m": [
+      [
+        -3.79542655,
+        -0.21884389375,
+        -2.775944475
+      ],
+      [
+        2.29559471875,
+        6.7604771875,
+        3.175835975
+      ]
+    ],
+    "main_branch_attachments_m": [
+      [
+        -0.06712871287128713,
+        0.65,
+        0.04475247524752476
+      ],
+      [
+        -0.3568421052631579,
+        1.9,
+        0.21953947368421053
+      ],
+      [
+        -0.5147368421052632,
+        2.65,
+        0.27381578947368423
+      ],
+      [
+        -0.6522758620689655,
+        3.28,
+        0.2983448275862069
+      ],
+      [
+        -0.8806896551724139,
+        4.2,
+        0.21586206896551718
+      ],
+      [
+        -1.0358252427184467,
+        4.85,
+        0.18970873786407766
+      ]
+    ],
+    "branch_elevation_degrees": [
+      72.57073751705515,
+      30.884131503226303,
+      32.44124961350665,
+      28.363570792798566,
+      23.4559970163731,
+      24.34123968859141
+    ],
+    "mesh_elements": 4,
+    "wood_faces": 268,
+    "leaf_planes": 146,
+    "source_texture_sha256": [
+      "20d7b42c6dfa2fbf5cbe0bb8d7bbbf5ebf5adef7b817244e167254c7d76a4f62",
+      "1eebca37a1768c425c9f0f10dc8c1961830900849b17d91f6b0414b6a1d26b13"
+    ],
+    "retained_J_root_faces": 0,
+    "leaf_uv_density_px_per_m": 16,
+    "minimum_new_twig_diameter_m": 0.0625,
+    "adoption": "review pending",
+    "runtime_validation": "not run"
+  },
+  "shrub-edge": {
+    "source": "review-sources/tree-revision/T061-094.bbmodel",
+    "source_sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
+    "new_bbox_m": [
+      [
+        -1.966252525,
+        -0.11,
+        -1.45949558125
+      ],
+      [
+        1.599107925,
+        2.1762515875,
+        1.46294118125
+      ]
+    ],
+    "main_branch_attachments_m": [
+      [
+        -0.047173913043478274,
+        0.2,
+        0.026956521739130438
+      ],
+      [
+        -0.095,
+        0.42,
+        0.058333333333333334
+      ],
+      [
+        -0.16642857142857143,
+        0.62,
+        0.11071428571428571
+      ]
+    ],
+    "branch_elevation_degrees": [
+      47.46720426396124,
+      31.16004149958672,
+      46.63446837466341
+    ],
+    "mesh_elements": 3,
+    "wood_faces": 104,
+    "leaf_planes": 58,
+    "source_texture_sha256": [
+      "20d7b42c6dfa2fbf5cbe0bb8d7bbbf5ebf5adef7b817244e167254c7d76a4f62",
+      "1eebca37a1768c425c9f0f10dc8c1961830900849b17d91f6b0414b6a1d26b13"
+    ],
+    "retained_J_root_faces": 0,
+    "leaf_uv_density_px_per_m": 16,
+    "minimum_new_twig_diameter_m": 0.0625,
+    "adoption": "review pending",
+    "runtime_validation": "not run"
+  },
   "forest-pine": {
     "source": "review-sources/tree-revision/T076-121.bbmodel",
     "source_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",

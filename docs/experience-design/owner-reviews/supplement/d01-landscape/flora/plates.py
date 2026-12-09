@@ -188,7 +188,12 @@ def main():
         board.save(HERE/"species.jpg",quality=94,subsampling=0)
         records["species.jpg"]=[{"model":n,"camera":c.tolist(),"pixels_per_m":scale} for n,c in zip(["ridge-pine","alder","coast127","T043-010-crown-reference"],cams)]
     (HERE/"plate-cameras.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
-    print(json.dumps({k:hashlib.sha256((HERE/k).read_bytes()).hexdigest() for k in records},indent=2))
+    input_files=[HERE/(n+".bbmodel") for n in ("coast127","ridge-pine","alder","shrub")]
+    input_files+=list(SAVED.values())+[DESIGN/"owner-reviews/supplement/d01/T043-010-crown.bbmodel",TREES/"figure-source.zip"]
+    provenance={"inputs":{str(p.relative_to(DESIGN)):hashlib.sha256(p.read_bytes()).hexdigest() for p in input_files},
+                "outputs":{k:hashlib.sha256((HERE/k).read_bytes()).hexdigest() for k in records}}
+    (HERE/"plate-provenance.json").write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+"\n")
+    print(json.dumps(provenance["outputs"],indent=2))
 
 
 if __name__ == "__main__":

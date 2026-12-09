@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "owner-reviews/supplement/d01-landscape/flora/coast127.bbmodel": "e22c20661027e4364ebba43669265eefb7534af54f607ad1f4ba26820a99d28c",
+    "owner-reviews/supplement/d01-landscape/flora/ridge-pine.bbmodel": "8a36ff028f6c5ea685d866c0c2d992fe574272482117b98e2c2ef2396aa713f7",
+    "owner-reviews/supplement/d01-landscape/flora/alder.bbmodel": "e2b5db961a55d79d99c327b9bf8e56234c3662080cd110bbbefb1d5c59610932",
+    "owner-reviews/supplement/d01-landscape/flora/shrub.bbmodel": "c80ba6212a6fe69cf4bbfbe49e9996ac2d1f5c41f9a379cfa3b605203b437641",
+    "owner-reviews/supplement/d01-ridge-shore/coast127.bbmodel": "4420e3dd58f678db67580ef2783556eee3e69f05d43708c56f6b409d33840c66",
+    "review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "review-sources/tree-revision/T061-094.bbmodel": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
+    "owner-reviews/supplement/d01/T043-010-crown.bbmodel": "54b43f12cd92257281689f0cc6d8620d0db3e2ee28885835efb9954e5eb9f7e0",
+    "review-sources/tree-revision/figure-source.zip": "52d6ebdfea022665e1c56036c79665da9bb347738bd4a31464e3f2fce4368cef"
+  },
+  "outputs": {
+    "coast-form.jpg": "4e3461ebcb8034c62a41a9ddc74ebd9b96521f8243cf5048e1c7c9831124ae5e",
+    "coast-material.jpg": "4cef792d3658dcdf522650109f9fd297cd87231a2445f973358eea927a706003",
+    "pine-form.jpg": "924aa69b48b480dccd1d2da9dbda8acd64fc0d7e2b4fd437162b063089c0b375",
+    "alder-form.jpg": "31044d9eba58a5955c0f020cb45efcf9e77adf296f48181ceb9e223cd4aa01d7",
+    "ridge-pine-material.jpg": "10de063eac8cd572bfc70fc7342b128d3d2508acb43ca387a99850013f22c6b3",
+    "alder-material.jpg": "234ca6a3e022955ff3b58e2d7731f92596125ef414a908687b1821c6de1cf63a",
+    "coast127-alpha.jpg": "a41028a75417d59f0670940dbe1aef05656c1c2124ef4a1da87078a304476edf",
+    "ridge-pine-alpha.jpg": "ee4807d73692f87eff6d1b4c98b1900200c2621efc31b027ec51f4cf456d2a8f",
+    "alder-alpha.jpg": "19a21430d0ae11e5e3becfbda7a38a797fb4e589d211c330fc9c798db45216b7",
+    "shrub-structure.jpg": "8610362ab68ed3ca5b33db9bcbf1aaee38f21cd21277b6a83c63a86b7fd2b2d2",
+    "species.jpg": "d2552cf0c1783117fc533ab86d7f4031e61bc2091326ab1bab45f920cdc8e282"
+  }
+}

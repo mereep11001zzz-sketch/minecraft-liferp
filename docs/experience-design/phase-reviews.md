@@ -1,17 +1,15 @@
 # フェーズごとの詳細設計と比較PDF
 
-**D02の採用判断**　[今回の比較PDF・全45頁](phase-02-comparison.pdf)の表紙から、[双岩沢の入水と退路（2頁）](phase-02-comparison.pdf#page=2)、[降雨と止雨（7頁）](phase-02-comparison.pdf#page=7)、[雪・氷・除雪（14頁）](phase-02-comparison.pdf#page=14)、[砂浜（18頁）](phase-02-comparison.pdf#page=18)、[岩岸（22頁）](phase-02-comparison.pdf#page=22)、[滝から河口（30頁）](phase-02-comparison.pdf#page=30)を開ける。[岸・天候の判定票（43頁）](phase-02-comparison.pdf#page=43)と[河川・海岸の判定票（44頁）](phase-02-comparison.pdf#page=44)は、各項目を比較画像に結ぶ。
+**D02の今回の採用判断**　[比較PDF](phase-02-comparison.pdf) ／ [判定票](phase-02-review.md) ／ [等速の補足動画・14.25秒](phase-02-weather-water-studies.mp4)。[雪](phase-02-comparison.pdf#page=2) → [嵐](phase-02-comparison.pdf#page=5) → [地域気候](phase-02-comparison.pdf#page=8) → [木](phase-02-comparison.pdf#page=10) → [飛沫](phase-02-comparison.pdf#page=13) → [水たまり](phase-02-comparison.pdf#page=16)。各項目はすべて採用待ち。[旧45頁版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/01eb391a2c7e2da31c816490f2db61a7609372b1/docs/experience-design/phase-02-comparison.pdf)。
 
-[川・入水の等速20秒](phase-02-water-motion.mp4) ／ [天候の等速22秒](phase-02-weather-motion.mp4) ／ [海の等速24秒](phase-02-sea-motion.mp4)。新規案は採用待ち。[旧版／実機証拠（45頁）](phase-02-comparison.pdf#page=45)に原記録がある。[前の39頁版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/751d7afab9dc019c8a6872c2dcaf431d78cca18b/docs/experience-design/phase-02-comparison.pdf) ／ [同じ版の設計書](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/751d7afab9dc019c8a6872c2dcaf431d78cca18b/docs/experience-design/phase-02.md)
-
-D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（計177頁）。表のリンクから各組を開く。比較見本は新規案の採用判断用。実ゲーム画像の出所・過去に試した範囲・実機での合格条件は各組に記載した。
+D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（計190頁）。表のリンクから各組を開く。比較見本は新規案の採用判断用。実ゲーム画像の出所・過去に試した範囲・実機での合格条件は各組に記載した。
 
 [設計28フェーズ](design-roadmap.md) ／ [実装29フェーズと着手条件](implementation-roadmap.md) ／ [旧IDの対応](old-id-map.md) ／ [開始版 c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) ／ [D02拡張前のレビュー資料の固定版 cf69a65](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/cf69a65d7ecc7b411bbecf3c5b9ac9616399f1e5/docs/experience-design)
 
 | 設計フェーズ | 設計書と比較PDF | 判断できること・残る下書き | 収録初版 |
 |---|---|---|---|
 | D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [PDF・12頁](phase-01-comparison.pdf) | 既存の比較。草花C・根元Jは採用済み、岩場などは部位別に採用待ち。 | [c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) |
-| D02　水辺・天候 | [設計書](phase-02.md) ／ [PDF・45頁](phase-02-comparison.pdf) ／ 動画 [川・入水](phase-02-water-motion.mp4)・[天候](phase-02-weather-motion.mp4)・[海](phase-02-sea-motion.mp4) | 同じ双岩沢の足の接触と戻り口、雨・雪・除雪、風と庇。独立区画で滝・下流・河口の流れと植生、砂浜・岩岸の一波と干満を通常目線から選ぶ。新規案はすべて採用待ち。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
+| D02　水辺・天候 | [設計書](phase-02.md) ／ [比較PDF・58頁](phase-02-comparison.pdf) ／ [採用判定票](phase-02-review.md) ／ [等速の補足動画](phase-02-weather-water-studies.mp4) | 双岩沢の足場と天候、独立区画の景観。降り始めから融け始め、嵐と地域気候、樹冠の平面葉、3種類の飛沫、道に残る水たまりを同じ目線で選ぶ。新規案は採用待ち。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
 | D03　植物・生育 | [設計書](phase-03.md) ／ [PDF・6頁](phase-03-comparison.pdf) | 草花Cの母群と8株の原形、地下の発根・花から幼果・採取後の再訪。 | [3044818](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3044818d6938cd81dd0ace1f9dc013070bdd64c4) |
 | D04　動物・生態 | [設計書](phase-04.md) ／ [PDF・7頁](phase-04-comparison.pdf) | 獣の警戒、鳥・魚の行き先、訪花、親子、漁獲を個体の所在で比較。 | [543e322](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/543e3227bc5ad8ee2e8b31f573b7b3fa9544aec4) |
 | D05　地質資源・発見・採掘 | [設計書](phase-05.md) ／ [PDF・6頁](phase-05-comparison.pdf) | 露頭の手掛かり・採跡の断面・二人で最後の一片を採った時の残量。 | [ce7e060](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/ce7e0603cf518299f40cc3bc9e0dee0d86702761) |

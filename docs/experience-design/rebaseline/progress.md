@@ -1,5 +1,7 @@
 # 冊別の固定PDF・編集正本と次の判定
 
+> **旧構成30冊の保存記録。現行31フェーズの進行度・最新版PDFではない。** [現行フェーズ順](../phase-sequence.md) ／ [全フェーズの更新ルール](../phase-publication.md)。
+
 設計30冊、計210頁を検版・固定保存。全冊のPDFをGitHubの固定版から再取得し、目視したファイルのSHA-256と照合した。設計候補の採用はけーくんの判定票に記録する。
 
 [全体再編・比較群](plan/README.md) ／ [実装30件の条件](plan/implementation.md) ／ [基準版の部分採否](coverage/baseline.md) ／ [頁別の目視検版](proofreading.md) ／ [固定版とPDFハッシュ](versions.tsv)

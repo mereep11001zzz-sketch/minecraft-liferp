@@ -1,0 +1,71 @@
+--- nature.cpp
++++ nature.cpp
+@@ -131,6 +131,28 @@
+  for(int j=0;j<3;j++)box(-.76,.98,9.8+j*2.3,.15,.15,2.2,POST);
+  }
+ }
++void testLedge(){
++ if(view.rfind("route",0)!=0)return;
++ // Separate removable D01 geometry candidate in this independent inlet. No source land vertices change.
++ // Layered rock on the south side of the landing bay leaves the existing sandy exit open.
++ // Non-rectangular ledge profile in 1/16 m units. Upper course overhangs the exposed face.
++ vector<V> outline={{.56,0,-1.30},{1.18,0,-1.56},{2.44,0,-1.38},{3.10,0,-.82},
++  {3.18,0,-.25},{2.72,0,.14},{2.14,0,.31},{1.52,0,.19},{.99,0,.38},{.57,0,.08},{.39,0,-.62}};
++ auto ring=[&](double scale,double height){
++  vector<V> result; for(V v:outline){
++   double X=round((1.78+(v.x-1.78)*scale)*16)/16.;
++   double Z=round((-.59+(v.z+.59)*scale)*16)/16.;
++   double Y=round((height+(2.-X)*.05-.075*Z)*16)/16.;
++   result.push_back({X,Y,Z});} return result;};
++ vector<V> previous=ring(.86,-.50);
++ for(auto band:vector<pair<double,double>>{{.90,.36},{1.02,.50},{1.00,.69},{.81,.81}}){
++  auto next=ring(band.first,band.second);
++  for(int i=0;i<(int)next.size();i++){int j=(i+1)%next.size();quad(previous[i],previous[j],next[j],next[i],STONE);}
++  previous=next;
++ }
++ V centre{1.78,.84,-.59};
++ for(int i=0;i<(int)previous.size();i++)face(previous[i],previous[(i+1)%previous.size()],centre,LICHEN);
++}
+ double renderedBed(double x,double z){
+  double X=floor(x*2)/2., Z=floor(z*2)/2.;
+  if(land==Quay)return surface(X+.25,Z+.25);
+@@ -149,6 +171,11 @@
+  if(view=="water"){x=land==Quay?2.0:land==Flat?6.4:5.1;z=land==Quay?8.45:land==Flat?5.6:6.3;dy=0;target=land==Quay?V{-3.03,.91,4.35}:land==Flat?V{-2.5,1.,-2}:V{-3.5,.87,1.1};}
+  if(view=="enter"){x=.12;z=3.75;target={4.7,-.3,8.0};}
+  if(view=="ford"){x=2.70;z=5.3;target={5.86,-.04,9.3};}
++ // Same return route in the revised inlet. R0 retains the original water-eye position.
++ if(view=="route0"){x=5.10;z=6.30;dy=0;fov=77;target={-.74,.28,.5};}
++ if(view=="route1"){x=2.70;z=5.30;dy=0;fov=77;target={-.78,-.16,.95};}
++ if(view=="route2"){x=.12;z=3.75;dy=1.62;fov=77;target={-1.22,.05,.09};}
++ if(view=="route3"){x=-1.30;z=.30;dy=1.62;fov=76;target={.38,.00,.07};}
+  double ey=dy==0?w.level+.50:renderedBed(x,z)+dy;V eye{x,ey,z};V f=unit(target-eye),ri=unit(cross({0,1,0},f));return {eye,f,ri,cross(f,ri),fov};
+ }
+ int mod(int a,int m){return (a%m+m)%m;}
+@@ -170,6 +197,10 @@
+  if(m==MARKRED||m==MARKWHITE||m==REED||m==CATTAIL)val=1;
+  if(m==DIRT&&land==Flat)pal[m]={153,139,112};if(m==BEACHPEBBLE&&land==Quay)pal[m]={172,167,153};
+  V c=pal[m]*(.5+.50*val);
++ if(view.rfind("route",0)==0 && (m==SAND||m==BEACHPEBBLE) && n.y>.68){
++  double damp=cl((.17-p.y)/.17);
++  c=c*(1.-.17*damp);
++ }
+  if(w.heat&&m==GRASS)c=mix(c,V{164,150,87},.39*w.heat);
+  bool exposed=!(land==Inlet&&shelter(p.x,p.z)&&p.y<3.9);
+  if(m==TUFT||m==LEAF||m==REED)c=mix(c,{82,124,78},w.wet*.12);
+@@ -245,6 +276,10 @@
+    if(land==Junction&&mode.rfind("branch",0)==0){double edge=4.8+.42*max(p.z-7.,0.)+.34*sin(p.z*.85);turb=.07+.72*cl((p.x-edge+.54)/1.3);}
+    V hue=mix(mix({112,173,164},{48,110,128},cl(dep/2.7)),{143,129,90},turb);
+    double loss=cl(.18+.73*(1-exp(-dep*(.58+3.15*turb)))+.09*(1.-abs(d.y)),0,.96);
++   if(view.rfind("route",0)==0){
++    double shallow=cl((.72-dep)/.72);
++    loss*=1.-.42*shallow*cl(abs(d.y)*2.5);
++   }
+    color=mix(color,hue,loss);
+    int U=floor(p.x*16),T=floor(p.z*16);double tval=textures[10][int(w.time*4)%32][mod(T,16)*16+mod(U,16)]/128.;
+    color=color*(1+(tval-1)*.12);
+@@ -264,4 +299,4 @@
+  }
+  P.write((char*)rgb.data(),rgb.size());P.close(); ofstream G(dest+".z",ios::binary);G.write((char*)depth.data(),depth.size()*sizeof(float));G.close(); ofstream M(dest+".cam"); M<<setprecision(12);for(auto v:{cam.eye,cam.fwd,cam.right,cam.up})M<<v.x<<" "<<v.y<<" "<<v.z<<"\n";M<<cam.fov<<" "<<w.wind<<" "<<w.rain<<" "<<w.snow<<" "<<w.hail<<" "<<w.pellets<<" "<<w.level<<" "<<w.flash<<"\n";
+ }
+-int main(int argc,char**argv){if(argc<5)return 2;env=argv[1];mode=argv[2];view=argv[3];land=env=="marsh"?Marsh:env=="junction"?Junction:env=="flat"?Flat:env=="quay"?Quay:Inlet;setup();terrain();envObjects();tracers();build(0,tri.size());draw(argv[4]);}
++int main(int argc,char**argv){if(argc<5)return 2;env=argv[1];mode=argv[2];view=argv[3];land=env=="marsh"?Marsh:env=="junction"?Junction:env=="flat"?Flat:env=="quay"?Quay:Inlet;setup();terrain();envObjects();tracers();testLedge();build(0,tri.size());draw(argv[4]);}

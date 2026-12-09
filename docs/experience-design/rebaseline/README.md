@@ -1,5 +1,7 @@
 # LifeRP｜設計分冊とレビューの再開点
 
+> **この30冊は旧構成の比較資料です。** 最新の構成とPDF更新条件は [現行フェーズ順](../phase-sequence.md) ／ [全フェーズの更新ルール](../phase-publication.md)。旧冊の検版は、新構成での採用や実機合格を意味しない。
+
 **[全30冊の設計PDF・比較原本・次の判定を開く](progress.md)**
 
 対象は `design/18-phases-terrain`。出発時の先端は[指定版 5f0ae5c](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/5f0ae5c6333bb037b732c5a8e1639aa65bc10656)。[作業範囲](../phase-rebaseline-goal.md)と[着手時の照合表](../phase-rebaseline-audit.md)の後にこの索引を読む。けーくんが部位・場面ごとに採否を記録する設計レビュー用。

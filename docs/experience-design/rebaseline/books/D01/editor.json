@@ -1,0 +1,11 @@
+{
+  "editor": "5.2.4",
+  "model": "shelves",
+  "elements": 4,
+  "format": "free",
+  "textures": 17,
+  "animations": 0,
+  "source": "shelves.bbmodel",
+  "sha256": "e62efa948ba4d17fd8f5b2f3637d18a84ae7d32326f9ea47edad8a7b4d9acc15",
+  "declared_elements": 4
+}

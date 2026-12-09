@@ -1,0 +1,246 @@
+{
+  "scale": "1 m = 16 BB units",
+  "visual_layer": "shelves.bbmodel",
+  "checks": [
+    {
+      "name": "notch-1-bedrock",
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          76.4,
+          54.9
+        ],
+        [
+          93.1,
+          64.1
+        ]
+      ]
+    },
+    {
+      "name": "notch-1-soil",
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          81.26809818181819,
+          58.255745454545455
+        ],
+        [
+          87.79111818181818,
+          60.65142545454545
+        ]
+      ]
+    },
+    {
+      "name": "notch-2-bedrock",
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          77.7,
+          46.9
+        ],
+        [
+          93.4,
+          54.1
+        ]
+      ]
+    },
+    {
+      "name": "notch-2-soil",
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          86.857225,
+          49.1716
+        ],
+        [
+          91.821565,
+          51.51519999999999
+        ]
+      ]
+    }
+  ],
+  "camera": {
+    "eye": {
+      "camera": "futaiwa-matched",
+      "eye_m": [
+        37.79566,
+        74.29566,
+        74.9393
+      ],
+      "target_m": [
+        78,
+        77,
+        57
+      ],
+      "fov_deg": 70,
+      "width": 1056,
+      "height": 462,
+      "mode": "textured"
+    },
+    "clay": {
+      "camera": "futaiwa-outcrop",
+      "eye_m": [
+        61,
+        72.9,
+        78.6
+      ],
+      "target_m": [
+        82.5,
+        84.7,
+        55.5
+      ],
+      "fov_deg": 70,
+      "width": 1056,
+      "height": 462,
+      "mode": "clay"
+    },
+    "high": {
+      "camera": "futaiwa-overview",
+      "eye_m": [
+        42,
+        120,
+        125
+      ],
+      "target_m": [
+        66,
+        78,
+        61
+      ],
+      "fov_deg": 64,
+      "width": 1056,
+      "height": 462,
+      "mode": "textured"
+    }
+  },
+  "trees": [
+    [
+      "ridge-pine-mass",
+      null,
+      null,
+      0
+    ],
+    [
+      "young-pine-a-mass",
+      52,
+      58,
+      75
+    ],
+    [
+      "young-pine-b-mass",
+      48.5,
+      56.5,
+      161
+    ],
+    [
+      "young-pine-c-mass",
+      53.5,
+      55.5,
+      302
+    ],
+    [
+      "alder-bank-a-mass",
+      48,
+      82,
+      242
+    ],
+    [
+      "shrub-mass",
+      52,
+      77.5,
+      157
+    ],
+    [
+      "shrub-planes",
+      52.5,
+      73,
+      259
+    ],
+    [
+      "young-pine-b-mass",
+      69.5,
+      60.5,
+      23
+    ],
+    [
+      "shrub-mass",
+      73.5,
+      62.5,
+      90
+    ],
+    [
+      "alder-bank-c-mass",
+      43.5,
+      48.5,
+      204
+    ],
+    [
+      "young-pine-a-mass",
+      46.5,
+      52.5,
+      130
+    ],
+    [
+      "young-pine-c-mass",
+      96.5,
+      55.5,
+      30
+    ]
+  ],
+  "section_x90_z50_5_m": {
+    "A": [
+      [
+        "A-main-02--higher-east-slab",
+        78.3,
+        93.02867
+      ],
+      [
+        "A-pocket-02--soil-behind-upper-lip",
+        90.5,
+        93.2728
+      ]
+    ],
+    "B": [
+      [
+        "B-main-02--upper-jointed-table",
+        75.6625,
+        93.38379
+      ],
+      [
+        "B-pocket-02--joint-to-soil-hard-edge",
+        92.4,
+        93.6187
+      ]
+    ],
+    "new": [
+      [
+        "notch-2-bedrock",
+        75.662,
+        87.89292
+      ],
+      [
+        "notch-2-soil",
+        87.89292,
+        88.25292
+      ]
+    ]
+  },
+  "base_sha256": {
+    "a": "17bf57ae4d08e0b85953331676d1f18701c325e682cce83bda40c167b7798972",
+    "b": "5673e8aa9e26d73bf74f84cdf026fef9520433a6b2f6fa40d759db1a9878fdf0"
+  },
+  "in_game": false,
+  "blockbench_ui": false,
+  "adoption": "pending"
+}

@@ -1,0 +1,2068 @@
+{
+  "revision": "P01-VISUAL-R3-materials-20261210",
+  "source_commit": "d31a3e1",
+  "status": "comparison candidate; director adoption pending; no runtime performance claim",
+  "texel_size_m": 0.0625,
+  "records": {
+    "rock_shelf_top": {
+      "path": "native64/rock_shelf_top.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "colour_count": 4,
+      "palette_hex": [
+        "#686868",
+        "#747474",
+        "#7f7f7f",
+        "#8f8f8f"
+      ],
+      "periodic_component_count": 78,
+      "isolated_one_texel_components": 0,
+      "min_component_area_texels": 2,
+      "shade_components": [
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 93
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 37
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2184
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 72
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 15
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 31
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 83
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 15
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 134
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 16
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 33
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 11
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 79
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 30
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 42
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 89
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 18
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 42
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 26
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 27
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 18
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 20
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 21
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 49
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 51
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 20
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 16
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 40
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 56
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 22
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 13
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 19
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 21
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 102
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 42
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 22
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 51
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 116
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 7
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 6
+        }
+      ],
+      "sha256": "5445c9f08d31a2f4c9c6b24d4a93ff27f6b0ae82475a3ee4274e438d7a2481f5",
+      "recipe": "tools/build_materials.py::rock_field(rock_shelf_top)",
+      "native16_crop": "native16/rock_shelf_top.png; 1 x 1 m crop of native64, not a repeating texture",
+      "repeat256": {
+        "path": "repeat256/rock_shelf_top.png",
+        "extent_m": [
+          16,
+          16
+        ],
+        "pixels_per_m": 16
+      },
+      "scope": "local rock shelf top/face, no blanket terrain substitution"
+    },
+    "rock_shelf_face": {
+      "path": "native64/rock_shelf_face.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "colour_count": 4,
+      "palette_hex": [
+        "#686868",
+        "#747474",
+        "#7f7f7f",
+        "#8f8f8f"
+      ],
+      "periodic_component_count": 72,
+      "isolated_one_texel_components": 0,
+      "min_component_area_texels": 2,
+      "shade_components": [
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 42
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 1788
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 55
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 15
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 40
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 48
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 25
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 58
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 32
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 205
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 53
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 40
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 51
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 36
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 31
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 293
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 40
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 13
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 33
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 98
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 25
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 16
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 18
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 36
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 28
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 23
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 34
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 28
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 66
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 13
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 94
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 107
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 43
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 50
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 31
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 63
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 13
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 27
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 22
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 87
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 35
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 19
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 23
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 21
+        },
+        {
+          "rgb": [
+            127,
+            127,
+            127
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "area_texels": 17
+        },
+        {
+          "rgb": [
+            143,
+            143,
+            143
+          ],
+          "area_texels": 27
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            104,
+            104,
+            104
+          ],
+          "area_texels": 4
+        }
+      ],
+      "sha256": "be9ff900797b691658298f00ec6a5442243f58b399775a9088dab265e3b6c971",
+      "recipe": "tools/build_materials.py::rock_field(rock_shelf_face)",
+      "native16_crop": "native16/rock_shelf_face.png; 1 x 1 m crop of native64, not a repeating texture",
+      "repeat256": {
+        "path": "repeat256/rock_shelf_face.png",
+        "extent_m": [
+          16,
+          16
+        ],
+        "pixels_per_m": 16
+      },
+      "scope": "local rock shelf top/face, no blanket terrain substitution"
+    },
+    "soil_mantle": {
+      "path": "native64/soil_mantle.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "colour_count": 4,
+      "palette_hex": [
+        "#6f543f",
+        "#7e6047",
+        "#8c6b4f",
+        "#9b785a"
+      ],
+      "darkest_tone_fraction": 0.007812,
+      "periodic_component_count": 77,
+      "isolated_one_texel_components": 0,
+      "min_component_area_texels": 2,
+      "shade_components": [
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 39
+        },
+        {
+          "rgb": [
+            126,
+            96,
+            71
+          ],
+          "area_texels": 2624
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 44
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 16
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 22
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 99
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 14
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 3
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 24
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 11
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 21
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 20
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 34
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 108
+        },
+        {
+          "rgb": [
+            126,
+            96,
+            71
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 28
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 11
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 11
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 36
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 26
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 26
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 14
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 48
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 26
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 22
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 21
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 20
+        },
+        {
+          "rgb": [
+            111,
+            84,
+            63
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 50
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 33
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 76
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 9
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 4
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            126,
+            96,
+            71
+          ],
+          "area_texels": 24
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 25
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 56
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 104
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 8
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 5
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 20
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            126,
+            96,
+            71
+          ],
+          "area_texels": 27
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 16
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 12
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 10
+        },
+        {
+          "rgb": [
+            140,
+            107,
+            79
+          ],
+          "area_texels": 2
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 6
+        },
+        {
+          "rgb": [
+            155,
+            120,
+            90
+          ],
+          "area_texels": 6
+        }
+      ],
+      "sha256": "9f04881cdab236b3e92ca45bb72c5ee6987a3760a566c03d04f0851cb9a21609",
+      "recipe": "tools/build_materials.py::soil_field()",
+      "native16_crop": "native16/soil_mantle.png; 1 x 1 m crop, not a repeating texture",
+      "repeat256": {
+        "path": "repeat256/soil_mantle.png",
+        "extent_m": [
+          16,
+          16
+        ],
+        "pixels_per_m": 16
+      },
+      "scope": "stage 3 east-slope coarse_dirt only; all source materials remain unchanged"
+    },
+    "grass_soil_clusters": {
+      "path": "masks64/grass_soil_clusters.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "values": [
+        0,
+        255
+      ],
+      "value_255": "grass_block_top",
+      "value_0": "dirt",
+      "axis": "grass on left; soil on right",
+      "white_fraction": 0.508301,
+      "sha256": "bca03a88190e0f9822ba8b443abfbb583e920e6af134345341db388aee50b754",
+      "recipe": "tools/build_materials.py::MASK_RECIPES[grass_soil_clusters]",
+      "scope": "finite boundary example; no tiling; terrain registration required; no support/route change"
+    },
+    "rock_soil_pockets": {
+      "path": "masks64/rock_soil_pockets.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "values": [
+        0,
+        255
+      ],
+      "value_255": "dirt",
+      "value_0": "rock_shelf_top",
+      "axis": "exposed rock on left; deposited soil on right",
+      "white_fraction": 0.464844,
+      "sha256": "c3c560261167017b85d2050914dd5ef68db1b332de53e5641226995ac6be2366",
+      "recipe": "tools/build_materials.py::MASK_RECIPES[rock_soil_pockets]",
+      "scope": "finite boundary example; no tiling; terrain registration required; no support/route change"
+    },
+    "path_grass_return": {
+      "path": "masks64/path_grass_return.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "extent_m": [
+        4,
+        4
+      ],
+      "pixels_per_m": 16,
+      "values": [
+        0,
+        255
+      ],
+      "value_255": "grass_block_top",
+      "value_0": "dirt_path_top",
+      "axis": "verge on left; tread centre toward right",
+      "white_fraction": 0.43457,
+      "sha256": "35185d22c4a06c6b12472a44b2ca42b65e5fdf10008a2da8b671ae4ef755b0a4",
+      "recipe": "tools/build_materials.py::MASK_RECIPES[path_grass_return]",
+      "scope": "finite boundary example; no tiling; terrain registration required; no support/route change"
+    }
+  },
+  "unchanged_source_materials": {
+    "stone": {
+      "path": "../../materials/native16/stone.png",
+      "sha256": "cd123433e95d12399c4d93bb07d6ddf67e9c4d2d05e696625b477aaec3c1b2d3"
+    },
+    "dirt": {
+      "path": "../../materials/native16/dirt.png",
+      "sha256": "d5cef04cb6b6e321d94d67e7255110845eb78731eaa39e26be236cb13d750e29"
+    },
+    "grass_block_top": {
+      "path": "../../materials/native16/grass_block_top.png",
+      "sha256": "474247057f7b93b36c1f7d1d4b2e63f2362d2f2180d0cad4c2d30bcfe257d29b"
+    },
+    "dirt_path_top": {
+      "path": "../../materials/native16/dirt_path_top.png",
+      "sha256": "0be0d864639cbf9c1a7de53db175d53175aadb2ade6d027f342e07953fee5d93"
+    },
+    "sand": {
+      "path": "../../materials/native16/sand.png",
+      "sha256": "76c312405cdbefb21fd7e277aa8dfad9f9f1460c23ec72254715565c64db932b"
+    },
+    "gravel": {
+      "path": "../../materials/native16/gravel.png",
+      "sha256": "8f094218dde20f9652acddb69e33363045f83472bce2d141f53d76684fa7e005"
+    },
+    "mud": {
+      "path": "../../materials/native16/mud.png",
+      "sha256": "27a16e001ff06063c57b78a7b8f96d89743c583c55fb2c98838bc112c00a6305"
+    },
+    "clay": {
+      "path": "../../materials/native16/clay.png",
+      "sha256": "5f965ce0bbf350d8c3faa133ef6bc42fe72fe512eb6a9c385296364e038992fe"
+    },
+    "basalt_side": {
+      "path": "../../materials/native16/basalt_side.png",
+      "sha256": "5552f309614773250988c0bd8c045e42a5b55071627e771d8dc7f35602df2f12"
+    },
+    "basalt_top": {
+      "path": "../../materials/native16/basalt_top.png",
+      "sha256": "4a519977f68384b3ed47e4c21f322799595427b3189c9cbcce87a235e659dbd3"
+    },
+    "tuff": {
+      "path": "../../materials/native16/tuff.png",
+      "sha256": "bbcf09256e47688652d606be064bfa9a66247a7bc91710ccdfa7168077cff005"
+    },
+    "andesite": {
+      "path": "../../materials/native16/andesite.png",
+      "sha256": "7efe4f39f86ab27962375b0c1f6b01b83d02b698c58007469d05fef61604bfbf"
+    },
+    "podzol_top": {
+      "path": "../../materials/native16/podzol_top.png",
+      "sha256": "dd72b77174a0f365389f1a21b28d8184fe2411f926dc02ddc28c2cd10969cb8b"
+    },
+    "coarse_dirt": {
+      "path": "../../materials/native16/coarse_dirt.png",
+      "sha256": "cb437803a5990523038c1652afbac8cec45fcc129363dc710e2efe8e96cb7afe"
+    }
+  },
+  "new_asset_count": 6,
+  "new_rock_texture_count": 2,
+  "new_soil_texture_count": 1,
+  "binary_boundary_mask_count": 3,
+  "inspection_displays": "integer nearest-neighbour enlargements; source images remain native resolution",
+  "filter": "nearest",
+  "new_pixels": "integer polygons; fixed seed for whole-cluster placement only; no per-pixel noise",
+  "guidance": "../material-design.md"
+}

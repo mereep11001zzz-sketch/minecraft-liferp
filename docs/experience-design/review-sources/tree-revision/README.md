@@ -47,3 +47,5 @@ c++ -std=c++17 -O3 -shared -fPIC raster.cpp -o raster.so
 python plates.py
 python a_reference.py
 ```
+
+[担当設計](../../phase-01.md#d01-extra) ／ [D01担当冊・36頁](../../owner-reviews/d01.pdf#page=36) ／ [追加判定票](../../owner-reviews/d01.md#additional) ／ [同条件の追加撮影原本](../../owner-reviews/supplement/d01/README.md)

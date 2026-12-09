@@ -1,0 +1,66 @@
+{
+  "slope": {
+    "model_sha256": {
+      "before": "4db28437ba2a6bf0647b7bf300dceba2b160aa4b683bc5510e250ad70d1b3d4c",
+      "after": "97c3e4a7ad53de0a5f96a72cca543f5fed70d2dafadeaf6d35e29c6df00c3bd7"
+    },
+    "path_first_eye_xyz_m": [
+      42.28411063979868,
+      76.27625,
+      52.63906723224157
+    ],
+    "path_last_eye_xyz_m": [
+      41.515889360201314,
+      76.27625,
+      53.56093276775843
+    ],
+    "path_length_m": 1.2,
+    "frames": 45,
+    "fps": 15,
+    "frame_pixels": [
+      496,
+      310
+    ],
+    "roi_xyxy_pixels": [
+      80,
+      160,
+      416,
+      276
+    ],
+    "uncovered_roi_pixels_all_frames": 0,
+    "max_inverse_depth_delta_all_pixels": 0,
+    "matched_native_triangles": 312
+  },
+  "bank": {
+    "model_sha256": {
+      "before": "38b142397e51acbebb599bd6530b7f82f18e655411014a9e37aebdfa2e092751",
+      "after": "b82259ec6a76ca6d6f201ca74a170bd515bd55c6fccc9dfbb8eb40a401417721"
+    },
+    "path_first_eye_xyz_m": [
+      62.52608744520279,
+      67.1825,
+      83.71150043327589
+    ],
+    "path_last_eye_xyz_m": [
+      61.47391255479721,
+      67.1825,
+      84.28849956672411
+    ],
+    "path_length_m": 1.2,
+    "frames": 45,
+    "fps": 15,
+    "frame_pixels": [
+      496,
+      310
+    ],
+    "roi_xyxy_pixels": [
+      80,
+      160,
+      416,
+      276
+    ],
+    "uncovered_roi_pixels_all_frames": 0,
+    "max_inverse_depth_delta_all_pixels": 0,
+    "matched_native_triangles": 294
+  }
+}

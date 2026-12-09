@@ -1,0 +1,50 @@
+{
+  "T076-121": {
+    "0": {
+      "leaf_pixels_visible": 32710,
+      "wood_pixels_visible": 4151,
+      "pixels_per_m": 27.157
+    },
+    "65": {
+      "leaf_pixels_visible": 55482,
+      "wood_pixels_visible": 5286,
+      "pixels_per_m": 27.157
+    }
+  },
+  "T061-094": {
+    "0": {
+      "leaf_pixels_visible": 19820,
+      "wood_pixels_visible": 4629,
+      "pixels_per_m": 23.85
+    },
+    "65": {
+      "leaf_pixels_visible": 30759,
+      "wood_pixels_visible": 5838,
+      "pixels_per_m": 23.85
+    }
+  },
+  "T043-010": {
+    "0": {
+      "leaf_pixels_visible": 18150,
+      "wood_pixels_visible": 1698,
+      "pixels_per_m": 34.466
+    },
+    "65": {
+      "leaf_pixels_visible": 20305,
+      "wood_pixels_visible": 1219,
+      "pixels_per_m": 34.466
+    }
+  },
+  "R049-038": {
+    "0": {
+      "leaf_pixels_visible": 20566,
+      "wood_pixels_visible": 2052,
+      "pixels_per_m": 142.145
+    },
+    "65": {
+      "leaf_pixels_visible": 41752,
+      "wood_pixels_visible": 2078,
+      "pixels_per_m": 142.145
+    }
+  }
+}

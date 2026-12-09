@@ -1,0 +1,204 @@
+{
+  "model_id": "T043-010",
+  "parent_sha256": "d1e7aac85885d52085ae7bc51a37afb8a4d40a2552ceabd92e5317f89ea5d63b",
+  "candidate_sha256": "54b43f12cd92257281689f0cc6d8620d0db3e2ee28885835efb9954e5eb9f7e0",
+  "authoring_editor": "Blockbench 5.2.4 Web / Free Model",
+  "native_edit": "局所的な葉の間引き（候補）",
+  "deleted_leaf_faces": 129,
+  "changed_clusters": 22,
+  "removed_per_mesh": {
+    "leaf-planes-040": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "a"
+    ],
+    "leaf-planes-057": [
+      "1",
+      "3",
+      "4",
+      "6"
+    ],
+    "leaf-planes-059": [
+      "0",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "leaf-planes-060": [
+      "0",
+      "4",
+      "6",
+      "7",
+      "9",
+      "b"
+    ],
+    "leaf-planes-061": [
+      "1",
+      "5",
+      "7"
+    ],
+    "leaf-planes-064": [
+      "2",
+      "3",
+      "5"
+    ],
+    "leaf-planes-065": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "8",
+      "a"
+    ],
+    "leaf-planes-066": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "6"
+    ],
+    "leaf-planes-068": [
+      "0",
+      "1",
+      "3",
+      "5",
+      "6"
+    ],
+    "leaf-planes-069": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "leaf-planes-071": [
+      "0",
+      "1",
+      "3",
+      "5"
+    ],
+    "leaf-planes-074": [
+      "0",
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "leaf-planes-075": [
+      "0",
+      "1",
+      "2",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "b"
+    ],
+    "leaf-planes-076": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "leaf-planes-079": [
+      "0",
+      "1",
+      "2",
+      "4",
+      "6",
+      "7"
+    ],
+    "leaf-planes-082": [
+      "0",
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "leaf-planes-083": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "leaf-planes-084": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "leaf-planes-086": [
+      "0",
+      "2",
+      "3",
+      "5"
+    ],
+    "leaf-planes-087": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "leaf-planes-088": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "leaf-planes-089": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+    ]
+  },
+  "views": {
+    "65": {
+      "pixels_per_m": 72.3584,
+      "leaf_to_background_pixels": 1793,
+      "largest_connected_opening_pixels": 920,
+      "leaf_pixels_before_after": [
+        89089,
+        84827
+      ]
+    },
+    "0": {
+      "pixels_per_m": 39.2907,
+      "leaf_to_background_pixels": 1172,
+      "largest_connected_opening_pixels": 320,
+      "leaf_pixels_before_after": [
+        23585,
+        21966
+      ]
+    }
+  }
+}

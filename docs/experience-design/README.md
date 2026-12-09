@@ -1,5 +1,7 @@
 # LifeRP 単体版の体験と設計
 
+> **2026-12-10 設計01：P01-R2・64頁比較資料を検版中。** [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
+
 [全フェーズ再編・設計分冊の進捗と再開点](rebaseline/README.md)
 
 [設計フェーズ表](design-roadmap.md) ／ [実装フェーズ表](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)

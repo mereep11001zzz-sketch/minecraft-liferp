@@ -23,6 +23,86 @@ site_details=json.loads((OUT/'site-detail-manifest.json').read_text())
 uv_report_path=OUT/'uv-continuity-check.json'
 uv_report=json.loads(uv_report_path.read_text())
 uv_render=json.loads((OUT/'uv-render-manifest.json').read_text())
+render_manifest=json.loads((OUT/'render-manifest.json').read_text())
+render_images={item['image']:item for item in render_manifest['images']}
+image_evidence={}
+_sha_cache={}
+def sha256_file(path):
+ path=Path(path).resolve()
+ if path not in _sha_cache:
+  _sha_cache[path]=hashlib.sha256(path.read_bytes()).hexdigest()
+ return _sha_cache[path]
+
+def figure_role(name):
+ """Use saved filenames to declare publication roles, never to infer validation."""
+ if (name.startswith('uv-') and '-before.' in name) or '-current-' in name or '-history47-' in name or name.endswith('-old.jpg') or name=='publication-backgrounds.png':
+  return 'history','比較履歴'
+ if (name.startswith('uv-') and '-after.' in name) or '-new-' in name or name.endswith('-new.jpg') or name.startswith('fps-'):
+  return 'r2-candidate','現行候補 R2'
+ if name.startswith('uv-') and name.endswith('-section.png'):
+  return 'unchanged-section','保存断面 R1 / R2'
+ if name.startswith('site-section-') or name=='terrain-sections.png':
+  return 'inherited-geometry','保存R1形状記録 / R2同形'
+ if name.startswith('boundary-') or name=='contact-sections.png':
+  return 'inherited-specimen','保存境界試験片（R1から継承）'
+ if name.startswith('cycle-') or name.startswith('material-section-'):
+  return 'preserved-material','保存素材見本'
+ return 'supporting-figure',''
+
+def check_image_evidence(path):
+ """Read-only checks: candidate R2 files, sidecars, manifests, and source hashes.
+
+ Historical sidecars include obsolete cache labels. They remain history; only
+ current candidates are required to resolve every saved source file here.
+ """
+ if path in image_evidence:return image_evidence[path]
+ file=OUT/path
+ role,label=figure_role(file.name) if path.startswith('figures/') else ('reference','出典画像')
+ record={'image':path,'publication_role':role,'label':label,'image_sha256':sha256_file(file)}
+ sidecar=file.with_suffix('.json')
+ data=json.loads(sidecar.read_text()) if sidecar.is_file() else None
+ if isinstance(data,dict) and data.get('image_sha256'):
+  if data['image_sha256']!=record['image_sha256']:
+   raise ValueError('Image differs from saved sidecar: '+path)
+  record['sidecar']=str(sidecar.relative_to(OUT))
+  record['sidecar_sha256']=sha256_file(sidecar)
+ if role=='r2-candidate':
+  if not isinstance(data,dict) or data.get('source_revision')!='r2':
+   raise ValueError('Current candidate lacks an R2 sidecar: '+path)
+  if data.get('Minecraft') is not False or data.get('Blockbench_UI_checked') is not False:
+   raise ValueError('Candidate must retain unverified Minecraft/Blockbench status: '+path)
+  expected_manifest='uv-render-manifest.json' if file.name.startswith('uv-') else 'render-manifest.json'
+  entries=uv_render['images'] if expected_manifest.startswith('uv-') else render_images
+  entry=entries.get(file.name)
+  if not isinstance(entry,dict):
+   raise ValueError('Candidate absent from saved manifest: '+path)
+  for key in ('image_sha256','source_revision','geometry_and_uv_buffer_sha256','source_files'):
+   if entry.get(key)!=data.get(key):
+    raise ValueError('Candidate manifest/sidecar mismatch ('+key+'): '+path)
+  sources=data.get('source_files',{})
+  r2_sources=[name for name in sources if name.startswith(PRE+'models/') and name.endswith('-r2.bbmodel')]
+  if len(r2_sources)!=1:
+   raise ValueError('Candidate needs exactly one saved R2 terrain source: '+path)
+  for name,digest in sources.items():
+   source=(REPO/name).resolve()
+   if not source.is_relative_to(REPO) or not source.is_file():
+    raise FileNotFoundError('Candidate source is missing: '+name)
+   if sha256_file(source)!=digest:
+    raise ValueError('Candidate source hash mismatch: '+name)
+  record.update({'source_revision':'r2','manifest':expected_manifest,
+                 'source_files':sources,'source_hashes_match':True,
+                 'Minecraft':False,'Blockbench_UI_checked':False})
+ elif role=='unchanged-section':
+  entry=uv_render.get('sections',{}).get(data.get('site')) if isinstance(data,dict) else None
+  if not isinstance(entry,dict) or entry.get('image_sha256')!=record['image_sha256']:
+   raise ValueError('Saved section differs from UV manifest: '+path)
+  for name,digest in data.get('source_files',{}).items():
+   if sha256_file(REPO/name)!=digest:raise ValueError('Section source hash mismatch: '+name)
+  record.update({'manifest':'uv-render-manifest.json','source_files':data['source_files'],
+                 'source_hashes_match':True,'runtime_collision_or_walk_test':False})
+ image_evidence[path]=record
+ return record
+
 for site_id in ('futaiwa','estuary','coast','volcano'):
  for suffix in ('overview-before.jpg','overview-after.jpg','foot-before.jpg','foot-after.jpg','section.png'):
   required=OUT/'figures'/f'uv-{site_id}-{suffix}'
@@ -38,6 +118,9 @@ def ref(i):
  r=refs[i-1];return '<a href="'+r['url']+'">'+esc(r['id']+' '+r['author']+'｜'+r['title'])+'</a>'
 def img(path,caption='',height=255,cls=''):
  if not (OUT/path).is_file():raise FileNotFoundError('Review image is missing: '+path)
+ evidence=check_image_evidence(path)
+ if evidence['label'] and evidence['publication_role']!='reference':
+  caption='<b>'+esc(evidence['label'])+'</b>｜'+caption
  return f'<figure class="{cls}"><img src="{path}" style="height:{height}px"><figcaption>{caption}</figcaption></figure>'
 def fig(n,caption='',height=255):return img('figures/'+n,caption,height)
 def photos(n,caption='',height=255):return img('references/'+n,caption,height)
@@ -48,6 +131,9 @@ def note(s,kind='note'):return '<div class="'+kind+'">'+s+'</div>'
 def p(s):return '<p>'+s+'</p>'
 def add(title,body,key,judgment='',sources=''):
  n=len(pages)+1;pages.append({'page':n,'key':key,'title':title,'judgment':judgment,'sources':sources,'body':body})
+def page_refs(*groups):
+ """Resolve explicit page keys after all pages exist; historical citations stay literal."""
+ return '{{pages:'+'|'.join(groups)+'}}'
 def pair(view,mode,title='双岩沢',height=300):
  return grid([fig(f'futaiwa-{view}-current-{mode}.jpg','旧比較候補：保存Bの地表＋再編版の局所岩棚',height),fig(f'futaiwa-{view}-new-{mode}.jpg','P01-R2候補：保存した編集原本から描画',height)])
 def site(site,title):
@@ -61,12 +147,12 @@ add('地形・地表・歩行',
 
 add('見る順序と、今回変えたもの',
  table(['見る範囲','確認する図','採否の問い'],[
- ['p.3–9｜根拠と既決値','原本照合、作品・実写真、原寸材','参照から自作のどの形・材へ反映したか。'],
- ['p.10–20｜双岩沢','全景→通常目線→足元→断面','局所棚だけでなく背景まで形が成立しているか。'],
- ['p.21–30｜別立地','全景・目線/足元・断面と固定カメラ','河口・砂浜/岩礁・火山の地盤を同条件で比べる。'],
- ['p.31｜UV修正の前後','同じ火山の全景と足元','材の継ぎ目と、形状そのものの品質残を区別できるか。'],
- ['p.32–39｜素材と変更','4材×5状態、断面、同revision、再入場','拾わない分が残り、回収と戻しを二重計上していないか。'],
- ['p.40–49｜受入と出版','足元・FPS・全フェーズ影響・採否票','設計確認と実機検証、更新済と更新待ちを分けているか。']])+ 
+ [page_refs('legacy..native-materials')+'｜根拠と既決値','原本照合、作品・実写真、原寸材','参照から自作のどの形・材へ反映したか。'],
+ [page_refs('overview-clay..boundary')+'｜双岩沢','全景→通常目線→足元→断面','局所棚だけでなく背景まで形が成立しているか。'],
+ [page_refs('estuary..volcano-section-camera')+'｜別立地','全景・目線/足元・断面と固定カメラ','河口・砂浜/岩礁・火山の地盤を同条件で比べる。'],
+ [page_refs('uv-futaiwa-overview..uv-volcano-section')+'｜4立地のUV修正前後','4立地の全景・足元・断面','材の継ぎ目と、形状そのものの品質残を区別できるか。'],
+ [page_refs('ledger..reentry')+'｜素材と変更','4材×5状態、断面、同revision、再入場','拾わない分が残り、回収と戻しを二重計上していないか。'],
+ [page_refs('acceptance..decisions')+'｜受入と出版','足元・FPS・全フェーズ影響・採否票','設計確認と実機検証、更新済と更新待ちを分けているか。']])+ 
  grid([fig('futaiwa-overview-current-clay.jpg','比較元：B地表＋局所棚',205),fig('futaiwa-overview-new-clay.jpg','新候補：自由域を全景で再構成',205)])+
  note('旧49頁・47頁は不採用の履歴。本冊の64頁とは別版。広い滑面・反復する段・背景の造形には品質判定が残る。資料の刊行やUV修正を、全景の合格・採用確定に置き換えない。','warn'),
  'reading-map','01-G01〜G12 / D01-MT01〜MT09')
@@ -83,9 +169,9 @@ add('旧決定を原本から固定する',
 add('公式Style Guideを、検査項目へ落とす',
  grid([photos('guide-uv_ratio.png','UVの縦横比と粒度。© MasterianoX / Blockbench Wiki',190),photos('guide-block_tiling.png','材の反復。© MasterianoX / Blockbench Wiki',190),photos('guide-rotations.png','回転と輪郭。© MasterianoX / Blockbench Wiki',190)],3)+
  table(['役割','01の仕様','判定する見本'],[
- ['立体','棚の厚み・上端/裾・乗れる面・掘った断面。等間隔の自動階段で面数を増やさない。','無地全景p.10、断面p.18–20'],
- ['平面','厚みがない被覆だけ。支持や岩棚の厚みを平面で代用しない。','境界p.20、断面p.37'],
- ['テクスチャ','細粒・色むら・細い岩肌。16画素/mを保ち、伸縮・ミクセル・過剰なノイズを検査。','原寸/3×3反復p.9、UV前後p.31、検証p.48']])+
+ ['立体','棚の厚み・上端/裾・乗れる面・掘った断面。等間隔の自動階段で面数を増やさない。','無地全景'+page_refs('overview-clay')+'、断面'+page_refs('terrain-sections..boundary')],
+ ['平面','厚みがない被覆だけ。支持や岩棚の厚みを平面で代用しない。','境界'+page_refs('boundary')+'、断面'+page_refs('material-sections')],
+ ['テクスチャ','細粒・色むら・細い岩肌。16画素/mを保ち、伸縮・ミクセル・過剰なノイズを検査。','原寸/3×3反復'+page_refs('native-materials')+'、UV前後'+page_refs('uv-futaiwa-overview..uv-volcano-section')+'、検証'+page_refs('verification')]])+
  note('ガイドは、全地形を1 m角の階段にする指示ではない。必要な形を少ない読みやすい面で作り、巨大な滑面や反復する縞も避ける。BBMODEL形式だけで適合済とは判定しない。'),
  'style-guide','01-G12 / D01-A05',ref(1))
 
@@ -230,27 +316,23 @@ def add_uv_evidence(report):
          fig(f'uv-{site_id}-overview-after.jpg','修正後：同じ形状・材・光・カメラの R2',330)])+
    table(['固定したカメラ・光','値'],[['眼 X/Y/Z m → 注視点 m',fmtvec(overview_meta['eye_m'])+' → '+fmtvec(overview_meta['target_m'])],['水平画角・解像度・光',str(overview_meta['horizontal_fov_degrees'])+'° / 1600×900 / 光(-0.31,0.79,-0.41)、環境0.59・指向0.46']])+
    note('変えたものは面UVの座標。頂点、面のつながり、材ID、埋込画像、道と支持面の形は一致。C/Jの元原本・配置は維持。手前から背景まで修正版から描画。')+
-   p('位相条件：隣接面の二面角5°以下の同材共有辺で、模様のずれが0.05 pxを超えないこと。形そのものの採否は別に残す。見本は保存原本のオフライン描画で、Minecraft実画面ではない。'),
+   p('5°は保存済み診断の対象選別、0.05 pxは不連続の検出しきい値。採用の許容値ではない。厳密16 px/mは未合格。形・材の見え方の採否も未判定。見本は保存原本のオフライン描画で、Minecraft実画面ではない。'),
    f'uv-{site_id}-overview','D01-A01 / D01-A05 / D01-W03',link(f'models/{site_id}-r1.bbmodel')+' → '+link(f'models/{site_id}-r2.bbmodel'))
   add(title+'｜UV修正前後の足元',
-   grid([fig(f'uv-{site_id}-foot-before.jpg','修正前：固定した足元視点',335),
-         fig(f'uv-{site_id}-foot-after.jpg','修正後：位置・画角・光を固定',335)])+
-   table(['目で確認する箇所','数値の裏付け'],[
-    ['なだらかな同材面の境目、模様の向き、画素の粒度。','共有辺の両端だけでなく辺内の位相を照合。詳細値はUV検査JSON。'],
-    ['材が変わる境界、崖や折れでの切り替え。','連続面の修正と意図した材境界を同じ検査へ混ぜない。']])+
-   note('支持面の形を固定しているため、元の歩行判定をUVの変更から推測して変更しない。足浮き・時間方向のちらつき・実機の見え方は未確認。'),
-   f'uv-{site_id}-foot','D01-A05 / D01-W03',link('uv-render-manifest.json'))
-  add(title+'｜同じ位置の断面と検査結果',
-   fig(f'uv-{site_id}-section.png','保存R1とR2を同じ平面で切断。重なる線は形状不変の証拠。縦横は同じm尺度。',260)+
+   grid([fig(f'uv-{site_id}-foot-before.jpg','修正前：固定した足元視点',285),
+         fig(f'uv-{site_id}-foot-after.jpg','修正後：位置・画角・光を固定',285)])+
    table(['測定・条件','R1 → R2 / 結果'],[
     ['UV以外の全フィールド','完全一致。頂点・面・材・道と支持面の形を保持。'],
-    ['5°以下・位相差0.05 px超の辺',f"{before['angle_le_5']['seams_over_0_05px']:,} → {after['angle_le_5']['seams_over_0_05px']:,} / 対象 {after['angle_le_5']['shared_edges']:,} 辺"],
+    ['診断対象5°以下・検出0.05 px超',f"{before['angle_le_5']['seams_over_0_05px']:,} → {after['angle_le_5']['seams_over_0_05px']:,} / 対象 {after['angle_le_5']['shared_edges']:,} 辺"],
     ['10° / 15° / 30°以下の残る不連続', ' / '.join(f"{after[f'angle_le_{angle}']['seams_over_0_05px']:,}" for angle in (10,15,30))+' 辺（累積範囲。5°を超える折れに残る）'],
     ['R2の実面密度・最大偏差',f"{density['min_px_per_m']:.5f}–{density['max_px_per_m']:.5f} px/m / {density['max_abs_deviation_percent']:.5f}%"],
-    ['密度偏差の95%点 / 厳密16px/m',f"{density['p95_abs_deviation_percent']:.5f}% / 未合格。曲面の伸縮を許容値として採用しない。"]])+
-   note('5°以下の位相連続性と、厳密な画素比率は別判定。形状を固定した曲面をつなぐ処理では密度差が残る。Style Guide適合済み・採用済みとはしない。','warn')+
-   p('原本SHA・断面位置は '+link('uv-render-manifest.json')+'。測定の方法と最大差の面は '+link('uv-continuity-check.json')+' ／ '+link('uv-repair.md')+'。'),
-   f'uv-{site_id}-section','D01-A01 / D01-A05 / D01-R03',link('uv-continuity-check.json'))
+    ['密度偏差の95%点 / 厳密16 px/m',f"{density['p95_abs_deviation_percent']:.5f}% / 未合格。新しい許容値は設定しない。"]],'dense')+
+   note('同材面の模様の向き・粒度と、材境界・折れを分けて見る。5° / 0.05 pxは既存診断の選別・検出しきい値で、採用許容値ではない。足浮き・ちらつき・Blockbenchエディタ・実機は未確認。','warn'),
+   f'uv-{site_id}-foot','D01-A05 / D01-W03',link('uv-render-manifest.json')+' / '+link('uv-continuity-check.json'))
+  add(title+'｜同じ位置の断面と検査結果',
+   fig(f'uv-{site_id}-section.png','保存原図。横X・縦Yはm・同縮尺。R1実線とR2破線は一致（頂点差0 m）。',510)+
+   p('密度・診断数は '+page_refs(f'uv-{site_id}-foot')+'。厳密16 px/m・Blockbenchエディタ・実機は未完。図は実機の衝突・歩行合格を示さない。'),
+   f'uv-{site_id}-section','D01-A01 / D01-A05 / D01-R03',link('uv-render-manifest.json')+' / '+link('uv-continuity-check.json')+' / '+link('uv-repair.md'))
 
 add_uv_evidence(uv_report)
 
@@ -358,16 +440,16 @@ add('検証の結果と、未確認を分ける',
 
 add('採否票：このページ範囲で判断する',
  table(['判断する対象','見るページ','採否／記録'],[
- ['01-G01〜03 全景・岩棚・割れ・裾','p.10–13、18–19','未判定 □採用 □条件付き □差戻し'],
- ['01-G04/05・D01-A05 境界・材の粒度','p.4、7、9、14、20、31','未判定 □採用 □条件付き □差戻し'],
- ['01-G06/07 道・作業面・C/J','p.3、14–17','既決の継承を照合。新候補の実機は別途。'],
- ['01-G08 河口','p.8、21、25–26','未判定 □採用 □条件付き □差戻し'],
- ['01-G09 海岸','p.8、22–23、27–28','未判定 □採用 □条件付き □差戻し'],
- ['01-G10 火山の固定面','p.8、24、29–31','未判定 □採用 □条件付き □差戻し'],
- ['01-G11・D01-MT01〜03 素材の量と見た目','p.32–37','mg単位・密度・形・戻し厚は候補。'],
- ['D01-MT05〜09 同じ変更・保存・受渡','p.38–39、42–44','05/20/21/30へ渡す。担当先を01で実装しない。'],
- ['D01-W01〜05 / D01-P01 足元・操作・性能','p.40–41、48','実機未実施。安定120 FPSは目標。'],
- ['出版 全フェーズの一貫性','p.42–47','01候補を刊行。後続の図・PDFは更新待ち。']])+ 
+ ['01-G01〜03 全景・岩棚・割れ・裾',page_refs('overview-clay..eye-textured','terrain-sections..shelf-detail'),'未判定 □採用 □条件付き □差戻し'],
+ ['01-G04/05・D01-A05 境界・材の粒度',page_refs('style-guide','reference-cozy','native-materials','foot-comparison','boundary','uv-futaiwa-overview..uv-volcano-section'),'未判定。厳密16 px/mは未合格。'],
+ ['01-G06/07 道・作業面・C/J',page_refs('legacy','foot-comparison..cj-preservation'),'既決の継承を照合。新候補の実機は別途。'],
+ ['01-G08 河口',page_refs('reference-sites','estuary','estuary-eye-foot..estuary-section-camera','uv-estuary-overview..uv-estuary-section'),'未判定 □採用 □条件付き □差戻し'],
+ ['01-G09 海岸',page_refs('reference-sites','coast..coast-front','coast-eye-foot..coast-section-camera','uv-coast-overview..uv-coast-section'),'未判定 □採用 □条件付き □差戻し'],
+ ['01-G10 火山の固定面',page_refs('reference-sites','volcano','volcano-eye-foot..volcano-section-camera','uv-volcano-overview..uv-volcano-section'),'未判定 □採用 □条件付き □差戻し'],
+ ['01-G11・D01-MT01〜03 素材の量と見た目',page_refs('ledger..material-sections'),'mg単位・密度・形・戻し厚は候補。'],
+ ['D01-MT05〜09 同じ変更・保存・受渡',page_refs('revision..reentry','impact-1..implementation-impact'),'05/20/21/30へ渡す。担当先を01で実装しない。'],
+ ['D01-W01〜05 / D01-P01 足元・操作・性能',page_refs('acceptance..fps','verification'),'実機未実施。安定120 FPSは目標。'],
+ ['出版 全フェーズの一貫性',page_refs('impact-1..files'),'01候補を刊行。後続の図・PDFは更新待ち。']])+ 
  note('決定を書いたら、詳細仕様・編集原本・図・PDF・影響表・進捗を同じ版で更新する。冊子の文章だけを変え、図や背景を旧版のまま最新扱いにしない。'),
  'decisions','採否はユーザーが確定する',link('review-decisions.md'))
 
@@ -390,39 +472,25 @@ for item in pages:
 
 EXPECTED_PAGES=len(pages)
 assert EXPECTED_PAGES==64,EXPECTED_PAGES
-# All in-book page references are remapped after the explicit page structure is final.
-page_map_old={**{i:i for i in range(1,31)},31:31,**{i:i+11 for i in range(32,42)},42:53,43:54,44:55,45:59,46:60,47:62,48:63,49:64}
-map_end={31:42,42:54,43:56,44:58,46:61,**page_map_old}
-map_end.update({31:42,42:54,43:56,44:58,46:61})
-def remap_pages(match):
- text=match.group(0)
- tail=text[2:] if text.startswith('p.') else text[1:]
- parts=re.split(r'([、・,])',tail)
- out=[]
- for part in parts:
-  if re.fullmatch(r'[、・,]',part):out.append(part);continue
-  nums=re.fullmatch(r'(\d+)(?:[–〜-](\d+))?',part.strip())
-  if not nums:out.append(part);continue
-  first=int(nums.group(1));last=int(nums.group(2)) if nums.group(2) else None
-  a=page_map_old.get(first,first);b=map_end.get(last,last) if last else map_end.get(first,first)
-  out.append(str(a) if a==b else str(a)+'–'+str(b))
- return 'p.'+''.join(out)
-# Only current-book references in these authored blocks; historical PDF citations stay literal.
-remap_keys={'reading-map','style-guide','decisions'}
+page_numbers={item['key']:item['page'] for item in pages}
+if len(page_numbers)!=len(pages):raise ValueError('Duplicate page key')
+def resolve_page_refs(match):
+ output=[]
+ for group in match.group(1).split('|'):
+  keys=group.split('..')
+  if len(keys)>2 or any(key not in page_numbers for key in keys):
+   raise ValueError('Unknown page reference: '+group)
+  numbers=[page_numbers[key] for key in keys]
+  if len(numbers)==2 and numbers[0]>numbers[1]:
+   raise ValueError('Reversed page range: '+group)
+  output.append('–'.join(str(number) for number in numbers))
+ return 'p.'+'、'.join(output)
 for item in pages:
- if item['key'] in remap_keys:
-  item['body']=re.sub(r'p\.?(?:\d+(?:[–〜-]\d+)?)(?:[、・,]\d+(?:[–〜-]\d+)?)*',remap_pages,item['body'])
-# Replace the preview map's UV row with the complete four-site scope.
-for item in pages:
- if item['key']=='reading-map':
-  item['body']=item['body'].replace('同じ火山の全景と足元','4立地の全景・足元・断面').replace('UV修正の前後','4立地のUV修正前後')
- if item['key']=='decisions':
-  # These are final physical-page ranges, after the old layout is remapped.
-  item['body']=item['body'].replace('p.8、21、25–26','p.8、21、25–26、34–36')
-  item['body']=item['body'].replace('p.8、22–23、27–28','p.8、22–23、27–28、37–39')
-  item['body']=item['body'].replace('p.8、24、29–42','p.8、24、29–30、40–42')
+ item['body']=re.sub(r'\{\{pages:([^}]+)\}\}',resolve_page_refs,item['body'])
+ if '{{pages:' in item['body']:raise ValueError('Unresolved page reference: '+item['key'])
 for page in pages:
  page['images']=re.findall(r'<img[^>]+src="([^"]+)"',page['body'])
+ page['image_evidence']=[image_evidence[path] for path in page['images']]
 css='''
 @page { size:A4 landscape; margin:0; }
 *{box-sizing:border-box} body{margin:0;font-family:"Noto Sans CJK JP",sans-serif;color:#223b43;background:#e5eceb;font-size:14px;line-height:1.5}

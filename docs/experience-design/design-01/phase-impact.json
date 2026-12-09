@@ -1,0 +1,3480 @@
+{
+  "revision": "P01-R2-20261210",
+  "starting_commit": "e7d6e2ca154af10762dc82b4fcd7cf627dbe97a9",
+  "audit_scope": "現行設計01-31・実装01-05・旧共通D29。前回の地形/素材循環再設計の未反映と、今回のUVだけの変更を別項目にする。02以降の詳細設計は行わない。",
+  "overall_publication_status": "更新待ち・全体更新未完了",
+  "design_status_counts": {
+    "改訂が必要": 23,
+    "差し替えが必要": 4,
+    "変更の影響なし": 4
+  },
+  "implementation_status_count": {
+    "改訂が必要": 5
+  },
+  "design_phases": [
+    {
+      "phase": "01",
+      "name": "地形・地表・歩行",
+      "old_ids": [
+        "D01"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "尾根・谷・斜面・岸の新候補、3種類の材境、掘削と支持面の同時変更を01の原本・図・PDFへそろえる。採用済み経路とC/Jは保持。",
+      "required_action": "新候補の仕様・4立地原本・同条件比較・受入票を01内で照合。",
+      "figure_action": "全景、足元、断面、素材5状態",
+      "evidence_pages": "旧D01 p1-7／owner d01 p1-49",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D01/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D01/review.pdf"
+      ],
+      "current_phase_pdf": "docs/experience-design/design-01/review.pdf",
+      "current_phase_pdf_status": "64頁組版を継承。最終全頁描画・GitHub保存後の再取得は検版待ち。設計採用・実機合格とは別。",
+      "publication_status": "64頁組版・全頁検版待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D01/book.html",
+        "docs/experience-design/rebaseline/coverage/d01.md",
+        "docs/experience-design/owner-reviews/d01.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D01/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D01/book.html",
+          "state": "01内で更新・検版中"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D01/review.pdf",
+          "state": "01内で更新・検版中"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "差し替えが必要",
+        "reason": "4立地のR1原本のUVをR2へ修正し、同じ形・カメラ・縮尺・光による比較画像と01のPDFを差し替える。素材4種×5状態とその画像は保持する。",
+        "pdf_action": "design-01/review.pdfを同じR2原本の図で組み直し、全頁検版",
+        "state": "01更新中・最終検版記録はpublication-audit.mdへ追記"
+      }
+    },
+    {
+      "phase": "02",
+      "name": "水域・水辺",
+      "old_ids": [
+        "D02"
+      ],
+      "impact_class": "差し替えが必要",
+      "dependency": "直接",
+      "reason": "河岸・海岸の陸側と上陸支持面の原本が01の新版を参照する。水・波・泡・飛沫は02のまま。",
+      "required_action": "陸水境界座標と支持面版を受け取り、旧岸背景を再出力する。02の詳細設計は今回着手しない。",
+      "figure_action": "旧3岸全景・上陸・薄氷背景",
+      "evidence_pages": "旧D02 p1-6／owner d02 p6,87-105",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D02/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D02/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D02/book.html",
+        "docs/experience-design/rebaseline/coverage/d02.md",
+        "docs/experience-design/owner-reviews/d02.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "physical_pages": [
+            1,
+            11
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D02/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "UVだけの差分は岸の座標・水位・流路・支持を変えない。旧D02の図・本文に4立地R1を使った証拠はなく、旧岸背景の差替えは前回再設計の未反映として保持。02の詳細設計には着手しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "03",
+      "name": "植物・生育",
+      "old_ids": [
+        "D03"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "根域が参照する地盤ID・地表高・材・掘削後の土の所在を渡す。種・齢・成長速度の原本は変更しない。",
+      "required_action": "地表変更後の同じ株・根域の再照会を受入に追加。樹形や成長を01で再設計しない。",
+      "figure_action": "旧樹種・齢図は原本不変で継承、配置全景は更新待ち",
+      "evidence_pages": "旧D03 p1-3／owner d03 p10",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D03/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D03/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D03/book.html",
+        "docs/experience-design/rebaseline/coverage/d03.md",
+        "docs/experience-design/owner-reviews/d03.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D03/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "植物の種・生育・根域と地表高を変更しない。旧D03の成長原本と草花Cは維持。地盤改訂後の生育接続は以前からの未反映。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "04",
+      "name": "動物・生態",
+      "old_ids": [
+        "D04"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "浅瀬の底面・岸の退路・掘った穴を通行判定へ渡す。魚や動物の種・運動・繁殖は変更しない。",
+      "required_action": "同じ水位でも地盤改訂で通れる場所が変わる受入条件の入力版を更新。",
+      "figure_action": "水柱・支持断面の地盤入力",
+      "evidence_pages": "旧D04 p1-2",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D04/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D04/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D04/book.html",
+        "docs/experience-design/rebaseline/coverage/d04.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D04/review.pdf",
+          "physical_pages": [
+            1,
+            5
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D04/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D04/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地盤形・通行・退路・水中底面が不変なので、動物の運動や生息条件へ新しい仕様差分はない。旧地盤から新候補への接続は未反映のまま。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "05",
+      "name": "地質・資源",
+      "old_ids": [
+        "D05"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "旧「残量＋搬出」の例を、原地盤・残置・回収所持・埋め戻しの排他的な所在へ接続する。母岩や砂礫を装飾として消さない。",
+      "required_action": "採取対象・素材ID・元層ID・量・移動IDを05へ渡す。鉱種や採取工程は05の担当。",
+      "figure_action": "層の断面・残量図・原本",
+      "evidence_pages": "旧D05 p1-3／owner d05 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D05/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D05/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D05/book.html",
+        "docs/experience-design/rebaseline/coverage/d05.md",
+        "docs/experience-design/owner-reviews/d05.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D05/review.pdf",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D05/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D05/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "土・砂・礫・石の種類、量、所在、20状態原本は不変。UV修正を資源分布や残量仕様の変更へ拡張しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "06",
+      "name": "火山・溶岩",
+      "old_ids": [
+        "D05-V"
+      ],
+      "impact_class": "差し替えが必要",
+      "dependency": "直接",
+      "reason": "火山の固定地盤・古い岩棚・退路は01の比較対象。流動・冷却・熱・固化イベントは06が担当。",
+      "required_action": "同じ固定面版で流動前後を再撮影する必要あり。旧溶岩結果を新足場の合格へ流用しない。",
+      "figure_action": "古い岩棚を背景に持つ全景・接触縁",
+      "evidence_pages": "旧D05-V p1-3／owner d05-v p1,4,10,14-15",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D05-V/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D05-V/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D05-V/book.html",
+        "docs/experience-design/owner-reviews/d05-v.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D05-V/review.pdf",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D05-V/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D05-V/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "古い火山固定地盤の形・高さ・支持は不変。溶岩の流動・冷却・熱は変更しない。旧D05-VのR1使用は未確認で、従来の固定面差替え待ちを維持。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "07",
+      "name": "空・気候・天候",
+      "old_ids": [
+        "D02"
+      ],
+      "impact_class": "差し替えが必要",
+      "dependency": "直接",
+      "reason": "雪・薄氷・雨天図は地盤と草木の背景を共有する。天候の変化量は今回変更しない。",
+      "required_action": "改訂した陸側と同じ材・接地で晴・雨・雪を再撮影する。地表を自動的に旧版へ戻さない。",
+      "figure_action": "天候岸背景・積雪・解氷",
+      "evidence_pages": "旧D02 p5-6／owner d02 p92-94,103-105",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D02/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D02/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D02/book.html",
+        "docs/experience-design/rebaseline/coverage/d02.md",
+        "docs/experience-design/owner-reviews/d02.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "physical_pages": [
+            1,
+            11
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D02/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地表の高さ・材種・気象量は不変。旧雪・薄氷・雨天図はR1を使った証拠がなく、従来の背景差替え待ちをUV済み扱いにしない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "08",
+      "name": "植生・林床",
+      "old_ids": [
+        "D01",
+        "D03"
+      ],
+      "impact_class": "差し替えが必要",
+      "dependency": "直接",
+      "reason": "草花Cと根元Jの採用状態は維持する。新地盤に置いた時の株元・根元・林縁・裸地境界は同じ原本から再確認が必要。",
+      "required_action": "地表版・接地位置・踏圧帯を受渡。成長・樹種・群落生成を01で決め直さない。",
+      "figure_action": "林床と地表が同居する背景",
+      "evidence_pages": "旧D01 p1-4／旧D03 p1-3／owner d03 p10",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D01/book.html",
+        "docs/experience-design/rebaseline/books/D03/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D01/review.pdf",
+        "docs/experience-design/rebaseline/books/D03/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D01/book.html",
+        "docs/experience-design/rebaseline/coverage/d01.md",
+        "docs/experience-design/owner-reviews/d01.md",
+        "docs/experience-design/rebaseline/books/D03/book.html",
+        "docs/experience-design/rebaseline/coverage/d03.md",
+        "docs/experience-design/owner-reviews/d03.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D01/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        },
+        {
+          "path": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D01/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D03/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D01/review.pdf",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "採用草花C・根元J、配置と接地座標は不変。地盤模様だけの修正で樹形や群落を再設計しない。旧全景の地盤版照合待ちは残す。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "09",
+      "name": "人物生成・キャラメイク",
+      "old_ids": [
+        "D06"
+      ],
+      "impact_class": "変更の影響なし",
+      "dependency": "なし",
+      "reason": "現在の比較は顔・髪・人物ID・取消の図で、地形・地表材・樹木の画像を参照していない。1mと16画素/mも変更しない。",
+      "required_action": "旧D06の原本・図・PDFを比較資料として維持できる。地形新版の採用や人物採用は意味しない。",
+      "figure_action": "差し替えなし",
+      "evidence_pages": "旧D06 p1-7 全頁",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D06/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D06/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "比較履歴を維持・この変更の反映不要",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D06/book.html",
+        "docs/experience-design/rebaseline/coverage/d06.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D06/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [],
+      "next_check": "現行図・本文は今回の地盤変更を参照しないため維持。新地盤や野外背景を実際に組み合わせる変更時は再照合。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "人物生成・顔髪の原本と図に4立地R1の参照がなく、寸法基準も不変。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "10",
+      "name": "身体・服・持ち物",
+      "old_ids": [
+        "D07"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "腰・足・荷の支持先に掘削後の地表版が入る。袖の試験治具・衣服の原本は変更しない。",
+      "required_action": "足の接地受入で地表・衝突・支持の一致を新版の入力に結ぶ。",
+      "figure_action": "袖図は継承、足支持の接続条件は更新待ち",
+      "evidence_pages": "旧D07 p3",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D07/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D07/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D07/book.html",
+        "docs/experience-design/rebaseline/coverage/d07.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D07/review.pdf",
+          "physical_pages": [
+            1,
+            11
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D07/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D07/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地形・足の支持位置は不変。姿勢、衣服、持ち物の原本を変えず、以前の支持面受渡待ちだけを残す。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "11",
+      "name": "操作・UI・手応え",
+      "old_ids": [
+        "D08"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "照準の対象ID・表示する材・掘削入力と支持版の更新を照合する。地面注視のFPS低下原因は未確定。",
+      "required_action": "正面→足元→正面、照準・材・形を一つずつ変える受入を接続。UIや効果音自体は再設計しない。",
+      "figure_action": "入力復帰・対象照会の試験票",
+      "evidence_pages": "旧D08 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D08/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D08/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D08/book.html",
+        "docs/experience-design/rebaseline/coverage/d08.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D08/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D08/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D08/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "UV修正は入力・照準ID・UI・音・FPSの実測結果を変更しない。01の比較図は更新するが、旧UI冊の図はR1を参照しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "12",
+      "name": "街区・住居・施設",
+      "old_ids": [
+        "D09"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "敷居・外の路肩・工事後の入口が01の支持面に依存する。建物・戸の寸法原本は不変。",
+      "required_action": "敷地版・入口支持面版の一致を渡す。既存の人工岸図は新自然地形と同じ原本との証明がないため別条件として保持。",
+      "figure_action": "入口の接続条件、人工岸背景は要照合",
+      "evidence_pages": "旧D09 p1-4／owner d09 p3-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D09/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D09/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D09/book.html",
+        "docs/experience-design/rebaseline/coverage/d09.md",
+        "docs/experience-design/owner-reviews/d09.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D09/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D09/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D09/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "敷地・入口・路肩の形と通行条件は不変。建物原本は変更せず、以前の地盤版受渡待ちを継承。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "13",
+      "name": "生活時間・家庭",
+      "old_ids": [
+        "D10"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "間接（01→12/28→13）",
+      "reason": "旧D10 p1・4は同じ朝の工事迂回と実所要時間を比較する。時計・家事・世帯の規則は不変だが、閉鎖/迂回の根拠となる地盤版を受け渡す必要がある。",
+      "required_action": "12/28が受け取る地盤版・通行閉鎖状態と、13の経路/所要時間の入力版を結ぶ。360/480秒の既存机上例を新地形で実測済みと扱わない。",
+      "figure_action": "朝の時刻図は維持。新地形の所要時間と結ぶ場合だけ入力条件・受入票を更新。",
+      "evidence_pages": "旧D10 p1・4（工事迂回）、p5-8（受入）",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D10/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D10/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D10/book.html",
+        "docs/experience-design/rebaseline/coverage/d10.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D10/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D10/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D10/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "道筋・歩行距離・工事閉鎖状態は不変で、時計や生活時間へ追加差分はない。工事迂回の地盤版接続は前回の未反映。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "14",
+      "name": "NPC・会話・関係",
+      "old_ids": [
+        "D11"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "掘削で道が閉じたという現地状態と、NPCが知った時刻は別。通信・関係値は変更しない。",
+      "required_action": "閉鎖した地表版をNPCの次行動へ渡す回帰条件を記録し、全員の知識を一括更新しない。",
+      "figure_action": "知識図は継承、現地の閉鎖入力のみ更新待ち",
+      "evidence_pages": "旧D11 p3-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D11/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D11/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D11/book.html",
+        "docs/experience-design/rebaseline/coverage/d11.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D11/review.pdf",
+          "physical_pages": [
+            1,
+            10
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D11/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D11/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "現地の通行状態やNPCの認知・会話規則は不変。地面模様の修正だけで知識や次行動を更新しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "15",
+      "name": "学校・学習・技能",
+      "old_ids": [
+        "D12"
+      ],
+      "impact_class": "変更の影響なし",
+      "dependency": "なし",
+      "reason": "現在の図は木工作業の基準端、本文は出席・技能・課題の記録。新地盤材や地形背景を使わず、遅刻後に受講する規則も不変。",
+      "required_action": "旧D12の教材図と出欠/課題条件を維持。p1の歩行時間は地域別の未確定値のままにし、地盤から登校時間への接続は12/13/28と実装02で照合する。",
+      "figure_action": "差し替えなし",
+      "evidence_pages": "旧D12 p1-6 全頁",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D12/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D12/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "比較履歴を維持・この変更の反映不要",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D12/book.html",
+        "docs/experience-design/rebaseline/coverage/d12.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D12/review.pdf",
+          "physical_pages": [
+            1,
+            6
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [],
+      "next_check": "現行図・本文は今回の地盤変更を参照しないため維持。新地盤や野外背景を実際に組み合わせる変更時は再照合。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "学習教材・出欠・技能図は4立地R1を参照しない。通学経路の形・長さも不変。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "16",
+      "name": "スポーツ・競技",
+      "old_ids": [
+        "D13"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "屋外で足や球が接する面の版が必要。現行の試験球と小さな競技面の原本は01の地形と別。",
+      "required_action": "掘削・工事中の地盤を競技可能面として誤使用しない接続条件を追加する。規則・採点は不変。",
+      "figure_action": "試験球図は継承、屋外支持条件は更新待ち",
+      "evidence_pages": "旧D13 p2,4-5",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D13/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D13/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D13/book.html",
+        "docs/experience-design/rebaseline/coverage/d13.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D13/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D13/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D13/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "競技面の支持、球の接触、ルールは不変。旧試験治具は4立地と別原本。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "17",
+      "name": "文化・創作・公演",
+      "old_ids": [
+        "D14"
+      ],
+      "impact_class": "変更の影響なし",
+      "dependency": "なし",
+      "reason": "演奏・作品版・配布と電子遊具の試験図は新地形の原本や背景を参照しない。屋外会場や公開遊具の地盤入力をこの変更で採用した扱いにはしない。",
+      "required_action": "旧D14の図と条件を比較資料として維持。p6の遊具退出を野外の新地盤へ置く場合は12/21の支持・退路と接続して再照合する。",
+      "figure_action": "差し替えなし",
+      "evidence_pages": "旧D14 p1-6 全頁",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D14/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D14/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "比較履歴を維持・この変更の反映不要",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D14/book.html",
+        "docs/experience-design/rebaseline/coverage/d14.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D14/review.pdf",
+          "physical_pages": [
+            1,
+            6
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [],
+      "next_check": "現行図・本文は今回の地盤変更を参照しないため維持。新地盤や野外背景を実際に組み合わせる変更時は再照合。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "作品・公演・電子遊具の原本と図は4立地R1を参照しない。地盤支持も不変。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "18",
+      "name": "栽培・飼育・採取",
+      "old_ids": [
+        "D15"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "畑の土を掘った場合の地表・根域と、採った成果物の所在が関係する。生物個体と地盤素材を混同しない。",
+      "required_action": "地盤変更イベントと対象株の接続、残置素材を回収成果に二重加算しない受入を渡す。",
+      "figure_action": "既存収穫図は継承、地盤接続の条件は更新待ち",
+      "evidence_pages": "旧D15 p1-3",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D15/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D15/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D15/book.html",
+        "docs/experience-design/rebaseline/coverage/d15.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D15/review.pdf",
+          "physical_pages": [
+            1,
+            4
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D15/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D15/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "畑の土量、根域、地表形、成果物は不変。採取・育成の仕様は以前の地盤接続待ちのみ。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "19",
+      "name": "食材保管・料理",
+      "old_ids": [
+        "D16"
+      ],
+      "impact_class": "変更の影響なし",
+      "dependency": "なし",
+      "reason": "鍋・お玉・皿・弁当の個体と温度履歴が対象。地形素材を食材に流用する変更はなく、図や背景も共有しない。",
+      "required_action": "旧D16の原本・図・PDFを維持。材の量の一般則を理由に食品の単位を勝手に変更しない。",
+      "figure_action": "差し替えなし",
+      "evidence_pages": "旧D16 p1-6 全頁",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D16/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D16/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "比較履歴を維持・この変更の反映不要",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D16/book.html",
+        "docs/experience-design/rebaseline/coverage/d16.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D16/review.pdf",
+          "physical_pages": [
+            1,
+            6
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [],
+      "next_check": "現行図・本文は今回の地盤変更を参照しないため維持。新地盤や野外背景を実際に組み合わせる変更時は再照合。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "調理・保管の原本と図に4立地R1の参照がなく、食品の単位・温度履歴は不変。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "20",
+      "name": "素材・加工・試作",
+      "old_ids": [
+        "D17"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "土・砂・礫・石の受け取り、選別後の各成分、加工品・端材の量と由来を同じ素材記録で追う。",
+      "required_action": "素材ID・量単位・品質/粒径属性・ロット分割/統合・所在を渡す。加工歩留まりは20で設計する。",
+      "figure_action": "既存長材図は継承、土砂収支への接続は更新待ち",
+      "evidence_pages": "旧D17 p1-3",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D17/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D17/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D17/book.html",
+        "docs/experience-design/rebaseline/coverage/d17.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D17/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D17/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D17/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "20状態原本、素材ロット、寸法・量・加工歩留まりは変更しない。以前の素材受渡待ちを維持。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "21",
+      "name": "製作・建築・修復",
+      "old_ids": [
+        "D18"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "埋め戻しは回収ロットの所在を施工地盤へ移し、締固めで支持と見かけ体積が変わる。原地盤そのものの復活ではない。",
+      "required_action": "埋め戻す材・量・施工位置・地盤版・支持変更を渡す。施工手順や耐荷重は21で確定。",
+      "figure_action": "仮置き/施工/支持の受渡条件",
+      "evidence_pages": "旧D18 p2-3",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D18/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D18/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D18/book.html",
+        "docs/experience-design/rebaseline/coverage/d18.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D18/review.pdf",
+          "physical_pages": [
+            1,
+            10
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D18/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D18/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "埋め戻し量・支持・施工面の形は不変。製作・建築・修復の工程へ追加差分はない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "22",
+      "name": "車両・道路交通・整備",
+      "old_ids": [
+        "D19"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "掘削・埋め戻し・残置山が路面の形・左右輪の支持を変える。車体寸法や整備項目は不変。",
+      "required_action": "道路面版と閉鎖状態の照合、工事後の左右輪支持を車両の受入へ渡す。",
+      "figure_action": "車幅図は継承、道路支持図・氷背景は更新待ち",
+      "evidence_pages": "旧D19 p2-4／owner d19 p3-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D19/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D19/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D19/book.html",
+        "docs/experience-design/rebaseline/coverage/d19.md",
+        "docs/experience-design/owner-reviews/d19.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D19/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D19/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D19/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "道路形・左右輪支持・閉鎖状態・車体寸法は不変。旧路面図をR1で再描画した証拠はなく、従来の地盤接続待ちを維持。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "23",
+      "name": "売買・在庫・金融",
+      "old_ids": [
+        "D21"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "回収した地盤材を売る場合は一つのロットが所持・店・埋戻しに同時存在しない。通貨・価格規則は変更しない。",
+      "required_action": "素材ロットの所在を在庫予約/受領/返品へ渡し、01側で販売を再設計しない。",
+      "figure_action": "衣服の会計図は継承、素材在庫接続は更新待ち",
+      "evidence_pages": "旧D21 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D21/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D21/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D21/book.html",
+        "docs/experience-design/rebaseline/coverage/d21.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D21/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D21/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D21/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "素材量・所在と在庫・返品の規則は不変。模様の更新で在庫を移動・再生成しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "24",
+      "name": "仕事・事業・委任",
+      "old_ids": [
+        "D20"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "掘削・回収・埋戻しを別人が引き継ぐと、残置量・未施工分・地盤版を検収する必要がある。",
+      "required_action": "実行済み移動IDと残置/所持/施工量を依頼の結果へ渡す。委任権限や支払いは既存担当を維持。",
+      "figure_action": "工程検収図の入力版・受入条件",
+      "evidence_pages": "旧D20 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D20/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D20/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D20/book.html",
+        "docs/experience-design/rebaseline/coverage/d20.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D20/review.pdf",
+          "physical_pages": [
+            1,
+            8
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D20/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D20/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "作業状態・未施工量・地盤支持版は不変。委任・検収へ新たな仕様差分はなく、以前の受渡待ちを維持。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "25",
+      "name": "公共交通・物流",
+      "old_ids": [
+        "D22"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "素材運搬の積荷ロットと岸・荷置場の支持面、工事閉鎖による到達可否が関係する。ダイヤや船体は不変。",
+      "required_action": "地盤変更後も同じ荷・受渡先を追い、既に搬出済み素材を再生成しない受入に結ぶ。",
+      "figure_action": "運行図は継承、荷と地盤接続は更新待ち",
+      "evidence_pages": "旧D22 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D22/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D22/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D22/book.html",
+        "docs/experience-design/rebaseline/coverage/d22.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D22/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D22/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D22/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "積荷ロット・荷置場の形・岸の支持・通行状態は不変。物流や便の設計は変更しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "26",
+      "name": "地域設備",
+      "old_ids": [
+        "D23"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "掘った溝や埋め戻しで排水先・吐口周囲・設備アクセスの地表が変わる。自然側と設備側の量は別主体。",
+      "required_action": "地盤版と外周高さ・設備占有範囲を受渡。水の計算や設備復旧自体は26/02へ残す。",
+      "figure_action": "吐口・残水・工事後支持の接続",
+      "evidence_pages": "旧D23 p2-4／owner d23 p3-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D23/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D23/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D23/book.html",
+        "docs/experience-design/rebaseline/coverage/d23.md",
+        "docs/experience-design/owner-reviews/d23.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D23/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D23/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D23/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地表高・溝・吐口・アクセス支持は不変。給排水・電力・通信の原本に追加差分はない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "27",
+      "name": "公共サービス",
+      "old_ids": [
+        "D24"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "間接（01→12/21/28→27）",
+      "reason": "旧D24 p3・7は段差で選ぶ別道、避難経路の閉鎖、工事の供用と帰宅を扱う。医療・同意・行政の規則は不変でも、現地の支持/通行情報が必要。",
+      "required_action": "地盤版・閉鎖/解除と本人が知った時刻を受渡票に結ぶ。許可取消で施工済み地盤や戻した素材を消さず、道路開通と帰宅完了を分けて受入する。",
+      "figure_action": "同意と傘の所在の図は維持。避難・工事供用・帰路の受入を接続する。",
+      "evidence_pages": "旧D24 p3（別道・避難・供用）、p7（e-c5354ad73e、NEW-R13、NEW-W17）",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D24/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D24/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D24/book.html",
+        "docs/experience-design/rebaseline/coverage/d24.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D24/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D24/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D24/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "別道・避難・供用の条件と本人の認知時刻は不変。以前の地盤版接続待ちは残し、医療・行政の規則を変更しない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "28",
+      "name": "地域の成り立ち",
+      "old_ids": [
+        "D25"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "土地の形と資源・搬出道・街の立地のつながりに新地形規則を渡す。50m格子の比較値を双岩沢の寸法へ転用しない。",
+      "required_action": "01の地形ID・支持面版と到達可能性を地区生成/再訪条件に結ぶ。旧海岸全景は差替え対象。",
+      "figure_action": "地区図の前提・旧全景背景",
+      "evidence_pages": "旧D25 p1-4／owner d25 p5",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D25/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D25/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D25/book.html",
+        "docs/experience-design/rebaseline/coverage/d25.md",
+        "docs/experience-design/owner-reviews/d25.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D25/review.pdf",
+          "physical_pages": [
+            1,
+            5
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D25/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D25/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地形・資源配置・道の形が不変のため、地区生成や生活圏に追加差分はない。旧海岸背景の差替え待ちは前回分として保持。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "29",
+      "name": "季節・経年・継承",
+      "old_ids": [
+        "D26"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "掘った穴と残置材を、遠方化・季節・時間だけで消さない。落葉と土砂は由来と所在を分ける。",
+      "required_action": "最終処理時刻・素材移動ID・地盤版を保持し、季節変化の地表が掘削差分を上書きしない条件を渡す。",
+      "figure_action": "区間収支・再訪の接続条件",
+      "evidence_pages": "旧D26 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D26/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D26/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D26/book.html",
+        "docs/experience-design/rebaseline/coverage/d26.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D26/review.pdf",
+          "physical_pages": [
+            1,
+            6
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D26/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D26/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "地形・素材量・時刻・季節状態は不変。UVだけで穴や残置材を上書きしない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "30",
+      "name": "多人数・永続化",
+      "old_ids": [
+        "D27"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "直接",
+      "reason": "同時掘削/回収/埋戻しの競合と、地形・衝突・支持・素材所在の保存を同じ変更に結ぶ。",
+      "required_action": "操作ID・区画版・素材量の排他所在・確定点・再送結果を渡す。再入場見本は保存実装の証明ではない。",
+      "figure_action": "確定前後切断・再参加・負荷の受入",
+      "evidence_pages": "旧D27 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D27/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D27/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D27/book.html",
+        "docs/experience-design/rebaseline/coverage/d27.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D27/review.pdf",
+          "physical_pages": [
+            1,
+            7
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D27/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D27/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "共有状態・競合・素材所在・保存形式は不変。原本ファイルのハッシュ更新は比較資料の版記録で、保存実装の変更ではない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    },
+    {
+      "phase": "31",
+      "name": "配布・更新",
+      "old_ids": [
+        "D28"
+      ],
+      "impact_class": "改訂が必要",
+      "dependency": "接続",
+      "reason": "新たな地盤差分・素材所在の保存形式を採用した後は旧セーブ移行が必要になる。現段階で形式は採用未確定。",
+      "required_action": "旧形式の由来不明量を捏造せず、旧保存コピーで読取/移行/再実行を将来確認する条件のみ渡す。",
+      "figure_action": "旧世界移行の対象版欄",
+      "evidence_pages": "旧D28 p2-4",
+      "spec_files": [
+        "docs/experience-design/rebaseline/books/D28/book.html"
+      ],
+      "prior_pdfs": [
+        "docs/experience-design/rebaseline/books/D28/review.pdf"
+      ],
+      "current_phase_pdf": null,
+      "current_phase_pdf_status": "現行31フェーズ構成としての単独新版PDFは未作成",
+      "publication_status": "更新待ち",
+      "design_adoption": "本変更は候補・未採用",
+      "runtime_status": "本変更の実機未実施",
+      "checked_sources": [
+        "docs/experience-design/rebaseline/books/D28/book.html",
+        "docs/experience-design/rebaseline/coverage/d28.md"
+      ],
+      "reviewed_pdf_ranges": [
+        {
+          "path": "docs/experience-design/rebaseline/books/D28/review.pdf",
+          "physical_pages": [
+            1,
+            5
+          ],
+          "method": "本文・受入付録を全頁文字抽出し、HTMLと画像参照を照合。前回目視範囲はaudited_pdfsに保持。"
+        }
+      ],
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/rebaseline/books/D28/book.html",
+          "state": "更新待ち（未改訂）"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/books/D28/review.pdf",
+          "state": "更新待ち（未改訂）"
+        }
+      ],
+      "next_check": "01の採用範囲・原本版を固定してから、この行の受渡条件を本文・図・受入票・PDFへそろえる。今回の影響表作成だけで反映済みにしない。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "配布JAR・対応版・セーブ移行形式は変更しない。候補BBMODELの版とハッシュは01の資料索引へ記録するが、配布物の更新には数えない。",
+        "pdf_action": "今回のUV差分による旧PDFの新規差替え対象なし。上段の再設計未反映状態は維持。",
+        "state": "UV差分照合済み・再設計の未反映は継承"
+      }
+    }
+  ],
+  "implementation_phases": [
+    {
+      "phase": "01",
+      "name": "外出して帰る",
+      "old_test_ids": [
+        "I01",
+        "I02",
+        "I03",
+        "I08",
+        "I04",
+        "I09"
+      ],
+      "impact_class": "改訂が必要",
+      "required_action": "道305地点・乾いた立点・入口を新版支持面で往復。C/J・足浮き・正面→足元→正面を同じ原本で照合。工事の迂回時は地盤版と生活時間側の経路入力版を結ぶ。",
+      "source": "docs/experience-design/implementation-roadmap.md",
+      "detail_source": "docs/experience-design/rebaseline/plan/implementation.md",
+      "publication_status": "受入条件の反映待ち・実装未着手",
+      "runtime_status": "本変更では未実施",
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/implementation-roadmap.md",
+          "anchors": [
+            "i01",
+            "i02",
+            "i03",
+            "i08",
+            "i04",
+            "i09"
+          ],
+          "state": "受入条件の反映待ち"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/plan/implementation.md",
+          "state": "受入条件の反映待ち"
+        }
+      ],
+      "next_check": "対応設計の採用と別途の実装指示後、同じ固定版の受入条件へ反映して実機で確認。今回のMOD実装は未実施。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "4立地のUVのみを変更し、形・道・支持・素材量・状態遷移は不変。比較資料の原本版はR2へ更新するが、実装や既存受入結果は変更しない。",
+        "state": "実装未着手・以前の受入条件反映待ちは継承"
+      }
+    },
+    {
+      "phase": "02",
+      "name": "街で過ごす",
+      "old_test_ids": [
+        "I10",
+        "I11",
+        "I12",
+        "I13",
+        "I20"
+      ],
+      "impact_class": "改訂が必要",
+      "required_action": "地表変更で閉じた経路とNPCの知識、屋外競技の支持先を照合。学校/会話/会計の設計は今回変更しない。",
+      "source": "docs/experience-design/implementation-roadmap.md",
+      "detail_source": "docs/experience-design/rebaseline/plan/implementation.md",
+      "publication_status": "受入条件の反映待ち・実装未着手",
+      "runtime_status": "本変更では未実施",
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/implementation-roadmap.md",
+          "anchors": [
+            "i10",
+            "i11",
+            "i12",
+            "i13",
+            "i20"
+          ],
+          "state": "受入条件の反映待ち"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/plan/implementation.md",
+          "state": "受入条件の反映待ち"
+        }
+      ],
+      "next_check": "対応設計の採用と別途の実装指示後、同じ固定版の受入条件へ反映して実機で確認。今回のMOD実装は未実施。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "4立地のUVのみを変更し、形・道・支持・素材量・状態遷移は不変。比較資料の原本版はR2へ更新するが、実装や既存受入結果は変更しない。",
+        "state": "実装未着手・以前の受入条件反映待ちは継承"
+      }
+    },
+    {
+      "phase": "03",
+      "name": "採って作る",
+      "old_test_ids": [
+        "I05",
+        "I06",
+        "I07",
+        "I07-V",
+        "I14",
+        "I15",
+        "I16",
+        "I17",
+        "I18"
+      ],
+      "impact_class": "改訂が必要",
+      "required_action": "掘削→残置→回収→選別加工→埋戻しを素材ロットの由来でつなぎ、各操作固有のtransaction_idで量・所在・地表を一度ずつ確定する。全工程で一つの操作IDを使い回さない。",
+      "source": "docs/experience-design/implementation-roadmap.md",
+      "detail_source": "docs/experience-design/rebaseline/plan/implementation.md",
+      "publication_status": "受入条件の反映待ち・実装未着手",
+      "runtime_status": "本変更では未実施",
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/implementation-roadmap.md",
+          "anchors": [
+            "i05",
+            "i06",
+            "i07",
+            "i07-v",
+            "i14",
+            "i15",
+            "i16",
+            "i17",
+            "i18"
+          ],
+          "state": "受入条件の反映待ち"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/plan/implementation.md",
+          "state": "受入条件の反映待ち"
+        }
+      ],
+      "next_check": "対応設計の採用と別途の実装指示後、同じ固定版の受入条件へ反映して実機で確認。今回のMOD実装は未実施。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "4立地のUVのみを変更し、形・道・支持・素材量・状態遷移は不変。比較資料の原本版はR2へ更新するが、実装や既存受入結果は変更しない。",
+        "state": "実装未着手・以前の受入条件反映待ちは継承"
+      }
+    },
+    {
+      "phase": "04",
+      "name": "働き、地区を行き来する",
+      "old_test_ids": [
+        "I19",
+        "I21",
+        "I22",
+        "I23",
+        "I24",
+        "I25",
+        "I26"
+      ],
+      "impact_class": "改訂が必要",
+      "required_action": "土砂の委任結果・積荷ロット・工事閉鎖・設備吐口・帰路/避難先の地盤版を照合。現地の通行解除、本人の認知、施工の供用、実際の帰着を別々に確認する。",
+      "source": "docs/experience-design/implementation-roadmap.md",
+      "detail_source": "docs/experience-design/rebaseline/plan/implementation.md",
+      "publication_status": "受入条件の反映待ち・実装未着手",
+      "runtime_status": "本変更では未実施",
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/implementation-roadmap.md",
+          "anchors": [
+            "i19",
+            "i21",
+            "i22",
+            "i23",
+            "i24",
+            "i25",
+            "i26"
+          ],
+          "state": "受入条件の反映待ち"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/plan/implementation.md",
+          "state": "受入条件の反映待ち"
+        }
+      ],
+      "next_check": "対応設計の採用と別途の実装指示後、同じ固定版の受入条件へ反映して実機で確認。今回のMOD実装は未実施。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "4立地のUVのみを変更し、形・道・支持・素材量・状態遷移は不変。比較資料の原本版はR2へ更新するが、実装や既存受入結果は変更しない。",
+        "state": "実装未着手・以前の受入条件反映待ちは継承"
+      }
+    },
+    {
+      "phase": "05",
+      "name": "同じ世界に住み続ける",
+      "old_test_ids": [
+        "I27",
+        "I28",
+        "I29"
+      ],
+      "impact_class": "改訂が必要",
+      "required_action": "同時操作・確定前後切断・保存・再入場・旧保存移行と遠方集約で素材総量と穴/支持面が一致。",
+      "source": "docs/experience-design/implementation-roadmap.md",
+      "detail_source": "docs/experience-design/rebaseline/plan/implementation.md",
+      "publication_status": "受入条件の反映待ち・実装未着手",
+      "runtime_status": "本変更では未実施",
+      "unreflected_items": [
+        {
+          "target": "docs/experience-design/implementation-roadmap.md",
+          "anchors": [
+            "i27",
+            "i28",
+            "i29"
+          ],
+          "state": "受入条件の反映待ち"
+        },
+        {
+          "target": "docs/experience-design/rebaseline/plan/implementation.md",
+          "state": "受入条件の反映待ち"
+        }
+      ],
+      "next_check": "対応設計の採用と別途の実装指示後、同じ固定版の受入条件へ反映して実機で確認。今回のMOD実装は未実施。",
+      "uv_only_delta": {
+        "impact_class": "変更の影響なし",
+        "reason": "4立地のUVのみを変更し、形・道・支持・素材量・状態遷移は不変。比較資料の原本版はR2へ更新するが、実装や既存受入結果は変更しない。",
+        "state": "実装未着手・以前の受入条件反映待ちは継承"
+      }
+    }
+  ],
+  "common_reference": {
+    "old_id": "D29",
+    "status": "共通参照維持",
+    "reason": "ID/版/時刻/一回確定の一般則は不変。01の地盤版と素材移動を同じ票へ結ぶ。独立した新フェーズにしない。",
+    "source": "docs/experience-design/rebaseline/books/D29/book.html"
+  },
+  "audited_pdfs": [
+    {
+      "path": "docs/experience-design/rebaseline/books/D01/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "2ad528f1d8bd2385e1a06291e65e9aae5211e0d17d373be36fb9e729009bdcde",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D02/review.pdf",
+      "page_count": 11,
+      "sha256_at_start": "833c444aac9897037bda140e47f198b60fc5e1f3a917f46da3d779843d4bd731",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D03/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "e8577cbda14d29f0b1927a2bde885f56469dcaad6e215b2556e24eb9799898c0",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D04/review.pdf",
+      "page_count": 5,
+      "sha256_at_start": "594493e467c504837d9c5903d0cae919ba498630850c1d78513589a96f0345ae",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D05/review.pdf",
+      "page_count": 4,
+      "sha256_at_start": "d090493f687b3058ca75bc650fc6fc21763ddf0da06dbc60090e38a188dbe825",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D05-V/review.pdf",
+      "page_count": 4,
+      "sha256_at_start": "32b28863363851879c37246b28dd737f37785dbaf4105426cf5a42e79c9a3a49",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D06/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "40c4812f5bc7491bbab5ca6b2a9c26e191d6aeace89025648e2f859889131e42",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D07/review.pdf",
+      "page_count": 11,
+      "sha256_at_start": "e0191be72978773d0e3c051df0b368c2fcf0c7ccbc602d450788c4ced6fc193a",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D08/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "00174f504d85ef4fff0c0c609d7f3e356d54d10b2a8006b476fea761ea7a5b82",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D09/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "f1fad7abef94e48913c6b2efe7bd5bafcb26be4ed3aab8f3dd5584c98833d9a4",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D10/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "b1e58685a3a445d89c52f09401f46a2b06ae4e6e8a05946049ed45eb66955f98",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D11/review.pdf",
+      "page_count": 10,
+      "sha256_at_start": "d0283ae3c61074e07e2bfdc3781728765d96a93f233aac959b749e147fd126c8",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D12/review.pdf",
+      "page_count": 6,
+      "sha256_at_start": "7999fe4a6f6bcc6b20e404713352540dab3a868876ecda5907a90993569990ce",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D13/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "26ad44e615f5c8c05e87c0fd39c9c555aed76463eca11e35f22109c126fa8cff",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D14/review.pdf",
+      "page_count": 6,
+      "sha256_at_start": "53ae15d71ed2ef919d0fda7bf0b1916d4b3d3f792fdd21116408706221788fd9",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D15/review.pdf",
+      "page_count": 4,
+      "sha256_at_start": "a32d00f48546853eab3a7bd6faa588dce897705295b483316f40aafb8aecf81d",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D16/review.pdf",
+      "page_count": 6,
+      "sha256_at_start": "86ef7d2f3da5a425e20c7825e10231a9eb0de9bb621b525d62b1b26b77132d1c",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D17/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "a74078e32f4dca3c8f06bcad29e0d1e883fdd22b62b8d2530ab410ca92cd9931",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D18/review.pdf",
+      "page_count": 10,
+      "sha256_at_start": "650325ba829bc106cce271b069e1922b45325a8959bc89b117c4a1763f9051d0",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D19/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "0e7e0b0d0b11b1b6641ef65528ff0ad4085b04c35686c2a817c9c5fed4942564",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D20/review.pdf",
+      "page_count": 8,
+      "sha256_at_start": "60eeb1201a23b102a3a0b1bf20fb4d347e2d426f8631df32bece6b7633ba05c8",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D21/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "5804ff1eccc9aac1c0b2c48770bd29501366506ba37df82e3de0b545c6907781",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D22/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "29fc18a5e4f1abd56a797059b472acd9d641f439432b7c661f81d30f0b46f458",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D23/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "21d4bc8e745b2d6ea9cefe955424f7a4d0b049ff37f6692502dcab12496437d8",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D24/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "63b3ca338a69f174ddecb55538b8a7db88717a58a72c41f48f2a4f18e4b6da6d",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D25/review.pdf",
+      "page_count": 5,
+      "sha256_at_start": "2fcdfcabf63e95a1794304afc1af62adee2282ae16cbff47d32adc1a0a6be9ff",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D26/review.pdf",
+      "page_count": 6,
+      "sha256_at_start": "922a166dde7fd172d71e00e07cde560616de616c30de868d3d9f0129e9bb54ee",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D27/review.pdf",
+      "page_count": 7,
+      "sha256_at_start": "1cd977f4a875219dcdc17f4f854189ae40ede9c85e014c2b79d42140499825e0",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D28/review.pdf",
+      "page_count": 5,
+      "sha256_at_start": "280e9e9cf568ae47e6b6236e5b1c08d0d51e9a5b2952a9f582d48537b3a7cbcd",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/rebaseline/books/D29/review.pdf",
+      "page_count": 5,
+      "sha256_at_start": "800287a8a236ec0fadaa791377148ba5c90221d845922fd3cbc9057bfdb45348",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "全頁サムネイルで背景・図の有無を照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d01.pdf",
+      "page_count": 49,
+      "sha256_at_start": "b551a24be954a26d4dc0d82bd140d592cc695d3aa2cc5778766ff11d90fa0bb2",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d02.pdf",
+      "page_count": 105,
+      "sha256_at_start": "9a6daab914796e7800433b12621796ee115eadfea20f5ed5381a1e8c85b93012",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d03.pdf",
+      "page_count": 14,
+      "sha256_at_start": "be2248c5835294216323c9832878dc8eb123fae96907794d76d99b0ede4225f5",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d05-v.pdf",
+      "page_count": 16,
+      "sha256_at_start": "5b29e9bcee15f5e59b7ff681f14667f985cbe5a6ee162d2cd54735217db79881",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d05.pdf",
+      "page_count": 9,
+      "sha256_at_start": "f8d822b5eeb90c4c19f48889db10b11d7a790297cb3f3822e682f73064eb4545",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d09.pdf",
+      "page_count": 8,
+      "sha256_at_start": "d820224c0f40aefbd1c56caeb1a266846c9f0daa399b1552833f64e5a045574a",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d19.pdf",
+      "page_count": 11,
+      "sha256_at_start": "9d0fbe99dbb35bcf74a77962784fe9f7a4dd4c78f996c42871e7500925fc153e",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d23.pdf",
+      "page_count": 10,
+      "sha256_at_start": "44f8a05d78bbb28543750c0abd624d51eb44c592e0c68658b07269b74f5465d5",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    },
+    {
+      "path": "docs/experience-design/owner-reviews/d25.pdf",
+      "page_count": 9,
+      "sha256_at_start": "e3bd948fbe0116ad49d8dddb8083b07349eeb82342b882019913a42f8f18be25",
+      "text_and_image_inventory": "全頁抽出済み",
+      "visual_review": "指定共有背景頁を目視、他頁は本文/画像ハッシュで照合",
+      "uv_audit_reopened": "2026-12-10 JST",
+      "uv_audit_hash_matches": true,
+      "uv_audit_text_mentions_r1": false,
+      "uv_audit_known_r1_image_matches": 0
+    }
+  ],
+  "shared_image_evidence": [
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-exit.jpg",
+      "digest": "ca883756cd3ec6477c3f9004900a2724",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 100
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/river-before.jpg",
+      "digest": "4bae00eb3bacdcf8163659d53742c0ff",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 45
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 98
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-048.jpg",
+      "digest": "a94f5ac7b057eec5f88302c59a525cf8",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-optical-base.jpg",
+      "digest": "b662c9d561445a47bac1c80e4513a534",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-retreat.jpg",
+      "digest": "0d9b4960267bbd033303035ae557a83c",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-192.jpg",
+      "digest": "8284b69ae7bcb22130cd25f5f1146a5e",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-000.jpg",
+      "digest": "7ebbd4d422566200c5e0ec4888564deb",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-hit.jpg",
+      "digest": "7b136f444df29a4b9ab2dec26a8d3fdc",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 99
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/weather-baseline.jpg",
+      "digest": "d27ab2f077dc867aaa5710a7122c23dd",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 105
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-shoal.jpg",
+      "digest": "9fbaa1edd72227898bc503bd615da50b",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-before.jpg",
+      "digest": "3f2bf0ded50496bb102bbc3b4ffdfaa4",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-after.jpg",
+      "digest": "3bf10eaae402caf2db5d38e026cea093",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 46
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 99
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 104
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d03.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/weather-front.jpg",
+      "digest": "7ff031037591726c2cdbcaac14ae37f7",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 103
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d25.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-hit.jpg",
+      "digest": "3bd5c3eb1b560e116432bd9f226ed55b",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 99
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/river-after.jpg",
+      "digest": "52cd793ea9b2d7a133eefc5614597831",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 45
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 98
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d03.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/weather-clear.jpg",
+      "digest": "ec975905b0cc74378d13087c3c124f32",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 5
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 103
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 105
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d25.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-optical-base.jpg",
+      "digest": "6faa3fd348d6a69f7d453cd9a80d8839",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-exit.jpg",
+      "digest": "33736b6694e13717a62a13a433b9dc12",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 100
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-143.jpg",
+      "digest": "26eb65f5c56eb389eea3b6035420722b",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 101
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 102
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-offshore.jpg",
+      "digest": "7943ec54bdcbd1c7e92581258e865e16",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-153.jpg",
+      "digest": "246c117460a05b5638b6512a0de46bcd",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 102
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-shoal.jpg",
+      "digest": "cac2a3a9bf7a8b30f36c2353c0477829",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-125.jpg",
+      "digest": "ec587e8ac7f6b0c0a5f32e13bd6fb194",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 102
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-before.jpg",
+      "digest": "c33cafb50b56b86da3d488eb37f1619f",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/weather-cloud.jpg",
+      "digest": "6db93b90d6d5141702b0c873e85ffd75",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 103
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/clock-093.jpg",
+      "digest": "21b5cdc532525e93577e69a18744d5f3",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-strike.jpg",
+      "digest": "edc4f80df5979b3a19afeb13fd687646",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-offshore.jpg",
+      "digest": "1236b36e1c8b1fc56fb1b8b3209f9dc1",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-after.jpg",
+      "digest": "df2d01ee37665f2a9c73f71d3d128776",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 4
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 47
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 99
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 104
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d03.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/rock-strike.jpg",
+      "digest": "23e5fae8cb35375234b695bf7d9c9bcb",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-sky-shore/sand-retreat.jpg",
+      "digest": "be80b6da199a2add2f83a0227e0e036c",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-snow/snow-crops.jpg",
+      "digest": "a5563fe12ec687af1b706c405fcea820",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-ice/post-ice.jpg",
+      "digest": "26b6fd0534576446ffac0e1fd4807dd6",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d02-landing/foot-targets.jpg",
+      "digest": "c1ea8568fd35ef412bcd3417ab5d2750",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D02/review.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/routes.jpg",
+      "digest": "80cc8e4cde15fabd825d7be61d251b60",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/shelf-contact.jpg",
+      "digest": "c814bc004fe3282561a0034fccf8388a",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/surface-r2/contact-pair.jpg",
+      "digest": "7bb87095a8bc1f1ddaf40ed4d6cb264d",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D05-V/review.pdf",
+          "page": 3
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 6
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/surface-r2/crater-proposal.jpg",
+      "digest": "8acbde30632a8712589cb571c239a66c",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/surface-r2/stages-off.jpg",
+      "digest": "c7df1b36987adfcd23753530abd038f2",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D05-V/review.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 10
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/d05-v/surface-r2/fixed-basin.jpg",
+      "digest": "2a98bd235297f0d281187879a30de546",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 48
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05-v.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/shared-views/upland-rest.jpg",
+      "digest": "ce5deed0723ba51265f0d3429b109594",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d25.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/shared-views/upland-after.jpg",
+      "digest": "e1c5debfc84aa7b1085ab8226f29fed2",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d25.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/supplement/shared-views/age.jpg",
+      "digest": "295d1cda078764afb9c8bef52c0e2ec8",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d03.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/figures/d19-road.png",
+      "digest": "edb3fcae3a890ba94bf3ae9a4df473ff",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d19.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/figures/d09-access.png",
+      "digest": "3d31d331ec31e41b14b492f02fc2beac",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d09.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/figures/d23-recovery.png",
+      "digest": "92cd9d4a6445037a5973d10e667466e1",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d23.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/owner-reviews/figures/d05-layers.png",
+      "digest": "239fb45657f807940b409ddba28123c0",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D05/review.pdf",
+          "page": 2
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d05.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-side.jpg",
+      "digest": "bafb52aeca34d08fd1c8a8812dc4effc",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d02-snow.jpg",
+      "digest": "9785b17d3750b3deae224b5cd9648d2f",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d03-species.jpg",
+      "digest": "9ba35d423585f9e51ce847c2625e832b",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/rebaseline/books/D03/review.pdf",
+          "page": 1
+        },
+        {
+          "pdf": "docs/experience-design/owner-reviews/d03.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-up.jpg",
+      "digest": "14149e13413c527e11f9ba4d27546527",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d02-wind.jpg",
+      "digest": "0835691fd893229ef7ce662394856486",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d02.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-eye.jpg",
+      "digest": "cc47d4cb50dee07f0533fd8220dc1ca0",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-leaf-a.jpg",
+      "digest": "9e505c24832e97d3b90d3c2f767d2881",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-root.jpg",
+      "digest": "470f4d575577d99b4a92d69adf4952ed",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "asset": "docs/experience-design/review-sources/tree-revision/d01-joint.jpg",
+      "digest": "e32cd36ae7a60b4e38d645155e29f1f0",
+      "appearances": [
+        {
+          "pdf": "docs/experience-design/owner-reviews/d01.pdf",
+          "page": 5
+        }
+      ]
+    }
+  ],
+  "book_source_references": [
+    {
+      "old_phase": "D01",
+      "html": "docs/experience-design/rebaseline/books/D01/book.html",
+      "images": [
+        "new-eye.jpg",
+        "a-eye.jpg",
+        "b-eye.jpg",
+        "new-eye.jpg",
+        "a-clay.jpg",
+        "b-clay.jpg",
+        "new-clay.jpg",
+        "a-high.jpg",
+        "b-high.jpg",
+        "new-high.jpg",
+        "change-eye.jpg",
+        "section.svg",
+        "shore.svg",
+        "editor.png"
+      ],
+      "terrain_links": [
+        "../../../owner-reviews/d01.md",
+        "../../coverage/d01.md",
+        "../../../owner-reviews/supplement/d01-blockbench/baseline-audit.md",
+        "../../../owner-reviews/supplement/d01-blockbench/integrated-scene.md",
+        "../../../owner-reviews/supplement/d01-landscape/render/archived-site-provenance.json",
+        "../../../owner-reviews/supplement/d01-blockbench/references-terrain.md"
+      ]
+    },
+    {
+      "old_phase": "D02",
+      "html": "docs/experience-design/rebaseline/books/D02/book.html",
+      "images": [
+        "../../../owner-reviews/supplement/d02-sky-shore/river-after.jpg",
+        "shore-section.svg",
+        "../../../owner-reviews/supplement/d02-landing/foot-targets.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/river-before.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/river-after.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/sand-before.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/sand-after.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/rock-before.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/rock-after.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/weather-clear.jpg",
+        "../../../owner-reviews/supplement/d02-sky-shore/weather-front.jpg",
+        "../../../owner-reviews/supplement/d02-snow/snow-crops.jpg",
+        "../../../owner-reviews/supplement/d02-ice/post-ice.jpg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D03",
+      "html": "docs/experience-design/rebaseline/books/D03/book.html",
+      "images": [
+        "../../../review-sources/tree-revision/d03-species.jpg",
+        "../../../owner-reviews/supplement/shared-views/age.jpg",
+        "runner.svg",
+        "fruit.svg",
+        "branch-front.svg",
+        "blockbench.png"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D04",
+      "html": "docs/experience-design/rebaseline/books/D04/book.html",
+      "images": [
+        "passage.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D05",
+      "html": "docs/experience-design/rebaseline/books/D05/book.html",
+      "images": [
+        "seam.svg",
+        "../../../owner-reviews/figures/d05-layers.png"
+      ],
+      "terrain_links": [
+        "../../coverage/d05.md",
+        "../../../owner-reviews/d05.md"
+      ]
+    },
+    {
+      "old_phase": "D05-V",
+      "html": "docs/experience-design/rebaseline/books/D05-V/book.html",
+      "images": [
+        "../../../owner-reviews/supplement/d05-v/surface-r2/stages-off.jpg",
+        "cuts.svg",
+        "../../../owner-reviews/supplement/d05-v/surface-r2/contact-pair.jpg"
+      ],
+      "terrain_links": [
+        "../../../owner-reviews/d05-v.md",
+        "../../../owner-reviews/supplement/d05-v/surface-r2/lava-states.mp4",
+        "../../../owner-reviews/supplement/d05-v/surface-r2/cuts.csv",
+        "../../../owner-reviews/supplement/d05-v/surface-r2/README.md",
+        "../../../owner-reviews/d05-v.pdf#page=16"
+      ]
+    },
+    {
+      "old_phase": "D06",
+      "html": "docs/experience-design/rebaseline/books/D06/book.html",
+      "images": [
+        "parts.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D07",
+      "html": "docs/experience-design/rebaseline/books/D07/book.html",
+      "images": [
+        "sleeve.svg",
+        "editor-at-1s.png"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D08",
+      "html": "docs/experience-design/rebaseline/books/D08/book.html",
+      "images": [
+        "mode.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D09",
+      "html": "docs/experience-design/rebaseline/books/D09/book.html",
+      "images": [
+        "threshold.svg",
+        "routes.svg",
+        "editor-at-1s.png"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D10",
+      "html": "docs/experience-design/rebaseline/books/D10/book.html",
+      "images": [
+        "morning.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D11",
+      "html": "docs/experience-design/rebaseline/books/D11/book.html",
+      "images": [
+        "knowledge.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D12",
+      "html": "docs/experience-design/rebaseline/books/D12/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D13",
+      "html": "docs/experience-design/rebaseline/books/D13/book.html",
+      "images": [
+        "comparison.svg",
+        "model-view.svg"
+      ],
+      "terrain_links": [
+        "../../../owner-reviews/supplement/d01-blockbench/references.md"
+      ]
+    },
+    {
+      "old_phase": "D14",
+      "html": "docs/experience-design/rebaseline/books/D14/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D15",
+      "html": "docs/experience-design/rebaseline/books/D15/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D16",
+      "html": "docs/experience-design/rebaseline/books/D16/book.html",
+      "images": [
+        "comparison.svg",
+        "model-view.svg"
+      ],
+      "terrain_links": [
+        "../../../owner-reviews/supplement/d01-blockbench/references.md"
+      ]
+    },
+    {
+      "old_phase": "D17",
+      "html": "docs/experience-design/rebaseline/books/D17/book.html",
+      "images": [
+        "comparison.svg",
+        "model-view.svg"
+      ],
+      "terrain_links": [
+        "../../coverage/d17.md",
+        "../../../owner-reviews/supplement/d01-blockbench/references.md"
+      ]
+    },
+    {
+      "old_phase": "D18",
+      "html": "docs/experience-design/rebaseline/books/D18/book.html",
+      "images": [
+        "comparison.svg",
+        "model-view.svg"
+      ],
+      "terrain_links": [
+        "../../coverage/d18.md",
+        "../../../owner-reviews/supplement/d01-blockbench/references.md"
+      ]
+    },
+    {
+      "old_phase": "D19",
+      "html": "docs/experience-design/rebaseline/books/D19/book.html",
+      "images": [
+        "comparison.svg",
+        "clearance.png"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D20",
+      "html": "docs/experience-design/rebaseline/books/D20/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D21",
+      "html": "docs/experience-design/rebaseline/books/D21/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D22",
+      "html": "docs/experience-design/rebaseline/books/D22/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D23",
+      "html": "docs/experience-design/rebaseline/books/D23/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D24",
+      "html": "docs/experience-design/rebaseline/books/D24/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../../whole-frame-review.md"
+      ]
+    },
+    {
+      "old_phase": "D25",
+      "html": "docs/experience-design/rebaseline/books/D25/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D26",
+      "html": "docs/experience-design/rebaseline/books/D26/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D27",
+      "html": "docs/experience-design/rebaseline/books/D27/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": [
+        "../../coverage/d27.md"
+      ]
+    },
+    {
+      "old_phase": "D28",
+      "html": "docs/experience-design/rebaseline/books/D28/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    },
+    {
+      "old_phase": "D29",
+      "html": "docs/experience-design/rebaseline/books/D29/book.html",
+      "images": [
+        "comparison.svg"
+      ],
+      "terrain_links": []
+    }
+  ],
+  "limitations": [
+    "新PDFの全頁検版・材付きBlockbench画面の確認は01の刊行記録に分離。旧冊監査を新候補の検版結果に流用しない。",
+    "画像ピクセルの一致は同じ画像の転載証拠。異なるカメラの同一地盤/樹木原本までハッシュだけで否定できない。",
+    "旧動画の全フレーム通覧は今回未実施。共有する地盤原本を含む動画は更新待ちとして残す。",
+    "更新待ちラベルや索引更新だけでは、本文・図を新版原本で再出力したことにはならない。"
+  ],
+  "resumed_from_commit": "9b9851a1d64f3a247dfcacd42060a130520883f5",
+  "audit_date_jst": "2026-12-10",
+  "reaudit_verification": {
+    "basis": "回収した前回台帳を再利用し、実ファイルを開き直して検証。旧冊の仕様・原本・図は編集していない。",
+    "design_phase_count": 31,
+    "implementation_phase_count": 5,
+    "source_pdf_count": 39,
+    "source_pdf_page_count": 441,
+    "source_pdf_sha256_matches": 39,
+    "source_pdf_sha256_mismatches": 0,
+    "shared_source_images": 56,
+    "shared_image_appearances_verified": 88,
+    "shared_image_physical_pages": 50,
+    "shared_image_mismatches": 0,
+    "phase_order_check": "phase-sequence.mdの全31+5行と番号・名称・旧D/I対応が一致。",
+    "changes": [
+      "現行13を影響なしから改訂が必要へ。旧D10 p1・4の工事迂回条件を確認。",
+      "現行27を影響なしから改訂が必要へ。旧D24 p3・7の別道・避難・工事供用条件を確認。",
+      "現行15/17は画像非共有の判断を維持し、新地盤と組む場合の接続条件を限定。",
+      "実装03の一連の工程を同じ操作IDで追う記述を訂正。素材由来で連結し各移動は独立したtransaction_idとする。"
+    ],
+    "visual_scope": "前回39冊の視覚監査記録は内容ハッシュ一致を確認して継承。今回ここで全441頁を改めて目視したとは記録しない。",
+    "evidence_origin": "前回作業環境から回収した検証記録。今回の刊行再開時の独立確認は publication_resume_verification に分離。"
+  },
+  "inherited_redesign_status_counts": {
+    "改訂が必要": 23,
+    "差し替えが必要": 4,
+    "変更の影響なし": 4
+  },
+  "uv_only_design_status_counts": {
+    "差し替えが必要": 1,
+    "変更の影響なし": 30
+  },
+  "uv_only_implementation_status_counts": {
+    "変更の影響なし": 5
+  },
+  "current_uv_audit": {
+    "baseline_commit": "0dd5b28df4de311a0827138527cef2e1ef78d4bd",
+    "revision": "P01-R2-20261210",
+    "change_scope": "four landscape models face.uv only; final structural equality checked in uv-continuity-check.json",
+    "protected_assets": [
+      "four R1 landscape source files",
+      "accepted path and support geometry",
+      "grass/flowers C",
+      "root J",
+      "20 material-cycle models and saved images"
+    ],
+    "pdfs_reopened": 39,
+    "pages_text_extracted": 441,
+    "pdf_sha256_matches": 39,
+    "pdf_sha256_mismatches": 0,
+    "page_count_mismatches": 0,
+    "reference_image_sha256_matches": 14,
+    "reference_image_sha256_mismatches": 0,
+    "r1_name_or_path_mentions_in_legacy_pdfs": 0,
+    "recovered_r1_figures_pixel_checked": 31,
+    "legacy_pdf_exact_r1_image_matches": 0,
+    "new_pdf_target": "docs/experience-design/design-01/review.pdf",
+    "historical_pdf_replacements_due_to_uv": [],
+    "visual_scope": "今回は旧39冊を開き直し本文・画像一致を機械照合。旧全441頁の再目視は行っていない。新01の全頁検版は別記録。",
+    "limits": "R1の名・パス・既知画像一致がないことは、異なる描画条件で同一メッシュを使っていない一般証明ではない。旧冊の原本/画像参照と前回監査を併用。旧動画全フレームと新地盤による後続冊再描画は未確認。",
+    "basis": "旧39PDFはR1作成前の比較履歴であり、記録された原本/画像参照は旧地盤を指す。R1修正を理由に旧PDFを新候補へ無条件置換しない。",
+    "shared_source_image_digests_checked": 56,
+    "shared_image_appearances_checked": 88,
+    "shared_image_pages_checked": 50,
+    "shared_image_mismatches": 0,
+    "evidence_origin": "前回作業環境から回収した検証記録。今回の刊行再開時の独立確認は publication_resume_verification に分離。"
+  },
+  "uv_baseline_commit": "0dd5b28df4de311a0827138527cef2e1ef78d4bd",
+  "publication_resume_verification": {
+    "resumed_from_commit": "9b9851a1d64f3a247dfcacd42060a130520883f5",
+    "checked_date_jst": "2026-12-10",
+    "design_phase_count": 31,
+    "implementation_phase_count": 5,
+    "phase_numbers_and_names_match_sequence": true,
+    "recovered_legacy_pdf_count": 39,
+    "recovered_legacy_pdf_pages": 441,
+    "recovered_legacy_pdf_sha256_and_page_count_matches": 39,
+    "recovered_legacy_pdf_mismatches": [],
+    "recovered_reference_paths_checked": 97,
+    "recovered_reference_paths_missing": [],
+    "scope": "回収環境の実ファイルを独立再確認。旧441頁の全頁再目視や、画像digest/出典本文の新規再調査を主張しない。"
+  },
+  "publication_document_state": {
+    "target": "docs/experience-design/design-01/review.pdf",
+    "expected_pages": 64,
+    "state": "組版を継承・最終全頁検版とGitHub保存後再取得は未完",
+    "models_and_saved_uv_figures": "再作成しない",
+    "downstream_design_rows_pending": 26,
+    "implementation_sets_pending": 5
+  }
+}

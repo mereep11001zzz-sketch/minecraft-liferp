@@ -1,0 +1,460 @@
+{
+  "version": "D01-reference-research-20261210",
+  "purpose": "設計01の比較批評用。写真/作品を自作テクスチャやモデルへ取り込まない。",
+  "source_count": 11,
+  "records": [
+    {
+      "id": "REF-01",
+      "author": "MasterianoX / Blockbench Wiki",
+      "title": "Minecraft Style Guide",
+      "url": "https://blockbench.net/wiki/guides/minecraft-style-guide/",
+      "image_files": [
+        "guide-uv_ratio.png",
+        "guide-block_tiling.png",
+        "guide-rotations.png"
+      ],
+      "source_kind": "公式制作ガイド",
+      "locator": "Modeling: Element Count / Shape Depiction / UV Mapping / Mixels; Texturing: Shading / Block Textures",
+      "observed": "形はモデル、細部は材。斜面の機械的な階段化を避け、UVの比率・粒度・反復を確認する。",
+      "application": "全景の無地判定、16 px/mの原寸材、同一材3×3と斜面UV検査を設ける。",
+      "target_keys": [
+        "all:form_material_split",
+        "materials:pixel_density",
+        "materials:tiling"
+      ],
+      "verification": "原文全節確認。自作の適合は個別判定であり、Blockbench形式だけでは証明しない。",
+      "image_credit": "Guide diagrams: MasterianoX / Blockbench Wiki",
+      "image_urls": [
+        "https://github.com/JannisX11/blockbench.net/blob/00cb31a153a9d22ae4260267ff1f6c48a7e7798a/static/images/wiki/guides/minecraft_style_guide/uv_ratio.png",
+        "https://github.com/JannisX11/blockbench.net/blob/00cb31a153a9d22ae4260267ff1f6c48a7e7798a/static/images/wiki/guides/minecraft_style_guide/block_tiling.png",
+        "https://github.com/JannisX11/blockbench.net/blob/00cb31a153a9d22ae4260267ff1f6c48a7e7798a/static/images/wiki/guides/minecraft_style_guide/rotations.png"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "guide-uv_ratio.png",
+          "bytes": 56943,
+          "sha256": "17a8c45f5599d1b47705dad7f72db8f15dba3b84f091f0227699b384b99bcb09"
+        },
+        {
+          "filename": "guide-block_tiling.png",
+          "bytes": 103334,
+          "sha256": "11bd3b6dc521c165d0a9d3a1df7053dda86554ff4234c8127ef01eac42384c9f"
+        },
+        {
+          "filename": "guide-rotations.png",
+          "bytes": 36595,
+          "sha256": "82ba9c30d0b562f080a4d3cba7be45580727f46b51616f213d329e21685a64ef"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "今回、形の反映先は変更しない。REF-01/10のUV比率と反復の確認工程を4立地R1→R2の比較へ接続し、測定結果と採否を分ける。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-02",
+      "author": "Wacky / Lenni Määttänen",
+      "title": "Arctic explorer",
+      "url": "https://wackyblocks.artstation.com/projects/r9oyq2",
+      "support_url": "https://blockbench.net/gallery/",
+      "image_files": [
+        "arctic-explorer-official.png"
+      ],
+      "source_kind": "作者作品・公式ギャラリー",
+      "locator": "1920×810：右奥の崖 x1590–1919,y40–620、下端の岩棚",
+      "observed": "上面と側壁、厚みのある張出しを大形で読む。",
+      "application": "母岩から連続する棚上面/側壁/欠けを別形にし、無地・下側・断面で厚みを示す。",
+      "target_keys": [
+        "futaiwa:rock_shelves",
+        "coast:bedrock_platform"
+      ],
+      "verification": "作者がBlockbench造形/テクスチャ・Blender照明/レンダーと明記。完成画像視認済み。公開bbmodel未確認、埋込動画フレーム未確認。",
+      "image_credit": "Artwork © Wacky / Lenni Määttänen. Official Blockbench gallery, splash 4.6.",
+      "image_urls": [
+        "https://github.com/JannisX11/blockbench.net/blob/00cb31a153a9d22ae4260267ff1f6c48a7e7798a/assets/gallery/4.6.png"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "arctic-explorer-official.png",
+          "bytes": 591498,
+          "sha256": "0f3f510ed4aabddb98ca6283fec4f1a6f24f18533c7161ceff5df756a8e9431a"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-03",
+      "author": "Shroomy & RedstoneMvv / Mark",
+      "title": "Cozy Cabin",
+      "url": "https://blockbench.net/gallery/",
+      "support_url": "https://contests.blockbench.net/artists/696654394866794526",
+      "image_files": [
+        "cozy-cabin-official.png"
+      ],
+      "source_kind": "公式ギャラリー・作者コンテストページ",
+      "locator": "1920×823：前景土と草 x240–980,y545–800；右岸岩 x1500–1919,y390–790",
+      "observed": "通路の土が草側へ不均一に入り、硬い岩の輪郭とは異なる境界を持つ。",
+      "application": "主通行域/踏み外し域/土だまりの面積分布を区別。土草の入り込みと硬い岩端を別比較にする。",
+      "target_keys": [
+        "futaiwa:path_margin",
+        "materials:three_boundaries"
+      ],
+      "verification": "公式の作品説明と完成画像を確認。作者原本・制作動画・裏面/UV未確認。作者Xページは取得不可。大きい滑面や夕景をMinecraft適合根拠にしない。",
+      "image_credit": "Artwork © Shroomy & RedstoneMvv / Mark. Official Blockbench gallery, splash 4.2.",
+      "image_urls": [
+        "https://github.com/JannisX11/blockbench.net/blob/00cb31a153a9d22ae4260267ff1f6c48a7e7798a/assets/gallery/4.2.png"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "cozy-cabin-official.png",
+          "bytes": 614747,
+          "sha256": "0cf829fd679e5cc478334a49d42850882d5fc86e2579206dfb01ab3b801b3816"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-04",
+      "author": "三好ジオパーク推進協議会",
+      "title": "大歩危小歩危・祖谷渓エリア",
+      "url": "https://miyoshi-geopark.jp/area_tag/tag4/",
+      "image_files": [
+        "oboke-photo.jpg",
+        "oboke-fracture-diagram.png"
+      ],
+      "source_kind": "現地管理団体の実物写真・地形解説図",
+      "locator": "「背斜構造と微褶曲・石英脈群」3枚組：北傾斜部/軸部/南傾斜部；「険しい渓谷」亀裂図",
+      "observed": "岩層の主方向と交差する亀裂、崩落後の裾を区別する。写真中央は堂床、左右はWestWestとまんなか。",
+      "application": "双岩沢の露頭を主方向のある母岩・交差する割れ・裾の別方向の礫・凹部の土に分ける。写真の寸法は推定して固定しない。",
+      "target_keys": [
+        "futaiwa:bedrock_structure",
+        "futaiwa:talus_soil_pockets"
+      ],
+      "verification": "公式写真を取得・目視済み。画像は実物であり、生成画像ではない。自作の岩種・層厚を実物の厳密な再現としない。",
+      "image_credit": "写真・解説図：三好ジオパーク推進協議会（掲載ページより設計比較のため参照）",
+      "image_urls": [
+        "https://miyoshi-geopark.jp/wp-content/uploads/2024/03/4a04a26caef61583244c11109754ab65-900x540.jpg",
+        "https://miyoshi-geopark.jp/wp-content/themes/geopark202410/assets/img/area/oboke-koboke-iyakei/origin1.png"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "oboke-photo.jpg",
+          "bytes": 421553,
+          "sha256": "26743b749254dc9b02d1247c5a56e63e446a7f4618b85135dcf0f815233ce4a7"
+        },
+        {
+          "filename": "oboke-fracture-diagram.png",
+          "bytes": 11589,
+          "sha256": "f5fb291dad0d7e30448e20732835e3999bb7a94bdd885b7d752682260e794651"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-05",
+      "author": "U.S. National Park Service, Yosemite",
+      "title": "Rockfall",
+      "url": "https://www.nps.gov/yose/learn/nature/rockfall.htm",
+      "image_files": [],
+      "source_kind": "地形過程の一次解説",
+      "locator": "What Is a Rockfall? / What Causes Rockfall?",
+      "observed": "割れ目で母岩から離れた岩と、崖下の岩屑堆積を区別する。",
+      "application": "尾根から裾までの連続を設計。母岩の割れ方向と、崩落礫の配置方向を分ける。",
+      "target_keys": [
+        "futaiwa:bedrock_structure",
+        "coast:talus"
+      ],
+      "verification": "本文確認。Yosemite花崗岩の性質を双岩沢の全岩種へ一般化しない。図の対応はREF-08の海岸実写真を併用。",
+      "image_credit": "",
+      "image_urls": [],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-06",
+      "author": "U.S. National Park Service / Phil Reiker (diagram)",
+      "title": "Fluvial Features — Meandering Stream",
+      "url": "https://www.nps.gov/articles/meandering-stream.htm",
+      "image_files": [
+        "meander-photo.jpg",
+        "meander-diagram.jpg"
+      ],
+      "source_kind": "実物空撮・河道の模式図",
+      "locator": "Gates of the Arcticの河谷写真；point bar / cutbankの模式図",
+      "observed": "外岸側の侵食縁と内岸側の堆積域を分けて読み取る。",
+      "application": "双岩沢の谷底と岸の左右を同形にせず、広い堆積棚と急な露岩岸を分ける。河口の低地へのつながりを別形で示す。",
+      "target_keys": [
+        "futaiwa:valley_bank",
+        "estuary:deposition_flat"
+      ],
+      "verification": "実物空撮と模式図を取得・目視済み。写真の流速・勾配はゲーム値に換算しない。水面の動きは02へ引継ぐ。",
+      "image_credit": "Photo: NPS. Diagram: Phil Reiker, NPS Geologic Resources Division.",
+      "image_urls": [
+        "https://www.nps.gov/common/uploads/stories/images/nri/20161208/articles/C04A2B82-1DD8-B71B-0B670854A934F77D/C04A2B82-1DD8-B71B-0B670854A934F77D.jpg",
+        "https://www.nps.gov/common/uploads/stories/images/nri/20161208/articles/C015D4D2-1DD8-B71B-0B0B418CE6CE708B/C015D4D2-1DD8-B71B-0B0B418CE6CE708B.jpg"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "meander-photo.jpg",
+          "bytes": 97328,
+          "sha256": "b2792f6785842388d2f82e21d00c08a8079a19901f7f50d3058ef36f841cba2b"
+        },
+        {
+          "filename": "meander-diagram.jpg",
+          "bytes": 80458,
+          "sha256": "4c820563204fccd49393f44a7ba0e279b7b542fa0883945bf0b860e6d00c76ff"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-07",
+      "author": "NOAA National Ocean Service; photo: Research Planning, Inc.",
+      "title": "Estuarine Habitats / ESI Shoreline Types",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est06_habitats.html",
+      "support_url": "https://response.restoration.noaa.gov/esi-shoreline-types",
+      "image_files": [
+        "estuary-tidal-flats.jpg"
+      ],
+      "source_kind": "河口環境の一次解説・実物空撮",
+      "locator": "Estuarine Habitats: Salt Marshes；ESI 9 Sheltered Tidal Flatsの写真",
+      "observed": "枝分かれする低い流路と広い細粒地、島状の植生域が共存する。",
+      "application": "河口は浅い分流溝・低い土縁・広い泥砂面として組み、双岩沢の高い岩棚を流用しない。",
+      "target_keys": [
+        "estuary:tidal_channel",
+        "estuary:deposition_flat"
+      ],
+      "verification": "NOAA掲載写真を取得・目視。撮影地は掲載ページに記載なし。植生種・成長や潮汐動態の設計根拠へ拡張しない。",
+      "image_credit": "Photo: Research Planning, Inc.; NOAA OR&R, ESI Shoreline Types, sheltered tidal flats.",
+      "image_urls": [
+        "https://response.restoration.noaa.gov/download/file/fid/1508"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "estuary-tidal-flats.jpg",
+          "bytes": 1393394,
+          "sha256": "704cb2af1c57b36a6c11684df769c464edc9b14187938f31e4fe952d0199be97"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-08",
+      "author": "U.S. National Park Service",
+      "title": "Coastal Processes — Sediment Transport and Deposition",
+      "url": "https://www.nps.gov/articles/coastal-processes-sediment-transport-and-deposition.htm",
+      "image_files": [
+        "coast-rockfall.jpg"
+      ],
+      "source_kind": "実物海岸写真・堆積過程解説",
+      "locator": "Point Reyes, Arch Rock：中央崖の硬い上端/大きい側面、下方の岩塊、左下の砂のたまり",
+      "observed": "硬い崖・崩落塊の裾・低い砂浜が一つの景色で区別できる。",
+      "application": "海岸は割れた固定岩盤と裾礫、その間の砂たまりを立体で分け、土草移行のように全端をぼかさない。",
+      "target_keys": [
+        "coast:bedrock_platform",
+        "coast:talus",
+        "coast:sand_pocket"
+      ],
+      "verification": "NPS実写真を取得・目視。波や飛沫は01の造形根拠から除外する。",
+      "image_credit": "Photo: NPS, Point Reyes National Seashore, California.",
+      "image_urls": [
+        "https://www.nps.gov/articles/images/PORE_Arch-Rock_Rockfall.JPG?autorotate=false&maxwidth=1300"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "coast-rockfall.jpg",
+          "bytes": 347383,
+          "sha256": "8b23a18754b3857ed990b709a8337685316c11d2a0435190506223ad88d11a29"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-09",
+      "author": "U.S. National Park Service; photograph: USGS",
+      "title": "Lava Flow Forms",
+      "url": "https://www.nps.gov/articles/000/lava-flow-forms.htm",
+      "image_files": [
+        "lava-old-ground.jpg"
+      ],
+      "source_kind": "火山地形の実物写真・形態解説",
+      "locator": "vhp_img4413：右手前の古いpāhoehoe地盤、中央奥の粗い‘a‘āの外形",
+      "observed": "古い連続地盤の面と割れ、粗い岩塊状の表面の差。",
+      "application": "火山の固定地盤は大きい連続面・割れ・岩屑被覆を分け、別立地の岩棚を黒く塗っただけにしない。",
+      "target_keys": [
+        "volcano:fixed_crust",
+        "volcano:rubble_cover"
+      ],
+      "verification": "USGS写真をNPSから取得・目視。写真の活動中溶岩・火・煙を01で制作/判定する根拠にはしない。",
+      "image_credit": "Photo: USGS; NPS Lava Flow Forms, image vhp_img4413, Kīlauea 2016.",
+      "image_urls": [
+        "https://www.nps.gov/articles/000/images/vhp_img4413.jpg?autorotate=false&maxwidth=1300"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "lava-old-ground.jpg",
+          "bytes": 492999,
+          "sha256": "b94ce3ad6fdea7b7a316a2aa53cc44fdeb25dba7056b0d7678dea83e6ed7391f"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-10",
+      "author": "voxelated",
+      "title": "How to make seamless textures",
+      "url": "https://blockbenchworkshop.com/tutorial/voxelated/how-to-make-seamless-textures",
+      "support_url": "https://blockbenchworkshop.com/model/voxelated/rock-formation",
+      "image_files": [],
+      "source_kind": "作者の制作手順・原本公開ページ（Blockbench非公式サイト）",
+      "locator": "Getting started: 複数面を並べ、材の端をまたいで検査する工程",
+      "observed": "作者の手順本文を確認。掲載画像の直接取得とbbmodel取得は403。",
+      "application": "自作材を原寸と3×3、斜視で検査。作者の図柄やモデルは転用しない。",
+      "target_keys": [
+        "materials:tiling"
+      ],
+      "verification": "制作者自身の手順本文を開き直して確認。16×16の立方体を複製し、複数面をまたいだ連続性を検査する工程を参照。作者の編集原本・掲載画像の直接取得は今回未実施。前回の画像取得不可を、本文未確認や公式ガイドと混同しない。掲載サイトはBlockbench公式との提携を否定している。",
+      "image_credit": "",
+      "image_urls": [],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "今回、形の反映先は変更しない。REF-01/10のUV比率と反復の確認工程を4立地R1→R2の比較へ接続し、測定結果と採否を分ける。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    },
+    {
+      "id": "REF-11",
+      "author": "NOAA OR&R; photographs: Research Planning, Inc.",
+      "title": "ESI Shoreline Types — Fine-grained Sand Beaches / Gravel Beaches",
+      "url": "https://response.restoration.noaa.gov/esi-shoreline-types",
+      "image_files": [
+        "fine-sand.jpg",
+        "gravel-beach.jpg"
+      ],
+      "source_kind": "粒径の異なる地表の実物写真",
+      "locator": "ESI 3 Fine-grained Sand Beaches；ESI 6a Gravel Beaches",
+      "observed": "細砂の連続面と足跡、礫浜の大きい石と石の間の空隙は形状の見え方が異なる。",
+      "application": "微粒はテクスチャ、拾える大きさと支持を変える塊は立体とする。掘削断面の崩れ方と回収単位の見え方を砂/礫で分ける。",
+      "target_keys": [
+        "materials:fine_sand",
+        "materials:gravel",
+        "excavation:material_sections"
+      ],
+      "verification": "写真取得・目視済み。撮影地不明。粒径の実測や密度値を写真から確定しない。",
+      "image_credit": "Photos: Research Planning, Inc.; NOAA OR&R, ESI Shoreline Types.",
+      "image_urls": [
+        "https://response.restoration.noaa.gov/download/file/fid/1500",
+        "https://response.restoration.noaa.gov/download/file/fid/1503"
+      ],
+      "accessed": "2026-12-10 JST",
+      "application_status": "実在する自作mesh・形状入力・比較図との接続をreference-application.mdで照合。自然さ・画風・採用・実機合格は別判定。",
+      "images": [
+        {
+          "filename": "fine-sand.jpg",
+          "bytes": 1018815,
+          "sha256": "d7edc9a14c921376c32485c872f2bf849bc176637a1668735d83f65f96a9e785"
+        },
+        {
+          "filename": "gravel-beach.jpg",
+          "bytes": 1800821,
+          "sha256": "994c1487d60176a92ed8ab168fe8c24dade2ae58b0715ea85bd9a70d7e12e3a7"
+        }
+      ],
+      "text_reverified": "2026-12-10 JST / primary page opened",
+      "uv_delta_application": "形状参考として既存R1の反映先を維持。今回のUV修正を新たな形状設計として記録しない。",
+      "publication_reopen": {
+        "date_jst": "2026-12-10",
+        "scope": "primary textual page reopened during publication; recovered image retained without re-download; author editor model/video not opened"
+      }
+    }
+  ],
+  "correspondence_audit": {
+    "checked_at_jst": "2026-12-10",
+    "application_file": "../reference-application.md",
+    "explicit_full_mesh_names_found": 36,
+    "reference_images_sha256_matched": 14,
+    "source_model_geometry_modified": false,
+    "adoption": "未判定",
+    "third_party_editor_originals_opened": 0
+  },
+  "uv_revision": "P01-R2-20261210",
+  "text_reverification_date_jst": "2026-12-10",
+  "recovered_image_validation": {
+    "image_count": 14,
+    "sha256_matches": 14,
+    "mismatches": 0,
+    "image_downloads_this_revision": 0
+  },
+  "publication_reopen": {
+    "date_jst": "2026-12-10",
+    "reference_records": 11,
+    "primary_text_pages_opened": 11,
+    "image_regeneration": false,
+    "third_party_editor_originals_opened": 0,
+    "purpose": "Check source descriptions and attribution while preserving recovered image bytes"
+  }
+}

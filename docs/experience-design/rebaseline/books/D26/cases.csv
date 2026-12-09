@@ -1,0 +1,6 @@
+case,entity,state_before,delta,state_after,retry_result
+forest-dry-kg,surface-F,1.00,0.35 decomposed,0.65 ground,same 0.65
+path-dry-kg,surface-P,1.00,0.60 collected + 0.15 decomposed,0.25 ground,same 0.25
+move,household-H,address-1,move 2 of 3; consent tick 220,2 at address-2; 1 at address-1,same addresses
+tool,tool-T,owner=shop;custody=P,retire P; no transfer consent,return pending;owner=shop,one pending receipt
+order,order-Q,owner=P,successor accepts 1 job,current assignee=N,one accepted handover

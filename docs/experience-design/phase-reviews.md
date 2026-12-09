@@ -1,5 +1,7 @@
 # フェーズごとの詳細設計と比較PDF
 
+[再編後の分冊・検版と残件](rebaseline/README.md) ／ [旧担当からの移管](rebaseline/plan/README.md)
+
 **全体再編を開始する入口**：[全フェーズ再編の作業指示](phase-rebaseline-goal.md) ／ [着手時点の設計・実装対応](phase-rebaseline-audit.md)。現行の採用・未確認の区別は維持する。以下の既存冊子は再編後の新設計PDFではない。
 
 **全フェーズの判定単位は、背景を含む画面全体。** [画面全体の共通レビュー基準](whole-frame-review.md) ／ [今回の通覧結果と他冊の差し替え](owner-reviews/whole-frame-results.md)。各冊の判定票に残す部位別の観察は、一画面の可否を決める根拠として使う。

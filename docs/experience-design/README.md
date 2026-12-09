@@ -1,5 +1,7 @@
 # LifeRP 単体版の体験と設計
 
+[全フェーズ再編・設計分冊の進捗と再開点](rebaseline/README.md)
+
 [設計フェーズ表](design-roadmap.md) ／ [実装フェーズ表](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)
 
 **詳細設計と比較PDFは[フェーズ別のレビュー一覧](phase-reviews.md)から開く。** [D01の既存証拠と採用待ちの部位](design-roadmap.md#resume)

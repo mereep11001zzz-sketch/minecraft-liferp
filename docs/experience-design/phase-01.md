@@ -1,10 +1,12 @@
 # D01　地形・地表・植生・歩行の関係
 
-## 今回の再設計
+現行の入口は[担当判定票](owner-reviews/d01.md)と[編集原本A・Bからの全景比較](owner-reviews/supplement/d01-blockbench/integrated-scene.md)。以下の本文・頁番号は過去の47頁案に対応する。当時のPDFはGitHub未保存。
+
+## 47頁案の設計記録（不採用・履歴）
 
 尾根の方向と肩、斜面の勾配変化、土と礫がたまるくぼみ、谷底、川岸をつながった地形として組み直す。樹木は幹径、分岐高・角度、葉が伸びる方向、樹冠の輪郭を立地ごとに編集する。草花・低木・林床・裸地を含む画面全体を判定する。
 
-[比較PDF](owner-reviews/d01-landscape.pdf) ／ [判定票](owner-reviews/d01.md) ／ [編集原本と作業記録](owner-reviews/supplement/d01-landscape/) ／ [他担当への図版差替え](owner-reviews/supplement/d01-landscape/handoff.md)
+[判定票](owner-reviews/d01.md) ／ [編集原本と作業記録](owner-reviews/supplement/d01-landscape/) ／ [他担当への図版差替え](owner-reviews/supplement/d01-landscape/handoff.md)
 
 出発点は `a3666fbce4d9f1d0612d43ef12b9989d7c8271ca`。開始時の設計ブランチと同一。49頁版は不採用の比較履歴として保存した。37頁のOK付き若マツは樹冠の厚みと空の抜けを判断する比較基準にする。[49頁の比較履歴](owner-reviews/history/d01-a3666fb.pdf) ／ [当時の詳細設計](owner-reviews/history/phase-01-a3666fb.md)
 

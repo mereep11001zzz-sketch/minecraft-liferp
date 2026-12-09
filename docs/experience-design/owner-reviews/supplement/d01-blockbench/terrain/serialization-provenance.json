@@ -1,0 +1,31 @@
+{
+  "reason": "GitHub connector MCP request limit 16 MiB; retain original bytes in gzip and identical parsed JSON as directly openable compact BBMODEL.",
+  "models": [
+    {
+      "original": "futaiwa-a.bbmodel",
+      "original_sha256": "49bd6b7091096249d65e44c45b536d8e24d3d68277a60adbf433ff4adcb8d0f7",
+      "original_bytes": 15090478,
+      "byte_exact_gzip": "futaiwa-a.bbmodel.gz",
+      "gzip_sha256": "dfd046974363ff08f587a0372eb5561ccd82b230a843576f30ee76fad88d0271",
+      "gzip_bytes": 1530742,
+      "direct_open_file": "futaiwa-a.compact.bbmodel",
+      "direct_open_sha256": "17bf57ae4d08e0b85953331676d1f18701c325e682cce83bda40c167b7798972",
+      "direct_open_bytes": 5481957,
+      "parsed_json_equal": true,
+      "geometry_rebuilt": false
+    },
+    {
+      "original": "futaiwa-b.bbmodel",
+      "original_sha256": "d52dd2fea95d5495f6b4b7ba7c7a832a16a9e4934fad6a61e6c1ba34b35c516a",
+      "original_bytes": 15073995,
+      "byte_exact_gzip": "futaiwa-b.bbmodel.gz",
+      "gzip_sha256": "46c2de764c628088102a7209400cd6f3df32db6798f0611c423542162ade1a62",
+      "gzip_bytes": 1529200,
+      "direct_open_file": "futaiwa-b.compact.bbmodel",
+      "direct_open_sha256": "5673e8aa9e26d73bf74f84cdf026fef9520433a6b2f6fa40d759db1a9878fdf0",
+      "direct_open_bytes": 5476460,
+      "parsed_json_equal": true,
+      "geometry_rebuilt": false
+    }
+  ]
+}

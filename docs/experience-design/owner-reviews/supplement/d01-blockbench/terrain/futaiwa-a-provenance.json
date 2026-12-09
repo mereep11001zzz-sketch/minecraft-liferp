@@ -1,0 +1,34 @@
+{
+  "source_sha256": {
+    "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+    "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/terrain/parameters.json": "ae5add9b9e627939f2589b23d27f0187f607905c94910ea75e3aa8cc5cba58a9",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/terrain/protected-anchors.json": "2cb50c79f149bfbf9522ccd85fde56492e3e554f6ba45bd94228a472ed419205",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/terrain/build_terrain.py": "f8dbba76c9395f2fa84ee816987156a1a55584ea7d8430a0b8b901c23c885e08"
+  },
+  "models": {
+    "futaiwa-a": {
+      "sha256": "49bd6b7091096249d65e44c45b536d8e24d3d68277a60adbf433ff4adcb8d0f7",
+      "body_count": 40,
+      "closed_proposed_body_count": 21,
+      "face_count": 29590,
+      "triangle_count": 29728,
+      "bounds_world_m": [
+        [
+          0.0,
+          33.587500000000006,
+          0.0
+        ],
+        [
+          112.0,
+          96.9088,
+          128.0
+        ]
+      ]
+    }
+  },
+  "editor_ui_verified": false,
+  "in_game_verified": false,
+  "adoption": "pending",
+  "old47_mesh_used": false
+}

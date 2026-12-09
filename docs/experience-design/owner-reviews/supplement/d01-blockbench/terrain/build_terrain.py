@@ -43,7 +43,8 @@ def accepted_height(x,z):
     return float(out) if out.ndim==0 else out
 
 def signed_area(p):
-    p=np.asarray(p,float);return .5*sum(np.cross(p[(i+1)%len(p)]-p[i],p[(i+2)%len(p)]-p[i]) for i in []) if False else .5*sum(p[i,0]*p[(i+1)%len(p),1]-p[(i+1)%len(p),0]*p[i,1] for i in range(len(p)))
+    p=np.asarray(p,float)
+    return .5*sum(p[i,0]*p[(i+1)%len(p),1]-p[(i+1)%len(p),0]*p[i,1] for i in range(len(p)))
 
 def earclip(poly):
     """Triangulate one simple CCW XZ polygon without an artificial centre fan."""
@@ -95,7 +96,10 @@ def prism(name,poly,top,base,material='stone',side=None,undercut=0.,role='propos
     The waist is a real displaced ring, not an albedo crack or dark decal.
     """
     p=np.asarray(poly,float)
-    if signed_area(p)<0:p=p[::-1]
+    if signed_area(p)<0:
+        p=p[::-1]
+        if len(top)!=3:top=list(reversed(top))
+        if not np.isscalar(base):base=list(reversed(base))
     c=p.mean(0);n=len(p)
     if len(top)==3:y=top[0]+(p-c)@np.array(top[1:])
     else:y=np.asarray(top,float)
@@ -118,7 +122,8 @@ def prism(name,poly,top,base,material='stone',side=None,undercut=0.,role='propos
             # Two planar triangles keep a sloping noncoplanar wall honest.
             b.face([q[0],q[1],q[2]],side or material);b.face([q[0],q[2],q[3]],side or material)
     for a,d,e in earclip(p):
-        b.face([top3[e],top3[d],top3[a]],material)
+        local_boundary=material in ('grass_soil_pocket','rock_soil_hard','path_trampling')
+        b.face([top3[e],top3[d],top3[a]],material,[c[0],float(y.mean()),c[1]] if local_boundary else None,[1.,0,0] if local_boundary else None)
         b.face([bot3[a],bot3[d],bot3[e]],side or material)
     return b
 
@@ -210,7 +215,9 @@ def export(scene,bodies,checks,params):
     elements=[b.export(scene) for b in bodies if b.faces]
     d={'meta':{'format_version':'4.10','model_format':'free','box_uv':False},'name':'D01 '+scene+' terrain design candidate','resolution':{'width':256,'height':256},'elements':elements,'outliner':[e['uuid'] for e in elements],'textures':textures,
        'unhandled_root_fields':{'world_origin_m':ORIGIN.tolist(),'blockbench_units_per_metre':16,'native_pixels_per_metre':16,'status':'DESIGN CANDIDATE / adoption pending / in-game and Blockbench editor unverified','source':'build_terrain.py + parameters.json','retained_substrate':'Accepted basin.corners only; no rejected47 terrain used' if scene.startswith('futaiwa') else 'none; independent named volumes','dynamic_water_or_weather_changed':False}}
-    path=HERE/(scene+'.bbmodel');dump(path,d)
+    path=HERE/(scene+'.bbmodel')
+    if path.exists():raise FileExistsError('Existing editable original preserved. Use a new scene name or explicitly move an obsolete draft first: '+str(path))
+    dump(path,d)
     bbox=np.array([v for b in bodies for v in b.vertices]);metrics={'file':path.name,'sha256':sha(path),'body_count':len(elements),'closed_proposed_body_count':sum(b.closed for b in bodies),'face_count':sum(len(b.faces) for b in bodies),'triangle_count':sum(sum(len(f[0])-2 for f in b.faces) for b in bodies),'vertex_count':sum(len(b.vertices) for b in bodies),'bounds_world_m':[bbox.min(0).tolist(),bbox.max(0).tolist()],'zero_element_transforms':True,'uv_method':'Per planar triangle orthonormal basis, 16 pixels/metre. Local boundary patches retain metric scale. No face stretched to one tile.','protected_aabb_checks':checks,'semantic_body_index':[{'name':b.name,'role':b.role,'closed':b.closed,'faces':len(b.faces),'bounds_world_m':[np.min(b.vertices,axis=0).tolist(),np.max(b.vertices,axis=0).tolist()]} for b in bodies if b.faces]}
     dump(HERE/(scene+'-metrics.json'),metrics)
     print(scene,len(elements),metrics['triangle_count'],'triangles',flush=True)
@@ -224,6 +231,10 @@ def main():
         if s.startswith('futaiwa'):b,c=futaiwa(s[-1],params)
         else:b,c={'estuary':make_estuary,'coast':make_coast,'volcano':make_volcano}[s](params)
         summary[s]=export(s,b,c,params)
-    dump(HERE/'generation-provenance.json',{'source_sha256':{str(p.relative_to(REPO)):sha(p) for p in [SOURCE/'basin.npz',SOURCE/'route.csv',HERE/'parameters.json',HERE/'protected-anchors.json',HERE/'build_terrain.py']},'models':{k:{x:v[x] for x in ['sha256','body_count','closed_proposed_body_count','face_count','triangle_count','bounds_world_m']} for k,v in summary.items()},'editor_ui_verified':False,'in_game_verified':False,'adoption':'pending','old47_mesh_used':False})
+    previous_path=HERE/'generation-provenance.json'
+    previous=json.loads(previous_path.read_text()) if previous_path.exists() else {'models':{}}
+    old_models=previous.get('models',{})
+    old_models.update({k:{x:v[x] for x in ['sha256','body_count','closed_proposed_body_count','face_count','triangle_count','bounds_world_m']} for k,v in summary.items()})
+    dump(previous_path,{'source_sha256':{str(p.relative_to(REPO)):sha(p) for p in [SOURCE/'basin.npz',SOURCE/'route.csv',HERE/'parameters.json',HERE/'protected-anchors.json',HERE/'build_terrain.py']},'models':old_models,'editor_ui_verified':False,'in_game_verified':False,'adoption':'pending','old47_mesh_used':False})
 
 if __name__=='__main__':main()

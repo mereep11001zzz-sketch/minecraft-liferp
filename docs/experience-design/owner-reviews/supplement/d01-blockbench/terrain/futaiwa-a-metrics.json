@@ -1,0 +1,1104 @@
+{
+  "file": "futaiwa-a.bbmodel",
+  "sha256": "49bd6b7091096249d65e44c45b536d8e24d3d68277a60adbf433ff4adcb8d0f7",
+  "body_count": 40,
+  "closed_proposed_body_count": 21,
+  "face_count": 29590,
+  "triangle_count": 29728,
+  "vertex_count": 21051,
+  "bounds_world_m": [
+    [
+      0.0,
+      33.587500000000006,
+      0.0
+    ],
+    [
+      112.0,
+      96.9088,
+      128.0
+    ]
+  ],
+  "zero_element_transforms": true,
+  "uv_method": "Per planar triangle orthonormal basis, 16 pixels/metre. Local boundary patches retain metric scale. No face stretched to one tile.",
+  "protected_aabb_checks": [
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          16.0,
+          12.0
+        ],
+        [
+          32.0,
+          28.0
+        ]
+      ],
+      "name": "west-divide--broad-soil-mantle"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          36.0,
+          56.0
+        ],
+        [
+          48.0,
+          68.0
+        ]
+      ],
+      "name": "west-spur--resistant-rock-body"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          38.4,
+          58.2
+        ],
+        [
+          42.8,
+          63.8
+        ]
+      ],
+      "name": "west-spur--thin-soil-pocket"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          24.0,
+          84.0
+        ],
+        [
+          36.0,
+          96.0
+        ]
+      ],
+      "name": "western-forest--dry-soil-bench"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          8.0,
+          92.0
+        ],
+        [
+          20.0,
+          104.0
+        ]
+      ],
+      "name": "western-background--soil-shoulder"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          70.5,
+          35.5
+        ],
+        [
+          83.5,
+          45.5
+        ]
+      ],
+      "name": "east-north--inclined-buttress"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          88.0,
+          24.0
+        ],
+        [
+          96.0,
+          32.0
+        ]
+      ],
+      "name": "east-high-divide--jointed-crown"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          100.0,
+          32.0
+        ],
+        [
+          108.0,
+          48.0
+        ]
+      ],
+      "name": "east-far-shoulder--back-joint-face"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          96.0,
+          68.0
+        ],
+        [
+          104.0,
+          76.0
+        ]
+      ],
+      "name": "east-south--short-rock-bench"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          100.0,
+          80.0
+        ],
+        [
+          112.0,
+          92.0
+        ]
+      ],
+      "name": "east-far-south--broken-headwall"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          96.0,
+          112.0
+        ],
+        [
+          112.0,
+          128.0
+        ]
+      ],
+      "name": "southeast-background--sloping-end-buttress"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          76.4,
+          61.7
+        ],
+        [
+          77.25,
+          62.800000000000004
+        ]
+      ],
+      "name": "talus--angular-foot-fragment-01"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          77.6,
+          63.5
+        ],
+        [
+          78.8,
+          64.15
+        ]
+      ],
+      "name": "talus--angular-foot-fragment-02"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          80.2,
+          62.9
+        ],
+        [
+          80.95,
+          63.9
+        ]
+      ],
+      "name": "talus--angular-foot-fragment-03"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          84.0,
+          61.8
+        ],
+        [
+          84.6,
+          62.65
+        ]
+      ],
+      "name": "talus--angular-foot-fragment-04"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          72.1,
+          43.8
+        ],
+        [
+          72.94999999999999,
+          44.65
+        ]
+      ],
+      "name": "talus--angular-foot-fragment-05"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          75.7,
+          46.9
+        ],
+        [
+          84.3,
+          64.8
+        ]
+      ],
+      "name": "A-main-01--inclined-west-slab"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          84.7,
+          46.8
+        ],
+        [
+          93.8,
+          62.6
+        ]
+      ],
+      "name": "A-main-02--higher-east-slab"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          76.0,
+          63.2
+        ],
+        [
+          80.1,
+          65.0
+        ]
+      ],
+      "name": "A-main-03--low-broken-toe"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          76.8,
+          49.9
+        ],
+        [
+          81.0,
+          55.3
+        ]
+      ],
+      "name": "A-pocket-01--soil-in-west-slab-notch"
+    },
+    {
+      "plant_anchors": 0,
+      "route_samples": 0,
+      "J_envelope": false,
+      "wet_cells": 0,
+      "aabb_xz_m": [
+        [
+          88.2,
+          49.6
+        ],
+        [
+          92.3,
+          52.5
+        ]
+      ],
+      "name": "A-pocket-02--soil-behind-upper-lip"
+    }
+  ],
+  "semantic_body_index": [
+    {
+      "name": "optional-visible-accepted-substrate--grass_block_top",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 13778,
+      "bounds_world_m": [
+        [
+          0.0,
+          64.5,
+          0.0
+        ],
+        [
+          112.0,
+          94.875,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-C-contact-triangles--grass_block_top",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 2564,
+      "bounds_world_m": [
+        [
+          1.0,
+          64.5625,
+          1.0
+        ],
+        [
+          111.0,
+          94.4375,
+          118.0
+        ]
+      ]
+    },
+    {
+      "name": "optional-visible-accepted-substrate--grass_soil_pocket",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 2824,
+      "bounds_world_m": [
+        [
+          0.0,
+          64.0625,
+          1.0
+        ],
+        [
+          112.0,
+          94.3125,
+          128.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-C-contact-triangles--grass_soil_pocket",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 166,
+      "bounds_world_m": [
+        [
+          16.0,
+          64.25,
+          2.0
+        ],
+        [
+          99.0,
+          93.75,
+          117.0
+        ]
+      ]
+    },
+    {
+      "name": "optional-visible-accepted-substrate--mud",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 436,
+      "bounds_world_m": [
+        [
+          14.0,
+          63.75,
+          2.0
+        ],
+        [
+          63.0,
+          84.6875,
+          115.0
+        ]
+      ]
+    },
+    {
+      "name": "optional-visible-accepted-substrate--coarse_dirt",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 5076,
+      "bounds_world_m": [
+        [
+          0.0,
+          34.9375,
+          6.0
+        ],
+        [
+          112.0,
+          93.0,
+          128.0
+        ]
+      ]
+    },
+    {
+      "name": "optional-visible-accepted-substrate--gravel",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 722,
+      "bounds_world_m": [
+        [
+          54.0,
+          61.8125,
+          13.0
+        ],
+        [
+          76.0,
+          72.25,
+          127.0
+        ]
+      ]
+    },
+    {
+      "name": "retained-D02-waterbed-contact--gravel",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 1094,
+      "bounds_world_m": [
+        [
+          56.0,
+          61.3125,
+          14.0
+        ],
+        [
+          74.0,
+          70.9375,
+          128.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-route-support-triangles--path_trampling",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 252,
+      "bounds_world_m": [
+        [
+          15.0,
+          65.1844253540039,
+          42.0
+        ],
+        [
+          63.0,
+          86.125,
+          88.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-route-support-triangles--dirt_path_top",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 212,
+      "bounds_world_m": [
+        [
+          16.0,
+          65.18888092041016,
+          43.0
+        ],
+        [
+          63.0,
+          85.46306610107422,
+          87.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-route-support-triangles--grass_soil_pocket",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 62,
+      "bounds_world_m": [
+        [
+          16.0,
+          65.679931640625,
+          43.0
+        ],
+        [
+          61.0,
+          85.19194030761719,
+          88.0
+        ]
+      ]
+    },
+    {
+      "name": "optional-visible-accepted-substrate--stone",
+      "role": "accepted-substrate-visible-unprotected",
+      "closed": false,
+      "faces": 984,
+      "bounds_world_m": [
+        [
+          30.0,
+          64.5625,
+          54.0
+        ],
+        [
+          87.0,
+          82.0625,
+          84.0
+        ]
+      ]
+    },
+    {
+      "name": "retained-D02-waterbed-contact--stone",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 18,
+      "bounds_world_m": [
+        [
+          62.0,
+          64.5,
+          71.0
+        ],
+        [
+          71.0,
+          66.125,
+          81.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-route-support-triangles--stone",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 8,
+      "bounds_world_m": [
+        [
+          33.0,
+          72.930419921875,
+          72.0
+        ],
+        [
+          37.0,
+          75.5091781616211,
+          75.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-route-support-triangles--gravel",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 30,
+      "bounds_world_m": [
+        [
+          63.0,
+          64.4375,
+          85.0
+        ],
+        [
+          68.0,
+          65.2831039428711,
+          88.0
+        ]
+      ]
+    },
+    {
+      "name": "retained-D02-waterbed-contact--mud",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 308,
+      "bounds_world_m": [
+        [
+          58.0,
+          61.0625,
+          88.0
+        ],
+        [
+          72.0,
+          64.5,
+          128.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-J-contact-triangles--coarse_dirt",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 110,
+      "bounds_world_m": [
+        [
+          72.0,
+          71.75,
+          117.0
+        ],
+        [
+          81.0,
+          78.8125,
+          126.0
+        ]
+      ]
+    },
+    {
+      "name": "protected-J-contact-triangles--grass_block_top",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 28,
+      "bounds_world_m": [
+        [
+          76.0,
+          76.6875,
+          118.0
+        ],
+        [
+          80.0,
+          78.8125,
+          126.0
+        ]
+      ]
+    },
+    {
+      "name": "retained-substrate-discontinuity-and-domain-walls",
+      "role": "accepted-support-retained",
+      "closed": false,
+      "faces": 138,
+      "bounds_world_m": [
+        [
+          32.0,
+          64.625,
+          56.0
+        ],
+        [
+          82.0,
+          82.0625,
+          81.0
+        ]
+      ]
+    },
+    {
+      "name": "west-divide--broad-soil-mantle",
+      "role": "proposed-soil-mantle",
+      "closed": true,
+      "faces": 28,
+      "bounds_world_m": [
+        [
+          16.0,
+          77.3075,
+          12.0
+        ],
+        [
+          32.0,
+          86.972,
+          28.0
+        ]
+      ]
+    },
+    {
+      "name": "west-spur--resistant-rock-body",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          36.0,
+          71.19749999999999,
+          56.0
+        ],
+        [
+          48.0,
+          83.20400000000001,
+          68.0
+        ]
+      ]
+    },
+    {
+      "name": "west-spur--thin-soil-pocket",
+      "role": "proposed-soil-pocket",
+      "closed": true,
+      "faces": 28,
+      "bounds_world_m": [
+        [
+          38.4,
+          76.749,
+          58.2
+        ],
+        [
+          42.8,
+          82.53920000000001,
+          63.8
+        ]
+      ]
+    },
+    {
+      "name": "western-forest--dry-soil-bench",
+      "role": "proposed-soil-mantle",
+      "closed": true,
+      "faces": 28,
+      "bounds_world_m": [
+        [
+          24.0,
+          70.13499999999999,
+          84.0
+        ],
+        [
+          36.0,
+          77.9996,
+          96.0
+        ]
+      ]
+    },
+    {
+      "name": "western-background--soil-shoulder",
+      "role": "proposed-soil-mantle",
+      "closed": true,
+      "faces": 28,
+      "bounds_world_m": [
+        [
+          8.0,
+          71.74,
+          92.0
+        ],
+        [
+          20.0,
+          79.0308,
+          104.0
+        ]
+      ]
+    },
+    {
+      "name": "east-north--inclined-buttress",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          70.5,
+          68.77499999999999,
+          35.5
+        ],
+        [
+          83.5,
+          85.971,
+          45.5
+        ]
+      ]
+    },
+    {
+      "name": "east-high-divide--jointed-crown",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          88.0,
+          84.03999999999999,
+          24.0
+        ],
+        [
+          96.0,
+          96.61680000000001,
+          32.0
+        ]
+      ]
+    },
+    {
+      "name": "east-far-shoulder--back-joint-face",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          100.0,
+          82.71499999999999,
+          32.0
+        ],
+        [
+          108.0,
+          96.9088,
+          48.0
+        ]
+      ]
+    },
+    {
+      "name": "east-south--short-rock-bench",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          96.0,
+          80.79749999999999,
+          68.0
+        ],
+        [
+          104.0,
+          88.3784,
+          76.0
+        ]
+      ]
+    },
+    {
+      "name": "east-far-south--broken-headwall",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          100.0,
+          74.78999999999999,
+          80.0
+        ],
+        [
+          112.0,
+          88.7372,
+          92.0
+        ]
+      ]
+    },
+    {
+      "name": "southeast-background--sloping-end-buttress",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          96.0,
+          33.587500000000006,
+          112.0
+        ],
+        [
+          112.0,
+          78.8224,
+          128.0
+        ]
+      ]
+    },
+    {
+      "name": "talus--angular-foot-fragment-01",
+      "role": "proposed-talus-fragment",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          76.4,
+          72.72943749999999,
+          61.7
+        ],
+        [
+          77.25,
+          78.80463,
+          62.800000000000004
+        ]
+      ]
+    },
+    {
+      "name": "talus--angular-foot-fragment-02",
+      "role": "proposed-talus-fragment",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          77.6,
+          73.4730625,
+          63.5
+        ],
+        [
+          78.8,
+          80.517645,
+          64.15
+        ]
+      ]
+    },
+    {
+      "name": "talus--angular-foot-fragment-03",
+      "role": "proposed-talus-fragment",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          80.2,
+          74.689375,
+          62.9
+        ],
+        [
+          80.95,
+          81.4933,
+          63.9
+        ]
+      ]
+    },
+    {
+      "name": "talus--angular-foot-fragment-04",
+      "role": "proposed-talus-fragment",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          84.0,
+          76.74884374999999,
+          61.8
+        ],
+        [
+          84.6,
+          84.076305,
+          62.65
+        ]
+      ]
+    },
+    {
+      "name": "talus--angular-foot-fragment-05",
+      "role": "proposed-talus-fragment",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          72.1,
+          70.39374999999998,
+          43.8
+        ],
+        [
+          72.94999999999999,
+          73.996305,
+          44.65
+        ]
+      ]
+    },
+    {
+      "name": "A-main-01--inclined-west-slab",
+      "role": "proposed-offroute-geological-slab",
+      "closed": true,
+      "faces": 32,
+      "bounds_world_m": [
+        [
+          75.7,
+          72.46249999999999,
+          46.9
+        ],
+        [
+          84.3,
+          90.35050000000001,
+          64.8
+        ]
+      ]
+    },
+    {
+      "name": "A-main-02--higher-east-slab",
+      "role": "proposed-offroute-geological-slab",
+      "closed": true,
+      "faces": 32,
+      "bounds_world_m": [
+        [
+          84.7,
+          78.3,
+          46.8
+        ],
+        [
+          93.8,
+          95.27266666666667,
+          62.6
+        ]
+      ]
+    },
+    {
+      "name": "A-main-03--low-broken-toe",
+      "role": "proposed-offroute-rock-body",
+      "closed": true,
+      "faces": 44,
+      "bounds_world_m": [
+        [
+          76.0,
+          72.59174999999999,
+          63.2
+        ],
+        [
+          80.1,
+          82.2791,
+          65.0
+        ]
+      ]
+    },
+    {
+      "name": "A-pocket-01--soil-in-west-slab-notch",
+      "role": "proposed-soil-pocket",
+      "closed": true,
+      "faces": 16,
+      "bounds_world_m": [
+        [
+          76.8,
+          83.9,
+          49.9
+        ],
+        [
+          81.0,
+          88.26599999999999,
+          55.3
+        ]
+      ]
+    },
+    {
+      "name": "A-pocket-02--soil-behind-upper-lip",
+      "role": "proposed-soil-pocket",
+      "closed": true,
+      "faces": 16,
+      "bounds_world_m": [
+        [
+          88.2,
+          90.5,
+          49.6
+        ],
+        [
+          92.3,
+          94.5588,
+          52.5
+        ]
+      ]
+    }
+  ]
+}

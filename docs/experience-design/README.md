@@ -2,6 +2,8 @@
 
 > **現行の進行順は[設計・実装の進行順](phase-sequence.md)。新しい設計01は[人体・内面・全身動作](phase-01-person.md)。** 前の設計01「地形・地表・歩行」は現行14に継承。[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [原本・刊行記録](design-01/README.md)。設計採用・実機検証・他冊への反映の状態は変わらない。
 
+**新01-01「素体と体格差」**：[成人15案・30頁比較PDF](design-person/01-01/review.pdf) ／ [原本・図版・判定条件](design-person/01-01/README.md) ／ [刊行記録](design-person/01-01/publication-audit.md)。成人比較提案・採用未判定・Blockbench未確認。新01の他項目と旧地形資料の制作状態は変更しない。
+
 [全フェーズ再編・設計分冊の進捗と再開点](rebaseline/README.md)
 
 [現行の設計・実装順](phase-sequence.md) ／ [既存D別の詳細](design-roadmap.md) ／ [実装I別の詳細](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)

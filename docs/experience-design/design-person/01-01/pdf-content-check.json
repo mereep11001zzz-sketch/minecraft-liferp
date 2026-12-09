@@ -1,0 +1,228 @@
+{
+  "pdf_sha256": "a3c2887e92745fef16ffddac9f7645221fb62916aba05809de752c3116ff8a50",
+  "pages": 30,
+  "image_placements_verified": 178,
+  "candidate_dimension_cells_verified": 450,
+  "comparison_display_scale": "p03-p08: each image same physical size within page",
+  "detail_orthographic_display_pt": [
+    210,
+    240
+  ],
+  "detail_perspective_display_pt": [
+    222.6666667,
+    125.25
+  ],
+  "page_checks": [
+    {
+      "page": 1,
+      "image_placements": 15,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 2,
+      "image_placements": 0,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 3,
+      "image_placements": 10,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 4,
+      "image_placements": 8,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 5,
+      "image_placements": 8,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 6,
+      "image_placements": 8,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 7,
+      "image_placements": 8,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 8,
+      "image_placements": 8,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 9,
+      "image_placements": 0,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 10,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 11,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 12,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 13,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 14,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 15,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 16,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 17,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 18,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 19,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 20,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 21,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 22,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 23,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 24,
+      "image_placements": 7,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 25,
+      "image_placements": 3,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 26,
+      "image_placements": 3,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 27,
+      "image_placements": 2,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 28,
+      "image_placements": 0,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 29,
+      "image_placements": 0,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    },
+    {
+      "page": 30,
+      "image_placements": 0,
+      "source_pixels_match": true,
+      "footer_present": true,
+      "text_inside_page": true
+    }
+  ],
+  "scope": "Saved PDF content and layout checks. Visual review is recorded in qa-pages-*.md. No adoption, Blockbench, or game-runtime verification."
+}

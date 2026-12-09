@@ -1,6 +1,12 @@
 # フェーズごとの詳細設計と比較PDF
 
-> **2026-12-10 設計01：P01-R2・64頁比較PDFは検版済み・GitHub保存と再取得照合済み。** [64頁PDFの固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [保存・再取得の記録](design-01/publication-audit.md) [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
+## 新01-01｜人体の成人比較 P01-01-R1
+
+[30頁比較PDF](design-person/01-01/review.pdf) ／ [編集原本・比較図・読む順](design-person/01-01/README.md) ／ [出典照合](design-person/01-01/source-audit.md) ／ [刊行記録](design-person/01-01/publication-audit.md)。全15案・四面・斜め・通常距離・寸法・無地／テクスチャ・共用椅子／取っ手を収録し、全頁を表示検版済み。**新規提案・採用未判定・Blockbench未確認。** 新01全体の完成ではなく、01-01の成人比較のみ。年齢差、原本同定、関節可動域、自然な動作、実機は未確認。
+
+## 旧地形と既存冊子の履歴
+
+> **2026-12-10 旧設計01（現行14・地形）：P01-R2・64頁比較PDFは検版済み・GitHub保存と再取得照合済み。** [64頁PDFの固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [保存・再取得の記録](design-01/publication-audit.md) [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
 
 > **現行の順番とPDFの扱い**：[フェーズ順](phase-sequence.md) ／ [更新・検版ルール](phase-publication.md)。下の資料は既存の採否をたどるための入口で、新構成全体の最新PDF一覧ではない。
 
@@ -10,11 +16,11 @@
 
 **全フェーズの判定単位は、背景を含む画面全体。** [画面全体の共通レビュー基準](whole-frame-review.md) ／ [今回の通覧結果と他冊の差し替え](owner-reviews/whole-frame-results.md)。各冊の判定票に残す部位別の観察は、一画面の可否を決める根拠として使う。
 
-現行設計01は、保存済みR1/R2を使う[64頁比較冊子の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)を保存し、再取得後の頁数・SHA-256一致を確認済み。旧49頁・47頁案は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jを引き継ぐ。
+旧設計01（現行14・地形）は、保存済みR1/R2を使う[64頁比較冊子の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)を保存し、再取得後の頁数・SHA-256一致を確認済み。旧49頁・47頁案は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jを引き継ぐ。
 
 | 現行の比較候補 | 資料と原本 | 状態 |
 |---|---|---|
-| 設計01 地形・地表・歩行 / P01-R2 | [64頁比較PDF・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [編集HTML](design-01/review.html) ／ [頁索引](design-01/page-map.json) ／ [R1/R2原本](design-01/README.md#原本) | 前回の全64頁目視検版記録を継承し、PDFを変更せず保存。固定版から再取得して64頁・SHA-256一致を確認済み。[刊行記録](design-01/publication-audit.md) ／ [後続への影響](design-01/phase-impact.md)。設計採用・実機合格は未判定。 |
+| 旧設計01（現行14）地形・地表・歩行 / P01-R2 | [64頁比較PDF・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [編集HTML](design-01/review.html) ／ [頁索引](design-01/page-map.json) ／ [R1/R2原本](design-01/README.md#原本) | 前回の全64頁目視検版記録を継承し、PDFを変更せず保存。固定版から再取得して64頁・SHA-256一致を確認済み。[刊行記録](design-01/publication-audit.md) ／ [後続への影響](design-01/phase-impact.md)。設計採用・実機合格は未判定。 |
 
 以下の旧D01担当資料は[旧判定票](owner-reviews/d01.md)と[旧A/Bの全景比較計画](owner-reviews/supplement/d01-blockbench/integrated-scene.md)をたどる履歴。A・Bの部分候補や旧計画の未確認を、上の現行R2資料の所在と混同しない。
 
@@ -67,7 +73,7 @@
 
 ## 確認を残した箇所
 
-以下は旧担当冊ごとの残件。現行設計01の刊行状態は上のR2行、今回引き継ぐ後続26設計行・実装5セットの未反映は[全31+5影響表](design-01/phase-impact.md)を参照する。旧冊の内容をR2地盤へ更新済みとは扱わない。
+以下は旧担当冊ごとの残件。旧設計01（現行14・地形）の刊行状態は上のR2行、今回引き継ぐ後続26設計行・実装5セットの未反映は[全31+5影響表](design-01/phase-impact.md)を参照する。旧冊の内容をR2地盤へ更新済みとは扱わない。
 
 - D01の見た目は通常目線、側面、見上げと斜面3視点を収録。現行ゲームの足元の帯、歩行中のちらつき、全経路と実機負荷は未確認。
 - D02の地域別の季節頻度・現地値、D05-Vの熱と荷重、道路と設備復旧後の通行、D25の実際の待ち時間はそれぞれ担当の判定票へ戻す。

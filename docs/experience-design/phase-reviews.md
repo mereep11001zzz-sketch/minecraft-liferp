@@ -2,13 +2,13 @@
 
 **全フェーズの判定単位は、背景を含む画面全体。** [画面全体の共通レビュー基準](whole-frame-review.md) ／ [今回の通覧結果と他冊の差し替え](owner-reviews/whole-frame-results.md)。各冊の判定票に残す部位別の観察は、一画面の可否を決める根拠として使う。
 
-D01は地形・地表・植生・歩行の関係を全景から再設計した候補を収録する。49頁版は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jと、37頁の若マツの比較基準を引き継ぐ。
+D01は地形・地表・植生・歩行を一体で再設計中。旧49頁・47頁案は不採用の比較履歴。採用済みの道筋・支持面・草花C・根元Jを引き継ぐ。
 
-D01の現行入口は[全景の新比較冊子](owner-reviews/d01-landscape.pdf)と[判定票](owner-reviews/d01.md)。無地の形、材、歩く目線の順で見る。D02の水と空、D03の生育、D05-Vの溶岩へ必要になる共用図の差替えは[引渡し表](owner-reviews/supplement/d01-landscape/handoff.md)に記録した。
+D01の現行入口は[判定票](owner-reviews/d01.md)と[次の全景比較](owner-reviews/supplement/d01-blockbench/integrated-scene.md)。編集原本A・Bは部分候補で、全景、採用、実機は未確認。
 
 | 担当 | 現行の判定票 | 関連頁・動画 |
 |---|---|---|
-| D01 地形・植生 | [全景再設計の判定票](owner-reviews/d01.md) | [新比較冊子](owner-reviews/d01-landscape.pdf) ／ [横移動](owner-reviews/supplement/d01-landscape/render/landscape-lateral.mp4) ／ [編集原本](owner-reviews/supplement/d01-landscape/) ／ [49頁版の履歴](owner-reviews/history/d01-a3666fb.pdf) |
+| D01 地形・植生 | [現行の判定票](owner-reviews/d01.md) | [保存済み原本](owner-reviews/supplement/d01-blockbench/) ／ [次の全景比較](owner-reviews/supplement/d01-blockbench/integrated-scene.md) ／ [49頁版の履歴](owner-reviews/history/d01-a3666fb.pdf) |
 | D02 岸・空・水 | [三つの岸と日周](owner-reviews/d02.md#shore-sky) | [6頁 溶岩への給水](owner-reviews/d02.pdf#page=6) ／ [98–105頁](owner-reviews/d02.pdf#page=98) ／ [朝→翌朝](owner-reviews/supplement/d02-sky-shore/coast-day.mp4) ／ [晴天／嵐前](owner-reviews/supplement/d02-sky-shore/coast-front.mp4) |
 | D05-V 溶岩 | [3状態・断面・固定地盤](owner-reviews/d05-v.md#surface-r2) | [10–15頁](owner-reviews/d05-v.pdf#page=10) ／ [16頁 火口の支持面を変える別提案](owner-reviews/d05-v.pdf#page=16) ／ [3状態と退路](owner-reviews/supplement/d05-v/surface-r2/lava-states.mp4) |
 | 関連図 | [D03 植生](owner-reviews/d03.md) ／ [D05 地質](owner-reviews/d05.md) ／ [D25 地域差](owner-reviews/d25.md) | [D03 3・4・10頁](owner-reviews/d03.pdf#page=3) ／ [D05 3頁、4頁は旧地図](owner-reviews/d05.pdf#page=3) ／ [D25 5頁](owner-reviews/d25.pdf#page=5) |
@@ -23,7 +23,7 @@ D01の現行入口は[全景の新比較冊子](owner-reviews/d01-landscape.pdf)
 
 | 設計フェーズ | 設計書・比較資料・原本 | どこを判断するか | 収録初版 |
 |---|---|---|---|
-| D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [全景の比較PDF](owner-reviews/d01-landscape.pdf) ／ [判定票](owner-reviews/d01.md) ／ [編集原本と撮影](owner-reviews/supplement/d01-landscape/) ／ [49頁の履歴](owner-reviews/history/d01-a3666fb.pdf) | 無地の全景と骨格、材、通常目線・引き・足元・横移動を比較。支持面差は断面で別提案。設計採否・実機は判定票へ。 | [出発点a3666fb](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/a3666fbce4d9f1d0612d43ef12b9989d7c8271ca) ／ [今回の保存記録](owner-reviews/supplement/d01-landscape/work-log.md) |
+| D01　地形・地表・植生配置と歩行 | [現行の判定票](owner-reviews/d01.md) ／ [原本一覧](owner-reviews/supplement/d01-blockbench/) | [全景比較の設計](owner-reviews/supplement/d01-blockbench/integrated-scene.md)。新3D原本・全景・比較PDFは未完成。 | [保存記録](owner-reviews/supplement/d01-blockbench/work-log.md) ／ [地形Bの保存点](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/7be606c26d4647926c00ab2416d2a46b8acd8bb0) |
 | D02　水辺・天候 | [設計書](phase-02.md) ／ [比較PDF](owner-reviews/d02.pdf) ／ [判定票](owner-reviews/d02.md) ／ [風雪に使う木](review-sources/tree-revision/) ／ [海岸の一波](phase-02-wave-source.zip) ／ [気象・水辺](phase-02-nature-source.zip) ／ [断面・比較図](owner-reviews/sources/) | 修正木の風雪、砂／岩の一波、気象の残留と水辺の往復。溶岩との境界は水量と接触点を判定。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
 | D03　植物・生育 | [設計書](phase-03.md) ／ [比較PDF](owner-reviews/d03.pdf) ／ [判定票](owner-reviews/d03.md) ／ [樹種・成長の4個体](review-sources/tree-revision/) ／ [比較元の個体](phase-02-tree-source.zip) | マツとハンノキの分岐、同種3個体の成長段階。経年の連続再現は未確認。 | [3044818](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3044818d6938cd81dd0ace1f9dc013070bdd64c4) |
 | D04　動物・生態 | [設計書](phase-04.md) ／ [PDF・7頁](phase-04-comparison.pdf) | 獣の警戒、鳥・魚の行き先、訪花、親子、漁獲を個体の所在で比較。 | [543e322](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/543e3227bc5ad8ee2e8b31f573b7b3fa9544aec4) |

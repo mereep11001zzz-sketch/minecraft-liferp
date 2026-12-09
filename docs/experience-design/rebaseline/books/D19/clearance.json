@@ -1,0 +1,11 @@
+{
+  "editor": "5.2.4",
+  "model": "clearance",
+  "elements": 8,
+  "format": "free",
+  "textures": 1,
+  "animations": 0,
+  "source": "clearance.bbmodel",
+  "sha256": "94f909268511bfd8b2830c0d65b77b5088a0e5be698efd8c4858c3e0c8a89895",
+  "declared_elements": 8
+}

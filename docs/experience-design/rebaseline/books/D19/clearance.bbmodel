@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "C1 width gauges A B • design sample",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "A post-L",
+      "uuid": "f12c1369-dec1-5a8f-81c2-a769f6ca1813",
+      "type": "cube",
+      "to": [
+        -23.6,
+        43.04,
+        2.4
+      ],
+      "origin": [
+        -25.2,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        -25.2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "A post-R",
+      "uuid": "7ec7318b-52ef-5596-9e9f-2fc8dcf892b7",
+      "type": "cube",
+      "to": [
+        25.2,
+        43.04,
+        2.4
+      ],
+      "origin": [
+        23.6,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        23.6,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "A beam",
+      "uuid": "7476722e-4129-5943-9659-6fb638c8aedf",
+      "type": "cube",
+      "to": [
+        25.2,
+        44.64,
+        2.4
+      ],
+      "origin": [
+        -25.2,
+        43.04,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        -25.2,
+        43.04,
+        0
+      ]
+    },
+    {
+      "name": "A width-gauge",
+      "uuid": "196eafdd-b660-5a6f-b4e1-ed1f95209145",
+      "type": "cube",
+      "to": [
+        18.9824,
+        19.2,
+        0
+      ],
+      "origin": [
+        -18.9824,
+        4.8,
+        -1.6
+      ],
+      "box_uv": false,
+      "color": 4,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        -18.9824,
+        4.8,
+        -1.6
+      ]
+    },
+    {
+      "name": "B post-L",
+      "uuid": "347e20e6-a6b3-5311-939a-5572d69ded41",
+      "type": "cube",
+      "to": [
+        56.4,
+        43.04,
+        2.4
+      ],
+      "origin": [
+        54.8,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        54.8,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "B post-R",
+      "uuid": "0f3ab347-7b43-5949-933a-72001697e6b0",
+      "type": "cube",
+      "to": [
+        105.2,
+        43.04,
+        2.4
+      ],
+      "origin": [
+        103.6,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        103.6,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "B beam",
+      "uuid": "b82c24e9-0ddb-5288-ad09-fcb61251dc97",
+      "type": "cube",
+      "to": [
+        105.2,
+        44.64,
+        2.4
+      ],
+      "origin": [
+        54.8,
+        43.04,
+        0
+      ],
+      "box_uv": false,
+      "color": 1,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        54.8,
+        43.04,
+        0
+      ]
+    },
+    {
+      "name": "B width-gauge",
+      "uuid": "7cbe39f6-a918-53b5-8220-1469b7f5c250",
+      "type": "cube",
+      "to": [
+        104.1024,
+        19.2,
+        0
+      ],
+      "origin": [
+        66.1376,
+        4.8,
+        -1.6
+      ],
+      "box_uv": false,
+      "color": 4,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "from": [
+        66.1376,
+        4.8,
+        -1.6
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "A",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "b7e49a38-9066-5f49-8972-ba31f91d035e",
+      "children": [
+        "f12c1369-dec1-5a8f-81c2-a769f6ca1813",
+        "7ec7318b-52ef-5596-9e9f-2fc8dcf892b7",
+        "7476722e-4129-5943-9659-6fb638c8aedf",
+        "196eafdd-b660-5a6f-b4e1-ed1f95209145"
+      ],
+      "isOpen": true
+    },
+    {
+      "name": "B",
+      "origin": [
+        80,
+        0,
+        0
+      ],
+      "uuid": "423b7920-0662-59eb-8a44-368630b99a73",
+      "children": [
+        "347e20e6-a6b3-5311-939a-5572d69ded41",
+        "0f3ab347-7b43-5949-933a-72001697e6b0",
+        "b82c24e9-0ddb-5288-ad09-fcb61251dc97",
+        "7cbe39f6-a918-53b5-8220-1469b7f5c250"
+      ],
+      "isOpen": true
+    }
+  ],
+  "textures": [
+    {
+      "id": "0",
+      "uuid": "f5e0ac83-3b3d-57c9-ba7c-d83ebfeb3128",
+      "name": "gauge.png",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAGUlEQVR4nGN0L89mIAUwkaR6VMOohiGlAQC/VwFJKde0wAAAAABJRU5ErkJggg==",
+      "width": 16,
+      "height": 16,
+      "internal": true
+    }
+  ],
+  "animations": []
+}

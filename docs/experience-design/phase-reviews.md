@@ -2,6 +2,8 @@
 
 **D02の今回の採用判断**　[比較PDF](phase-02-comparison.pdf) ／ [判定票](phase-02-review.md) ／ [等速の補足動画・14.25秒](phase-02-weather-water-studies.mp4)。[雪](phase-02-comparison.pdf#page=2) → [嵐](phase-02-comparison.pdf#page=5) → [地域気候](phase-02-comparison.pdf#page=8) → [木](phase-02-comparison.pdf#page=10) → [飛沫](phase-02-comparison.pdf#page=13) → [水たまり](phase-02-comparison.pdf#page=16)。各項目はすべて採用待ち。[旧45頁版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/01eb391a2c7e2da31c816490f2db61a7609372b1/docs/experience-design/phase-02-comparison.pdf)。
 
+[D02の固定コミット・完了箇所・次の判定](phase-02-handoff.md) ／ [雪・嵐・木・飛沫・水たまりの図版と組版原本](phase-02-comparison-source.zip?raw=true)
+
 D01は既存版を継承した。D02〜D28は設計書27本と比較PDF27本（計190頁）。表のリンクから各組を開く。比較見本は新規案の採用判断用。実ゲーム画像の出所・過去に試した範囲・実機での合格条件は各組に記載した。
 
 [設計28フェーズ](design-roadmap.md) ／ [実装29フェーズと着手条件](implementation-roadmap.md) ／ [旧IDの対応](old-id-map.md) ／ [開始版 c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) ／ [D02拡張前のレビュー資料の固定版 cf69a65](https://github.com/mereep11001zzz-sketch/minecraft-liferp/tree/cf69a65d7ecc7b411bbecf3c5b9ac9616399f1e5/docs/experience-design)

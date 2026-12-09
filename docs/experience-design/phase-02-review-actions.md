@@ -1,5 +1,7 @@
 # D02　どの原本を直したか
 
+統合版作成時の記録。現在の比較と採用票は[担当フェーズ一覧](phase-reviews.md)、水辺と気象の状態は[照合済みの台帳](owner-reviews/d02-inventory.md)で確認できる。
+
 [採用票](phase-02-review.md) ／ [比較PDF](phase-02-comparison.pdf) ／ [自然環境の4状態別棚卸し](phase-02-natural-environment.md) ／ [保存区切りと残作業](phase-02-revision-log.md)
 
 58頁版の状態から今回作ったものへの対応。ここにある「採用待ち」は、設計書と図が揃い、部位を選べる段階を示す。双岩沢の採用済みの地形・道・足場、草花C・根元J、縮尺は従前の採用記録を参照。

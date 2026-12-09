@@ -1,6 +1,10 @@
 # D05　地質資源・発見・採掘
 
-**設計見本あり・採用待ち／実機未検証。** 川岸の砂礫を見て、上流の露頭を探す。現地で採れる面を見つけ、手に持つ道具で一部だけ取り出し、翌日もう一度その場所を訪れる。[比較PDF](phase-05-comparison.pdf) ／ [設計の一覧](design-roadmap.md#d05) ／ [I07の到達点](implementation-roadmap.md#i07)
+**担当レビュー**　緻密な露岩・気泡のある岩片・灰層を比べ、採取前後の残量とロットを判定。
+
+[担当の比較PDF](owner-reviews/d05.pdf) ／ [部位別の判定票](owner-reviews/d05.md) ／ [地層断面](owner-reviews/sources/owner_figures.py) ／ [固化面](phase-02-volcanic-access-source.zip)
+
+**設計見本あり・採用待ち／実機未検証。** 川岸の砂礫を見て、上流の露頭を探す。現地で採れる面を見つけ、手に持つ道具で一部だけ取り出し、翌日もう一度その場所を訪れる。[初版の比較PDF](phase-05-comparison.pdf) ／ [設計の一覧](design-roadmap.md#d05) ／ [I07の到達点](implementation-roadmap.md#i07)
 
 ## 引き継ぐもの、今回加えるもの
 
@@ -57,4 +61,4 @@ PDFの局所標本は、3つの露出片が連続する試験用の形。各片0
 生成時からある火山岩の露頭、緻密な溶岩岩盤、気泡を含む岩片、層として載る火山灰を別の材・層として登録。起源イベントと区画、面、採れる量、粒度、堆積厚を結ぶ。新たな溶岩は[D05-V](phase-05-volcanic.md)の固化記録を受領して同じ体積から材ロットを一度だけ生む。流動体や熱い皮膜には採取可能量を出さない。採取した灰は層厚を、岩片は取り出した体積を減らし、再訪時には、その位置の地表・足場が同じ版を読む。灰の地質資源と、大気から新しく積もる降灰は由来と時刻を分ける。[火口と固定の岩場](phase-01.md#volcanic-land)
 
 
-今回の比較　[固化岩と採取前の面](phase-02-comparison.pdf#page=83) ／ [溶岩の採用票](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
+統合版作成時の比較履歴　[固化岩と採取前の面](phase-02-comparison.pdf#page=83) ／ [旧・溶岩判定の対応](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。

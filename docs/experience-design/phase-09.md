@@ -1,6 +1,10 @@
 # D09　街区・住居・施設利用
 
-**設計見本・採用待ち／実ゲーム未検証。** 横断歩道を渡り、鍵で家に入り、近所の二階の店を訪れる。帰りに裏口が塞がっていれば表へ戻る。荷受けの住民は同じ場面で、台車を入口の外に置いて誰かに知らせる選択もできる。[比較PDF](phase-09-comparison.pdf) ／ [設計D09](design-roadmap.md#d09) ／ [実装I08](implementation-roadmap.md#i08)
+**担当レビュー**　入口から通れる幅と高い別口へ続く歩行経路を判定。
+
+[担当の比較PDF](owner-reviews/d09.pdf) ／ [部位別の判定票](owner-reviews/d09.md) ／ [入口図](owner-reviews/sources/owner_figures.py) ／ [共通街路](phase-02-volcanic-access-source.zip)
+
+**設計見本・採用待ち／実ゲーム未検証。** 横断歩道を渡り、鍵で家に入り、近所の二階の店を訪れる。帰りに裏口が塞がっていれば表へ戻る。荷受けの住民は同じ場面で、台車を入口の外に置いて誰かに知らせる選択もできる。[初版の比較PDF](phase-09-comparison.pdf) ／ [設計D09](design-roadmap.md#d09) ／ [実装I08](implementation-roadmap.md#i08)
 
 ## 既存の設計と、今回判断する範囲
 
@@ -64,4 +68,4 @@
 D02から同じ区画・時刻の水深、凍結面、泥、視程と有効支持帯を受け、入口の段差・庇・階上や乾いた別口に結ぶ。D23の排水口が閉塞した道路では、閉塞中と復旧後を同じ入口で比べる。雨が止んだ瞬間、排水が再開した瞬間、液面が入口を下回った瞬間、通路を供用した瞬間を個別に記録する。火山地形のルートが通行域に重なる時だけ、D05-Vの面版・熱条件、降灰で有効幅が足りない区間の閉鎖を使う。プレイヤーとNPCで同じ有効幅と迂回口を返す。[外気・水位](phase-02.md) ／ [排水設備](phase-23.md#water-boundary)
 
 
-今回の比較　[低い入口と排水](phase-02-comparison.pdf#page=85) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
+統合版作成時の比較履歴　[低い入口と排水](phase-02-comparison.pdf#page=85) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。

@@ -1,5 +1,7 @@
 # D02　天候が変わった岸で、入る・待つ・戻る
 
+統合版作成時の記録。現在の比較と採用票は[担当フェーズ一覧](phase-reviews.md)、水辺と気象の状態は[照合済みの台帳](owner-reviews/d02-inventory.md)で確認できる。
+
 [比較PDF・自然比較の最初](phase-02-comparison.pdf#page=72) ／ [編集原本](phase-02-nature-source.zip) ／ [採用判定票](phase-02-review.md) ／ [D02の水と天候](phase-02.md)
 
 採用待ち。[N01](phase-02-comparison.pdf#page=72)–[N10](phase-02-comparison.pdf#page=81)の独立試験区は、暮らす人が岸へ近づき、足を入れ、深み・濁り・滑り・帰路を見比べるための設計見本。双岩沢の既存地形と草花C・根元Jには手を加えない。試験区も1ブロック＝1 m。雨の日に水位が上がる図では、上流からの流入と先行する貯留を別に与える。

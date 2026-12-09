@@ -1,6 +1,8 @@
 # 58頁版の引き継ぎ記録
 
-現在の91頁版は[作業記録](phase-02-revision-log.md)・[部位別採用票](phase-02-review.md)から開く。以下は旧版の完了記録。
+統合版作成時の記録。現在の比較と採用票は[担当フェーズ一覧](phase-reviews.md)、水辺と気象の状態は[照合済みの台帳](owner-reviews/d02-inventory.md)で確認できる。
+
+91頁の統合履歴は[作業記録](phase-02-revision-log.md)・[部位別採用票](phase-02-review.md)から開く。以下は旧版の完了記録。
 
 
 2026年12月9日。設計ブランチ `design/18-phases-terrain`。5項目の比較と保存・照合を完了。新規案は全件採用待ち。

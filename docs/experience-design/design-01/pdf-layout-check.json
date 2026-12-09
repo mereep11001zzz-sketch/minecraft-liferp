@@ -1,0 +1,2193 @@
+{
+  "version": "P01-R2-20261210",
+  "checked_at_jst": "2026-12-10T05:07:56.133992+09:00",
+  "source_commit": "e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169",
+  "html_sha256": "a91286ec7e7f83cd2de539bf6aab532c221512874593f381473d25db9afcc3f8",
+  "pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "pages": 64,
+  "expected_pages": 64,
+  "unique_source_images": 114,
+  "missing_source_images": [],
+  "drawn_image_counts_match_all_pages": true,
+  "page_metrics": [
+    {
+      "page": 1,
+      "key": "cover",
+      "expected_drawn_images": 1,
+      "text_runs": 9,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 652.6007797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 351,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          184.27821350097656,
+          119.11859130859375,
+          657.6115112304688,
+          385.36859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 2,
+      "key": "reading-map",
+      "expected_drawn_images": 2,
+      "text_runs": 27,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 641.5507797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 591,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          91.58580017089844,
+          270.58111572265625,
+          364.91912841796875,
+          424.33111572265625
+        ],
+        [
+          476.97064208984375,
+          270.58111572265625,
+          750.303955078125,
+          424.33111572265625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 3,
+      "key": "legacy",
+      "expected_drawn_images": 1,
+      "text_runs": 22,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 575.6007797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 520,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          102.156982421875,
+          412.31988525390625,
+          347.5802001953125
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 4,
+      "key": "style-guide",
+      "expected_drawn_images": 3,
+      "text_runs": 17,
+      "image_boxes": 3,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 531.0007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 542,
+      "drawn_image_count": 3,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          45.27165222167969,
+          97.36859130859375,
+          282.77166748046875,
+          239.86859130859375
+        ],
+        [
+          302.19488525390625,
+          97.36859130859375,
+          539.6948852539062,
+          239.86859130859375
+        ],
+        [
+          559.1181030273438,
+          97.36859130859375,
+          796.6181030273438,
+          239.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 5,
+      "key": "reference-arctic",
+      "expected_drawn_images": 3,
+      "text_runs": 7,
+      "image_boxes": 3,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 711.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 332,
+      "drawn_image_count": 3,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          203.16709899902344,
+          97.36859130859375,
+          638.72265625,
+          281.11859130859375
+        ],
+        [
+          84.91912841796875,
+          315.1685791015625,
+          371.5858154296875,
+          476.4185791015625
+        ],
+        [
+          470.303955078125,
+          315.1685791015625,
+          756.9706420898438,
+          476.4185791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 6,
+      "key": "reference-oboke",
+      "expected_drawn_images": 4,
+      "text_runs": 8,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 696.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 363,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          87.6274642944336,
+          97.36859130859375,
+          368.8774719238281,
+          266.11859130859375
+        ],
+        [
+          490.1123046875,
+          97.36859130859375,
+          737.1622924804688,
+          266.11859130859375
+        ],
+        [
+          81.5857925415039,
+          300.1685791015625,
+          374.91912841796875,
+          465.1685791015625
+        ],
+        [
+          466.97064208984375,
+          300.1685791015625,
+          760.303955078125,
+          465.1685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 7,
+      "key": "reference-cozy",
+      "expected_drawn_images": 3,
+      "text_runs": 7,
+      "image_boxes": 3,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 731.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 354,
+      "drawn_image_count": 3,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          210.9813232421875,
+          97.36859130859375,
+          630.9083862304688,
+          277.36859130859375
+        ],
+        [
+          68.25245666503906,
+          311.4185791015625,
+          388.25244140625,
+          491.4185791015625
+        ],
+        [
+          429.56988525390625,
+          335.68023681640625,
+          797.7047119140625,
+          467.156982421875
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 8,
+      "key": "reference-sites",
+      "expected_drawn_images": 6,
+      "text_runs": 19,
+      "image_boxes": 6,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 724.5236220472442,
+      "max_body_bottom_px": 703.3990218996064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 935,
+      "drawn_image_count": 6,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          61.85212707519531,
+          97.36859130859375,
+          266.191162109375,
+          232.36859130859375
+        ],
+        [
+          319.85040283203125,
+          97.36859130859375,
+          522.0393676757812,
+          232.36859130859375
+        ],
+        [
+          576.6570434570312,
+          97.36859130859375,
+          779.0791625976562,
+          232.36859130859375
+        ],
+        [
+          54.02165222167969,
+          277.9686279296875,
+          274.02166748046875,
+          401.7186279296875
+        ],
+        [
+          310.94488525390625,
+          277.9686279296875,
+          530.9448852539062,
+          401.7186279296875
+        ],
+        [
+          567.8681030273438,
+          277.9686279296875,
+          787.8681030273438,
+          401.7186279296875
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 9,
+      "key": "native-materials",
+      "expected_drawn_images": 1,
+      "text_runs": 8,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 726.4972640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 430,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          141.80953979492188,
+          97.36859130859375,
+          700.0802001953125,
+          434.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 10,
+      "key": "overview-clay",
+      "expected_drawn_images": 2,
+      "text_runs": 12,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 647.1507797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 367,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          120.58067321777344,
+          412.31988525390625,
+          327.6565246582031
+        ],
+        [
+          429.56988525390625,
+          120.58067321777344,
+          797.7047119140625,
+          327.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 11,
+      "key": "overview-textured",
+      "expected_drawn_images": 2,
+      "text_runs": 12,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 633.7490218996063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 328,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          120.58067321777344,
+          412.31988525390625,
+          327.6565246582031
+        ],
+        [
+          429.56988525390625,
+          120.58067321777344,
+          797.7047119140625,
+          327.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 12,
+      "key": "eye-clay",
+      "expected_drawn_images": 2,
+      "text_runs": 7,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 585.6007797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 262,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          125.08067321777344,
+          412.31988525390625,
+          332.1565246582031
+        ],
+        [
+          429.56988525390625,
+          125.08067321777344,
+          797.7047119140625,
+          332.1565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 13,
+      "key": "eye-textured",
+      "expected_drawn_images": 2,
+      "text_runs": 13,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 647.5990218996063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 270,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          125.08067321777344,
+          412.31988525390625,
+          332.1565246582031
+        ],
+        [
+          429.56988525390625,
+          125.08067321777344,
+          797.7047119140625,
+          332.1565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 14,
+      "key": "foot-comparison",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 702.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 235,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          81.5857925415039,
+          97.36859130859375,
+          374.91912841796875,
+          262.36859130859375
+        ],
+        [
+          466.97064208984375,
+          97.36859130859375,
+          760.303955078125,
+          262.36859130859375
+        ],
+        [
+          81.5857925415039,
+          304.6685791015625,
+          374.91912841796875,
+          469.6685791015625
+        ],
+        [
+          466.97064208984375,
+          304.6685791015625,
+          760.303955078125,
+          469.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 15,
+      "key": "dry-workpoint",
+      "expected_drawn_images": 2,
+      "text_runs": 13,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 632.5990218996063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 296,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          119.45567321777344,
+          412.31988525390625,
+          326.5315246582031
+        ],
+        [
+          429.56988525390625,
+          119.45567321777344,
+          797.7047119140625,
+          326.5315246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 16,
+      "key": "support-profile",
+      "expected_drawn_images": 1,
+      "text_runs": 13,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 674.8507797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 340,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          105.97294616699219,
+          797.7047729492188,
+          321.2642822265625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 17,
+      "key": "cj-preservation",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 681.0007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 344,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          121.33067321777344,
+          412.31988525390625,
+          328.4065246582031
+        ],
+        [
+          429.56988525390625,
+          121.33067321777344,
+          797.7047119140625,
+          328.4065246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 18,
+      "key": "terrain-sections",
+      "expected_drawn_images": 1,
+      "text_runs": 4,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 667.6007797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 234,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          68.44488525390625,
+          97.36859130859375,
+          773.4448852539062,
+          449.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 19,
+      "key": "shelf-detail",
+      "expected_drawn_images": 3,
+      "text_runs": 8,
+      "image_boxes": 3,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 713.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 278,
+      "drawn_image_count": 3,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          71.5857925415039,
+          97.36859130859375,
+          384.9190979003906,
+          273.61859130859375
+        ],
+        [
+          456.97064208984375,
+          97.36859130859375,
+          770.303955078125,
+          273.61859130859375
+        ],
+        [
+          174.19488525390625,
+          307.6685791015625,
+          667.6948852539062,
+          483.9185791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 20,
+      "key": "boundary",
+      "expected_drawn_images": 2,
+      "text_runs": 18,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 601.0007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 368,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          54.91912841796875,
+          97.36859130859375,
+          401.5858154296875,
+          292.36859130859375
+        ],
+        [
+          440.303955078125,
+          97.36859130859375,
+          786.9706420898438,
+          292.36859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 21,
+      "key": "estuary",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 738.0236220472442,
+      "max_body_bottom_px": 702.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 463,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          81.5857925415039,
+          97.36859130859375,
+          374.91912841796875,
+          262.36859130859375
+        ],
+        [
+          466.97064208984375,
+          97.36859130859375,
+          760.303955078125,
+          262.36859130859375
+        ],
+        [
+          81.5857925415039,
+          304.6685791015625,
+          374.91912841796875,
+          469.6685791015625
+        ],
+        [
+          466.97064208984375,
+          304.6685791015625,
+          760.303955078125,
+          469.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 22,
+      "key": "coast",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 738.0236220472442,
+      "max_body_bottom_px": 702.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 473,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          81.5857925415039,
+          97.36859130859375,
+          374.91912841796875,
+          262.36859130859375
+        ],
+        [
+          466.97064208984375,
+          97.36859130859375,
+          760.303955078125,
+          262.36859130859375
+        ],
+        [
+          81.5857925415039,
+          304.6685791015625,
+          374.91912841796875,
+          469.6685791015625
+        ],
+        [
+          466.97064208984375,
+          304.6685791015625,
+          760.303955078125,
+          469.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 23,
+      "key": "coast-front",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 702.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 354,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          81.5857925415039,
+          97.36859130859375,
+          374.91912841796875,
+          262.36859130859375
+        ],
+        [
+          466.97064208984375,
+          97.36859130859375,
+          760.303955078125,
+          262.36859130859375
+        ],
+        [
+          81.5857925415039,
+          304.6685791015625,
+          374.91912841796875,
+          469.6685791015625
+        ],
+        [
+          466.97064208984375,
+          304.6685791015625,
+          760.303955078125,
+          469.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 24,
+      "key": "volcano",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 702.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 330,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          81.5857925415039,
+          97.36859130859375,
+          374.91912841796875,
+          262.36859130859375
+        ],
+        [
+          466.97064208984375,
+          97.36859130859375,
+          760.303955078125,
+          262.36859130859375
+        ],
+        [
+          81.5857925415039,
+          304.6685791015625,
+          374.91912841796875,
+          469.6685791015625
+        ],
+        [
+          466.97064208984375,
+          304.6685791015625,
+          760.303955078125,
+          469.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 25,
+      "key": "estuary-eye-foot",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 678.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 256,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          89.5857925415039,
+          97.36859130859375,
+          366.9190979003906,
+          253.36859130859375
+        ],
+        [
+          474.97064208984375,
+          97.36859130859375,
+          752.303955078125,
+          253.36859130859375
+        ],
+        [
+          89.5857925415039,
+          295.6685791015625,
+          366.9190979003906,
+          451.6685791015625
+        ],
+        [
+          474.97064208984375,
+          295.6685791015625,
+          752.303955078125,
+          451.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 26,
+      "key": "estuary-section-camera",
+      "expected_drawn_images": 1,
+      "text_runs": 14,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 692.6007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 530,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          232.7630615234375,
+          97.36859130859375,
+          609.126708984375,
+          356.11859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 27,
+      "key": "coast-eye-foot",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 678.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 257,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          89.5857925415039,
+          97.36859130859375,
+          366.9190979003906,
+          253.36859130859375
+        ],
+        [
+          474.97064208984375,
+          97.36859130859375,
+          752.303955078125,
+          253.36859130859375
+        ],
+        [
+          89.5857925415039,
+          295.6685791015625,
+          366.9190979003906,
+          451.6685791015625
+        ],
+        [
+          474.97064208984375,
+          295.6685791015625,
+          752.303955078125,
+          451.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 28,
+      "key": "coast-section-camera",
+      "expected_drawn_images": 1,
+      "text_runs": 14,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 692.6007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 531,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          232.7630615234375,
+          97.36859130859375,
+          609.126708984375,
+          356.11859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 29,
+      "key": "volcano-eye-foot",
+      "expected_drawn_images": 4,
+      "text_runs": 10,
+      "image_boxes": 4,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 678.0007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 263,
+      "drawn_image_count": 4,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          89.5857925415039,
+          97.36859130859375,
+          366.9190979003906,
+          253.36859130859375
+        ],
+        [
+          474.97064208984375,
+          97.36859130859375,
+          752.303955078125,
+          253.36859130859375
+        ],
+        [
+          89.5857925415039,
+          295.6685791015625,
+          366.9190979003906,
+          451.6685791015625
+        ],
+        [
+          474.97064208984375,
+          295.6685791015625,
+          752.303955078125,
+          451.6685791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 30,
+      "key": "volcano-section-camera",
+      "expected_drawn_images": 1,
+      "text_runs": 14,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 692.6007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 535,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          232.7630615234375,
+          97.36859130859375,
+          609.126708984375,
+          356.11859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 31,
+      "key": "uv-futaiwa-overview",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.0472640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 508,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          117.58067321777344,
+          412.31988525390625,
+          324.6565246582031
+        ],
+        [
+          429.56988525390625,
+          117.58067321777344,
+          797.7047119140625,
+          324.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 32,
+      "key": "uv-futaiwa-foot",
+      "expected_drawn_images": 2,
+      "text_runs": 19,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 687.0007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 525,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          100.70567321777344,
+          412.31988525390625,
+          307.7815246582031
+        ],
+        [
+          429.56988525390625,
+          100.70567321777344,
+          797.7047119140625,
+          307.7815246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 33,
+      "key": "uv-futaiwa-section",
+      "expected_drawn_images": 1,
+      "text_runs": 4,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.4972640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 254,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          60.944881439208984,
+          97.36859130859375,
+          780.9448852539062,
+          479.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 34,
+      "key": "uv-estuary-overview",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.0472640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 507,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          117.58067321777344,
+          412.31988525390625,
+          324.6565246582031
+        ],
+        [
+          429.56988525390625,
+          117.58067321777344,
+          797.7047119140625,
+          324.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 35,
+      "key": "uv-estuary-foot",
+      "expected_drawn_images": 2,
+      "text_runs": 19,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 687.0007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 522,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          100.70567321777344,
+          412.31988525390625,
+          307.7815246582031
+        ],
+        [
+          429.56988525390625,
+          100.70567321777344,
+          797.7047119140625,
+          307.7815246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 36,
+      "key": "uv-estuary-section",
+      "expected_drawn_images": 1,
+      "text_runs": 4,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.4972640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 253,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          60.944881439208984,
+          97.36859130859375,
+          780.9448852539062,
+          479.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 37,
+      "key": "uv-coast-overview",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.0472640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 507,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          117.58067321777344,
+          412.31988525390625,
+          324.6565246582031
+        ],
+        [
+          429.56988525390625,
+          117.58067321777344,
+          797.7047119140625,
+          324.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 38,
+      "key": "uv-coast-foot",
+      "expected_drawn_images": 2,
+      "text_runs": 19,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 687.0007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 521,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          100.70567321777344,
+          412.31988525390625,
+          307.7815246582031
+        ],
+        [
+          429.56988525390625,
+          100.70567321777344,
+          797.7047119140625,
+          307.7815246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 39,
+      "key": "uv-coast-section",
+      "expected_drawn_images": 1,
+      "text_runs": 4,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.4972640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 256,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          60.944881439208984,
+          97.36859130859375,
+          780.9448852539062,
+          479.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 40,
+      "key": "uv-volcano-overview",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.0472640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 513,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          117.58067321777344,
+          412.31988525390625,
+          324.6565246582031
+        ],
+        [
+          429.56988525390625,
+          117.58067321777344,
+          797.7047119140625,
+          324.6565246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 41,
+      "key": "uv-volcano-foot",
+      "expected_drawn_images": 2,
+      "text_runs": 19,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 687.0007797121061,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 529,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          44.18503952026367,
+          100.70567321777344,
+          412.31988525390625,
+          307.7815246582031
+        ],
+        [
+          429.56988525390625,
+          100.70567321777344,
+          797.7047119140625,
+          307.7815246582031
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 42,
+      "key": "uv-volcano-section",
+      "expected_drawn_images": 1,
+      "text_runs": 4,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 700.4972640871063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 258,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          60.944881439208984,
+          97.36859130859375,
+          780.9448852539062,
+          479.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 43,
+      "key": "ledger",
+      "expected_drawn_images": 1,
+      "text_runs": 38,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 574.6007797121063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 460,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          103.2524642944336,
+          97.36859130859375,
+          353.2524719238281,
+          322.36859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 44,
+      "key": "cycle-soil_dry",
+      "expected_drawn_images": 5,
+      "text_runs": 68,
+      "image_boxes": 5,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 688.6507797121066,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 577,
+      "drawn_image_count": 5,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          48.053672790527344,
+          97.36859130859375,
+          177.2203369140625,
+          213.61859130859375
+        ],
+        [
+          202.20761108398438,
+          97.36859130859375,
+          331.374267578125,
+          213.61859130859375
+        ],
+        [
+          356.361572265625,
+          97.36859130859375,
+          485.52825927734375,
+          213.61859130859375
+        ],
+        [
+          510.5155029296875,
+          97.36859130859375,
+          639.6821899414062,
+          213.61859130859375
+        ],
+        [
+          664.66943359375,
+          97.36859130859375,
+          793.8361206054688,
+          213.61859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 45,
+      "key": "cycle-sand",
+      "expected_drawn_images": 5,
+      "text_runs": 68,
+      "image_boxes": 5,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 688.6507797121066,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 574,
+      "drawn_image_count": 5,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          48.053672790527344,
+          97.36859130859375,
+          177.2203369140625,
+          213.61859130859375
+        ],
+        [
+          202.20761108398438,
+          97.36859130859375,
+          331.374267578125,
+          213.61859130859375
+        ],
+        [
+          356.361572265625,
+          97.36859130859375,
+          485.52825927734375,
+          213.61859130859375
+        ],
+        [
+          510.5155029296875,
+          97.36859130859375,
+          639.6821899414062,
+          213.61859130859375
+        ],
+        [
+          664.66943359375,
+          97.36859130859375,
+          793.8361206054688,
+          213.61859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 46,
+      "key": "cycle-gravel",
+      "expected_drawn_images": 5,
+      "text_runs": 68,
+      "image_boxes": 5,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 688.6507797121066,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 574,
+      "drawn_image_count": 5,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          48.053672790527344,
+          97.36859130859375,
+          177.2203369140625,
+          213.61859130859375
+        ],
+        [
+          202.20761108398438,
+          97.36859130859375,
+          331.374267578125,
+          213.61859130859375
+        ],
+        [
+          356.361572265625,
+          97.36859130859375,
+          485.52825927734375,
+          213.61859130859375
+        ],
+        [
+          510.5155029296875,
+          97.36859130859375,
+          639.6821899414062,
+          213.61859130859375
+        ],
+        [
+          664.66943359375,
+          97.36859130859375,
+          793.8361206054688,
+          213.61859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 47,
+      "key": "cycle-stone",
+      "expected_drawn_images": 5,
+      "text_runs": 68,
+      "image_boxes": 5,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 688.6507797121066,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 592,
+      "drawn_image_count": 5,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          48.053672790527344,
+          97.36859130859375,
+          177.2203369140625,
+          213.61859130859375
+        ],
+        [
+          202.20761108398438,
+          97.36859130859375,
+          331.374267578125,
+          213.61859130859375
+        ],
+        [
+          356.361572265625,
+          97.36859130859375,
+          485.52825927734375,
+          213.61859130859375
+        ],
+        [
+          510.5155029296875,
+          97.36859130859375,
+          639.6821899414062,
+          213.61859130859375
+        ],
+        [
+          664.66943359375,
+          97.36859130859375,
+          793.8361206054688,
+          213.61859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 48,
+      "key": "material-sections",
+      "expected_drawn_images": 2,
+      "text_runs": 6,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 726.1525375246063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 341,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          65.83124542236328,
+          119.86859130859375,
+          776.0585327148438,
+          307.36859130859375
+        ],
+        [
+          60.367958068847656,
+          341.4185791015625,
+          781.5217895507812,
+          528.9185791015625
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 49,
+      "key": "revision",
+      "expected_drawn_images": 1,
+      "text_runs": 8,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 687.7490218996063,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 254,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          98.44488525390625,
+          97.36859130859375,
+          743.4448852539062,
+          419.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 50,
+      "key": "reentry",
+      "expected_drawn_images": 2,
+      "text_runs": 14,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 621.0007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 350,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          111.58578491210938,
+          97.36859130859375,
+          344.91912841796875,
+          307.36859130859375
+        ],
+        [
+          496.97064208984375,
+          97.36859130859375,
+          730.303955078125,
+          307.36859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 51,
+      "key": "acceptance",
+      "expected_drawn_images": 2,
+      "text_runs": 21,
+      "image_boxes": 2,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 582.8507797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 376,
+      "drawn_image_count": 2,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          88.25245666503906,
+          97.36859130859375,
+          368.25244140625,
+          254.86859130859375
+        ],
+        [
+          473.6373291015625,
+          97.36859130859375,
+          753.6373291015625,
+          254.86859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 52,
+      "key": "fps",
+      "expected_drawn_images": 3,
+      "text_runs": 19,
+      "image_boxes": 3,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 603.7007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 459,
+      "drawn_image_count": 3,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          51.52165603637695,
+          97.36859130859375,
+          276.52166748046875,
+          266.11859130859375
+        ],
+        [
+          308.44488525390625,
+          97.36859130859375,
+          533.4448852539062,
+          266.11859130859375
+        ],
+        [
+          565.3681030273438,
+          97.36859130859375,
+          790.3681030273438,
+          266.11859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 53,
+      "key": "impact-1",
+      "expected_drawn_images": 0,
+      "text_runs": 37,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 483.20077971210617,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 769,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 54,
+      "key": "impact-8",
+      "expected_drawn_images": 0,
+      "text_runs": 38,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 500.60077971210615,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 801,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 55,
+      "key": "impact-15",
+      "expected_drawn_images": 0,
+      "text_runs": 34,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 466.20077971210617,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 724,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 56,
+      "key": "impact-21",
+      "expected_drawn_images": 0,
+      "text_runs": 33,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 448.8007797121062,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 692,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 57,
+      "key": "impact-27",
+      "expected_drawn_images": 0,
+      "text_runs": 30,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 431.80077971210625,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 634,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 58,
+      "key": "implementation-impact",
+      "expected_drawn_images": 0,
+      "text_runs": 33,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 484.4472640871064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 707,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 59,
+      "key": "publication",
+      "expected_drawn_images": 1,
+      "text_runs": 17,
+      "image_boxes": 1,
+      "min_body_font_pt": 8.25,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 636.0007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 450,
+      "drawn_image_count": 1,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [
+        [
+          64.69488525390625,
+          97.36859130859375,
+          777.1948852539062,
+          311.11859130859375
+        ]
+      ],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 60,
+      "key": "sources-1",
+      "expected_drawn_images": 0,
+      "text_runs": 52,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 621.000779712106,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 1505,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 61,
+      "key": "sources-7",
+      "expected_drawn_images": 0,
+      "text_runs": 53,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 644.8007797121059,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 1462,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 62,
+      "key": "files",
+      "expected_drawn_images": 0,
+      "text_runs": 29,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 469.7007797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 706,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 63,
+      "key": "verification",
+      "expected_drawn_images": 0,
+      "text_runs": 38,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 521.5507797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 749,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    },
+    {
+      "page": 64,
+      "key": "decisions",
+      "expected_drawn_images": 0,
+      "text_runs": 35,
+      "image_boxes": 0,
+      "min_body_font_pt": 9.0,
+      "footer_y_px": 747.0236220472442,
+      "max_body_bottom_px": 509.5507797121064,
+      "possible_footer_overlap": [],
+      "extracted_text_characters": 728,
+      "drawn_image_count": 0,
+      "drawn_image_count_matches_page_map": true,
+      "drawn_image_boxes_pt": [],
+      "shared_image_resource_count": 114,
+      "page_size_pt": [
+        841.8897705078125,
+        595.2755737304688
+      ],
+      "replacement_character_present": false
+    }
+  ],
+  "visual_review": "pending; mechanical checks do not replace reading rendered pages",
+  "remote_reopen": "pending; local output only"
+}

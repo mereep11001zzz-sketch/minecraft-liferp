@@ -1,0 +1,567 @@
+{
+  "reviewer": "recover_local_review",
+  "checked_at_utc": "2026-12-09T20:15:11.706570+00:00",
+  "pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "source_commit": "e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169",
+  "render_dpi": 144,
+  "visual_review_method": "Opened each full-resolution freshly rendered page PNG with view_image; additionally magnified p11 captions. Read image roles in page-map and checked referenced page topics.",
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "image_placements": 55,
+  "unique_images_hash_checked": 47,
+  "unique_source_files_hash_checked": 11,
+  "role_counts": {
+    "r2-candidate": 23,
+    "history": 13,
+    "supporting-figure": 3,
+    "reference": 10,
+    "inherited-specimen": 5,
+    "inherited-geometry": 1
+  },
+  "mechanical_failures": [],
+  "publication_defects": [],
+  "per_page_notes": [
+    {
+      "page": 1,
+      "result": "no actionable publication defect observed",
+      "note": "Cover explicitly labels current R2 and design render; not Minecraft runtime."
+    },
+    {
+      "page": 2,
+      "result": "no actionable publication defect observed",
+      "note": "Reading ranges align with page map; legacy and R2 pair explicit."
+    },
+    {
+      "page": 3,
+      "result": "no actionable publication defect observed",
+      "note": "Fixed-value table and map labels readable."
+    },
+    {
+      "page": 4,
+      "result": "no actionable publication defect observed",
+      "note": "Three official reference panels and referenced page ranges align with page-map topics."
+    },
+    {
+      "page": 5,
+      "result": "no actionable publication defect observed",
+      "note": "Reference photograph and two current R2 panels distinct; limitations visible."
+    },
+    {
+      "page": 6,
+      "result": "no actionable publication defect observed",
+      "note": "Actual terrain references and current R2 panels distinct; reference credits visible."
+    },
+    {
+      "page": 7,
+      "result": "no actionable publication defect observed",
+      "note": "Inherited R1 boundary specimen labels visible, not mislabeled current terrain."
+    },
+    {
+      "page": 8,
+      "result": "no actionable publication defect observed",
+      "note": "Six panels complete; three-line dense source footer remains inside page and legible."
+    },
+    {
+      "page": 9,
+      "result": "no actionable publication defect observed",
+      "note": "Native and 3x3 material board complete; provenance link wraps without clipping."
+    },
+    {
+      "page": 10,
+      "result": "no actionable publication defect observed",
+      "note": "Legacy and R2 clay panels explicitly labeled."
+    },
+    {
+      "page": 11,
+      "result": "no actionable publication defect observed",
+      "note": "Legacy and R2 textured captions verified visually in additional crop and PDF text."
+    },
+    {
+      "page": 12,
+      "result": "no actionable publication defect observed",
+      "note": "Legacy and R2 normal-eye clay panels explicitly labeled."
+    },
+    {
+      "page": 13,
+      "result": "no actionable publication defect observed",
+      "note": "Legacy and R2 normal-eye textured panels and acceptance table complete."
+    },
+    {
+      "page": 14,
+      "result": "no actionable publication defect observed",
+      "note": "Four foot-level panels readable; support limit notes visible."
+    },
+    {
+      "page": 15,
+      "result": "no actionable publication defect observed",
+      "note": "Dry workpoint pair and fixed support coordinates clear."
+    },
+    {
+      "page": 16,
+      "result": "no actionable publication defect observed",
+      "note": "305-point support graph and result table readable; runtime limits explicit."
+    },
+    {
+      "page": 17,
+      "result": "no actionable publication defect observed",
+      "note": "Legacy vs R2 root-ground pair readable; C/J preservation and untested ground-contact effects explicit."
+    },
+    {
+      "page": 18,
+      "result": "no actionable publication defect observed",
+      "note": "Both cross-sections complete; inherited R1 geometry / R2 same-shape caption visible."
+    },
+    {
+      "page": 19,
+      "result": "no actionable publication defect observed",
+      "note": "Current R2 ledge details separated from inherited R1 boundary specimen section."
+    },
+    {
+      "page": 20,
+      "result": "no actionable publication defect observed",
+      "note": "Both boundary specimens explicitly marked inherited from R1; three-row acceptance table fits."
+    },
+    {
+      "page": 21,
+      "result": "no actionable publication defect observed",
+      "note": "History47 vs R2 estuary clay/textured quartet explicit; source footer fits."
+    },
+    {
+      "page": 22,
+      "result": "no actionable publication defect observed",
+      "note": "History47 vs R2 coast clay/textured quartet explicit; source footer fits."
+    }
+  ],
+  "not_claimed": [
+    "Strict 16px/m acceptance",
+    "Blockbench editor validation",
+    "Minecraft runtime or collision validation",
+    "Terrain or vegetation aesthetic acceptance",
+    "Other-phase update completion",
+    "All external source webpages fetched in this review"
+  ],
+  "render_identity": {
+    "note": "Fresh PNG bytes differ from old proof because stored DPI metadata changed from approximately 96 to 144. All 22 decoded RGB pixel arrays are exactly identical; PDF is the same candidate SHA.",
+    "all_decoded_pixels_equal": true,
+    "pages": [
+      {
+        "page": 1,
+        "fresh_png_sha256": "a35d078223e18d37f98e7aba7ec034238bb586c7fb4a904dce03936047e7915b",
+        "old_png_sha256": "1ae3e509bd059114052d1d0ab28a76ccd1e160d72148f59257797ebf62d50ab7",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 2,
+        "fresh_png_sha256": "43e8e140349b4136d303ae625e85b7a6308b7db5c639fd205d4da640d07edeb7",
+        "old_png_sha256": "45215bae73d8b79508c3413cf2ff8753acd31a95c3f81ec07fbafd837d61dec9",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 3,
+        "fresh_png_sha256": "6d08024e7ee8e08809a658a26c815b916f1158d7a8cedddea39e9566676618fa",
+        "old_png_sha256": "11de907913de96fd58828a2b68d53bd62c794f0534e05f0a75556e9058fa2d0e",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 4,
+        "fresh_png_sha256": "65625b3cc3ecf84c334bf6e80e3b36bd677af8e66c92cc9784ee1b1f6711bee1",
+        "old_png_sha256": "0b12a944c65780560fee629edf44175226a499adf8ed918679e1a29f13b02c48",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 5,
+        "fresh_png_sha256": "fd61e6be0b3349899941dbc9d384d3e734909aedc54ca82644e1e86de6d74e13",
+        "old_png_sha256": "d1a0c4eaedb6e245f559e6adc414088f3208a8f15d18c3545c597ce8cab2c4ed",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 6,
+        "fresh_png_sha256": "4dac0a8f7e0b158f482884f29bc99b548793005627fa93610e8a96f1e53a612b",
+        "old_png_sha256": "f91ab48f7000590bc3cffa619d2cd430f4e0e323a4bceb3c4e857ad41637e6f1",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 7,
+        "fresh_png_sha256": "de8a4fa5eae6b88959ba83857c0eaf08023f4805685808271bcbc2106981ff2b",
+        "old_png_sha256": "6dd4a8a2df4bd836e93e510b2b1ec332f89b6803f21b33c8cbd1fef36189f7a6",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 8,
+        "fresh_png_sha256": "25553c1d3e97949de48b4d4b64fa8fe2f6a6f5f833aac479f86b738ebac6084b",
+        "old_png_sha256": "1763103af3ec06c5fe8c9460fe23faf6588a85f492300974f524a513eeeb0dd5",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 9,
+        "fresh_png_sha256": "5c21ba78222a08ade616d1c9ab8265cc75ccae979eb91b39cfadbe27a9ff8dc6",
+        "old_png_sha256": "8786b96a3184115342db7109e962d1c553c1e11dfa8e3d3c679de7f5c257ec11",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 10,
+        "fresh_png_sha256": "207e0c1b8b9cc02ed5d0450c33c7d1ed2900217007c6513691db6efa0a4b658f",
+        "old_png_sha256": "8ea515eaf5feb634ce8536488f4fb366371c394422ebf85364f659139b8121c4",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 11,
+        "fresh_png_sha256": "0fb7278f20344fce33dc0de91e8735463e0f8afa98d15d2c95a53347f3127da2",
+        "old_png_sha256": "742454aaf3e81cdce986b545ad0fbfa459417beed1b6e2e6033fb4b2200e9087",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 12,
+        "fresh_png_sha256": "054a289bcacfa23dcbcfb5d17743990b7405e75b5c16bdcae4da429774537f48",
+        "old_png_sha256": "ae6500d2e5ec9b014a1b409a53b62b66dc0e9e1402915d133ad5d627cb3b72e4",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 13,
+        "fresh_png_sha256": "f1e1b7aa97f802d7eadc93e8bebe5e2f85569feca04cb5c5ed1bf80b12da572c",
+        "old_png_sha256": "660c038a99f2bf67d908e1d1d26423d69bba1045c2c4c5e10df08412fcc23083",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 14,
+        "fresh_png_sha256": "960c43f08a6ad8ed29ffdb736c1ec97ad66d4b5d7253ecdf64acc3237e31d2a0",
+        "old_png_sha256": "e735eae4bdea4ba5da044a9211a0758f8000716205ec087e8372bb3839c51413",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 15,
+        "fresh_png_sha256": "4723c909e2fd75238d9db8c65bd3062f777cb749bf809a0d718fc863164596ba",
+        "old_png_sha256": "fcbd5280cef5db9f370a3052a69c8b8fe309df27c58b00357c4a4f40ab0298d3",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 16,
+        "fresh_png_sha256": "7b74b397c158baa5701aa65bce987ec51d266681637444e8bb14aad6a778be76",
+        "old_png_sha256": "9bb359111c97be42dd1dd3ae119193442c18b1222bfc1852dc6fb1f39f88c33c",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 17,
+        "fresh_png_sha256": "fa4afa905cea416891545b6be98743b354932da98a994f307ec75f8a40b1df85",
+        "old_png_sha256": "197070933b00e8441e5c683caf246806fb2b848a46d0ea9c9974a44269a103ca",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 18,
+        "fresh_png_sha256": "a2ec1e0a0bef379abe41e0c01f185e8cdd58e0e1e42d8dcb4eafff8b4ad3b32d",
+        "old_png_sha256": "f68fe50fa4970c39c7f04938cadc17fdf8f897a47fda31b761e1390e8a194122",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 19,
+        "fresh_png_sha256": "7d8a2ac96cf3462799c8618a5e2fd9e0456eded2e8610ae22ac1c48980a1b95b",
+        "old_png_sha256": "6ed0dfebbfe1e227c592f976db27e4a0585bc5f26098a699a4375302b280bc98",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 20,
+        "fresh_png_sha256": "7a11ab91fc7ecceaecb6e26436c8765b35ab986a592d6349eeede86aec37af73",
+        "old_png_sha256": "4a24d1506c574a76ca5087e9775b981ca64d455bf724edf4172cda09ceeb0e40",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 21,
+        "fresh_png_sha256": "66016fb1048a3fb6afe95d3fbc0cc195b31a69501e411a82a50eac29ebc30a4f",
+        "old_png_sha256": "a40490a5e1201b365d2ea70c1765d20a1df85f386d2bd92071b8cd89bbd4fa9f",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      },
+      {
+        "page": 22,
+        "fresh_png_sha256": "3abfa1dc47fe627994a054f87b7838b5848f57e92b98ae9a5df2f0005b500169",
+        "old_png_sha256": "7fff3f1b629293dc3418c2f15b1de17a98f67e1e4a7a7d1f300e6e1cac58c45a",
+        "dimensions": [
+          1684,
+          1191
+        ],
+        "decoded_pixels_equal": true,
+        "fresh_metadata_dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "old_metadata_dpi": [
+          96.012,
+          96.012
+        ]
+      }
+    ]
+  }
+}

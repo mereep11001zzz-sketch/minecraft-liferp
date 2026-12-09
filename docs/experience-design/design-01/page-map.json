@@ -1,0 +1,2267 @@
+{
+  "version": "P01-R2-20261210",
+  "source_commit": "e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169",
+  "pages": [
+    {
+      "page": 1,
+      "key": "cover",
+      "title": "地形・地表・歩行",
+      "judgment": "",
+      "sources": "対象ブランチ design/18-phases-terrain。原本保存点 e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169。",
+      "images": [
+        "figures/futaiwa-overview-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-overview-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+          "sidecar": "figures/futaiwa-overview-new-textured.json",
+          "sidecar_sha256": "4c643c67b65e3cf625fc551dba5ef946233bc4bc21a6fa0549ca879a7f20fece",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "key": "reading-map",
+      "title": "見る順序と、今回変えたもの",
+      "judgment": "01-G01〜G12 / D01-MT01〜MT09",
+      "sources": "",
+      "images": [
+        "figures/futaiwa-overview-current-clay.jpg",
+        "figures/futaiwa-overview-new-clay.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-overview-current-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "d615eb3acbd564ba64c2576e296f7ac174255345789b53300d3b9909b0ef44ca",
+          "sidecar": "figures/futaiwa-overview-current-clay.json",
+          "sidecar_sha256": "126ec71b2c19e6e84155378c08376d60efbd902cb81b27a65e500401d067880d"
+        },
+        {
+          "image": "figures/futaiwa-overview-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "07889e4831a5d5d7241e32210279daa83e891e917dd4832094435f969450917d",
+          "sidecar": "figures/futaiwa-overview-new-clay.json",
+          "sidecar_sha256": "25bc2f4d7f1b384a6c4f35901f373126dc125ff084101fbbb6fa6d652b22f2c6",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "key": "legacy",
+      "title": "旧決定を原本から固定する",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/legacy-decisions.md\">legacy-decisions.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/geometry-check.json\">geometry-check.json</a>",
+      "images": [
+        "figures/change-plan.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/change-plan.png",
+          "publication_role": "supporting-figure",
+          "label": "",
+          "image_sha256": "6d66a4f67edb35df70ddb0802d480927cd6499fad8aeb98e30658773844a9932"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "key": "style-guide",
+      "title": "公式Style Guideを、検査項目へ落とす",
+      "judgment": "01-G12 / D01-A05",
+      "sources": "<a href=\"https://blockbench.net/wiki/guides/minecraft-style-guide/\">REF-01 MasterianoX / Blockbench Wiki｜Minecraft Style Guide</a>",
+      "images": [
+        "references/guide-uv_ratio.png",
+        "references/guide-block_tiling.png",
+        "references/guide-rotations.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "references/guide-uv_ratio.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "17a8c45f5599d1b47705dad7f72db8f15dba3b84f091f0227699b384b99bcb09"
+        },
+        {
+          "image": "references/guide-block_tiling.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "11bd3b6dc521c165d0a9d3a1df7053dda86554ff4234c8127ef01eac42384c9f"
+        },
+        {
+          "image": "references/guide-rotations.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "82ba9c30d0b562f080a4d3cba7be45580727f46b51616f213d329e21685a64ef"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "key": "reference-arctic",
+      "title": "作品から読む：岩棚の厚みと大きな面",
+      "judgment": "01-G03 / 01-G09",
+      "sources": "<a href=\"https://wackyblocks.artstation.com/projects/r9oyq2\">REF-02 Wacky / Lenni Määttänen｜Arctic explorer</a>",
+      "images": [
+        "references/arctic-explorer-official.png",
+        "figures/futaiwa-ledge-detail-new-clay.jpg",
+        "figures/coast-front-new-clay.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "references/arctic-explorer-official.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "0f3f510ed4aabddb98ca6283fec4f1a6f24f18533c7161ceff5df756a8e9431a"
+        },
+        {
+          "image": "figures/futaiwa-ledge-detail-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "5db912562743fbeda970093f154e6b0fd192ee788dd2e18ede43aed217660fdf",
+          "sidecar": "figures/futaiwa-ledge-detail-new-clay.json",
+          "sidecar_sha256": "fdfef6d6e66143faefa3b4b4bdb01acc1e73a051bb24011b9aeb3d9b6ec8bccb",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/coast-front-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "1af0beceb458c06774abe54038ba71282afc54ba2007d7c96adeab2e2c5e541c",
+          "sidecar": "figures/coast-front-new-clay.json",
+          "sidecar_sha256": "58e3e294a03bfa818b48c8504506286305ace7c6e60357b979418c2553ae2459",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "key": "reference-oboke",
+      "title": "実地形から読む：層・割れ・崩れた裾",
+      "judgment": "01-G02 / 01-G03",
+      "sources": "<a href=\"https://miyoshi-geopark.jp/area_tag/tag4/\">REF-04 三好ジオパーク推進協議会｜大歩危小歩危・祖谷渓エリア</a> / <a href=\"https://www.nps.gov/yose/learn/nature/rockfall.htm\">REF-05 U.S. National Park Service, Yosemite｜Rockfall</a>",
+      "images": [
+        "references/oboke-photo.jpg",
+        "references/oboke-fracture-diagram.png",
+        "figures/futaiwa-rock-new-clay.jpg",
+        "figures/futaiwa-ledge-detail-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "references/oboke-photo.jpg",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "26743b749254dc9b02d1247c5a56e63e446a7f4618b85135dcf0f815233ce4a7"
+        },
+        {
+          "image": "references/oboke-fracture-diagram.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "f5fb291dad0d7e30448e20732835e3999bb7a94bdd885b7d752682260e794651"
+        },
+        {
+          "image": "figures/futaiwa-rock-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "9c341e4538e30d35dfb7d09aac18216eaf90691f8732e19543dff45a5ce414a6",
+          "sidecar": "figures/futaiwa-rock-new-clay.json",
+          "sidecar_sha256": "d82f1be5220b64a31e4ec6fae3d3fe959d8f82bcf4f0464a7fa738b7b9abaac8",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/futaiwa-ledge-detail-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "a7bfb6964bcd8c51a629c6a0c2572b6b791d9925acb7fb7274b1733161128159",
+          "sidecar": "figures/futaiwa-ledge-detail-new-textured.json",
+          "sidecar_sha256": "4d89f5c2c1000b4f6ede0f4a3d12b6015f3f9c50e178b772a54a904c9ddce759",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "key": "reference-cozy",
+      "title": "作品から読む：道端・土だまり・硬い岩端",
+      "judgment": "01-G04/05",
+      "sources": "<a href=\"https://blockbench.net/gallery/\">REF-03 Shroomy &amp; RedstoneMvv / Mark｜Cozy Cabin</a>",
+      "images": [
+        "references/cozy-cabin-official.png",
+        "figures/boundary-textured.jpg",
+        "figures/contact-sections.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "references/cozy-cabin-official.png",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "0cf829fd679e5cc478334a49d42850882d5fc86e2579206dfb01ab3b801b3816"
+        },
+        {
+          "image": "figures/boundary-textured.jpg",
+          "publication_role": "inherited-specimen",
+          "label": "保存境界試験片（R1から継承）",
+          "image_sha256": "afb3d9ec012bf1f45b8f2b3bdc89fadfecb3bc415aedd6e8446d34196e41427f",
+          "sidecar": "figures/boundary-textured.json",
+          "sidecar_sha256": "969c9069ae4d813b1dc483705a2df58b151444df198e16d844c6b7facf4c7175"
+        },
+        {
+          "image": "figures/contact-sections.png",
+          "publication_role": "inherited-specimen",
+          "label": "保存境界試験片（R1から継承）",
+          "image_sha256": "40587e026dcf6517699a09249e5b8d9ea190e3e6884c1d7ef3b0c801b4a6a36e"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "key": "reference-sites",
+      "title": "実写真を立地ごとに使い分ける",
+      "judgment": "01-G08〜G10",
+      "sources": "<a href=\"https://www.nps.gov/articles/meandering-stream.htm\">REF-06 U.S. National Park Service / Phil Reiker (diagram)｜Fluvial Features — Meandering Stream</a> / <a href=\"https://oceanservice.noaa.gov/education/tutorial_estuaries/est06_habitats.html\">REF-07 NOAA National Ocean Service; photo: Research Planning, Inc.｜Estuarine Habitats / ESI Shoreline Types</a> / <a href=\"https://www.nps.gov/articles/coastal-processes-sediment-transport-and-deposition.htm\">REF-08 U.S. National Park Service｜Coastal Processes — Sediment Transport and Deposition</a> / <a href=\"https://www.nps.gov/articles/000/lava-flow-forms.htm\">REF-09 U.S. National Park Service; photograph: USGS｜Lava Flow Forms</a> / <a href=\"https://response.restoration.noaa.gov/esi-shoreline-types\">REF-11 NOAA OR&amp;R; photographs: Research Planning, Inc.｜ESI Shoreline Types — Fine-grained Sand Beaches / Gravel Beaches</a>",
+      "images": [
+        "references/estuary-tidal-flats.jpg",
+        "references/coast-rockfall.jpg",
+        "references/lava-old-ground.jpg",
+        "figures/estuary-new-textured.jpg",
+        "figures/coast-front-new-textured.jpg",
+        "figures/volcano-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "references/estuary-tidal-flats.jpg",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "704cb2af1c57b36a6c11684df769c464edc9b14187938f31e4fe952d0199be97"
+        },
+        {
+          "image": "references/coast-rockfall.jpg",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "8b23a18754b3857ed990b709a8337685316c11d2a0435190506223ad88d11a29"
+        },
+        {
+          "image": "references/lava-old-ground.jpg",
+          "publication_role": "reference",
+          "label": "出典画像",
+          "image_sha256": "b94ce3ad6fdea7b7a316a2aa53cc44fdeb25dba7056b0d7678dea83e6ed7391f"
+        },
+        {
+          "image": "figures/estuary-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+          "sidecar": "figures/estuary-new-textured.json",
+          "sidecar_sha256": "0063fb245a5934d1bba0c3e8b6dcccff4835c566a86e01bf25c81a91e89264cb",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/coast-front-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "255df3241b51ce5c4f10266126c6888d1bd3601e3774f6fef9b98b81b3f4dad3",
+          "sidecar": "figures/coast-front-new-textured.json",
+          "sidecar_sha256": "6ec3091a3bd2ecb420b3b8c0f5da68937832d82853182220bf50bc26dc2a3b3b",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/volcano-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "2afd28a4d519e6a3e45d19da77820becfc3ea4c0ac764d5e9eb78e84e7e59c0f",
+          "sidecar": "figures/volcano-new-textured.json",
+          "sidecar_sha256": "d2a2d83c95347e44082fb677ee8fe82603340c5bf83466ec90953fc7be14647d",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "key": "native-materials",
+      "title": "材の基準：原寸16×16と3×3反復",
+      "judgment": "D01-A05",
+      "sources": "<a href=\"https://blockbench.net/wiki/guides/minecraft-style-guide/\">REF-01 MasterianoX / Blockbench Wiki｜Minecraft Style Guide</a> / <a href=\"https://blockbenchworkshop.com/tutorial/voxelated/how-to-make-seamless-textures\">REF-10 voxelated｜How to make seamless textures</a>",
+      "images": [
+        "figures/material-native-board.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/material-native-board.png",
+          "publication_role": "supporting-figure",
+          "label": "",
+          "image_sha256": "13b2e1bff7b83dc55609c3f32e9f9d1357fb9729d6ac713e690c8cbc61e50812"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "key": "overview-clay",
+      "title": "全景①：材を外して尾根から岸まで見る",
+      "judgment": "01-G01 / 01-G02",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/scene.json\">scene.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/futaiwa-r2.bbmodel\">models/futaiwa-r2.bbmodel</a>",
+      "images": [
+        "figures/futaiwa-overview-current-clay.jpg",
+        "figures/futaiwa-overview-new-clay.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-overview-current-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "d615eb3acbd564ba64c2576e296f7ac174255345789b53300d3b9909b0ef44ca",
+          "sidecar": "figures/futaiwa-overview-current-clay.json",
+          "sidecar_sha256": "126ec71b2c19e6e84155378c08376d60efbd902cb81b27a65e500401d067880d"
+        },
+        {
+          "image": "figures/futaiwa-overview-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "07889e4831a5d5d7241e32210279daa83e891e917dd4832094435f969450917d",
+          "sidecar": "figures/futaiwa-overview-new-clay.json",
+          "sidecar_sha256": "25bc2f4d7f1b384a6c4f35901f373126dc125ff084101fbbb6fa6d652b22f2c6",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "key": "overview-textured",
+      "title": "全景②：既存材との粒度と色のつながり",
+      "judgment": "01-G01 / D01-A05",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/render-manifest.json\">render-manifest.json</a>",
+      "images": [
+        "figures/futaiwa-overview-current-textured.jpg",
+        "figures/futaiwa-overview-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-overview-current-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "b3cdc041d8779be059b1e202502d39691c4da3b8ddcf751c6c867a90b774ed53",
+          "sidecar": "figures/futaiwa-overview-current-textured.json",
+          "sidecar_sha256": "74b9786b48f3289b8460852cacf2371339ee11c4a3c18f97f7176d89fbf35436"
+        },
+        {
+          "image": "figures/futaiwa-overview-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+          "sidecar": "figures/futaiwa-overview-new-textured.json",
+          "sidecar_sha256": "4c643c67b65e3cf625fc551dba5ef946233bc4bc21a6fa0549ca879a7f20fece",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "key": "eye-clay",
+      "title": "通常目線①：無地の輪郭・張出し・接続",
+      "judgment": "01-G02 / 01-G03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/scene.json\">scene.json</a>",
+      "images": [
+        "figures/futaiwa-eye-current-clay.jpg",
+        "figures/futaiwa-eye-new-clay.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-eye-current-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "342a0e6fd0de5a42382847ba2aa93a534ce73722407e0ddf3a7e7b23044438bd",
+          "sidecar": "figures/futaiwa-eye-current-clay.json",
+          "sidecar_sha256": "480af9b12b77d2988beeab1636432a899e876920ec2ddfbb2d644d93a2ff6a5d"
+        },
+        {
+          "image": "figures/futaiwa-eye-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "9de860f07aa11d36a1c6192bb07ac5d4d75de29c95e1b96e10da228142e0198b",
+          "sidecar": "figures/futaiwa-eye-new-clay.json",
+          "sidecar_sha256": "c552ee285e0ad09edd3df344f137817d875df7e79ba6572d3780dbd2ef472337",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "key": "eye-textured",
+      "title": "通常目線②：材を付けても形が読めるか",
+      "judgment": "01-G02 / D01-A05",
+      "sources": "",
+      "images": [
+        "figures/futaiwa-eye-current-textured.jpg",
+        "figures/futaiwa-eye-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-eye-current-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "c03ee42e33e5a2e05d545c73b28e7a729300ee07ddef27600e738efb6729893e",
+          "sidecar": "figures/futaiwa-eye-current-textured.json",
+          "sidecar_sha256": "ad6771c8e36ef33e83b1fdc356eebecb21a50ea78b76212b50ace3d38a8c3b08"
+        },
+        {
+          "image": "figures/futaiwa-eye-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "20603d5b90f095d131b69675917f200264a2df8361f854d9efa267bf523d8fb3",
+          "sidecar": "figures/futaiwa-eye-new-textured.json",
+          "sidecar_sha256": "cc4be8456b319927ad2d23704dcb384a3ea1ad6336f59a602752b5cc667dce96",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "key": "foot-comparison",
+      "title": "足元：形と材を同じ位置で比べる",
+      "judgment": "01-G06 / D01-W01〜04",
+      "sources": "",
+      "images": [
+        "figures/futaiwa-foot-current-clay.jpg",
+        "figures/futaiwa-foot-new-clay.jpg",
+        "figures/futaiwa-foot-current-textured.jpg",
+        "figures/futaiwa-foot-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-foot-current-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "8569c688bdf6aef4b05baf14e45855f79ea335a390ba2dd3076679e6eba8eec5",
+          "sidecar": "figures/futaiwa-foot-current-clay.json",
+          "sidecar_sha256": "203f666344f4cdbdfe3d3d25f66326dd06b6b9cb50710c47d6157b0049e3bc53"
+        },
+        {
+          "image": "figures/futaiwa-foot-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "cbfd7e4eeb440ffecc4d082557dccce2b2f33c4f69faac8d9939e75d1b254ecf",
+          "sidecar": "figures/futaiwa-foot-new-clay.json",
+          "sidecar_sha256": "2c21b1721b7533b3ceeeded12899842aa3642b531c2bdf3ec4583eff95784ec1",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/futaiwa-foot-current-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "f2cd7342e89c24b8119d27fe1938ecc732a7157846dba9c6d9ee49fd979968eb",
+          "sidecar": "figures/futaiwa-foot-current-textured.json",
+          "sidecar_sha256": "6a7e5a969f1928ccdb6e7a8b1a15da7858bd1722d6cc04193055ec57203371fe"
+        },
+        {
+          "image": "figures/futaiwa-foot-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "9f86d932dc7a238743b9e0872ad87b29dc9ea905b7dac43058476ee2302e6f7a",
+          "sidecar": "figures/futaiwa-foot-new-textured.json",
+          "sidecar_sha256": "1401525d20a07f3063538e947d618b8b288ceb1e7b223179d8076146041c1d7e",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "key": "dry-workpoint",
+      "title": "乾いた作業立点と、水辺の陸側",
+      "judgment": "01-G06 / D01-R05",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/legacy-decisions.md\">legacy-decisions.md</a>",
+      "images": [
+        "figures/futaiwa-bank-current-textured.jpg",
+        "figures/futaiwa-bank-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-bank-current-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "1cfb4f748f1475f3ed79e2c6f31caec5da4b3428f363035731ab58064769c474",
+          "sidecar": "figures/futaiwa-bank-current-textured.json",
+          "sidecar_sha256": "da8aef847191be63c30db28f8a78f7c621966c4a2ff345ae3699350a4137dc91"
+        },
+        {
+          "image": "figures/futaiwa-bank-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "1d5dc639af25b72191c472d71b0afa276e0163c7c6022c2d021a17252fd4653f",
+          "sidecar": "figures/futaiwa-bank-new-textured.json",
+          "sidecar_sha256": "1907ea89eeaf039475a93620e42f5d4ad21b33e058db1349850966229d263a68",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "key": "support-profile",
+      "title": "道全体の支持：305点を比較する",
+      "judgment": "01-G06 / D01-R03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/model-validation.json\">model-validation.json</a>",
+      "images": [
+        "figures/support-profile.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/support-profile.png",
+          "publication_role": "supporting-figure",
+          "label": "",
+          "image_sha256": "fb08cda928062427157b5ae38e2825bdc4bb22fc0c504c72d8191558bd4a8fa1"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "key": "cj-preservation",
+      "title": "採用C・J：接地を保った比較用の背景",
+      "judgment": "01-G07 / D01-R07〜08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/legacy-decisions.md\">legacy-decisions.md</a>",
+      "images": [
+        "figures/futaiwa-J-current-textured.jpg",
+        "figures/futaiwa-J-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-J-current-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "9285747e6bdbe9c32240e055d76d021e429be7229d60d417a572b19e7e6df115",
+          "sidecar": "figures/futaiwa-J-current-textured.json",
+          "sidecar_sha256": "7d7f2335d3b8c26bd5dbd6a68788b7664cc0d101dbe5930933c1bccd8a4b2876"
+        },
+        {
+          "image": "figures/futaiwa-J-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "a715a77bb20fa1b184507d8f5636621353054d6ff101c17b1f23c27e5c3e1076",
+          "sidecar": "figures/futaiwa-J-new-textured.json",
+          "sidecar_sha256": "ea1e18a10af274b9f399a3d667094437d767c38d18f73cdb5567558c4e3b971b",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "key": "terrain-sections",
+      "title": "断面：旧地形と新候補を同じ切断位置で比較",
+      "judgment": "01-G02 / 01-G03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/section-check.json\">section-check.json</a>",
+      "images": [
+        "figures/terrain-sections.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/terrain-sections.png",
+          "publication_role": "inherited-geometry",
+          "label": "保存R1形状記録 / R2同形",
+          "image_sha256": "14235e1fa578a7ba6de971e45b2a1f83eb1282d7a31f302112adada26e4a8c36"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "key": "shelf-detail",
+      "title": "岩棚：張出し・裏面・地盤との結合",
+      "judgment": "01-G03 / 01-G04",
+      "sources": "",
+      "images": [
+        "figures/futaiwa-ledge-detail-new-clay.jpg",
+        "figures/futaiwa-ledge-detail-new-textured.jpg",
+        "figures/contact-sections.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-ledge-detail-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "5db912562743fbeda970093f154e6b0fd192ee788dd2e18ede43aed217660fdf",
+          "sidecar": "figures/futaiwa-ledge-detail-new-clay.json",
+          "sidecar_sha256": "fdfef6d6e66143faefa3b4b4bdb01acc1e73a051bb24011b9aeb3d9b6ec8bccb",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/futaiwa-ledge-detail-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "a7bfb6964bcd8c51a629c6a0c2572b6b791d9925acb7fb7274b1733161128159",
+          "sidecar": "figures/futaiwa-ledge-detail-new-textured.json",
+          "sidecar_sha256": "4d89f5c2c1000b4f6ede0f4a3d12b6015f3f9c50e178b772a54a904c9ddce759",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/contact-sections.png",
+          "publication_role": "inherited-specimen",
+          "label": "保存境界試験片（R1から継承）",
+          "image_sha256": "40587e026dcf6517699a09249e5b8d9ea190e3e6884c1d7ef3b0c801b4a6a36e"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "key": "boundary",
+      "title": "境界を理由で変える：3種の設計見本",
+      "judgment": "01-G04/05 / D01-A06",
+      "sources": "",
+      "images": [
+        "figures/boundary-clay.jpg",
+        "figures/boundary-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/boundary-clay.jpg",
+          "publication_role": "inherited-specimen",
+          "label": "保存境界試験片（R1から継承）",
+          "image_sha256": "7151e16823e41672f72757ebcd01e2f94ba06d1bab8b7fb948ca6b9a66368fbd",
+          "sidecar": "figures/boundary-clay.json",
+          "sidecar_sha256": "1aa4d52fce65ed33d61c08ef9ff7c8207137689c4a611c308d06b21be7055e38"
+        },
+        {
+          "image": "figures/boundary-textured.jpg",
+          "publication_role": "inherited-specimen",
+          "label": "保存境界試験片（R1から継承）",
+          "image_sha256": "afb3d9ec012bf1f45b8f2b3bdc89fadfecb3bc415aedd6e8446d34196e41427f",
+          "sidecar": "figures/boundary-textured.json",
+          "sidecar_sha256": "969c9069ae4d813b1dc483705a2df58b151444df198e16d844c6b7facf4c7175"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "key": "estuary",
+      "title": "河口：低い分流・細粒棚・砂礫の舌",
+      "judgment": "01-G08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/estuary-v2-design.json\">models/estuary-v2-design.json</a> / <a href=\"https://www.nps.gov/articles/meandering-stream.htm\">REF-06 U.S. National Park Service / Phil Reiker (diagram)｜Fluvial Features — Meandering Stream</a> / <a href=\"https://oceanservice.noaa.gov/education/tutorial_estuaries/est06_habitats.html\">REF-07 NOAA National Ocean Service; photo: Research Planning, Inc.｜Estuarine Habitats / ESI Shoreline Types</a>",
+      "images": [
+        "figures/estuary-history47-clay.jpg",
+        "figures/estuary-new-clay.jpg",
+        "figures/estuary-history47-textured.jpg",
+        "figures/estuary-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/estuary-history47-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "1cace1fdf4814e7a12868258712328795b5b3326e579d64a875bd34e924e6819",
+          "sidecar": "figures/estuary-history47-clay.json",
+          "sidecar_sha256": "520b8306c7b7daaac2848b95c7c4d310a517e8e360415b5c370c37dfd23ebd19"
+        },
+        {
+          "image": "figures/estuary-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "8b7e6015ed70c9d0cac97b21c797e655a86618de5cfcd0a480a1d341a2d96fd0",
+          "sidecar": "figures/estuary-new-clay.json",
+          "sidecar_sha256": "e4a472d42258569f4c8062414545958ddfe1d2b4913318ab059b34dc52dc29e2",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/estuary-history47-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "98115e79b8c001048988adbdc84d098d2db5e6b0aa9900e6aa99bcbd2d00cc11",
+          "sidecar": "figures/estuary-history47-textured.json",
+          "sidecar_sha256": "9d5ae3b5fc43d0e3c62a886dc865202e68afdc4d8051d750a4689e5a6703a650"
+        },
+        {
+          "image": "figures/estuary-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+          "sidecar": "figures/estuary-new-textured.json",
+          "sidecar_sha256": "0063fb245a5934d1bba0c3e8b6dcccff4835c566a86e01bf25c81a91e89264cb",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "key": "coast",
+      "title": "砂浜と岩礁：湾入する岸線と背後の低い尾根",
+      "judgment": "01-G09",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/coast-v2-design.json\">models/coast-v2-design.json</a> / <a href=\"https://www.nps.gov/articles/coastal-processes-sediment-transport-and-deposition.htm\">REF-08 U.S. National Park Service｜Coastal Processes — Sediment Transport and Deposition</a> / <a href=\"https://response.restoration.noaa.gov/esi-shoreline-types\">REF-11 NOAA OR&amp;R; photographs: Research Planning, Inc.｜ESI Shoreline Types — Fine-grained Sand Beaches / Gravel Beaches</a>",
+      "images": [
+        "figures/coast-history47-clay.jpg",
+        "figures/coast-new-clay.jpg",
+        "figures/coast-history47-textured.jpg",
+        "figures/coast-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/coast-history47-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "8d0d1612bb8ed5321777e70470080bea5b4093acdae88e69790c56f1bc9f3873",
+          "sidecar": "figures/coast-history47-clay.json",
+          "sidecar_sha256": "e8e4100e01d24874dd1ebe643577bc6ff9d58dffca7f5bd2f1432754e9034077"
+        },
+        {
+          "image": "figures/coast-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "758af27c65d02e122904bface13d5511b28ae782e031516e3b14300534841552",
+          "sidecar": "figures/coast-new-clay.json",
+          "sidecar_sha256": "09c27238dfe973f655b43fe8b808f4e1f97a28a8b5d6ab191ac6ff8fd6ee0a7e",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/coast-history47-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "b495dbac252cfd165ad921f511595acee6d4eeeb7eb73e91b706cccda438a6af",
+          "sidecar": "figures/coast-history47-textured.json",
+          "sidecar_sha256": "785da95fedbd1ac30a524420d2c37947d4558d31ca33ca830b23ec2f28fe3643"
+        },
+        {
+          "image": "figures/coast-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "b8062aa873ebe52aa194e541bdef6aef490927b84a72e9e5b2276119e8ac43fc",
+          "sidecar": "figures/coast-new-textured.json",
+          "sidecar_sha256": "6a599b1efb92f98a93abe63e2377ab8f19825c6bc782127a35138b7348e17955",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "key": "coast-front",
+      "title": "海側から見る：硬い岩端・割れ・落石",
+      "judgment": "01-G09",
+      "sources": "<a href=\"https://wackyblocks.artstation.com/projects/r9oyq2\">REF-02 Wacky / Lenni Määttänen｜Arctic explorer</a> / <a href=\"https://www.nps.gov/articles/coastal-processes-sediment-transport-and-deposition.htm\">REF-08 U.S. National Park Service｜Coastal Processes — Sediment Transport and Deposition</a>",
+      "images": [
+        "figures/coast-front-history47-clay.jpg",
+        "figures/coast-front-new-clay.jpg",
+        "figures/coast-front-history47-textured.jpg",
+        "figures/coast-front-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/coast-front-history47-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "8845c9deaafc45b28924bdcab22b66d691de96cc466309a6ed796e9b72a33d37",
+          "sidecar": "figures/coast-front-history47-clay.json",
+          "sidecar_sha256": "10cd3d8e3f349db53cbbe859f8c290009418256fbb0033d9ab15063fc362800e"
+        },
+        {
+          "image": "figures/coast-front-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "1af0beceb458c06774abe54038ba71282afc54ba2007d7c96adeab2e2c5e541c",
+          "sidecar": "figures/coast-front-new-clay.json",
+          "sidecar_sha256": "58e3e294a03bfa818b48c8504506286305ace7c6e60357b979418c2553ae2459",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/coast-front-history47-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "ef9acb53ee14df95a5312113a915f0327d15f6a3c5e4dd3666fa55c2231831ea",
+          "sidecar": "figures/coast-front-history47-textured.json",
+          "sidecar_sha256": "989a4bdbd6ccabe32a19b0ee8b72c2471c3a6ed7db62db15a6954540ac2c502a"
+        },
+        {
+          "image": "figures/coast-front-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "255df3241b51ce5c4f10266126c6888d1bd3601e3774f6fef9b98b81b3f4dad3",
+          "sidecar": "figures/coast-front-new-textured.json",
+          "sidecar_sha256": "6ec3091a3bd2ecb420b3b8c0f5da68937832d82853182220bf50bc26dc2a3b3b",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "key": "volcano",
+      "title": "火山：古い固体面・割れ・灰の低所",
+      "judgment": "01-G10",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/volcano-v2-design.json\">models/volcano-v2-design.json</a> / <a href=\"https://www.nps.gov/articles/000/lava-flow-forms.htm\">REF-09 U.S. National Park Service; photograph: USGS｜Lava Flow Forms</a>",
+      "images": [
+        "figures/volcano-history47-clay.jpg",
+        "figures/volcano-new-clay.jpg",
+        "figures/volcano-history47-textured.jpg",
+        "figures/volcano-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/volcano-history47-clay.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "ee485f6c57cdce03ff1734b251a1b30edbbf806f153cb216a0c111d58987df6f",
+          "sidecar": "figures/volcano-history47-clay.json",
+          "sidecar_sha256": "b7fb532ff6975e261b2114dd8e225ce6dab2fda3b60e0fdf41bc3a18786cea01"
+        },
+        {
+          "image": "figures/volcano-new-clay.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "445dcd182b8385c330f67e46942e1c50ed10635b18bc4aa7a98fee9b9cc062d0",
+          "sidecar": "figures/volcano-new-clay.json",
+          "sidecar_sha256": "16413336632125ff7c28816601bc8a8cb0afadf7d43339b4a1357363a2cd0f1c",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/volcano-history47-textured.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "751b6bc5aa65911f112bf8ab8cfa19f7b0310b0fc66873ed5b0e99144c9c8478",
+          "sidecar": "figures/volcano-history47-textured.json",
+          "sidecar_sha256": "d300bc25c190128d30392c64a9c1fb3c5acb33185fa399de7e5a7ada6d07c9d0"
+        },
+        {
+          "image": "figures/volcano-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "2afd28a4d519e6a3e45d19da77820becfc3ea4c0ac764d5e9eb78e84e7e59c0f",
+          "sidecar": "figures/volcano-new-textured.json",
+          "sidecar_sha256": "d2a2d83c95347e44082fb677ee8fe82603340c5bf83466ec90953fc7be14647d",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "key": "estuary-eye-foot",
+      "title": "河口：同じ立点から通常目線と足元を見る",
+      "judgment": "01-G08 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a>",
+      "images": [
+        "figures/site-detail-estuary-eye-old.jpg",
+        "figures/site-detail-estuary-eye-new.jpg",
+        "figures/site-detail-estuary-foot-old.jpg",
+        "figures/site-detail-estuary-foot-new.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-detail-estuary-eye-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "ed3fd5a48b6c219fe84fb908b1b20fc7cbbb6cdfc49f6536d082cf92d8b18f53",
+          "sidecar": "figures/site-detail-estuary-eye-old.json",
+          "sidecar_sha256": "7a3081163e0832f198b4c9ac7fa6cc693c9c41774ff6e52d85affaa66cae7c88"
+        },
+        {
+          "image": "figures/site-detail-estuary-eye-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "8f189a7bb350281f9450c8d29222d0b3043fd484fd133efe9931242288f251a4",
+          "sidecar": "figures/site-detail-estuary-eye-new.json",
+          "sidecar_sha256": "2260ccad86654b1cb10225bc4bf2a2545d144d81b5b37809bd1942b515c436b8",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/site-detail-estuary-foot-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "bbb7604c86ace759d4fcbf786ac49dc66bb0ed1c1b01b9120c41e15bfec27c72",
+          "sidecar": "figures/site-detail-estuary-foot-old.json",
+          "sidecar_sha256": "ff394a2077102b60049396993c2f2b855e509bff1e331bcc0e2825a533665ea7"
+        },
+        {
+          "image": "figures/site-detail-estuary-foot-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "0df8511c79f8fb52e68fe835859174fec525c63261f2fccd969620f729875aa9",
+          "sidecar": "figures/site-detail-estuary-foot-new.json",
+          "sidecar_sha256": "aa520033feee4a7afb1bea090166477f241139a84ad00b8e83a61e0dde14919f",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "key": "estuary-section-camera",
+      "title": "河口：同じ切断平面とカメラ条件",
+      "judgment": "01-G08 / D01-A01 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/estuary-r2.bbmodel\">models/estuary-r2.bbmodel</a>",
+      "images": [
+        "figures/site-section-estuary.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-section-estuary.png",
+          "publication_role": "inherited-geometry",
+          "label": "保存R1形状記録 / R2同形",
+          "image_sha256": "89812d952af0909e1519047fb5b12ea3f2b341d677e71782193015b364c1c8fe"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "key": "coast-eye-foot",
+      "title": "砂浜・岩礁：同じ立点から通常目線と足元を見る",
+      "judgment": "01-G09 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a>",
+      "images": [
+        "figures/site-detail-coast-eye-old.jpg",
+        "figures/site-detail-coast-eye-new.jpg",
+        "figures/site-detail-coast-foot-old.jpg",
+        "figures/site-detail-coast-foot-new.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-detail-coast-eye-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "bd703bd9ee0217966ea82f427773945e23f4c26491fe93ff140102d3b32b5427",
+          "sidecar": "figures/site-detail-coast-eye-old.json",
+          "sidecar_sha256": "7adfb17d2b3a04493e8d492775f332f11fc5c0f2ffd9fb705e3d45e98a9067a5"
+        },
+        {
+          "image": "figures/site-detail-coast-eye-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "ccbccb6134fc4759738bd5d2c63eef25fcc215eb2e7d16ec997d46f1a659e57e",
+          "sidecar": "figures/site-detail-coast-eye-new.json",
+          "sidecar_sha256": "68518cad317942b49aaf781fcbd0f882e0ce4330e47ff502cfd348e8176ca771",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/site-detail-coast-foot-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "3c753cb9185a54fe62f7b772fff8cf019ff07914bb0585967fec2fa305bde55b",
+          "sidecar": "figures/site-detail-coast-foot-old.json",
+          "sidecar_sha256": "61edcede82b72f85764088a6d94578406be04d83dee81c57b9ce3ef29969665f"
+        },
+        {
+          "image": "figures/site-detail-coast-foot-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "eca1ea44b4a0eefb77a3dcf48b37aa41aaf0e033b497f80f976a11b419eeeff0",
+          "sidecar": "figures/site-detail-coast-foot-new.json",
+          "sidecar_sha256": "74722a1bd2c1a8049deb57eec87d9d49145049bbff04fa3cbdbc4e077497b78c",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "key": "coast-section-camera",
+      "title": "砂浜・岩礁：同じ切断平面とカメラ条件",
+      "judgment": "01-G09 / D01-A01 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/coast-r2.bbmodel\">models/coast-r2.bbmodel</a>",
+      "images": [
+        "figures/site-section-coast.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-section-coast.png",
+          "publication_role": "inherited-geometry",
+          "label": "保存R1形状記録 / R2同形",
+          "image_sha256": "8ab606e608a2238b04aab8eee59c0170291bac3f4fe474bcbb47b7dbe4f70b1e"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "key": "volcano-eye-foot",
+      "title": "火山の固定地盤：同じ立点から通常目線と足元を見る",
+      "judgment": "01-G10 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a>",
+      "images": [
+        "figures/site-detail-volcano-eye-old.jpg",
+        "figures/site-detail-volcano-eye-new.jpg",
+        "figures/site-detail-volcano-foot-old.jpg",
+        "figures/site-detail-volcano-foot-new.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-detail-volcano-eye-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "02a54d841b4ffb0a2127cf04e70b83519db8be4911c5dc8296b8d0ea25721443",
+          "sidecar": "figures/site-detail-volcano-eye-old.json",
+          "sidecar_sha256": "23432e47dcaa0c342f16ecf96fd035c7081b9dd63936d7247928c4a46d4e42d8"
+        },
+        {
+          "image": "figures/site-detail-volcano-eye-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "663d01b401ec4b8992819ddce2f8ca6ea466f399b0ef015ca18d387404ad8603",
+          "sidecar": "figures/site-detail-volcano-eye-new.json",
+          "sidecar_sha256": "f1b0b8cafef4e44be285d2e2644406fa1adda0ab41cb9dd15b7b137e8594d1da",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/site-detail-volcano-foot-old.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "63344d3cf336a95af984f779fa4376286fe79d4707c6c0e82ec25f1d535f53c9",
+          "sidecar": "figures/site-detail-volcano-foot-old.json",
+          "sidecar_sha256": "1a70ed85a7422a0825be7ad548689e950305d713a737e832611b9e777bacbec4"
+        },
+        {
+          "image": "figures/site-detail-volcano-foot-new.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "26148737ce9a1b679fe6eb82e665906418ea9245a5115a09c9a1b06e1467b332",
+          "sidecar": "figures/site-detail-volcano-foot-new.json",
+          "sidecar_sha256": "16edfa3b1de1887e57dd3fe2e0f1f4bd2b8ee75005e628e422a804689a7e68f7",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "key": "volcano-section-camera",
+      "title": "火山の固定地盤：同じ切断平面とカメラ条件",
+      "judgment": "01-G10 / D01-A01 / D01-A04",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/site-detail-manifest.json\">site-detail-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/volcano-r2.bbmodel\">models/volcano-r2.bbmodel</a>",
+      "images": [
+        "figures/site-section-volcano.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/site-section-volcano.png",
+          "publication_role": "inherited-geometry",
+          "label": "保存R1形状記録 / R2同形",
+          "image_sha256": "50dcf6ce5d2a2fd14fdb4f1e58c3fe399d16bca2d2cf272021ef8a61bd24daed"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "key": "uv-futaiwa-overview",
+      "title": "双岩沢｜UV修正前後の全景",
+      "judgment": "D01-A01 / D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/futaiwa-r1.bbmodel\">models/futaiwa-r1.bbmodel</a> → <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/futaiwa-r2.bbmodel\">models/futaiwa-r2.bbmodel</a>",
+      "images": [
+        "figures/uv-futaiwa-overview-before.jpg",
+        "figures/uv-futaiwa-overview-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-futaiwa-overview-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "261a876ed45eae7edfb02d75f20180b3a94a1fd1a1d695f53e680d933787e5ea",
+          "sidecar": "figures/uv-futaiwa-overview-before.json",
+          "sidecar_sha256": "5a7e246f71f0a22fca450e2303888db635d47d232f16fe437158c1c74b05474b"
+        },
+        {
+          "image": "figures/uv-futaiwa-overview-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "5efb5c95d62b2c180800fe2438e498851e540882082c05752911d9ba7114a5a4",
+          "sidecar": "figures/uv-futaiwa-overview-after.json",
+          "sidecar_sha256": "83e5e9357df9f1c643af6b9010e6350b8a7c470227ffdc69e5cc25c7e4a4a82a",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "key": "uv-futaiwa-foot",
+      "title": "双岩沢｜UV修正前後の足元",
+      "judgment": "D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a>",
+      "images": [
+        "figures/uv-futaiwa-foot-before.jpg",
+        "figures/uv-futaiwa-foot-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-futaiwa-foot-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "1957b1d70c1bcb3b390765f8498eeb03bfa5a347a3abe63aa027cd5a26080d89",
+          "sidecar": "figures/uv-futaiwa-foot-before.json",
+          "sidecar_sha256": "9ddb23169c56feb3ecb03155679908deb4c638d5054c93d8a07ebf8eb23dd0c0"
+        },
+        {
+          "image": "figures/uv-futaiwa-foot-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "9f86d932dc7a238743b9e0872ad87b29dc9ea905b7dac43058476ee2302e6f7a",
+          "sidecar": "figures/uv-futaiwa-foot-after.json",
+          "sidecar_sha256": "6d9ce79061964940d5fe8a8aa35560d738a7f491de6246517539318792113fa7",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "key": "uv-futaiwa-section",
+      "title": "双岩沢｜同じ位置の断面と検査結果",
+      "judgment": "D01-A01 / D01-A05 / D01-R03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-repair.md\">uv-repair.md</a>",
+      "images": [
+        "figures/uv-futaiwa-section.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-futaiwa-section.png",
+          "publication_role": "unchanged-section",
+          "label": "保存断面 R1 / R2",
+          "image_sha256": "03b5296148c3e0bbe945ee67bffbfa2dd14e656af3721de04abee91d5ddb2283",
+          "sidecar": "figures/uv-futaiwa-section.json",
+          "sidecar_sha256": "70ff5063c4730dce3ff9e7f48b068487ab2675ee02d6b13872548ae45f524ed9",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r1.bbmodel": "96c515f2bd6edcb85c00002f6895a6dc0946ee2466df2c34f42112fa6075bbb3",
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119"
+          },
+          "source_hashes_match": true,
+          "runtime_collision_or_walk_test": false
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "key": "uv-estuary-overview",
+      "title": "河口｜UV修正前後の全景",
+      "judgment": "D01-A01 / D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/estuary-r1.bbmodel\">models/estuary-r1.bbmodel</a> → <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/estuary-r2.bbmodel\">models/estuary-r2.bbmodel</a>",
+      "images": [
+        "figures/uv-estuary-overview-before.jpg",
+        "figures/uv-estuary-overview-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-estuary-overview-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "8aaecd7fe13084f0eae2741ef031e95f3d51f4e8023fbaf69b964ba508c48875",
+          "sidecar": "figures/uv-estuary-overview-before.json",
+          "sidecar_sha256": "8286fdb71780ae4782cc9b621e3c915c93c9ea29a83821a3def9862d84b6c183"
+        },
+        {
+          "image": "figures/uv-estuary-overview-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "56c46d9403ac52bd509c9fa32349ae21fce130f1833e67f31f06a9680ca8af1e",
+          "sidecar": "figures/uv-estuary-overview-after.json",
+          "sidecar_sha256": "ba29b43442704e85bee451963168c3d07a034c0ffca7870992818a5e8432cb39",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "key": "uv-estuary-foot",
+      "title": "河口｜UV修正前後の足元",
+      "judgment": "D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a>",
+      "images": [
+        "figures/uv-estuary-foot-before.jpg",
+        "figures/uv-estuary-foot-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-estuary-foot-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "1b39b242b561410ddf656e71e94feacf26b574637581a02311ce29bded1a96fe",
+          "sidecar": "figures/uv-estuary-foot-before.json",
+          "sidecar_sha256": "79dd19c6c9f31019a552273ec33255267b6299e3ad7f86963929357b45ac678c"
+        },
+        {
+          "image": "figures/uv-estuary-foot-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "0df8511c79f8fb52e68fe835859174fec525c63261f2fccd969620f729875aa9",
+          "sidecar": "figures/uv-estuary-foot-after.json",
+          "sidecar_sha256": "0b780ce210abda13b8ef2dffa1860f204ab872057a399ec3c3f44877fe45102e",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "key": "uv-estuary-section",
+      "title": "河口｜同じ位置の断面と検査結果",
+      "judgment": "D01-A01 / D01-A05 / D01-R03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-repair.md\">uv-repair.md</a>",
+      "images": [
+        "figures/uv-estuary-section.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-estuary-section.png",
+          "publication_role": "unchanged-section",
+          "label": "保存断面 R1 / R2",
+          "image_sha256": "9a2e7e9352716e628df0e24f3323ad000b7774932b9141dee0482812166c1174",
+          "sidecar": "figures/uv-estuary-section.json",
+          "sidecar_sha256": "6adb44b9343b98d7e7f6a0567f9bab2fed9da61c107a5b36d7f120605dc9333e",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/estuary-r1.bbmodel": "2b2567f93209df8f5ea63b53d12c0c9ef64401b1d11b99208c308f2f8a1924cb",
+            "docs/experience-design/design-01/models/estuary-r2.bbmodel": "e58caf71ec3e2071790df156fe76af40b86e55a2bef84bb10b31bf5080cb67e1"
+          },
+          "source_hashes_match": true,
+          "runtime_collision_or_walk_test": false
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "key": "uv-coast-overview",
+      "title": "砂浜・岩礁｜UV修正前後の全景",
+      "judgment": "D01-A01 / D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/coast-r1.bbmodel\">models/coast-r1.bbmodel</a> → <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/coast-r2.bbmodel\">models/coast-r2.bbmodel</a>",
+      "images": [
+        "figures/uv-coast-overview-before.jpg",
+        "figures/uv-coast-overview-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-coast-overview-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "715163f40ae91d7dcbe7f4ac3a0e681b0dd9a510fdb516c0e8b97f1103062e64",
+          "sidecar": "figures/uv-coast-overview-before.json",
+          "sidecar_sha256": "09c3bedfd521a0e49c3c54dc1e636bbe216ff0e978a4b78f0e7e9e610f7fd745"
+        },
+        {
+          "image": "figures/uv-coast-overview-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "b8062aa873ebe52aa194e541bdef6aef490927b84a72e9e5b2276119e8ac43fc",
+          "sidecar": "figures/uv-coast-overview-after.json",
+          "sidecar_sha256": "1f8800217b67cf393566b4866f2ec6561d93a6a56d85122ba043bfcf946bebf1",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "key": "uv-coast-foot",
+      "title": "砂浜・岩礁｜UV修正前後の足元",
+      "judgment": "D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a>",
+      "images": [
+        "figures/uv-coast-foot-before.jpg",
+        "figures/uv-coast-foot-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-coast-foot-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "210161d6f3cdd554a89af1842095d5a4e8482fc9ada624ff0bf574d01f4275dc",
+          "sidecar": "figures/uv-coast-foot-before.json",
+          "sidecar_sha256": "d857a01e4afceff6043d3ab426ba57298c882fa155acf2f5ca7896073678c584"
+        },
+        {
+          "image": "figures/uv-coast-foot-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "eca1ea44b4a0eefb77a3dcf48b37aa41aaf0e033b497f80f976a11b419eeeff0",
+          "sidecar": "figures/uv-coast-foot-after.json",
+          "sidecar_sha256": "385f2c57b9b86de1cd78d6774b29e763cc4f36f501191e5273bf614c8a5e6d1e",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "key": "uv-coast-section",
+      "title": "砂浜・岩礁｜同じ位置の断面と検査結果",
+      "judgment": "D01-A01 / D01-A05 / D01-R03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-repair.md\">uv-repair.md</a>",
+      "images": [
+        "figures/uv-coast-section.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-coast-section.png",
+          "publication_role": "unchanged-section",
+          "label": "保存断面 R1 / R2",
+          "image_sha256": "f1262be41456036e810de4feee2712c65d5ac02a01098f91cbdc3789547596bc",
+          "sidecar": "figures/uv-coast-section.json",
+          "sidecar_sha256": "63fb9c967af23e256589661ef0336ffe15251916e008a87ff297c93dca4d6417",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/coast-r1.bbmodel": "8b4278e2b48a7ad055b45d9b43e12998e81fdd93add176fbde381fbfc2a535de",
+            "docs/experience-design/design-01/models/coast-r2.bbmodel": "2977e2bf31d3f3d1ff820a524c6ece1e177f7439b28e12b073f11f14762db209"
+          },
+          "source_hashes_match": true,
+          "runtime_collision_or_walk_test": false
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "key": "uv-volcano-overview",
+      "title": "火山の固定地盤｜UV修正前後の全景",
+      "judgment": "D01-A01 / D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/volcano-r1.bbmodel\">models/volcano-r1.bbmodel</a> → <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/models/volcano-r2.bbmodel\">models/volcano-r2.bbmodel</a>",
+      "images": [
+        "figures/uv-volcano-overview-before.jpg",
+        "figures/uv-volcano-overview-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-volcano-overview-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "91e78460eadcdf5a8ecd09161a663a5f7f447313e24476d5fc2f138488487957",
+          "sidecar": "figures/uv-volcano-overview-before.json",
+          "sidecar_sha256": "6ebe347d37066162540b8f8fcf82de9ebf60e46db14a2607a912769d52caf629"
+        },
+        {
+          "image": "figures/uv-volcano-overview-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "2afd28a4d519e6a3e45d19da77820becfc3ea4c0ac764d5e9eb78e84e7e59c0f",
+          "sidecar": "figures/uv-volcano-overview-after.json",
+          "sidecar_sha256": "ced7ad0d3cfde10d0960cc6b5f9d5209cc66ea016fcc2a2fafa3ad4a7e17f785",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "key": "uv-volcano-foot",
+      "title": "火山の固定地盤｜UV修正前後の足元",
+      "judgment": "D01-A05 / D01-W03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a>",
+      "images": [
+        "figures/uv-volcano-foot-before.jpg",
+        "figures/uv-volcano-foot-after.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-volcano-foot-before.jpg",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "eb29219056e3db5fdc114b72e2b76c60e6b67bd288fda5241475e6b49db1f899",
+          "sidecar": "figures/uv-volcano-foot-before.json",
+          "sidecar_sha256": "9bae41e4ffe046ec14247d4736f45c4905af3f4dcddd560f76bee34d73730956"
+        },
+        {
+          "image": "figures/uv-volcano-foot-after.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "26148737ce9a1b679fe6eb82e665906418ea9245a5115a09c9a1b06e1467b332",
+          "sidecar": "figures/uv-volcano-foot-after.json",
+          "sidecar_sha256": "257d84d783f2ea36ebcc98b115cbf0c04f88094597aa56b820c5fda804419d73",
+          "source_revision": "r2",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "key": "uv-volcano-section",
+      "title": "火山の固定地盤｜同じ位置の断面と検査結果",
+      "judgment": "D01-A01 / D01-A05 / D01-R03",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-render-manifest.json\">uv-render-manifest.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-continuity-check.json\">uv-continuity-check.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/uv-repair.md\">uv-repair.md</a>",
+      "images": [
+        "figures/uv-volcano-section.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/uv-volcano-section.png",
+          "publication_role": "unchanged-section",
+          "label": "保存断面 R1 / R2",
+          "image_sha256": "22cc00e257042950f37cf5de44130c4822d16d2357b7ca1db1f0d19247f4cba5",
+          "sidecar": "figures/uv-volcano-section.json",
+          "sidecar_sha256": "275ba97af889c12319aa4aa12d34cbf10afb4723c50cca29c894a6fe7f423378",
+          "manifest": "uv-render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/volcano-r1.bbmodel": "a08e008b8e2f29d0595f5412f3308d120fab55364737a63dcd44a6b90223472a",
+            "docs/experience-design/design-01/models/volcano-r2.bbmodel": "b8cbb38cfbb95938667a91fadc021f094e460b69b3fea2cc1905405759a321a5"
+          },
+          "source_hashes_match": true,
+          "runtime_collision_or_walk_test": false
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "key": "ledger",
+      "title": "素材の所在：4つの置き場所を同時に数える",
+      "judgment": "D01-M01 / D01-MT01",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.md\">material-cycle.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.json\">material-cycle.json</a>",
+      "images": [
+        "figures/cycle-soil_dry-collected.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-soil_dry-collected.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "562e030c04c137cd83409dca8ea55aa922f1dc50be47ef8143fddc2b677ef510"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "key": "cycle-soil_dry",
+      "title": "乾いた土：掘る前から再入場まで",
+      "judgment": "D01-MT01〜03 / D01-A08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.json\">material-cycle.json</a>",
+      "images": [
+        "figures/cycle-soil_dry-before.png",
+        "figures/cycle-soil_dry-excavated.png",
+        "figures/cycle-soil_dry-collected.png",
+        "figures/cycle-soil_dry-backfilled.png",
+        "figures/cycle-soil_dry-reentered.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-soil_dry-before.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "e37c4bdf34f2d21d0678ee5be8efa2a9df640fc23eb90fc808bfc05b741f94b1"
+        },
+        {
+          "image": "figures/cycle-soil_dry-excavated.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "ebcd6a9db8228644a4768103ca4ac06fcf561ef508c549f5ae7287ae7754cbef"
+        },
+        {
+          "image": "figures/cycle-soil_dry-collected.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "562e030c04c137cd83409dca8ea55aa922f1dc50be47ef8143fddc2b677ef510"
+        },
+        {
+          "image": "figures/cycle-soil_dry-backfilled.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "2d7d52d40b93149e7152a13456c55e93f2dcb2071dc8191086dc07be2edba6ed"
+        },
+        {
+          "image": "figures/cycle-soil_dry-reentered.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "7e84c3daa3b4690441c3a24c0836bc766ab4d09f83009afd4ece9245dbb8b6c4"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "key": "cycle-sand",
+      "title": "砂：掘る前から再入場まで",
+      "judgment": "D01-MT01〜03 / D01-A08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.json\">material-cycle.json</a>",
+      "images": [
+        "figures/cycle-sand-before.png",
+        "figures/cycle-sand-excavated.png",
+        "figures/cycle-sand-collected.png",
+        "figures/cycle-sand-backfilled.png",
+        "figures/cycle-sand-reentered.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-sand-before.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "4a47baa4edd54222034cb7f9d2f69c8d298a0d46c7369e7b0e3841f0a6511da8"
+        },
+        {
+          "image": "figures/cycle-sand-excavated.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "0e3572925ebda51aa6afba29b62fd4e06ac23ebc4cc518a4deea1fdad6bdd4cb"
+        },
+        {
+          "image": "figures/cycle-sand-collected.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "f7f723264a36d091f2144c09ee33ea4db57ae5844b5b7e654aed0a8a75424915"
+        },
+        {
+          "image": "figures/cycle-sand-backfilled.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "7bd385d8b8c9a05902ac699f8f864219a040759b350c4de56dbcdd885eb6f89a"
+        },
+        {
+          "image": "figures/cycle-sand-reentered.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "3f3ca22f879d7e2766c5e8dcec1643d8401267b55e1b94fc5f11acbd63885255"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "key": "cycle-gravel",
+      "title": "礫：掘る前から再入場まで",
+      "judgment": "D01-MT01〜03 / D01-A08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.json\">material-cycle.json</a>",
+      "images": [
+        "figures/cycle-gravel-before.png",
+        "figures/cycle-gravel-excavated.png",
+        "figures/cycle-gravel-collected.png",
+        "figures/cycle-gravel-backfilled.png",
+        "figures/cycle-gravel-reentered.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-gravel-before.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "91cec61b087081b541774829fbd3518dec7471e550888dcdfccd4f99d41dc2a7"
+        },
+        {
+          "image": "figures/cycle-gravel-excavated.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "7f794e17a9300e97ba159a6ea66357fb322936357ed254a074131a6e5319f83a"
+        },
+        {
+          "image": "figures/cycle-gravel-collected.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "4f619e44c743209c855a634992641d11b281509c778b883a49da680f1fcc61fd"
+        },
+        {
+          "image": "figures/cycle-gravel-backfilled.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "8286af003ca5ea23447ccd54c73897b7842826c9beb58df22558c228ed3f6736"
+        },
+        {
+          "image": "figures/cycle-gravel-reentered.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "9bd2bceecc22ed57e3c84e7a3a8ac33e8802c4998224220e91033c09c72a1c40"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "key": "cycle-stone",
+      "title": "硬い岩：掘る前から再入場まで",
+      "judgment": "D01-MT01〜03 / D01-A08",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.json\">material-cycle.json</a>",
+      "images": [
+        "figures/cycle-stone-before.png",
+        "figures/cycle-stone-excavated.png",
+        "figures/cycle-stone-collected.png",
+        "figures/cycle-stone-backfilled.png",
+        "figures/cycle-stone-reentered.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-stone-before.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "44ce5e3852caaea87c8565b10e32598a34d937d32ce771acf6120366a0a7212f"
+        },
+        {
+          "image": "figures/cycle-stone-excavated.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "d1c3b5fd4adbc521a6bfb1b990417149fe8322bd1b4c8460a2bf41441076fcfa"
+        },
+        {
+          "image": "figures/cycle-stone-collected.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "e36eb0c670d8bb32760e69071dffdd45b0750baffc5e072c9968c1be04540664"
+        },
+        {
+          "image": "figures/cycle-stone-backfilled.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "74b6519e690d3070b138ecd424e56f8dd76ca3b83555fe51763a624cc96af4e3"
+        },
+        {
+          "image": "figures/cycle-stone-reentered.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "3d04d490add7c6696b4a66e5f6d4c89614cf9a1f2aecde8636747d2f8d5bef2c"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "key": "material-sections",
+      "title": "掘った断面：材によって何を変えるか",
+      "judgment": "D01-MT03 / D01-MT09",
+      "sources": "<a href=\"https://response.restoration.noaa.gov/esi-shoreline-types\">REF-11 NOAA OR&amp;R; photographs: Research Planning, Inc.｜ESI Shoreline Types — Fine-grained Sand Beaches / Gravel Beaches</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.md\">material-cycle.md</a>",
+      "images": [
+        "figures/material-section-upper.png",
+        "figures/material-section-lower.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/material-section-upper.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "5424154b83b718b0411dec75d0d4179cfdcee467ad894c1da0f36dae2f10a98d"
+        },
+        {
+          "image": "figures/material-section-lower.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "9fff1e6a66987b399a379f12ddf487a864a0ec8e6f0e75d08d1a6693ccbf7ef8"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "key": "revision",
+      "title": "見た目・衝突・支持・所在を、同じ変更にする",
+      "judgment": "D01-MT05〜07",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/material-cycle.md\">material-cycle.md</a>",
+      "images": [
+        "figures/revision-contract.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/revision-contract.png",
+          "publication_role": "supporting-figure",
+          "label": "",
+          "image_sha256": "6c9f925fbbf131d966a5bbf2ac60a7e8a62c87de17768737e9cb5e30ffb119a8"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "key": "reentry",
+      "title": "保存と復帰：穴だけ・所持だけを先に戻さない",
+      "judgment": "D01-MT06〜07",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/acceptance.md\">acceptance.md</a>",
+      "images": [
+        "figures/cycle-soil_dry-backfilled.png",
+        "figures/cycle-soil_dry-reentered.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/cycle-soil_dry-backfilled.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "2d7d52d40b93149e7152a13456c55e93f2dcb2071dc8191086dc07be2edba6ed"
+        },
+        {
+          "image": "figures/cycle-soil_dry-reentered.png",
+          "publication_role": "preserved-material",
+          "label": "保存素材見本",
+          "image_sha256": "7e84c3daa3b4690441c3a24c0836bc766ab4d09f83009afd4ece9245dbb8b6c4"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "key": "acceptance",
+      "title": "個別の受入：足浮き・隙間・ちらつき・歩行",
+      "judgment": "D01-W01〜05",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/acceptance.md\">acceptance.md</a>",
+      "images": [
+        "figures/futaiwa-foot-new-textured.jpg",
+        "figures/futaiwa-J-new-textured.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/futaiwa-foot-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "9f86d932dc7a238743b9e0872ad87b29dc9ea905b7dac43058476ee2302e6f7a",
+          "sidecar": "figures/futaiwa-foot-new-textured.json",
+          "sidecar_sha256": "1401525d20a07f3063538e947d618b8b288ceb1e7b223179d8076146041c1d7e",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/futaiwa-J-new-textured.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "a715a77bb20fa1b184507d8f5636621353054d6ff101c17b1f23c27e5c3e1076",
+          "sidecar": "figures/futaiwa-J-new-textured.json",
+          "sidecar_sha256": "ea1e18a10af274b9f399a3d667094437d767c38d18f73cdb5567558c4e3b971b",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "key": "fps",
+      "title": "FPS：同じ立点で 正面→足元→正面",
+      "judgment": "D01-P01",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/acceptance.md\">acceptance.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/scene.json\">scene.json</a>",
+      "images": [
+        "figures/fps-front-a.jpg",
+        "figures/fps-foot.jpg",
+        "figures/fps-front-b.jpg"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/fps-front-a.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "05103e0d0d9d75f2d36791a0e157ceac06b7e47c808a0e9ba38dc7855a23e43f",
+          "sidecar": "figures/fps-front-a.json",
+          "sidecar_sha256": "f56136e04c13fd9d342d279d8b6fc84b3e9c3673925e41d7bf37c4f04b5b7211",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/fps-foot.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "2eb121b39d4becc87d84ecb80aa47fef5a4f52138ae4fd20c7627818a35b4365",
+          "sidecar": "figures/fps-foot.json",
+          "sidecar_sha256": "2fb2d93eb7ea3e5435c2982160cd9e6ecfa57692556891463f8a7cd9389a3001",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        },
+        {
+          "image": "figures/fps-front-b.jpg",
+          "publication_role": "r2-candidate",
+          "label": "現行候補 R2",
+          "image_sha256": "05103e0d0d9d75f2d36791a0e157ceac06b7e47c808a0e9ba38dc7855a23e43f",
+          "sidecar": "figures/fps-front-b.json",
+          "sidecar_sha256": "fb279aed9ca6fc99f824bc28faadb5e34fa05ef93ecc6ef791a439daf00b58c9",
+          "source_revision": "r2",
+          "manifest": "render-manifest.json",
+          "source_files": {
+            "docs/experience-design/design-01/models/futaiwa-r2.bbmodel": "e7ae81ace88c5067db87c7b71b79fcc45e7b9e113ea22d94497e267a502b0119",
+            "docs/progress/09.1-01/futaiwa/terrain/basin.npz": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+            "docs/progress/09.1-01/futaiwa/terrain/route.csv": "86a198f788246ce91f4dd7565c3b523a5bcfbe7a8ee875e9d1e404bb371ad49e",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/source-inputs-delta.npz": "551d6a29884655c628bba5cd8827380bd51422bb3db3668b7aa06a3c0d09a27f",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/rebuild8.py": "749e2db16d659736ea981b501c642c400e791b4ad02ef648a3bc006c166cd996",
+            "docs/progress/09.1-02/futaiwa/meadow/plants/plants8.py": "6bf17fe39a2c75eaf53ac0666fc62dcbfae5ba6fdddf6dce2507c510c966e4dc",
+            "docs/experience-design/review-sources/tree-revision/T076-121.bbmodel": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+            "docs/progress/09.1-02/futaiwa/foot/inputs/T076-121.json": "59b90b838c96a0956e0cbb7dfb04ee73087f12cd376dd970ae276a4f886ad7a6"
+          },
+          "source_hashes_match": true,
+          "Minecraft": false,
+          "Blockbench_UI_checked": false
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "key": "impact-1",
+      "title": "全フェーズの影響：設計01–07",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.json\">phase-impact.json</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 54,
+      "key": "impact-8",
+      "title": "全フェーズの影響：設計08–14",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.json\">phase-impact.json</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 55,
+      "key": "impact-15",
+      "title": "全フェーズの影響：設計15–20",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.json\">phase-impact.json</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 56,
+      "key": "impact-21",
+      "title": "全フェーズの影響：設計21–26",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.json\">phase-impact.json</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 57,
+      "key": "impact-27",
+      "title": "全フェーズの影響：設計27–31",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.json\">phase-impact.json</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 58,
+      "key": "implementation-impact",
+      "title": "全フェーズの影響：実装01–05",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/phase-impact.md\">phase-impact.md</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 59,
+      "key": "publication",
+      "title": "他冊の背景も、更新対象として残す",
+      "judgment": "出版受入",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/publication-audit.md\">publication-audit.md</a>",
+      "images": [
+        "figures/publication-backgrounds.png"
+      ],
+      "image_evidence": [
+        {
+          "image": "figures/publication-backgrounds.png",
+          "publication_role": "history",
+          "label": "比較履歴",
+          "image_sha256": "45213bf9e638aad3117b1ce2b649c127c0db41128db96a32031d9dc68930b111"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "key": "sources-1",
+      "title": "出典索引：1–6",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/references/references.json\">references/references.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/reference-application.md\">reference-application.md</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 61,
+      "key": "sources-7",
+      "title": "出典索引：7–11",
+      "judgment": "",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/references/references.json\">references/references.json</a> / <a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/reference-application.md\">reference-application.md</a>",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 62,
+      "key": "files",
+      "title": "編集原本と、再開できる入口",
+      "judgment": "",
+      "sources": "原本リンクは、表紙に記載したソース保存コミットへ固定。",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 63,
+      "key": "verification",
+      "title": "検証の結果と、未確認を分ける",
+      "judgment": "",
+      "sources": "",
+      "images": [],
+      "image_evidence": []
+    },
+    {
+      "page": 64,
+      "key": "decisions",
+      "title": "採否票：このページ範囲で判断する",
+      "judgment": "採否はユーザーが確定する",
+      "sources": "<a href=\"https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/e44b651dcbc6a5dc7d6aad6b998a53dd80eb5169/docs/experience-design/design-01/review-decisions.md\">review-decisions.md</a>",
+      "images": [],
+      "image_evidence": []
+    }
+  ]
+}

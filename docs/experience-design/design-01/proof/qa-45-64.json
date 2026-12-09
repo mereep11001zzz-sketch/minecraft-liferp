@@ -1,0 +1,212 @@
+{
+  "checked_at_jst": "2026-12-10T05:14:42.425821+09:00",
+  "pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "reviewer": "visual_pages_45_64",
+  "method": "Viewed every complete 1684x1191 PNG with view_image; read Japanese text, captions, table rows, page references and footer. Compared image roles and page keys to saved page-map.",
+  "page_range": [
+    45,
+    64
+  ],
+  "pages": [
+    {
+      "page": 45,
+      "key": "cycle-sand",
+      "render_sha256": "a7ea065725ef687cae8074406ac3b766a889c5b7ebf27e55a2f715b2b224dc5c",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 5,
+      "expected_images": 5,
+      "publication_defects": []
+    },
+    {
+      "page": 46,
+      "key": "cycle-gravel",
+      "render_sha256": "6a51d9ce1fd95f0c804bb0463888bd171821a94a1b05ec6f0d5f77f895941f5a",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 5,
+      "expected_images": 5,
+      "publication_defects": []
+    },
+    {
+      "page": 47,
+      "key": "cycle-stone",
+      "render_sha256": "86cd710ea9bdcbbe8cbc6dadd2a70c5f3778a618250cf1f768021db3c7df56df",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 5,
+      "expected_images": 5,
+      "publication_defects": []
+    },
+    {
+      "page": 48,
+      "key": "material-sections",
+      "render_sha256": "2c3ce63cb463c07420924bdf1afc0e7218e6f3e76ddf470a7659278b22d9ad43",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 2,
+      "expected_images": 2,
+      "publication_defects": []
+    },
+    {
+      "page": 49,
+      "key": "revision",
+      "render_sha256": "bed514f8399589b342c8cdd789fc479bae4cda6b95c57212cf738b52c8e3a280",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 1,
+      "expected_images": 1,
+      "publication_defects": []
+    },
+    {
+      "page": 50,
+      "key": "reentry",
+      "render_sha256": "60365d8fb14bd791a04731b6ae56a07918678ff9672c700bef12b3556f686a09",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 2,
+      "expected_images": 2,
+      "publication_defects": []
+    },
+    {
+      "page": 51,
+      "key": "acceptance",
+      "render_sha256": "8bb5132cbb430532d6d1495c542e5960d26e32799121ab0c16ff653f49414ef8",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 2,
+      "expected_images": 2,
+      "publication_defects": []
+    },
+    {
+      "page": 52,
+      "key": "fps",
+      "render_sha256": "81274697f1b7f305fc0a525e9cbc5cdf35f990818d91c49598fa28e5726e86fc",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 3,
+      "expected_images": 3,
+      "publication_defects": []
+    },
+    {
+      "page": 53,
+      "key": "impact-1",
+      "render_sha256": "ce5b85d3116ccdee4146daec565ed1a120be59ba9454049b730f1e8b345e09f6",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 54,
+      "key": "impact-8",
+      "render_sha256": "fdefea0fd9cc34287565747683ac6b458846f75726d9209f7efe3f6cc93f0a03",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 55,
+      "key": "impact-15",
+      "render_sha256": "a55ceda8430dc5d00fb78264b4d11e15777b625eb3bb027ecc06c9c055e5a5c7",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 56,
+      "key": "impact-21",
+      "render_sha256": "b64518253e971fcbd9e64eddecb73af9514ffa44e241815941fd8a3ab5709ccb",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 57,
+      "key": "impact-27",
+      "render_sha256": "4d50a9da51c05cf79788434c0588090ad826e53ac9fde39561a8f6a04a6d2273",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 58,
+      "key": "implementation-impact",
+      "render_sha256": "4d674ae83536c731c238dcf9b380c355211394814629fd2dcfabccbd7f73e1e5",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 59,
+      "key": "publication",
+      "render_sha256": "f322232dbf7efd287aaf793fa21604a70464645546b9ce75f1220c9db251294f",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 1,
+      "expected_images": 1,
+      "publication_defects": []
+    },
+    {
+      "page": 60,
+      "key": "sources-1",
+      "render_sha256": "eef267c3ed66151f00813171d1579764066d5e65a2662d2078bcf97cd1b4daf0",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 61,
+      "key": "sources-7",
+      "render_sha256": "8bfbb91574daf431edde81704acb54c60be794f688fa9102f48f173e5f64a54d",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 62,
+      "key": "files",
+      "render_sha256": "3d5ba11bd98a311b26b9c4c1224d9c23ecb74f4254a5e32551a573e6afc7c37f",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 63,
+      "key": "verification",
+      "render_sha256": "f4e1de44476c3b328dda63e2d4cbdc5f9c2e37799df284a6b76e45f8b8f9b27c",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    },
+    {
+      "page": 64,
+      "key": "decisions",
+      "render_sha256": "f30de90f6d2d1c3d941be1627155beb4f03a919dd8f93adf757cd1dff870df68",
+      "full_resolution_visual_inspection": true,
+      "drawn_images": 0,
+      "expected_images": 0,
+      "publication_defects": []
+    }
+  ],
+  "publication_defects": [],
+  "confirmed_open_statuses": {
+    "strict_16px_per_m": "p63 and p64 explicitly not passed",
+    "Blockbench_editor": "p62 explicitly not completed; prior WebGL failure and current no editor verification distinguished",
+    "runtime": "p51/p52/p63/p64 explicitly untested/unmeasured",
+    "other_phases": "p53–59 and p64 retain pending updates; p58 has no implementation started",
+    "adoption": "p64 undecided checkboxes; no acceptance granted"
+  },
+  "reference_consistency": [
+    "p45–47: all five preserved material specimens visible with expected-state disclaimer for re-entry",
+    "p48: both section panels legible and source caption visible; lower panel clears footer",
+    "p49–50: state-change contract and expected save/reentry illustration, no runtime claim",
+    "p51–52: R2 candidate labels and untested runtime/performance statements",
+    "p53–58: complete numbered impact tables; no rows clipped",
+    "p59: legacy screenshots explicitly captioned comparison history, not current R2",
+    "p60–61: REF-01 through REF-11 visible, author/original/video limitations retained",
+    "p62: R2 terrain links and inherited boundary-r1 specimen distinction",
+    "p64: reference ranges align to saved page-map"
+  ],
+  "scope_limits": "Publication visual inspection only. No model geometry/UV edits, no newly established strict texel-density pass, no Blockbench UI or Minecraft runtime verification, no external source re-research, no GitHub mutation."
+}

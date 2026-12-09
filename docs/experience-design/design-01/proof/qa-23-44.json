@@ -1,0 +1,193 @@
+{
+  "reviewer": "visual_pages_23_44",
+  "source_pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "method": "Individually viewed all 22 complete 144 dpi page PNGs; compared page-map image roles, image SHA-256, drawn image counts, and visible page numbering. No PDF/model/image regeneration.",
+  "pages_inspected": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "publication_defects": [],
+  "checks": {
+    "missing_images": 0,
+    "visibly_clipped_or_overlapping_text": 0,
+    "visible_japanese_character_corruption": 0,
+    "footer_number_mismatches": 0,
+    "source_image_hash_mismatches": 0,
+    "drawn_image_count_mismatches": 0,
+    "mislabelled_old_background_as_r2_seen": 0
+  },
+  "image_roles_occurrences": {
+    "history": 18,
+    "r2-candidate": 18,
+    "inherited-geometry": 3,
+    "unchanged-section": 4,
+    "preserved-material": 6
+  },
+  "explicit_internal_page_references_checked": {
+    "33": 32,
+    "36": 35,
+    "39": 38,
+    "42": 41
+  },
+  "limits": [
+    "Strict 16 px/m remains not passed on pages 31–42. This review does not change that status.",
+    "Blockbench editor loading, Minecraft runtime, collision/walking, and adoption remain unverified.",
+    "Large smooth planes, repeated cliff bands, and shape/material visual quality are design-review items, not new PDF publication defects.",
+    "Saved R1 geometry sections on pages 26, 28, 30 are explicitly captioned as inherited geometry with identical R2 shape; pages 33, 36, 39, 42 explicitly show R1/R2 comparison.",
+    "Expected re-entry state on page 44 is explicitly not a successful real save/restore test."
+  ],
+  "page_records": [
+    {
+      "page": 23,
+      "key": "coast-front",
+      "render_sha256": "96a67a945d91d8ecd64e89e425765200176bc18a7335524330d1e386263b4b59",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 24,
+      "key": "volcano",
+      "render_sha256": "82ede3fcf4682d4b577af27cfe5d5aa6eb67d0ab85c8baeafef5308aec96095a",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 25,
+      "key": "estuary-eye-foot",
+      "render_sha256": "e72849ef3fcc52c5d1f494dcca05786c5af9347d9fa781563d1ac82df2b3114c",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 26,
+      "key": "estuary-section-camera",
+      "render_sha256": "5818fb647cd2f708834de7588d184245edd5e984739858fed928e13306128005",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 27,
+      "key": "coast-eye-foot",
+      "render_sha256": "487342be1cb5c0da4957791470e68cf43c7a21951461edd892f02d2328e048de",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 28,
+      "key": "coast-section-camera",
+      "render_sha256": "ff31f247e8ee8e649c508031de5e4efd13690536462045c1f1bc7260f87d51c0",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 29,
+      "key": "volcano-eye-foot",
+      "render_sha256": "bfdb1998c447bf406f68b4d72c36da786c18306afca750b1950806fa89d793f0",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 30,
+      "key": "volcano-section-camera",
+      "render_sha256": "113de67ed499ed4654ac2c30e0bf1a334d7e1743fe395b44b21e84552eefa361",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 31,
+      "key": "uv-futaiwa-overview",
+      "render_sha256": "f71f0f879c441dbc65367f1f15c4da90cf364aa5b6cb658be5c62bf4ca488315",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 32,
+      "key": "uv-futaiwa-foot",
+      "render_sha256": "0fbce77359f324430fe5eb8af56c74bdd9c262b576d27118818c07e9369848b3",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 33,
+      "key": "uv-futaiwa-section",
+      "render_sha256": "78fceef2349f93ff72cef11391fe5cb26c3941e81577035d4aa2d696782f7930",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 34,
+      "key": "uv-estuary-overview",
+      "render_sha256": "97ead960761e841ba113cf19850ca2785137d12858c5eaf09e6bf83bdabc0f07",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 35,
+      "key": "uv-estuary-foot",
+      "render_sha256": "72d21c839f90cd38fbd3e395165b7b9afb726ebf12073ece9ccfce6ffa7b1c45",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 36,
+      "key": "uv-estuary-section",
+      "render_sha256": "fa8c7468d37a38375561bf8570a261850deb70141d7f127bb067feb78a73a37b",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 37,
+      "key": "uv-coast-overview",
+      "render_sha256": "4cd6f7923cdd603380afc8ee03fe13ebb39ff30ec8604e287291f7f88f1e1456",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 38,
+      "key": "uv-coast-foot",
+      "render_sha256": "9995f00857dbb997b1a33a490190605da62fd8ea493677966d54a71589743ff5",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 39,
+      "key": "uv-coast-section",
+      "render_sha256": "9834c420cd4ad7da11caaa7a7f67a0bdda431a5ba8e818fba0d312513fd9df93",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 40,
+      "key": "uv-volcano-overview",
+      "render_sha256": "9b9fcd132384eb2b7ad66864f709c6a1c54933266a19040fdb4601fa56c5a14a",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 41,
+      "key": "uv-volcano-foot",
+      "render_sha256": "4d0235ec43886a678f86ec950c974771a43b894e44827ebd5610f5db0eca22a4",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 42,
+      "key": "uv-volcano-section",
+      "render_sha256": "5190a4d465dc73c4bcd40638636c145d47d11f951603563e5e864be1765d01d0",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 43,
+      "key": "ledger",
+      "render_sha256": "d8c5c9a9b9fc460b0a7dc592ed3f28c6ea29619420b0c2e64d2bf62c6dd69b66",
+      "status": "visually_inspected_no_publication_defect"
+    },
+    {
+      "page": 44,
+      "key": "cycle-soil_dry",
+      "render_sha256": "29ef8bbf1af964648dedfa3d653f37190df641ed1022e859617048a8fd358763",
+      "status": "visually_inspected_no_publication_defect"
+    }
+  ]
+}

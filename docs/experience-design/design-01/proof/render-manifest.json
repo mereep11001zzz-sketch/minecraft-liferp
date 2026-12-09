@@ -1,0 +1,328 @@
+{
+  "source_pdf_sha256": "906c0d57a3df29cc9a9e4e18a7dad0387a0272ff6ffd8be53147577ef1d594d2",
+  "pages": 64,
+  "dpi": 144,
+  "renderer": "PyMuPDF 1.26.6",
+  "page_images": [
+    {
+      "page": 1,
+      "filename": "page-01.png",
+      "sha256": "a35d078223e18d37f98e7aba7ec034238bb586c7fb4a904dce03936047e7915b"
+    },
+    {
+      "page": 2,
+      "filename": "page-02.png",
+      "sha256": "43e8e140349b4136d303ae625e85b7a6308b7db5c639fd205d4da640d07edeb7"
+    },
+    {
+      "page": 3,
+      "filename": "page-03.png",
+      "sha256": "6d08024e7ee8e08809a658a26c815b916f1158d7a8cedddea39e9566676618fa"
+    },
+    {
+      "page": 4,
+      "filename": "page-04.png",
+      "sha256": "65625b3cc3ecf84c334bf6e80e3b36bd677af8e66c92cc9784ee1b1f6711bee1"
+    },
+    {
+      "page": 5,
+      "filename": "page-05.png",
+      "sha256": "fd61e6be0b3349899941dbc9d384d3e734909aedc54ca82644e1e86de6d74e13"
+    },
+    {
+      "page": 6,
+      "filename": "page-06.png",
+      "sha256": "4dac0a8f7e0b158f482884f29bc99b548793005627fa93610e8a96f1e53a612b"
+    },
+    {
+      "page": 7,
+      "filename": "page-07.png",
+      "sha256": "de8a4fa5eae6b88959ba83857c0eaf08023f4805685808271bcbc2106981ff2b"
+    },
+    {
+      "page": 8,
+      "filename": "page-08.png",
+      "sha256": "25553c1d3e97949de48b4d4b64fa8fe2f6a6f5f833aac479f86b738ebac6084b"
+    },
+    {
+      "page": 9,
+      "filename": "page-09.png",
+      "sha256": "5c21ba78222a08ade616d1c9ab8265cc75ccae979eb91b39cfadbe27a9ff8dc6"
+    },
+    {
+      "page": 10,
+      "filename": "page-10.png",
+      "sha256": "207e0c1b8b9cc02ed5d0450c33c7d1ed2900217007c6513691db6efa0a4b658f"
+    },
+    {
+      "page": 11,
+      "filename": "page-11.png",
+      "sha256": "0fb7278f20344fce33dc0de91e8735463e0f8afa98d15d2c95a53347f3127da2"
+    },
+    {
+      "page": 12,
+      "filename": "page-12.png",
+      "sha256": "054a289bcacfa23dcbcfb5d17743990b7405e75b5c16bdcae4da429774537f48"
+    },
+    {
+      "page": 13,
+      "filename": "page-13.png",
+      "sha256": "f1e1b7aa97f802d7eadc93e8bebe5e2f85569feca04cb5c5ed1bf80b12da572c"
+    },
+    {
+      "page": 14,
+      "filename": "page-14.png",
+      "sha256": "960c43f08a6ad8ed29ffdb736c1ec97ad66d4b5d7253ecdf64acc3237e31d2a0"
+    },
+    {
+      "page": 15,
+      "filename": "page-15.png",
+      "sha256": "4723c909e2fd75238d9db8c65bd3062f777cb749bf809a0d718fc863164596ba"
+    },
+    {
+      "page": 16,
+      "filename": "page-16.png",
+      "sha256": "7b74b397c158baa5701aa65bce987ec51d266681637444e8bb14aad6a778be76"
+    },
+    {
+      "page": 17,
+      "filename": "page-17.png",
+      "sha256": "fa4afa905cea416891545b6be98743b354932da98a994f307ec75f8a40b1df85"
+    },
+    {
+      "page": 18,
+      "filename": "page-18.png",
+      "sha256": "a2ec1e0a0bef379abe41e0c01f185e8cdd58e0e1e42d8dcb4eafff8b4ad3b32d"
+    },
+    {
+      "page": 19,
+      "filename": "page-19.png",
+      "sha256": "7d8a2ac96cf3462799c8618a5e2fd9e0456eded2e8610ae22ac1c48980a1b95b"
+    },
+    {
+      "page": 20,
+      "filename": "page-20.png",
+      "sha256": "7a11ab91fc7ecceaecb6e26436c8765b35ab986a592d6349eeede86aec37af73"
+    },
+    {
+      "page": 21,
+      "filename": "page-21.png",
+      "sha256": "66016fb1048a3fb6afe95d3fbc0cc195b31a69501e411a82a50eac29ebc30a4f"
+    },
+    {
+      "page": 22,
+      "filename": "page-22.png",
+      "sha256": "3abfa1dc47fe627994a054f87b7838b5848f57e92b98ae9a5df2f0005b500169"
+    },
+    {
+      "page": 23,
+      "filename": "page-23.png",
+      "sha256": "96a67a945d91d8ecd64e89e425765200176bc18a7335524330d1e386263b4b59"
+    },
+    {
+      "page": 24,
+      "filename": "page-24.png",
+      "sha256": "82ede3fcf4682d4b577af27cfe5d5aa6eb67d0ab85c8baeafef5308aec96095a"
+    },
+    {
+      "page": 25,
+      "filename": "page-25.png",
+      "sha256": "e72849ef3fcc52c5d1f494dcca05786c5af9347d9fa781563d1ac82df2b3114c"
+    },
+    {
+      "page": 26,
+      "filename": "page-26.png",
+      "sha256": "5818fb647cd2f708834de7588d184245edd5e984739858fed928e13306128005"
+    },
+    {
+      "page": 27,
+      "filename": "page-27.png",
+      "sha256": "487342be1cb5c0da4957791470e68cf43c7a21951461edd892f02d2328e048de"
+    },
+    {
+      "page": 28,
+      "filename": "page-28.png",
+      "sha256": "ff31f247e8ee8e649c508031de5e4efd13690536462045c1f1bc7260f87d51c0"
+    },
+    {
+      "page": 29,
+      "filename": "page-29.png",
+      "sha256": "bfdb1998c447bf406f68b4d72c36da786c18306afca750b1950806fa89d793f0"
+    },
+    {
+      "page": 30,
+      "filename": "page-30.png",
+      "sha256": "113de67ed499ed4654ac2c30e0bf1a334d7e1743fe395b44b21e84552eefa361"
+    },
+    {
+      "page": 31,
+      "filename": "page-31.png",
+      "sha256": "f71f0f879c441dbc65367f1f15c4da90cf364aa5b6cb658be5c62bf4ca488315"
+    },
+    {
+      "page": 32,
+      "filename": "page-32.png",
+      "sha256": "0fbce77359f324430fe5eb8af56c74bdd9c262b576d27118818c07e9369848b3"
+    },
+    {
+      "page": 33,
+      "filename": "page-33.png",
+      "sha256": "78fceef2349f93ff72cef11391fe5cb26c3941e81577035d4aa2d696782f7930"
+    },
+    {
+      "page": 34,
+      "filename": "page-34.png",
+      "sha256": "97ead960761e841ba113cf19850ca2785137d12858c5eaf09e6bf83bdabc0f07"
+    },
+    {
+      "page": 35,
+      "filename": "page-35.png",
+      "sha256": "72d21c839f90cd38fbd3e395165b7b9afb726ebf12073ece9ccfce6ffa7b1c45"
+    },
+    {
+      "page": 36,
+      "filename": "page-36.png",
+      "sha256": "fa8c7468d37a38375561bf8570a261850deb70141d7f127bb067feb78a73a37b"
+    },
+    {
+      "page": 37,
+      "filename": "page-37.png",
+      "sha256": "4cd6f7923cdd603380afc8ee03fe13ebb39ff30ec8604e287291f7f88f1e1456"
+    },
+    {
+      "page": 38,
+      "filename": "page-38.png",
+      "sha256": "9995f00857dbb997b1a33a490190605da62fd8ea493677966d54a71589743ff5"
+    },
+    {
+      "page": 39,
+      "filename": "page-39.png",
+      "sha256": "9834c420cd4ad7da11caaa7a7f67a0bdda431a5ba8e818fba0d312513fd9df93"
+    },
+    {
+      "page": 40,
+      "filename": "page-40.png",
+      "sha256": "9b9fcd132384eb2b7ad66864f709c6a1c54933266a19040fdb4601fa56c5a14a"
+    },
+    {
+      "page": 41,
+      "filename": "page-41.png",
+      "sha256": "4d0235ec43886a678f86ec950c974771a43b894e44827ebd5610f5db0eca22a4"
+    },
+    {
+      "page": 42,
+      "filename": "page-42.png",
+      "sha256": "5190a4d465dc73c4bcd40638636c145d47d11f951603563e5e864be1765d01d0"
+    },
+    {
+      "page": 43,
+      "filename": "page-43.png",
+      "sha256": "d8c5c9a9b9fc460b0a7dc592ed3f28c6ea29619420b0c2e64d2bf62c6dd69b66"
+    },
+    {
+      "page": 44,
+      "filename": "page-44.png",
+      "sha256": "29ef8bbf1af964648dedfa3d653f37190df641ed1022e859617048a8fd358763"
+    },
+    {
+      "page": 45,
+      "filename": "page-45.png",
+      "sha256": "a7ea065725ef687cae8074406ac3b766a889c5b7ebf27e55a2f715b2b224dc5c"
+    },
+    {
+      "page": 46,
+      "filename": "page-46.png",
+      "sha256": "6a51d9ce1fd95f0c804bb0463888bd171821a94a1b05ec6f0d5f77f895941f5a"
+    },
+    {
+      "page": 47,
+      "filename": "page-47.png",
+      "sha256": "86cd710ea9bdcbbe8cbc6dadd2a70c5f3778a618250cf1f768021db3c7df56df"
+    },
+    {
+      "page": 48,
+      "filename": "page-48.png",
+      "sha256": "2c3ce63cb463c07420924bdf1afc0e7218e6f3e76ddf470a7659278b22d9ad43"
+    },
+    {
+      "page": 49,
+      "filename": "page-49.png",
+      "sha256": "bed514f8399589b342c8cdd789fc479bae4cda6b95c57212cf738b52c8e3a280"
+    },
+    {
+      "page": 50,
+      "filename": "page-50.png",
+      "sha256": "60365d8fb14bd791a04731b6ae56a07918678ff9672c700bef12b3556f686a09"
+    },
+    {
+      "page": 51,
+      "filename": "page-51.png",
+      "sha256": "8bb5132cbb430532d6d1495c542e5960d26e32799121ab0c16ff653f49414ef8"
+    },
+    {
+      "page": 52,
+      "filename": "page-52.png",
+      "sha256": "81274697f1b7f305fc0a525e9cbc5cdf35f990818d91c49598fa28e5726e86fc"
+    },
+    {
+      "page": 53,
+      "filename": "page-53.png",
+      "sha256": "ce5b85d3116ccdee4146daec565ed1a120be59ba9454049b730f1e8b345e09f6"
+    },
+    {
+      "page": 54,
+      "filename": "page-54.png",
+      "sha256": "fdefea0fd9cc34287565747683ac6b458846f75726d9209f7efe3f6cc93f0a03"
+    },
+    {
+      "page": 55,
+      "filename": "page-55.png",
+      "sha256": "a55ceda8430dc5d00fb78264b4d11e15777b625eb3bb027ecc06c9c055e5a5c7"
+    },
+    {
+      "page": 56,
+      "filename": "page-56.png",
+      "sha256": "b64518253e971fcbd9e64eddecb73af9514ffa44e241815941fd8a3ab5709ccb"
+    },
+    {
+      "page": 57,
+      "filename": "page-57.png",
+      "sha256": "4d50a9da51c05cf79788434c0588090ad826e53ac9fde39561a8f6a04a6d2273"
+    },
+    {
+      "page": 58,
+      "filename": "page-58.png",
+      "sha256": "4d674ae83536c731c238dcf9b380c355211394814629fd2dcfabccbd7f73e1e5"
+    },
+    {
+      "page": 59,
+      "filename": "page-59.png",
+      "sha256": "f322232dbf7efd287aaf793fa21604a70464645546b9ce75f1220c9db251294f"
+    },
+    {
+      "page": 60,
+      "filename": "page-60.png",
+      "sha256": "eef267c3ed66151f00813171d1579764066d5e65a2662d2078bcf97cd1b4daf0"
+    },
+    {
+      "page": 61,
+      "filename": "page-61.png",
+      "sha256": "8bfbb91574daf431edde81704acb54c60be794f688fa9102f48f173e5f64a54d"
+    },
+    {
+      "page": 62,
+      "filename": "page-62.png",
+      "sha256": "3d5ba11bd98a311b26b9c4c1224d9c23ecb74f4254a5e32551a573e6afc7c37f"
+    },
+    {
+      "page": 63,
+      "filename": "page-63.png",
+      "sha256": "f4e1de44476c3b328dda63e2d4cbdc5f9c2e37799df284a6b76e45f8b8f9b27c"
+    },
+    {
+      "page": 64,
+      "filename": "page-64.png",
+      "sha256": "f30de90f6d2d1c3d941be1627155beb4f03a919dd8f93adf757cd1dff870df68"
+    }
+  ]
+}

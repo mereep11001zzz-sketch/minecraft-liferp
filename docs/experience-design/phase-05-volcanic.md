@@ -25,3 +25,8 @@
 今回は別の火山試験地で、同じ受け皿の流動・冷却・固化後、支流の水接触あり／なしを比較する。火口と灰の既存堆積、迂回・再開、局所の視程／路面／取水へ渡す入力までを決める。噴火の開始頻度・規模、火砕流、噴煙柱や飛灰の広域輸送・再堆積、避難指示・運休・地域経済の長期変化は個別の範囲決めと見本が必要。今回の3状態の採用には含めない。
 
 外皮と内部の温度差、皮膜が割れて流れが露出する形の参照。[USGS 火山観測所・溶岩の冷え方](https://www.usgs.gov/observatories/hvo/news/volcano-watch-how-do-lava-flows-cool-and-how-long-does-it-take) ／ [USGS 薄い外皮と流出](https://www.usgs.gov/media/videos/pahoehoe-breakout-1)
+
+
+今回の比較　[支流の接触前後](phase-02-comparison.pdf#page=84) ／ [溶岩の採用票](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
+
+[火口と既存岩棚](phase-02-comparison.pdf#page=82) ／ [流動・冷却・固化と断面](phase-02-comparison.pdf#page=83) ／ [水接触の拡大対照](phase-02-comparison.pdf#page=84) ／ [作図原本](phase-02-volcanic-access-source.zip?raw=true)。

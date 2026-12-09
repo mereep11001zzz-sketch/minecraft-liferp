@@ -1,18 +1,37 @@
-# D02　雪・嵐・木・水の表現
+# D02　天候と水辺を読み、帰れる道を選ぶ
 
-プレイヤーが同じ岸に戻ったとき、枝に残った雪、氷の縁、雨で沈んだ棚を目で確かめられるか。足を入れた一歩から、滝つぼや岩段に当たる水へ、同じ縮尺・材の粒度で比べる。新規案は採用待ち。双岩沢は1ブロック＝1 mの採用済み地形・道・足場、草花C・根元Jを基準にする。
+**今回は採用前の設計比較。** 地形・道・足場、草花C・根元Jと1ブロック＝1 mは採用済み。雪や嵐の方向性を引き継ぎ、部位ごとの採否は比較図から選ぶ。D02は実際の外気、水量・水面の動き、風雪を受けた見え方を管理する。
 
-[比較PDF・全58頁](phase-02-comparison.pdf) ／ [PDFを直接取得](phase-02-comparison.pdf?raw=true) ／ [採用判定票](phase-02-review.md) ／ [等速の補足動画・14.25秒](phase-02-weather-water-studies.mp4?raw=true)
+[91頁の比較PDF](phase-02-comparison.pdf) ／ [採用票](phase-02-review.md) ／ [レビュー反映表](phase-02-review-actions.md) ／ [自然環境の棚卸し](phase-02-natural-environment.md)
 
-| 見る順 | 画像と判断する部位 |
+| 同じ条件で比べるもの | 比較図と正本 |
 |---|---|
-| 雪 | [降り始め・積雪・止雪・融け始め](phase-02-comparison.pdf#page=2) → [枝・岩・庇](phase-02-comparison.pdf#page=3) → [除雪・解氷後の支持面](phase-02-comparison.pdf#page=4) |
-| 嵐と地域 | [同じ岸の4状態](phase-02-comparison.pdf#page=5)・[風に動く草木](phase-02-comparison.pdf#page=6)・[水面と退路](phase-02-comparison.pdf#page=7) → [海岸と高地の気候条件](phase-02-comparison.pdf#page=8) |
-| 木 | [旧方式と平面葉の同縮尺比較](phase-02-comparison.pdf#page=10) → [川辺と海岸の通常目線](phase-02-comparison.pdf#page=11) → [冬の葉面と着雪](phase-02-comparison.pdf#page=12) |
-| 水と飛沫 | [3地点の物差し](phase-02-comparison.pdf#page=13) → [発生から消失まで](phase-02-comparison.pdf#page=14) → [通常／粒子ゼロ](phase-02-comparison.pdf#page=15) |
-| 水たまり | [溜まる・踏む・残る・縮む](phase-02-comparison.pdf#page=16) → [足が触れた瞬間](phase-02-comparison.pdf#page=17) → [濡れ・細流・水平な液面](phase-02-comparison.pdf#page=18) |
-| 継承した景観 | [双岩沢の岸](phase-02-comparison.pdf#page=19)・[通常の雨](phase-02-comparison.pdf#page=24)・[砂浜](phase-02-comparison.pdf#page=31)・[岩岸](phase-02-comparison.pdf#page=35)・[滝](phase-02-comparison.pdf#page=43)・[下流](phase-02-comparison.pdf#page=45)・[河口](phase-02-comparison.pdf#page=47) |
-| 採用の記録 | [今回の5項目](phase-02-comparison.pdf#page=55)・[岸・生活動線](phase-02-comparison.pdf#page=56)・[海・河川](phase-02-comparison.pdf#page=57)・[旧版／実機証拠](phase-02-comparison.pdf#page=58) |
+| 木の原本・3視点、川辺・海岸・冬、横からの抜けと接地、樹齢・風 | [59–63頁](phase-02-comparison.pdf#page=59)。木部・葉群は[D01](phase-01.md#tree-form)、樹種と成長は[D03](phase-03.md#tree-life)、たわみ・雪は本書。 |
+| 波の形、寄せ・引き、砂と岩、海況、潮位・LOW | [64–71頁](phase-02-comparison.pdf#page=64)。砂浜の小岩など、動かない同じ目印から追う。 |
+| 天候の種類・重なる条件・地域の傾向・残留、止水から流れと退路まで | [72–81頁](phase-02-comparison.pdf#page=72) ／ [D02分冊・元IDと設計条件](phase-02-natural-environment.md) |
+| 火口・流動・冷却・固化、水との接触 | [82–84頁](phase-02-comparison.pdf#page=82)。[D05-V](phase-05-volcanic.md)が熱と支持確定を引受け、D02は境界で交換した水量を記録。 |
+| 排水・路面・地域の通行 | [85–86頁](phase-02-comparison.pdf#page=85)。[街路](phase-09.md#weather-access)・[運転](phase-19.md#weather-road)・[設備](phase-23.md#water-boundary)・[地区生活](phase-25.md#climate-life)へ渡す。 |
+| 雪・嵐・飛沫・水たまり、沢・滝・下流・河口の既存比較 | [雪](phase-02-comparison.pdf#page=2)・[嵐](phase-02-comparison.pdf#page=5)・[飛沫](phase-02-comparison.pdf#page=13)・[くぼみ](phase-02-comparison.pdf#page=16)・[沢の往復](phase-02-comparison.pdf#page=20)・[滝から河口](phase-02-comparison.pdf#page=43)。旧画像を残した目的は該当頁下端に記載。 |
+
+## 樹冠が風と雪を受けるとき
+
+D01の支持面とD03の枝・葉のIDを読み、無風時の形、突風の変位、減衰して戻る姿を同じ個体から出す。仮入力ではT076-121の第一分岐2.51 mより下を固定し、上方ほど変位を増やした。梢は水平0 → 0.72 → 0.12 m。全葉に平行移動を与えず、葉と枝を同じ位置依存変形に通す。風速との換算・時間定数・枝折れの閾値は未計測。積雪は支持される上向き部分に載り、葉の透過と下面・幹の側面に露出が続く。融雪・再降雪は同じIDの保持量を更新する。PDFの比較では見上げ、真横、引きと、川辺・海岸・着雪時を固定条件にした。幹・枝・根は立体、葉は両面の平面。材・透過は同一UVの16 texel/mで、既存の樹種別の色・明暗を使う。LOWの省略は葉先単位で検討し、以前の一枚化で樹冠が消えたケースを再試験する。実機のちらつき・性能・セーブ後の再現は別判定。[3視点](phase-02-comparison.pdf#page=60)・[実配置](phase-02-comparison.pdf#page=61)・[横・根元](phase-02-comparison.pdf#page=62)・[風](phase-02-comparison.pdf#page=63)。
+
+## D02　沖から岸へ伝わる一波（採用待ち）
+
+海面の基準高は潮位、そこに乗る短い変位は波、地表を走る水は薄膜として扱う。波の形は水面の頂点と法線を動かす。沖では波の両側を緩くし、浅瀬では進行方向の前面を立てる。波頭が岸側へ折れ、砂の斜面に水を送り、後続の水が退くと支持面が再び見える。岩では段鼻へ衝突した水が上に伸び、反転して同じ岩の海側に落ちる。裂け目へ戻る薄膜と、堰に残る潮だまりを分ける。白い泡は空気を含む範囲、飛沫は水面から離れた粒子に付ける。水の厚み、上陸できる地盤、身体の支持を別々に照会する。
+
+| 同条件で比較するもの | 固定したもの | 図で見る差 |
+|---|---|---|
+| 凪・通常・荒天相当の波 | 砂浜、潮位0 m、沖入力周期6 s、波長15 m、位相2.60 s、日中の光・カメラを共通化。沖の変位係数は0.105／0.66／1.16 m。地域気候の統計値は含まない | 砂の浅瀬を通る同じ断面で頂点が+0.21／+1.52／+2.74 m。沖の起伏、手前の傾いた面、岸が隠れる範囲が同時に変わる |
+| 通常波の伝播 | 砂浜Z+9 m。区画の+Xは沖、+Zは沿岸の南。連続膜と砂面の交点を取り、潮位を全コマで0 mに固定 | 同じ山の頂点は0.00 sでX15.02、1.50 sで11.32、2.60 sで8.42、3.45 sで6.49 m。薄膜の先端（膜厚4 mmを超えた最も陸側の点）は4.07 sでX1.90 m、4.95 sで3.25 m、5.60 sで4.92 m。持続水際の基準X5 m |
+| 砂浜と岩岸 | 沖波・潮位・時刻・照明・視点XYZを共通にし、底面と岩鼻の衝突条件を替える | 砂では膜が扇形に広がり、同じ砂目が再び現れる。岩はX7.5／Z15 m付近の段鼻で水が盛り上がり、段・溝へ戻る。Z5.75 mのくぼみは底+0.0625／堰頂+0.1875 m。干潮時の静穏な残水深0.125 mを、波と一緒に消さない |
+| 潮位だけを変更 | 同じ時刻2.60 s、同じ沖波入力・カメラ。基準水位0 m／+0.75 m | 深み、露出する砂、岩段を比較。基準高を上げると浅瀬になる位置も動く。一波の引きは元の基準高に戻る |
+| 岸と水面、通常／LOW | 1ブロック＝1 m、太陽・撮影条件を固定。水面近くの眼はX10／Y+0.44／Z7.4 mに固定 | LOWでは空中の飛沫0・細かな動的模様を省き、泡量を落とす。波の形と足場は通常と同じ。岸から波向き・浅場を、海から砂の小岩の陸側／岩段の低い切れ目を選ぶ。波が視線を一時遮る場合は、引いた後に同じ目印を見つけられること |
+
+**観察と差戻し。** 通常視点は岸際（3.75, 1.79, 1.9）m、水面視点は（10, 0.44, 7.4）m。沖からの伝播の俯瞰は（−1.2, 4.65, −1.5）m。設計描画では画角50°、58°、54°の順。砂の砂目、岸にある小岩、岩の段差は動かさず、波頭・濡れ先・戻る流れの相対位置を指せるかを見る。白い部分を外すと波向きが消える、くぼみの水ごと引く、同じ波の砂と岩が同じ形に見える、上陸口が波のあとも見つからない場合は該当する図と正本を差し戻す。
+
+**引き渡し。** D02が時刻・区間・潮位・面変位・水深とつながりを持つ。D01は同じ地盤版の上陸面・段差・支持を参照で渡し、D07は身体位置と水の交差から状態を求める。共有する値はLOWや消音で変えない。係数・時刻は比較用の入力。見本では一周期に限る風波と岸の接触を設計描画した。斜め入射の波群・波の合成、推進や呼吸、同期・保存、実機性能は該当フェーズの実機受入に残す。旧版の潮位・画像の説明数値は旧比較にのみ適用する。背景林の配置・造形は旧D02を海の比較用に固定。樹冠の採用は木の新しい比較票で判断する。
 
 ## 同じ場所で動くものと、場所に残るもの
 
@@ -24,7 +43,7 @@
 
 **地域の気候**　海風が届く開けた低い岸と、先行する雪が残る高地を代表例にする。地形の露出・日陰・積雪履歴を地点に持たせ、今回の寒気・降水を同じ外部イベントとして与える。海岸の気温は＋9→＋5℃、高地は−1→−3℃の比較入力。海側の潮位・波位相を固定し、海岸の濡れ・風を受ける草と、高地で以前から残っていた雪・新たに加わる雪を区別する。地域平均や雪線の高度に換算するには観測期間が必要。全地域に適用する気温や風の閾値は採用待ち。
 
-**木**　根元の位置、幹径、枝の分岐と傾きは元の立体を使う。枝先から幅のある両面の透過平面を分岐方向に伸ばす。広葉では複数の向きに重なり、針葉では段に沿って外へ張る。正面と斜めの見えを較べ、幹と空がのぞく位置で厚みを判断する。単木3本は1 m目盛を付けて36画素/mの正投影で比べる。川辺・砂浜・尾根のプレイ目線は支持面から1.62 m。冬の枝先の同位置での着雪前後には、同じ枝先を約69度回り込んだ像を添えた。平面を常にカメラへ正対させると横からの枝ぶりが消えるため、方位は枝に固定する。葉の輪郭と色は同じUVで読み、16 texel/mを基準にバニラ素材の切り抜きを使う。双岩沢ではJの修正を含む非葉材の三角形262,186枚を元の頂点と照合した。川辺・海岸・冬の各比較で旧方式と新案は同じ個体・視点・倍率にそろえる。
+**木**　風と着雪を加える前の形は[D01の修正原本](phase-01.md#tree-form)から読み込む。旧比較の一枚化・葉密度は[差分の検証用](phase-02-comparison.pdf#page=10)。
 
 **飛沫と水面**　最初の発生点を、靴と液面の交線、落水と滝つぼの接触帯、波と段鼻の衝突点から取る。全景では共通距離5.75 m・水平画角60度で物差しをそろえ、連続コマは地点ごとの同じ視野を切り出す。
 
@@ -65,7 +84,7 @@
 
 [地形・断面・座標の原本](../progress/09.1-01/futaiwa/terrain/measurements.md) ／ [地面と水面の配列](../progress/09.1-01/futaiwa/terrain/basin.npz) ／ [数値検算](../progress/09.1-01/futaiwa/terrain/water-checks.json) ／ [既存の岸の実ゲーム画像](../progress/09.1-01/futaiwa/trial/evidence/bank-day.jpg) ／ [既存の往復・復帰記録](../progress/09.1-01.md) ／ [草花Cと根元J](../progress/09.1-02.md) ／ [岩場の比較範囲](phase-01.md)
 
-双岩沢は既存の地盤四隅・流路、草5,737株・花519株、T076-121の根元修正を持つ原本から描画した。新案の変更対象は樹冠の葉とその透過。葉以外の木部・枝・根の三角形は元の頂点値と照合した。旧方式の樹冠を用いた対照は頁内で識別する。雨よけの庇と防風板は対照用の仮設物。土地に新しく固定する建築物は今回の採用対象に含めない。
+双岩沢は既存の地盤四隅・流路、草5,737株・花519株、T076-121の根元修正を持つ原本から描画した。58頁版で変更したのは樹冠の葉とその透過。今回の再照合は[原本と旧図の比較](phase-02-comparison.pdf#page=59)を参照。葉以外の木部・枝・根の三角形は元の頂点値と照合した。旧方式の樹冠を用いた対照は頁内で識別する。雨よけの庇と防風板は対照用の仮設物。土地に新しく固定する建築物は今回の採用対象に含めない。
 
 ### 棚の往復と、実際に足が水に触れる一歩
 
@@ -156,7 +175,7 @@ D01の支持面から法線・傾斜・裸岩の張り出し・窪み・退路�
 | 砂浜 | 波に洗われる前浜は裸砂。小岩の陸側で安定した砂礫、土の残る凹みに短草の母群、さらに陸側に木。高くても土が留まらない面は裸砂を残す | 小岩の左の連続斜面。Z+9 mで干潮の持続水際X+5.00 mと最大遡上X+2.67 mの間は水膜が往復。引いたら湿った砂を踏める |
 | 岩岸 | 段鼻と通行の切れ目は裸岩。背後の割れ目・土を支える凹みに細礫と株、太根を支えられる高所に立木 | Z+9 mの切れ目は幅3.0〜3.5 m、1 mの踏面ごとに0.25 m下がる。Z+5.75 mの潮だまりは別の断面。高い岩壁を避けて上がる |
 
-立木は幹径・樹高・樹冠の幅・太枝の分岐位置と向き・葉量を独立に持つ。[実際に配置した木の通常目線と同縮尺](phase-02-comparison.pdf#page=10)で、枝間の空、根の終端が土に戻る位置、幹がつくる陰と下草を照合する。樹種差の比較には既存の個体と樹形を使う。
+立木は幹径・樹高・樹冠の幅・太枝の分岐位置と向き・葉量を独立に持つ。[同一個体の通常目線と実配置](phase-02-comparison.pdf#page=60)で、枝間の空、根の終端が土に戻る位置、幹がつくる陰と下草を照合する。樹種差の比較には既存の個体と樹形を使う。
 
 ### 水の面・模様・身体の判定
 
@@ -208,7 +227,9 @@ D01の支持面から法線・傾斜・裸岩の張り出し・窪み・退路�
 
 [砂州と植生](phase-02-comparison.pdf#page=45) ／ [平水・増水](phase-02-comparison.pdf#page=46) ／ [河口の低い岸と植生](phase-02-comparison.pdf#page=47) ／ [川と潮の4条件](phase-02-comparison.pdf#page=48) ／ [同水位の逆向き](phase-02-comparison.pdf#page=49)
 
-### 砂浜・岩岸の一波を、陸と海から見る
+### 旧試験との比較用　58頁版の波と水際
+
+以下の係数と画像は旧試験の比較条件。現在の波形・採用票は[64–71頁](phase-02-comparison.pdf#page=64)にある。
 
 東の沖が+X、沿岸の南が+Z。断面Z+9 m、干潮0.00 mと満潮+0.75 mを同じ波位相3.00秒で比べる。岸の眼は砂(−2.50,2.530,−3.50)、岩(−0.875,2.995,+1.50) m。岸から沖への方向はそれぞれ(1,−0.18,+0.88)、(+0.90,−0.22,+1)を正規化し、垂直画角60°。潮位の左右比較でカメラXYZを変えない。海から岸へ戻る対照の眼Yは+1.03 m、補助の泳ぐ目線では干潮平均水面の上0.28 m。
 
@@ -228,9 +249,9 @@ D01の支持面から法線・傾斜・裸岩の張り出し・窪み・退路�
 | 波先の濡れ | 波が地表を濡らす最大到達高は平均水位+0.375 m。干潮の波先はX=2.67、満潮はX=−1.67まで陸へ。波が引けばここは湿った砂。小岩の左を通って段のない砂を上り、草際へ戻る | 最大到達高は平均水位+0.305 m。波が届いた岩の天端は水膜、引いた後は濡れ色。波先の白い模様が通っても床の高さは一定。高い垂直面で水中操作を保ち、岸沿いの低い切れ目に入り、支持を取り直して上がる |
 | 形と素材 | 滑らかな砂斜面と独立した小岩は立体。砂粒はsand、薄膜は平面、濡れ境は同じ砂目に暗いまとまりを加える。波で一時濡れた砂の上は歩ける | 岩の段鼻・側面・頭上を遮る岩鼻は立体。stone／andesite／gravelの模様を天端と側面に対応させる。膜と泡片は実在する濡れ領域に沿う面・テクスチャ。粒子を消しても段の輪郭が読める |
 
-[砂浜の潮位](phase-02-comparison.pdf#page=32) ／ [砂浜の寄せ引き](phase-02-comparison.pdf#page=33) ／ [砂浜の戻り口](phase-02-comparison.pdf#page=34) ／ [岩岸の潮位](phase-02-comparison.pdf#page=36) ／ [岩岸の砕波](phase-02-comparison.pdf#page=37) ／ [岩岸の戻り口](phase-02-comparison.pdf#page=38)
+[砂浜の潮位](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=32) ／ [砂浜の寄せ引き](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=33) ／ [砂浜の戻り口](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=34) ／ [岩岸の潮位](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=36) ／ [岩岸の砕波](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=37) ／ [岩岸の戻り口](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=38)
 
-[水面上の目線](phase-02-comparison.pdf#page=39) ／ [通常目線と断面の地点](phase-02-comparison.pdf#page=40) ／ [近景・中景・遠景](phase-02-comparison.pdf#page=41) ／ [夜と低設定](phase-02-comparison.pdf#page=42)
+[水面上の目線](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=39) ／ [通常目線と断面の地点](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=40) ／ [近景・中景・遠景](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=41) ／ [夜と低設定](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/6298272f89af424fab6d0c2b53854989e5c62873/docs/experience-design/phase-02-comparison.pdf#page=42)
 
 ### 同じ位置・確定tickから見た水
 
@@ -321,3 +342,7 @@ D01の支持面から法線・傾斜・裸岩の張り出し・窪み・退路�
 
 - **39頁版・固定 751d7af**　[設計書](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/751d7afab9dc019c8a6872c2dcaf431d78cca18b/docs/experience-design/phase-02.md)、[旧比較PDF](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/751d7afab9dc019c8a6872c2dcaf431d78cca18b/docs/experience-design/phase-02-comparison.pdf)、[5景観の旧MP4・28秒](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/751d7afab9dc019c8a6872c2dcaf431d78cca18b/docs/experience-design/phase-02-water-motion.mp4)。旧版の頁番号と章時刻はこの組で使う。
 - **20頁版・固定 39a39e6**　[設計書](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/39a39e6dad0fa34db875713bbc85751ae966251f/docs/experience-design/phase-02.md)、[旧比較PDF](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/39a39e6dad0fa34db875713bbc85751ae966251f/docs/experience-design/phase-02-comparison.pdf)、旧MP4 [滝](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/39a39e6dad0fa34db875713bbc85751ae966251f/docs/experience-design/phase-02-falls.mp4)・[河口](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/39a39e6dad0fa34db875713bbc85751ae966251f/docs/experience-design/phase-02-estuary.mp4)・[海岸](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp/39a39e6dad0fa34db875713bbc85751ae966251f/docs/experience-design/phase-02-coast.mp4)。
+
+## 比較を編集するとき
+
+[木の原本・個体・配置](phase-02-tree-source.zip?raw=true) ／ [海の波形・連続コマ](phase-02-wave-source.zip?raw=true) ／ [気象・水域の入力と固定目線](phase-02-nature-source.zip?raw=true) ／ [火山・路面・地域の比較原本](phase-02-volcanic-access-source.zip?raw=true)。木・水・天候を変えた場合は、該当する票の同条件の組を一緒に描き直す。

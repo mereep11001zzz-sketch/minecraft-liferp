@@ -4,14 +4,14 @@
     "source_sha256": "4420e3dd58f678db67580ef2783556eee3e69f05d43708c56f6b409d33840c66",
     "new_bbox_m": [
       [
-        -6.1823360625,
-        -0.3243894125,
-        -3.66331114375
+        -5.97834368125,
+        -0.28,
+        -3.02392905
       ],
       [
-        0.898911125,
-        4.823938425,
-        3.27776613125
+        0.9819644,
+        5.2583977625,
+        3.18282521875
       ]
     ],
     "main_branch_attachments_m": [
@@ -61,8 +61,8 @@
       15.418812706904568
     ],
     "mesh_elements": 4,
-    "wood_faces": 270,
-    "leaf_planes": 87,
+    "wood_faces": 276,
+    "leaf_planes": 139,
     "source_texture_sha256": [
       "5f8fc07f251c7b69472586be94ce35388e2095fcbce37f166be452027ae9caa9",
       "dd693e179a1d72eaec1738e2ebd8b64ec38471eb4e76dfd681cc18cb8c482615"
@@ -78,14 +78,14 @@
     "source_sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
     "new_bbox_m": [
       [
-        -3.42902110625,
-        -0.24914405625,
-        -2.6782765125
+        -3.92991040625,
+        -0.24,
+        -3.27226398125
       ],
       [
-        2.49544145,
-        10.22207900625,
-        2.73096094375
+        2.867571025,
+        9.342576825,
+        3.3216659125
       ]
     ],
     "main_branch_attachments_m": [
@@ -135,8 +135,8 @@
       42.96209815509181
     ],
     "mesh_elements": 4,
-    "wood_faces": 354,
-    "leaf_planes": 129,
+    "wood_faces": 312,
+    "leaf_planes": 166,
     "source_texture_sha256": [
       "20d7b42c6dfa2fbf5cbe0bb8d7bbbf5ebf5adef7b817244e167254c7d76a4f62",
       "1eebca37a1768c425c9f0f10dc8c1961830900849b17d91f6b0414b6a1d26b13"
@@ -152,14 +152,14 @@
     "source_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
     "new_bbox_m": [
       [
-        -4.5933579875,
+        -4.29973819375,
         -0.854866,
-        -4.49950270625
+        -4.358441525
       ],
       [
-        4.27630793125,
-        10.35258244375,
-        4.2546864625
+        4.2642593375,
+        10.5226560375,
+        3.8303201875
       ]
     ],
     "main_branch_attachments_m": [
@@ -221,8 +221,8 @@
       25.694744343827
     ],
     "mesh_elements": 4,
-    "wood_faces": 874,
-    "leaf_planes": 165,
+    "wood_faces": 806,
+    "leaf_planes": 201,
     "source_texture_sha256": [
       "4d813a6ed64fbb090933a5c29fdd3cf0f3bdff4539af94a688f9957b48b7f207",
       "b3768eeeddcaa2493bbf009a163003f0709ef5bd43acf76e85b87de5ac0159ce"
@@ -238,14 +238,14 @@
     "source_sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
     "new_bbox_m": [
       [
-        -1.26588630625,
-        -0.11506336875,
-        -1.1499453
+        -1.4144215875,
+        -0.11,
+        -1.5214112125
       ],
       [
-        1.11238779375,
-        2.1643836125,
-        1.25836824375
+        1.49201115625,
+        1.896457325,
+        1.4705305
       ]
     ],
     "main_branch_attachments_m": [
@@ -271,8 +271,8 @@
       42.78176409678172
     ],
     "mesh_elements": 3,
-    "wood_faces": 108,
-    "leaf_planes": 39,
+    "wood_faces": 104,
+    "leaf_planes": 58,
     "source_texture_sha256": [
       "20d7b42c6dfa2fbf5cbe0bb8d7bbbf5ebf5adef7b817244e167254c7d76a4f62",
       "1eebca37a1768c425c9f0f10dc8c1961830900849b17d91f6b0414b6a1d26b13"
@@ -288,14 +288,14 @@
     "source_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
     "new_bbox_m": [
       [
-        -4.5933579875,
-        -0.22536066875,
-        -4.49950270625
+        -4.29973819375,
+        -0.22,
+        -4.358441525
       ],
       [
-        4.27630793125,
-        10.35258244375,
-        4.2546864625
+        4.2642593375,
+        10.5226560375,
+        3.8303201875
       ]
     ],
     "main_branch_attachments_m": [
@@ -357,8 +357,8 @@
       25.694744343827
     ],
     "mesh_elements": 4,
-    "wood_faces": 432,
-    "leaf_planes": 165,
+    "wood_faces": 362,
+    "leaf_planes": 201,
     "source_texture_sha256": [
       "4d813a6ed64fbb090933a5c29fdd3cf0f3bdff4539af94a688f9957b48b7f207",
       "b3768eeeddcaa2493bbf009a163003f0709ef5bd43acf76e85b87de5ac0159ce"

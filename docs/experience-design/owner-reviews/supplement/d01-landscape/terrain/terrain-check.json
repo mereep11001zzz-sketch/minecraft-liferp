@@ -1,0 +1,37 @@
+{
+  "source_sha256": "de911c27d835f0a31386b010935ce33e405f361a477fe5d0506f36317341c90a",
+  "support_corners_sha256": "2391c72d44a4129c91cbbbf29340d7a4a929ba23e773708cfec37053d88c7286",
+  "sites": {
+    "futaiwa-old": {
+      "triangle_count": 28956,
+      "min_y_m": 34.9375,
+      "max_y_m": 94.875
+    },
+    "futaiwa-new": {
+      "triangle_count": 33180,
+      "min_y_m": 57.79967955245192,
+      "max_y_m": 96.24902472385872
+    },
+    "estuary-new": {
+      "triangle_count": 33064,
+      "min_y_m": 57.8,
+      "max_y_m": 66.75000000000001
+    },
+    "coast-new": {
+      "triangle_count": 33064,
+      "min_y_m": 56.5,
+      "max_y_m": 92.3675
+    },
+    "volcano-new": {
+      "triangle_count": 33064,
+      "min_y_m": 55.592,
+      "max_y_m": 77.6048342781511
+    }
+  },
+  "visible_surface_change": {
+    "changed_corners": 52986,
+    "total_corners": 57344,
+    "max_lowering_m": -11.764674547105685,
+    "max_raising_m": 32.18769243975797
+  }
+}

@@ -67,6 +67,34 @@ def beam(mesh, start, end, diameter, tip, start_ring=None):
     face(mesh, top)
 
 
+def continuous_limb(mesh, points, diameters, first_ring=None, upright=False):
+    """Share every bend ring so adjacent sections have one continuous outline."""
+    points = np.asarray(points)
+    rings = []
+    previous_right = None
+    for i, (point, diameter) in enumerate(zip(points, diameters)):
+        tangent = unit(points[min(i+1, len(points)-1)]-points[max(i-1, 0)])
+        if upright:
+            right, across = np.array([1.,0,0]), np.array([0.,0,1.])
+        else:
+            right = unit(np.cross(tangent, [0,1,.01]))
+            if previous_right is not None and np.dot(previous_right,right)<0:
+                right = -right
+            across = np.cross(tangent,right)
+        previous_right = right
+        ring = np.array([point+(-right-across)*diameter/2,
+                         point+(right-across)*diameter/2,
+                         point+(right+across)*diameter/2,
+                         point+(-right+across)*diameter/2])
+        rings.append(np.array(first_ring) if i==0 and first_ring is not None else ring)
+    for lower, upper in zip(rings[:-1], rings[1:]):
+        for i in range(4):
+            j=(i+1)%4
+            face(mesh,[lower[i],lower[j],upper[j],upper[i]])
+    face(mesh,rings[0][::-1])
+    face(mesh,rings[-1])
+
+
 def source_model(kind):
     if kind == "coast":
         path = DESIGN / "owner-reviews/supplement/d01-ridge-shore/coast127.bbmodel"
@@ -129,8 +157,7 @@ def make_model(name, spec):
         for i, end in enumerate(spec["roots"]):
             beam(root, stems[0, :3] + [0, .34, 0], end,
                  stems[0, 3] * .48, .0625)
-    for i, (start, end) in enumerate(zip(stems[:-1], stems[1:])):
-        beam(scaffold, start[:3], end[:3], start[3], end[3], first_ring if i == 0 else None)
+    continuous_limb(scaffold, stems[:,:3], stems[:,3], first_ring, upright=True)
 
     tips = []
     starts = []
@@ -139,33 +166,48 @@ def make_model(name, spec):
         height, ex, ey, ez, tx, ty, tz, diameter = arm
         start = np.array([np.interp(height, stems[:, 1], stems[:, dim]) for dim in range(3)])
         elbow, end = np.array([ex, ey, ez]), np.array([tx, ty, tz])
-        beam(scaffold, start, elbow, diameter, max(.0625, diameter * .65))
-        beam(scaffold, elbow, end, max(.0625, diameter * .65), .0625)
+        continuous_limb(scaffold, [start,elbow,end], [diameter,max(.0625,diameter*.65),.0625])
         axis = unit(end - elbow)
         side = unit(np.cross(axis, [0, 1, .01]))
         main_angles.append(float(np.rad2deg(np.arcsin(unit(elbow-start)[1]))))
         starts.append(start.tolist())
-        count = 3 if spec["kind"] in ("coast", "shrub") else 5
-        for j, t in enumerate(np.linspace(.24, .95, count)):
+        counts = {"coast": [3,4,3,2,3,2,2], "pine": [4,3,5,3,4,2,3,2,2],
+                  "alder": [5,3,4,3,4,2,3], "shrub": [3,2,3]}
+        count = counts[spec["kind"]][i % len(counts[spec["kind"]])]
+        for j, t in enumerate(sorted(rng.uniform(.23,.94,count))):
             base = elbow * (1-t) + end * t
-            side_sign = 1 if j % 2 == 0 else -1
-            lift = .24 if spec["kind"] in ("coast", "pine") else .55
-            twig_axis = unit(axis * .6 + side * side_sign * .75 + np.array(spec["flow"]) * .55 + [0, lift, 0])
+            side_sign = (-1,1,1,-1,1)[(i+j)%5]
+            lift = rng.uniform(-.16,.61) if spec["kind"] in ("coast", "pine") else rng.uniform(.12,.74)
+            twig_axis = unit(axis * rng.uniform(.25,.75) + side * side_sign * rng.uniform(.38,1.0) + np.array(spec["flow"]) * .26 + [0, lift, 0])
             length = (.34 + .16 * rng.random()) if spec["kind"] == "shrub" else (.64 + .37 * rng.random())
             tip = base + twig_axis * length
             beam(branches, base - axis * .025, tip, .0625, .0625)
-            tips.append((tip, twig_axis, side))
-        tips.append((end, axis, side))
-    tips.append((stems[-1, :3], unit(stems[-1, :3] - stems[-2, :3]), np.array([1., 0, 0])))
+            tips.append((tip, twig_axis, side, i+j))
+            if (i+j)%3 == 0:
+                fork_base=base*.35+tip*.65
+                fork_axis=unit(twig_axis*.18-side*side_sign*.82+[0,.48,0])
+                fork_tip=fork_base+fork_axis*rng.uniform(.32,.58)
+                beam(branches,fork_base,fork_tip,.0625,.0625)
+                tips.append((fork_tip,fork_axis,side,i+j+2))
+        tips.append((end, axis, side,i))
+    tips.append((stems[-1, :3], unit(stems[-1, :3] - stems[-2, :3]), np.array([1., 0, 0]),99))
 
-    for tip, axis, side in tips:
-        for j, angle in enumerate((-.68, .0, .68)):
-            direction = unit(axis * .55 + side * angle + np.array(spec["flow"]) * .60 + [0, .20 + rng.uniform(-.2, .2), 0])
-            normal = unit(np.cross(side, direction) + [0, .9, .1])
-            roll = rng.uniform(-.4, .4)
-            normal = unit(normal + side * roll)
+    for tip, axis, side, group in tips:
+        count=3+(group%3)
+        angles=sorted(rng.uniform(-1.22,1.22,count))
+        for j, angle in enumerate(angles):
+            direction = unit(axis * rng.uniform(.25,.70) + side * angle + np.array(spec["flow"]) * .27 + [0, rng.uniform(-.15,.58), 0])
+            if spec["kind"] in ("alder","shrub"):
+                azimuth = np.arctan2(axis[2],axis[0])+angle*1.6
+                direction = unit([np.cos(azimuth),rng.uniform(-.10,.68),np.sin(azimuth)])
+            normal=np.array([0.,1,0])-direction*direction[1]
+            if np.linalg.norm(normal)<.1:
+                normal=np.array([0.,0,1])-direction*direction[2]
+            normal=unit(normal)
+            roll=np.deg2rad(rng.uniform(-67,67))
+            normal=normal*np.cos(roll)+np.cross(direction,normal)*np.sin(roll)
             window = windows[int(rng.integers(len(windows)))]
-            attach_leaf(leaves, tip - axis * (.05 + .10 * (j != 1)), direction, normal, window)
+            attach_leaf(leaves, tip-axis*rng.uniform(.025,.18), direction, normal, window)
 
     elements = [e for e in [root, scaffold, branches, leaves] if e["faces"]]
     model = {"meta": {"format_version": "5.0", "model_format": "free", "box_uv": False},

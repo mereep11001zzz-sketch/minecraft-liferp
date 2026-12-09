@@ -1,5 +1,7 @@
 # D23　給排水・電力・通信と復旧
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **担当レビュー**　流入口・下流出口・貯留を追い、閉塞から除去・排水・供用再開までを判定。
 
 [担当の比較PDF](owner-reviews/d23.pdf) ／ [部位別の判定票](owner-reviews/d23.md) ／ [排水収支](owner-reviews/sources/owner_figures.py) ／ [共通街路](phase-02-volcanic-access-source.zip)

@@ -1,5 +1,7 @@
 # D22　公共交通・物流・地域間移動
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **採用待ち・実機未検証。** バスが遅れて列車に乗れない日、本人だけ先の便へ振り替え、別便になった手荷物と再会する。積荷車で工房へ入り、荷を降ろしたあとに受取人不在を扱う。転居前に投函された手紙は同意のある本人へ届ける。ダイヤ上の便・実際に動く一台・荷の所在・受領権限を個別に追う。
 
 [比較PDF](phase-22-comparison.pdf) ／ [設計D22](design-roadmap.md#d22) ／ [乗り継ぐI22](implementation-roadmap.md#i22) ／ [手渡すI23](implementation-roadmap.md#i23) ／ [乗物・荷の既存設計](world.md) ／ [折返し・転送の既存設計](expanded.md)

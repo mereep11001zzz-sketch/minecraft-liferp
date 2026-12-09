@@ -13,7 +13,7 @@
 
 ## 支溝の水
 
-[支溝の原本](../sources/contact_water.py)は[91頁の統合版](../../phase-02-comparison.pdf)の84頁上段から、給水なし／ありの同じ範囲を切り出す。図で判断できるのは水面が接触した位置。水の蒸発量や下流へ流れた体積は同じ確定区間の受渡記録で別に照合する。実行は `python sources/contact_water.py`。PyMuPDFとPillowを使用。
+[支溝の原本](../sources/contact_water.py)は[旧91頁統合版（比較履歴）](../../phase-02-comparison.pdf)の84頁上段から、給水なし／ありの同じ範囲を切り出す。現行の給水比較は[D02 6頁](../d02.pdf#page=6)と[D05-V 14頁](../d05-v.pdf#page=14)で同じ原図を使う。旧図で判断できるのは水面が接触した位置。水の蒸発量や下流へ流れた体積は同じ確定区間の受渡記録で別に照合する。実行は `python sources/contact_water.py`。PyMuPDFとPillowを使用。
 
 ## 地層、入口、車路、復旧
 

@@ -1,5 +1,7 @@
 # D07　身体の動き・服・持ち物
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **状態は下書き。** 接触・中断・服と荷の所在を[比較PDF（5頁）](phase-07-comparison.pdf)で判断できる。既決の一人と一着の元画像・編集モデル・布の版を同一人物IDに結ぶ記録は未照合。その人の顔・体型・髪・服の動作見本と実ゲーム画像は未収録。既存の01.1の上着図は観察部位を示す設計図。[D07の範囲](design-roadmap.md#d07) ／ [I02 着替え](implementation-roadmap.md#i02)・[I03 持つ・座る](implementation-roadmap.md#i03)
 
 ## 決める範囲と既存案からの差分

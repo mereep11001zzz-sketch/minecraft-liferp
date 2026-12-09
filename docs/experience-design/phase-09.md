@@ -1,5 +1,7 @@
 # D09　街区・住居・施設利用
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **担当レビュー**　入口から通れる幅と高い別口へ続く歩行経路を判定。
 
 [担当の比較PDF](owner-reviews/d09.pdf) ／ [部位別の判定票](owner-reviews/d09.md) ／ [入口図](owner-reviews/sources/owner_figures.py) ／ [共通街路](phase-02-volcanic-access-source.zip)

@@ -1,6 +1,21 @@
 # フェーズごとの詳細設計と比較PDF
 
+**全フェーズの判定単位は、背景を含む画面全体。** [画面全体の共通レビュー基準](whole-frame-review.md) ／ [今回の通覧結果と他冊の差し替え](owner-reviews/whole-frame-results.md)。各冊の判定票に残す部位別の観察は、一画面の可否を決める根拠として使う。
+
 木・地形の修正版はD01から開く。比較PDFに担当の図と観察条件、判定票に採否を記入する行、編集原本に次の修正で使うデータを置いた。新しい候補は採用待ち。
+
+今回の見どころは[D01 尾根・植生・三つの岸（40–49頁）](owner-reviews/d01.pdf#page=40)、[D02 水と空（98–105頁）](owner-reviews/d02.pdf#page=98)、[D05-V 発光オフ・断面・退路（10–16頁）](owner-reviews/d05-v.pdf#page=10)。各冊の冒頭から変更頁を開ける。
+
+| 担当 | 現行の判定票 | 関連頁・動画 |
+|---|---|---|
+| D01 地形・植生 | [尾根・海岸木・草花](owner-reviews/d01.md#ridge-shore) | [37頁 若マツの基準](owner-reviews/d01.pdf#page=37) ／ [40–49頁](owner-reviews/d01.pdf#page=40) ／ [尾根の横移動](owner-reviews/supplement/d01-ridge-shore/ridge-lateral.mp4) |
+| D02 岸・空・水 | [三つの岸と日周](owner-reviews/d02.md#shore-sky) | [6頁 溶岩への給水](owner-reviews/d02.pdf#page=6) ／ [98–105頁](owner-reviews/d02.pdf#page=98) ／ [朝→翌朝](owner-reviews/supplement/d02-sky-shore/coast-day.mp4) ／ [晴天／嵐前](owner-reviews/supplement/d02-sky-shore/coast-front.mp4) |
+| D05-V 溶岩 | [3状態・断面・固定地盤](owner-reviews/d05-v.md#surface-r2) | [10–15頁](owner-reviews/d05-v.pdf#page=10) ／ [16頁 火口の支持面を変える別提案](owner-reviews/d05-v.pdf#page=16) ／ [3状態と退路](owner-reviews/supplement/d05-v/surface-r2/lava-states.mp4) |
+| 関連図 | [D03 植生](owner-reviews/d03.md) ／ [D05 地質](owner-reviews/d05.md) ／ [D25 地域差](owner-reviews/d25.md) | [D03 3・4・10頁](owner-reviews/d03.pdf#page=3) ／ [D05 3頁、4頁は旧地図](owner-reviews/d05.pdf#page=3) ／ [D25 5頁](owner-reviews/d25.pdf#page=5) |
+
+各冊のPDFと判定票を一緒に保存した版は、[D01・49頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/d2f8f4d652f8d956a5b52073305ae46f631dfa1e)、[D02・105頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/5ede35fa11ccc6c487155354a60a03b9b71a92bf)、[D05-V・16頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/05e035b9b2eef033c3adda5803823691639119f4)。
+
+三岸、海岸の空と地面、火口と退路は全景に残る課題を[画面別に記録](owner-reviews/whole-frame-results.md)。D05-Vの16頁は個別審議の支持面案。
 
 [統合版91頁の固定履歴](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/fcee6951a4ad35d7d0cf866b9ca261633cb41f63/docs/experience-design/phase-02-comparison.pdf) ／ [全91頁と旧判定49項目の移管照合](owner-reviews/coverage.md) ／ [気象・水辺の棚卸し](owner-reviews/d02-inventory.md)
 
@@ -8,7 +23,7 @@
 
 | 設計フェーズ | 設計書・比較資料・原本 | どこを判断するか | 収録初版 |
 |---|---|---|---|
-| D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [比較PDF](owner-reviews/d01.pdf) ／ [判定票](owner-reviews/d01.md) ／ [木・UV・テクスチャ](review-sources/tree-revision/) ／ [斜面・岸・元座標](review-sources/terrain-revision/) ／ [固定火山地形](phase-02-volcanic-access-source.zip) ／ [36–37頁　葉層と若マツ](owner-reviews/d01.pdf#page=36) ／ [38–39頁　斜面と洗い場](owner-reviews/d01.pdf#page=38) ／ [追加視点の編集原本](owner-reviews/supplement/d01/README.md) | 木4個体・双岩沢の斜面と岸を原本で修正。根元J・草花C・支持面との接合、固定火山地形の退路を部位別に判定。 | [c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) |
+| D01　地形・地表・植生配置と歩行 | [設計書](phase-01.md) ／ [比較PDF](owner-reviews/d01.pdf) ／ [判定票](owner-reviews/d01.md) ／ [木・UV・テクスチャ](review-sources/tree-revision/) ／ [斜面・岸・元座標](review-sources/terrain-revision/) ／ [固定火山地形](phase-02-volcanic-access-source.zip) ／ [36–37頁　葉層と若マツ](owner-reviews/d01.pdf#page=36) ／ [38–39頁　斜面と洗い場](owner-reviews/d01.pdf#page=38) ／ [追加視点の編集原本](owner-reviews/supplement/d01/README.md) | 木4個体・双岩沢の斜面と岸を原本で修正。根元J・草花C・支持面との接合、固定火山地形の退路を背景を含む一画面で判定。 | [c5462a5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/c5462a5c455f1a1c4975bf447e396ab374f75813) |
 | D02　水辺・天候 | [設計書](phase-02.md) ／ [比較PDF](owner-reviews/d02.pdf) ／ [判定票](owner-reviews/d02.md) ／ [風雪に使う木](review-sources/tree-revision/) ／ [海岸の一波](phase-02-wave-source.zip) ／ [気象・水辺](phase-02-nature-source.zip) ／ [断面・比較図](owner-reviews/sources/) | 修正木の風雪、砂／岩の一波、気象の残留と水辺の往復。溶岩との境界は水量と接触点を判定。 | [4bc23b5](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4bc23b58849f5d193ad6e9cb9dfa58b3701d137d) |
 | D03　植物・生育 | [設計書](phase-03.md) ／ [比較PDF](owner-reviews/d03.pdf) ／ [判定票](owner-reviews/d03.md) ／ [樹種・成長の4個体](review-sources/tree-revision/) ／ [比較元の個体](phase-02-tree-source.zip) | マツとハンノキの分岐、同種3個体の成長段階。経年の連続再現は未確認。 | [3044818](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/3044818d6938cd81dd0ace1f9dc013070bdd64c4) |
 | D04　動物・生態 | [設計書](phase-04.md) ／ [PDF・7頁](phase-04-comparison.pdf) | 獣の警戒、鳥・魚の行き先、訪花、親子、漁獲を個体の所在で比較。 | [543e322](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/543e3227bc5ad8ee2e8b31f573b7b3fa9544aec4) |

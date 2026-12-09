@@ -1,5 +1,7 @@
 # D18　図面・組立・仕立て・改修
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **採用待ち・実機未検証。** 図面を作れば、別のプレイヤーやNPCも同じ条件で製作・試用・修理できることを狙う。同じ部屋の開口、椅子と長椅子の脚・支持、別体格に合わせる型紙、壊れた部材の返却を比較する。図の寸法・量はゲーム内検査用の仮値・要計測。
 
 [比較PDF](phase-18-comparison.pdf) ／ [設計D18](design-roadmap.md#d18) ／ [材料から家具・服を作るI17](implementation-roadmap.md#i17) ／ [居住中の改修・修復I18](implementation-roadmap.md#i18) ／ [既存の支持・図面・居住の設計](world.md)

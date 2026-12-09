@@ -1,5 +1,7 @@
 # D25　地域の成り立ち・地区差
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **担当レビュー**　運航と本人が知った時刻を変え、同じ生徒の登校と帰宅を4条件で判定。
 
 [担当の比較PDF](owner-reviews/d25.pdf) ／ [部位別の判定票](owner-reviews/d25.md) ／ [地区・迂回路](phase-02-volcanic-access-source.zip) ／ [地域気象](phase-02-nature-source.zip)

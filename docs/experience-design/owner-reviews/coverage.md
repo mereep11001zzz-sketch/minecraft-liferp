@@ -1,5 +1,7 @@
 # 91頁統合版から担当票への照合
 
+旧統合版からの移管時点の表。D03の3・4・10頁、D05の3頁、D25の5頁は今回の原本で差し替えた。当時の図は表の左端にある固定PDFで開ける。[差し替え先と画面照合](whole-frame-results.md)
+
 比較元は[固定した91頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/fcee6951a4ad35d7d0cf866b9ca261633cb41f63/docs/experience-design/phase-02-comparison.pdf)。ページ順に図、総合入口、過去の実機証拠、旧判定票を照合した。今の判断は[各フェーズの入口](../phase-reviews.md)から記録する。
 
 旧図は地盤・光・時刻の比較条件として再利用する。旧版で候補だった木の造形、旧票の判定欄、当時の「採用待ち」の表示は比較履歴である。各分冊の新しい票が現行の記入先。

@@ -6,7 +6,7 @@
 
 西棚の広角でE1の厚い舌、E2の浮いた板、E3の低い接合を同じ光と縮尺で比較する。割れた板の側面には実寸の縦方向の画素があり、発光オフでも縁の厚さと裂け目を残す。上流のZ＝8 mでは放熱後も段があり、Z＝2 mの横断候補だけが両方の棚に取り付く。いずれの画像も荷重・熱・残流・有効幅を検証する前の候補。D02は同じ接触番号の側流だけを切り替え、D01は同じ受け皿と西棚の支持を保持する。奥の火口支持が変わる案は独立して検討する。D05の既成岩・資源ロットの会計と数量条件は従来のとおり。
 
-[3時点を見比べる・10–13頁](owner-reviews/d05-v.pdf#page=10) ／ [D02と共通の給水比較・14頁](owner-reviews/d05-v.pdf#page=14) ／ [元の固定地形と支持の別案・15–16頁](owner-reviews/d05-v.pdf#page=15) ／ [画面単位の判定票](owner-reviews/d05-v.md#surface-r2) ／ [共通ルール](whole-frame-review.md) ／ [設計原本](owner-reviews/supplement/d05-v/surface-r2/README.md)。
+[三時点と退路の映像・14秒](owner-reviews/supplement/d05-v/surface-r2/lava-states.mp4) ／ [3時点を見比べる・10–13頁](owner-reviews/d05-v.pdf#page=10) ／ [D02と共通の給水比較・14頁](owner-reviews/d05-v.pdf#page=14) ／ [元の固定地形と支持の別案・15–16頁](owner-reviews/d05-v.pdf#page=15) ／ [画面単位の判定票](owner-reviews/d05-v.md#surface-r2) ／ [共通ルール](whole-frame-review.md) ／ [設計原本](owner-reviews/supplement/d05-v/surface-r2/README.md)。
 
 ## 岸、流路、岩盤の担当
 
@@ -33,10 +33,10 @@
 外皮と内部の温度差、皮膜が割れて流れが露出する形の参照。[USGS 火山観測所・溶岩の冷え方](https://www.usgs.gov/observatories/hvo/news/volcano-watch-how-do-lava-flows-cool-and-how-long-does-it-take) ／ [USGS 薄い外皮と流出](https://www.usgs.gov/media/videos/pahoehoe-breakout-1)
 
 
-今回の比較　[支流の接触前後](phase-02-comparison.pdf#page=84) ／ [溶岩の採用票](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
+旧統合版91頁の比較履歴　[当時の支流の接触前後](phase-02-comparison.pdf#page=84) ／ [溶岩の採用票](phase-02-comparison.pdf#page=90) ／ [担当と採用条件の対応表](phase-02-review-actions.md)。
 
-[火口と既存岩棚](phase-02-comparison.pdf#page=82) ／ [流動・冷却・固化と断面](phase-02-comparison.pdf#page=83) ／ [水接触の拡大対照](phase-02-comparison.pdf#page=84) ／ [作図原本](phase-02-volcanic-access-source.zip?raw=true)。
+旧統合版の図・原本　[火口と既存岩棚](phase-02-comparison.pdf#page=82) ／ [流動・冷却・固化と断面](phase-02-comparison.pdf#page=83) ／ [水接触の拡大対照](phase-02-comparison.pdf#page=84) ／ [作図原本](phase-02-volcanic-access-source.zip?raw=true)。
 
-## 岩棚の取り付きの追加比較
+## 旧分冊6–9頁の比較履歴
 
 西側の既存棚に固定した目線から、旧83頁②の冷却中と③の放熱後の同じ横断線Dを比較する。冷却中は浮いた舌端の厚みと裂け目があり、外皮への横断を閉じる。放熱後の候補では舌端が沈み、両岸の固定岩へ上面が連続する。Z = 2 m の同一断面で、西と東の境をまたいだ高さの差を比較する。通行を開くには、連続した幅・温度・荷重支持・下面の残流を照合する。静止図での輪郭と支持の実機判定はそれぞれ別に記録する。[立点をそろえた4コマ・6頁](owner-reviews/d05-v.pdf#page=6) ／ [横断線Dの高さ・7頁](owner-reviews/d05-v.pdf#page=7) ／ [旧退路と新しい横断・8頁](owner-reviews/d05-v.pdf#page=8) ／ [外皮と内部・9頁](owner-reviews/d05-v.pdf#page=9) ／ [判定票](owner-reviews/d05-v.md#released-edge) ／ [編集原本・固定条件・数値](owner-reviews/supplement/d05-v/README.md) ／ [D02の水側反応](owner-reviews/d02.md#contact-water)。

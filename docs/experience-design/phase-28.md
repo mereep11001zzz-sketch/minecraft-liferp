@@ -1,5 +1,7 @@
 # D28　LifeRP単体の完成・配布 ｜ 同じ候補で、初日と旧世界を遊び直す
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **配布判定の詳細設計・採用待ち。製品候補、移行、専用サーバーでの製品試験は実機未検証。** [比較PDF・6頁](phase-28-comparison.pdf) ／ [D28](design-roadmap.md#d28) ／ [I29](implementation-roadmap.md#i29) ／ [単体版の受入票](acceptance.md)。本書で判定手順を定める。JARの制作・配布・実ワールドの更新は行っていない。
 
 ## 何を引き継ぎ、何を確かめ直すか

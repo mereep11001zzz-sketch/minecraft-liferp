@@ -1,5 +1,7 @@
 # D20　仕事・事業・委任 ｜ 一工程だけ引き受け、店を任せて休む
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **設計レビュー用・採用待ち／実機未検証。** [比較PDF・5頁](phase-20-comparison.pdf) ／ [D20](design-roadmap.md#d20) ／ [I21 職と事業](implementation-roadmap.md#i21)。同じ無人時刻の小工房を比較。図の工房・金額・権限票・製品は比較用の架空例。
 
 ## 範囲と差分

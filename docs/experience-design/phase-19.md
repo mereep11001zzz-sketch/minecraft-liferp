@@ -1,5 +1,7 @@
 # D19　車両・道路交通・整備
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **担当レビュー**　左右輪の水深・支持、濡れ・着氷・通行再開を車両条件で判定。
 
 [担当の比較PDF](owner-reviews/d19.pdf) ／ [部位別の判定票](owner-reviews/d19.md) ／ [車輪と路面](owner-reviews/sources/owner_figures.py) ／ [共通街路](phase-02-volcanic-access-source.zip)

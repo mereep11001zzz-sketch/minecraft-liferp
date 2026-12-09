@@ -1,5 +1,7 @@
 # D05　地質資源・発見・採掘
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **担当レビュー**　緻密な露岩・気泡のある岩片・灰層を比べ、採取前後の残量とロットを判定。
 
 [担当の比較PDF](owner-reviews/d05.pdf) ／ [部位別の判定票](owner-reviews/d05.md) ／ [地層断面](owner-reviews/sources/owner_figures.py) ／ [固化面](phase-02-volcanic-access-source.zip)

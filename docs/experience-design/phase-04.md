@@ -1,5 +1,7 @@
 # D04　動物・生態 ｜ 林縁から水辺で四種類を観察する
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **比較レビュー用・採用待ち／実機未検証。** [比較PDF・7頁](phase-04-comparison.pdf) ／ [設計表 D04](design-roadmap.md#d04) ／ [実装表 I06](implementation-roadmap.md#i06) ／ [旧ID対応](old-id-map.md)。PDFの1頁は既存実機の岸、2〜6頁は今回の設計見本、7頁は採用項目と試験票。比較用の動物、地点記号、個体番号は本番の種リストや双岩沢の配置を決定しない。
 
 ## 決める範囲と差分

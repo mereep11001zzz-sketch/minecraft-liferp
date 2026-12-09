@@ -1,5 +1,7 @@
 # D12　学校・学び・技能 ｜ 途中の席から同じ課題に戻る
 
+[画面全体の共通レビュー基準](whole-frame-review.md)
+
 **設計レビュー用・採用待ち／実機未検証。** [比較PDF・5頁](phase-12-comparison.pdf) ／ [D12](design-roadmap.md#d12) ／ [I11 通学から放課後](implementation-roadmap.md#i11)。PDFの教室・寸法課題・教員画面は設計図。生徒の外見や実在校の制度を本採用する資料ではない。
 
 ## 既存案とここで決める範囲

@@ -1,0 +1,50 @@
+{
+  "eye_m": [
+    10.859277129173279,
+    4.822018575668335,
+    19.107401192188263
+  ],
+  "target_m": [
+    -0.1407228708267212,
+    3.122018575668335,
+    0.10740119218826294
+  ],
+  "horizontal_fov_degrees": 60,
+  "orthographic_width_m": 16.0,
+  "dimensions_px": [
+    640,
+    640
+  ],
+  "mode": "textured",
+  "triangles": 1000,
+  "geometry_and_uv_buffer_sha256": "c686600386b61735d1b769fa0c47d27f1f6100135426aba60133929815b3b274",
+  "all_modes_same_flat_normals": true,
+  "fog": false,
+  "depth_of_field": false,
+  "cast_shadow": false,
+  "tone_mapping": false,
+  "light_direction": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "ambient": 0.59,
+  "directional": 0.46,
+  "source_files": {
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/models/ridge-pine-planes.bbmodel": "f58326724a814d75af33398fc85750aab46c71ca9066224640d9b27c6be1594c",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/materials/flora-pine-bark.png": "4d813a6ed64fbb090933a5c29fdd3cf0f3bdff4539af94a688f9957b48b7f207",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/materials/flora-pine-leaf.png": "b3768eeeddcaa2493bbf009a163003f0709ef5bd43acf76e85b87de5ac0159ce",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/materials/flora-pine-mass.png": "8acb8f8edfe391b57dceb99dd567e5cf866ed48655708e9deee6acbcb7e163bf",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/materials/flora-j-bark.png": "891fdf0ea234394b87c4f1979af7fde829624a212191c28c8d20571cd3f3c1b8",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/models/ridge-pine-mass.bbmodel": "23b5b4b6a1748904310124319b040ea72ba092da3eef9d79cba45461a1841d70",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/models/young-pine-a-planes.bbmodel": "0b5860be817998e1182950811c6a3026992ad8a4a483d86321df786ae0a549ae",
+    "docs/experience-design/owner-reviews/supplement/d01-blockbench/flora/_work/models/young-pine-a-mass.bbmodel": "b103f1cca44d0abe42fd009b8d3fafb2f52d95142e99085fb1e8d2429bcfc8c2"
+  },
+  "renderer": "offline exact-source rasterizer; NOT a Blockbench screenshot or Minecraft capture",
+  "image": "young-pine-a-side-planes-textured.png",
+  "source_original": "young-pine-a-planes.bbmodel",
+  "original_sha256": "0b5860be817998e1182950811c6a3026992ad8a4a483d86321df786ae0a549ae",
+  "hydrated_texture_paths_only": true,
+  "adoption": "pending",
+  "runtime": "unverified"
+}

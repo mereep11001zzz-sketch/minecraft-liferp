@@ -1,0 +1,51 @@
+{
+  "editor": "Blockbench 5.2.4 Web, Free Model",
+  "edit": "元の材境界から対象のテクスチャと面別UVを編集。元地形の支持面と岩段の頂点を照合。",
+  "check": "編集履歴を確定してプロジェクトを書き出し、新規エディタで保存ファイルを再読込。全メッシュの頂点・面・頂点別UV・材ID、テクスチャの大きさ・透過・全可視画素を照合。",
+  "models": [
+    {
+      "file": "bank.bbmodel",
+      "version": "5.2.4",
+      "meshes": 2,
+      "faces": 294,
+      "textures": [
+        [
+          "bank-surface.png",
+          480,
+          480
+        ],
+        [
+          "bedding.png",
+          64,
+          64
+        ]
+      ],
+      "untextured": 0,
+      "groups": 0,
+      "native_edit_elements": 2,
+      "sha256": "7e9fa4a73f599d0d5c141f133ac0577b207bec45fc58c59ce3ccb24f9556e145"
+    },
+    {
+      "file": "slope.bbmodel",
+      "version": "5.2.4",
+      "meshes": 2,
+      "faces": 312,
+      "textures": [
+        [
+          "slope-surface.png",
+          480,
+          480
+        ],
+        [
+          "bedding.png",
+          64,
+          64
+        ]
+      ],
+      "untextured": 0,
+      "groups": 0,
+      "native_edit_elements": 2,
+      "sha256": "df6548f79d52f583e5b2608784ac78efe7c37f4eb93f891f09901c067fb97f53"
+    }
+  ]
+}

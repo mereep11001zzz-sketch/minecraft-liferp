@@ -1,0 +1,95 @@
+{
+  "editor": "Blockbench 5.2.4 Web, Free Model",
+  "edit": "終端枝への新梢・葉平面の追加。編集対象を親枝のグループに組み込み、両面の透過材とUVを割当。",
+  "check": "編集履歴を確定してプロジェクトを書き出し、新規エディタで保存ファイルを再読込。全メッシュの頂点・面・頂点別UV・材ID、テクスチャの大きさ・透過・全可視画素を照合。",
+  "models": [
+    {
+      "file": "R049-038.bbmodel",
+      "version": "5.2.4",
+      "meshes": 13,
+      "faces": 158,
+      "textures": [
+        [
+          "pine-bark.png",
+          256,
+          256
+        ],
+        [
+          "pine-sprays.png",
+          256,
+          256
+        ]
+      ],
+      "untextured": 0,
+      "groups": 4,
+      "native_edit_elements": 6,
+      "sha256": "23917abbfb0efe115ce7f9184fd25b1bfcd918d3a6dc175d696fbbc519bdef9d"
+    },
+    {
+      "file": "T043-010.bbmodel",
+      "version": "5.2.4",
+      "meshes": 240,
+      "faces": 2549,
+      "textures": [
+        [
+          "pine-bark.png",
+          256,
+          256
+        ],
+        [
+          "pine-sprays.png",
+          256,
+          256
+        ]
+      ],
+      "untextured": 0,
+      "groups": 76,
+      "native_edit_elements": 150,
+      "sha256": "b27bb3cc2c46c4b1db3bbf66a21d36676f7fba01004636621c10fb1f930ac943"
+    },
+    {
+      "file": "T061-094.bbmodel",
+      "version": "5.2.4",
+      "meshes": 199,
+      "faces": 2237,
+      "textures": [
+        [
+          "alder-bark.png",
+          256,
+          256
+        ],
+        [
+          "alder-sprays.png",
+          256,
+          256
+        ]
+      ],
+      "untextured": 0,
+      "groups": 61,
+      "native_edit_elements": 120,
+      "sha256": "b2f53221ec304748782eb9c1de5269b1748795a7634bad75ade671eca9286e26"
+    },
+    {
+      "file": "T076-121.bbmodel",
+      "version": "5.2.4",
+      "meshes": 357,
+      "faces": 4185,
+      "textures": [
+        [
+          "pine-bark.png",
+          256,
+          256
+        ],
+        [
+          "pine-sprays.png",
+          256,
+          256
+        ]
+      ],
+      "untextured": 0,
+      "groups": 112,
+      "native_edit_elements": 222,
+      "sha256": "264fd3a0965d45649ac46e86b1c70bcbcaa69c6e8f6aff6d6ac92584ecb69cbc"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slope": {
+    "origin_xyz_m": [
+      39,
+      74,
+      49
+    ],
+    "size_xz_m": [
+      12,
+      12
+    ],
+    "changed_mask_texels": 6383,
+    "protected_mask_changes": 0,
+    "source_corners_sha256": "dda39ec53efc89952a0bd506db1dd7fcae533af934a7434a0ffc1b10c52a0d26",
+    "vertices": 208,
+    "top_triangles": 288,
+    "riser_triangles": 24
+  },
+  "bank": {
+    "origin_xyz_m": [
+      57,
+      65,
+      80
+    ],
+    "size_xz_m": [
+      12,
+      12
+    ],
+    "changed_mask_texels": 4511,
+    "protected_mask_changes": 0,
+    "source_corners_sha256": "a6cf311b23a5e6efe66370c726a738c551a27f90d141af6742f002f1e7bd81d9",
+    "vertices": 180,
+    "top_triangles": 288,
+    "riser_triangles": 6
+  }
+}

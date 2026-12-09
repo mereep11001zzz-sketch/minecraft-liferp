@@ -1,0 +1,114 @@
+{
+  "coordinates": "Futaiwa metres, X east, Y up, Z south. Mesh positions are Blockbench units, divided by 16, then add registration.json origin.",
+  "direction_to_sun": [
+    -0.31,
+    0.79,
+    -0.41
+  ],
+  "weather": "clear",
+  "render_pixels": [
+    948,
+    604
+  ],
+  "lookup": "nearest for native textures; shared shadow map for each old/new pair",
+  "views": {
+    "slope-front": {
+      "site": "slope",
+      "eye_xyz_m": [
+        45.7,
+        74.80125,
+        50.8
+      ],
+      "target_xyz_m": [
+        43.0,
+        75.9225,
+        55.6
+      ],
+      "vertical_fov_deg": 57
+    },
+    "slope-feet": {
+      "site": "slope",
+      "eye_xyz_m": [
+        41.9,
+        76.27625,
+        53.1
+      ],
+      "target_xyz_m": [
+        43.1,
+        74.575,
+        54.1
+      ],
+      "vertical_fov_deg": 58
+    },
+    "slope-oblique": {
+      "site": "slope",
+      "eye_xyz_m": [
+        48.15,
+        73.9575,
+        54.6
+      ],
+      "target_xyz_m": [
+        43.65,
+        74.7375,
+        54.55
+      ],
+      "vertical_fov_deg": 57
+    },
+    "bank-feet": {
+      "site": "bank",
+      "eye_xyz_m": [
+        62.0,
+        67.1825,
+        84.0
+      ],
+      "target_xyz_m": [
+        62.85,
+        65.268233,
+        85.55
+      ],
+      "vertical_fov_deg": 56
+    },
+    "bank-oblique": {
+      "site": "bank",
+      "eye_xyz_m": [
+        64.8,
+        66.545,
+        80.7
+      ],
+      "target_xyz_m": [
+        61.5,
+        65.643329,
+        86.2
+      ],
+      "vertical_fov_deg": 56
+    },
+    "bank-comparison": {
+      "site": "bank",
+      "eye_xyz_m": [
+        57.5,
+        68.08875,
+        89.35
+      ],
+      "target_xyz_m": [
+        63.0,
+        65.421421,
+        85.5
+      ],
+      "vertical_fov_deg": 56
+    }
+  },
+  "bank_display_crop_top_bottom": {
+    "bank-comparison": [
+      135,
+      475
+    ],
+    "bank-feet": [
+      124,
+      464
+    ],
+    "bank-oblique": [
+      126,
+      466
+    ]
+  }
+}

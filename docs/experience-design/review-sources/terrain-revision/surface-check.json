@@ -1,0 +1,40 @@
+{
+  "slope": {
+    "slope-before": {
+      "checked_exact_top_faces": 288,
+      "top_edge_uv_texels_per_m_min_max": [
+        11.31371,
+        16.0
+      ],
+      "top_vertex_displacement_m": 0.0
+    },
+    "slope": {
+      "checked_exact_top_faces": 288,
+      "top_edge_uv_texels_per_m_min_max": [
+        15.99999,
+        16.00001
+      ],
+      "top_vertex_displacement_m": 0.0
+    },
+    "largest_preserved_riser_m": 1.5
+  },
+  "bank": {
+    "bank-before": {
+      "checked_exact_top_faces": 288,
+      "top_edge_uv_texels_per_m_min_max": [
+        11.6726,
+        16.0
+      ],
+      "top_vertex_displacement_m": 0.0
+    },
+    "bank": {
+      "checked_exact_top_faces": 288,
+      "top_edge_uv_texels_per_m_min_max": [
+        15.99999,
+        16.00001
+      ],
+      "top_vertex_displacement_m": 0.0
+    },
+    "largest_preserved_riser_m": 0.3125
+  }
+}

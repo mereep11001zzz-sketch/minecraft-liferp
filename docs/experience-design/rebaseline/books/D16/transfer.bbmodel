@@ -1,0 +1,1551 @@
+{
+ "meta": {
+  "format_version": "4.10",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "D16・鍋／お玉／皿｜仮寸法",
+ "resolution": {
+  "width": 32,
+  "height": 32
+ },
+ "elements": [
+  {
+   "name": "鍋底",
+   "type": "cube",
+   "from": [
+    -2.24,
+    0,
+    -2.24
+   ],
+   "to": [
+    2.24,
+    0.3136,
+    2.24
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      4.48
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      4.48
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "67057ac4-4d47-5ee0-8bec-97623e0410f6",
+   "box_uv": false
+  },
+  {
+   "name": "鍋0側面",
+   "type": "cube",
+   "from": [
+    -2.24,
+    0.3136,
+    -2.24
+   ],
+   "to": [
+    -1.9264,
+    2.4,
+    2.24
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      4.48
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      4.48
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "b5c188d3-711b-5339-9895-c24d8bde2861",
+   "box_uv": false
+  },
+  {
+   "name": "鍋0端面",
+   "type": "cube",
+   "from": [
+    -1.9264,
+    0.3136,
+    -2.24
+   ],
+   "to": [
+    1.9264,
+    2.4,
+    -1.9264
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      0.3136
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "0ac95101-4826-5f5f-988c-b008b8a897d7",
+   "box_uv": false
+  },
+  {
+   "name": "鍋1側面",
+   "type": "cube",
+   "from": [
+    1.9264,
+    0.3136,
+    -2.24
+   ],
+   "to": [
+    2.24,
+    2.4,
+    2.24
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      4.48
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      4.48
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "00511e30-cebd-552f-8386-167d6917a33f",
+   "box_uv": false
+  },
+  {
+   "name": "鍋1端面",
+   "type": "cube",
+   "from": [
+    -1.9264,
+    0.3136,
+    1.9264
+   ],
+   "to": [
+    1.9264,
+    2.4,
+    2.24
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.3136,
+      2.0864
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      0.3136
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.8528,
+      0.3136
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "a466f223-0679-5a4b-919d-89a73ac00fd0",
+   "box_uv": false
+  },
+  {
+   "name": "左把手",
+   "type": "cube",
+   "from": [
+    -3.28,
+    1.76,
+    -0.32
+   ],
+   "to": [
+    -2.24,
+    2.112,
+    0.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.352
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.352
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      0.352
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      0.352
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.64
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.64
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "e0964b10-1c83-5e64-906e-cda56302034c",
+   "box_uv": false
+  },
+  {
+   "name": "右把手",
+   "type": "cube",
+   "from": [
+    2.24,
+    1.76,
+    -0.32
+   ],
+   "to": [
+    3.28,
+    2.112,
+    0.32
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.352
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.352
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      0.352
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.64,
+      0.352
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.64
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.04,
+      0.64
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "e22d5e69-0538-5a88-88b4-7eebfd1db291",
+   "box_uv": false
+  },
+  {
+   "name": "お玉底",
+   "type": "cube",
+   "from": [
+    4.52,
+    0,
+    -0.56
+   ],
+   "to": [
+    5.72,
+    0.0784,
+    0.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.2,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.2,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.2,
+      1.12
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.2,
+      1.12
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "10354450-580c-59e7-95dd-ab6d627e9e3c",
+   "box_uv": false
+  },
+  {
+   "name": "お玉0側面",
+   "type": "cube",
+   "from": [
+    4.52,
+    0.0784,
+    -0.56
+   ],
+   "to": [
+    4.5984,
+    0.544,
+    0.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      1.12
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      1.12
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "b40b5421-c151-5583-98f8-3ea656a004bb",
+   "box_uv": false
+  },
+  {
+   "name": "お玉0端面",
+   "type": "cube",
+   "from": [
+    4.5984,
+    0.0784,
+    -0.56
+   ],
+   "to": [
+    5.6416,
+    0.544,
+    -0.4816
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.0784
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "0e08a3e4-cb21-5dbc-8031-c4b5c9ab362c",
+   "box_uv": false
+  },
+  {
+   "name": "お玉1側面",
+   "type": "cube",
+   "from": [
+    5.6416,
+    0.0784,
+    -0.56
+   ],
+   "to": [
+    5.72,
+    0.544,
+    0.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.12,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      1.12
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      1.12
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "d827e035-d120-5c1e-bf3e-678c8667eee6",
+   "box_uv": false
+  },
+  {
+   "name": "お玉1端面",
+   "type": "cube",
+   "from": [
+    4.5984,
+    0.0784,
+    0.4816
+   ],
+   "to": [
+    5.6416,
+    0.544,
+    0.56
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.0784,
+      0.4656
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.0784
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0432,
+      0.0784
+     ],
+     "texture": 0
+    }
+   },
+   "uuid": "b23a1997-6e67-518e-afcd-0e2fcf990425",
+   "box_uv": false
+  },
+  {
+   "name": "お玉の柄",
+   "type": "cube",
+   "from": [
+    4.912,
+    0.32,
+    0.512
+   ],
+   "to": [
+    5.328,
+    0.64,
+    3.68
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.416,
+      0.32
+     ],
+     "texture": 1
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.416,
+      0.32
+     ],
+     "texture": 1
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.168,
+      0.32
+     ],
+     "texture": 1
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.168,
+      0.32
+     ],
+     "texture": 1
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.416,
+      3.168
+     ],
+     "texture": 1
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.416,
+      3.168
+     ],
+     "texture": 1
+    }
+   },
+   "uuid": "5921553b-4be1-5403-b776-0d6d6efe77d4",
+   "box_uv": false
+  },
+  {
+   "name": "浅皿底",
+   "type": "cube",
+   "from": [
+    7.44,
+    0,
+    -1.36
+   ],
+   "to": [
+    10.16,
+    0.1904,
+    1.36
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      2.72
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      2.72
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "4ac1792b-e201-5124-8abe-f4c2b9961740",
+   "box_uv": false
+  },
+  {
+   "name": "浅皿0側面",
+   "type": "cube",
+   "from": [
+    7.44,
+    0.1904,
+    -1.36
+   ],
+   "to": [
+    7.6304,
+    0.576,
+    1.36
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      2.72
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      2.72
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "2b989b08-cd7a-520f-afd5-b24a041ce26f",
+   "box_uv": false
+  },
+  {
+   "name": "浅皿0端面",
+   "type": "cube",
+   "from": [
+    7.6304,
+    0.1904,
+    -1.36
+   ],
+   "to": [
+    9.9696,
+    0.576,
+    -1.1696
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.1904
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "0a8df22b-672c-521e-a46c-5c6ea9cffbea",
+   "box_uv": false
+  },
+  {
+   "name": "浅皿1側面",
+   "type": "cube",
+   "from": [
+    9.9696,
+    0.1904,
+    -1.36
+   ],
+   "to": [
+    10.16,
+    0.576,
+    1.36
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.72,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      2.72
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      2.72
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "0d24d199-2a8b-5046-86d1-255d4e817ef7",
+   "box_uv": false
+  },
+  {
+   "name": "浅皿1端面",
+   "type": "cube",
+   "from": [
+    7.6304,
+    0.1904,
+    1.1696
+   ],
+   "to": [
+    9.9696,
+    0.576,
+    1.36
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.1904,
+      0.3856
+     ],
+     "texture": 2
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.1904
+     ],
+     "texture": 2
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.3392,
+      0.1904
+     ],
+     "texture": 2
+    }
+   },
+   "uuid": "6b2e027f-76d4-5370-90f3-3829edce886c",
+   "box_uv": false
+  }
+ ],
+ "outliner": [
+  "67057ac4-4d47-5ee0-8bec-97623e0410f6",
+  "b5c188d3-711b-5339-9895-c24d8bde2861",
+  "0ac95101-4826-5f5f-988c-b008b8a897d7",
+  "00511e30-cebd-552f-8386-167d6917a33f",
+  "a466f223-0679-5a4b-919d-89a73ac00fd0",
+  "e0964b10-1c83-5e64-906e-cda56302034c",
+  "e22d5e69-0538-5a88-88b4-7eebfd1db291",
+  "10354450-580c-59e7-95dd-ab6d627e9e3c",
+  "b40b5421-c151-5583-98f8-3ea656a004bb",
+  "0e08a3e4-cb21-5dbc-8031-c4b5c9ab362c",
+  "d827e035-d120-5c1e-bf3e-678c8667eee6",
+  "b23a1997-6e67-518e-afcd-0e2fcf990425",
+  "5921553b-4be1-5403-b776-0d6d6efe77d4",
+  "4ac1792b-e201-5124-8abe-f4c2b9961740",
+  "2b989b08-cd7a-520f-afd5-b24a041ce26f",
+  "0a8df22b-672c-521e-a46c-5c6ea9cffbea",
+  "0d24d199-2a8b-5046-86d1-255d4e817ef7",
+  "6b2e027f-76d4-5370-90f3-3829edce886c"
+ ],
+ "textures": [
+  {
+   "id": "0",
+   "uuid": "fbd0adcf-ed13-5031-a07c-a5aed6e33443",
+   "name": "iron.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADMElEQVR4nF2WXY7dIAxGXWQhxA67hXb/KEIW6sPJPUNvHmZyE7Dx92Pn1+8/f8cYz/P03jOTm9baOeec01p7nicixhjcn3PGGBHxPM+cMyJYmZlVtfd25RjjnNP4zRXXtfdurfGXy9BmXWuxMjPJ0Xvfe5OVlRkRVXU+1xhjrdVaIxZ/q2qt1XuPiN57VZmPxZyd6K21tRbFrbWSg/O3qqpKrDLTglgAgMTiJylFmMQiHBGNf+ecqrJGEBRWCuImIuacxGqtzTmJSD4e7r0J2Ht/jw8U3oPpWsvnwM22qgJ6j5mZlPU8D4eT0ZQTkhNIAqoKNOec0GDu1lrvXTLVHqVwA/9v8qpCeWy2IMjITDJxGsKxTDVD/i16njSi997nnDwSlrWW1MkWKLMAkijRXfL8CryqMAXgEkvGCAfDCFoTwbaZbiIh45yTgM4epQl2ek03eC4p9ZiZbygAkOcXR16DldX03tH7WovcmpbnGkUrWJNstzEGauEpFgNQY8GYDNsqbCH85JTI14KS0JxIhWA6QpxztJjyBWIEor2Jg3hYds5pdxR9RMTneVQIJcMEhJFMuJCAsn6Pn9nAxF4ELHPOVwOZRDQ6C+7OzF6dpBohrxH9brZQMsbgpzTc/dw0t94VhQD03l8HuRRMOYvuVbVE1wQCYr/JTNBDUe884GhE+fIk/ZKUtzZYpsMpyEEWn04eET/ioyGrCrsKC/beJNYBFE13McjdB9+aOKDoO7kcPrwVRpIJNClv59MZnd7N9i2yoCGl1kFHsggkzwnEmdJ19Tkn79ZG7WQiFnXYwx0vMoQuGII3XNqiuY2ltgR4I5nOcgBYoswRkaAG2Xs3sEMSqo2CnGI2r/hMx1sXIgz6X60hmSfKC4sCH4q0v8Z1aU/RoCbVxas5Z97TlaXoKj6Tdu/tdw4mJ4o9WCkT9B47EZH6wlmqlZS8PpLDL3OwRQr5HHmb4H+u+wSyQcbnu8+Ob3vXH7yac1JrXP08ItJm8DPhPmw7rrmHcKlSezzhrejD/FqrOcsoGZLdRk03Yl4eRUjjM+/Es/f+821q23L/1+cpnc79rLn1pksEYO/9D7ojkHoeXuClAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "1",
+   "uuid": "7400491a-c67b-59bc-aad5-231394e88744",
+   "name": "wood.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAACd0lEQVR4nHWWW67bMAxEWYLQ6rqgLqdrDALDMAThfoxzPGJafwSyQvExM6T86++f31W11oqItVZVzTkzU6+ZmZna0assqyoi5pzY66xOxedZa9UYY86pd1nIu17XWjopF209xpA9jwfIzJK17EhQprLzHQIrIb0271RPfiUE9K6SvUAScTSUVqtblmMM0L7B9AoEF+k4Ab6DX8+aNblqsxwH/cK5Frk/aIEqlbVSgSHC13meTgCLqrquyxMEpao6z9Pl5A8M3QEoGRCIL9MGIB6VuBJyGNxszrmpBaLw2ErWX1UFLOxQAVTjoRzTRqmDpn15dLi9+7xXyOyhi96BIjQKkuCDTMEEEc85KTFJs/l16BqTFE1P0NIsEGS9Xi/FhHo6pfHPvm/6IiJcXTdcDkV8DYzcx0MbZyRBla7mTabNO1hBMtICJReFx7sb2GBM0vdfAjd6wzq8yXeM8fQXnQzujhKsODH4dcToR9eFxyjKSZtrNOQ3PUjTi3BWWd+5XtfVxlGLhwvYi33Qfh88jgMwH4gavl6svzrbPm5jv3GfvwDhf13DYPHZ8CRYjw5lqfnzlIU2sCMpZj3DoFGtOuAjPqM37ZasNrNcVO2CRSrMO+9Ed+qNUs0FjwdzVbgK/6nLpqV6v9+tiRBMRBzHQRi8s6kjfr34l4O0tFVAcAcq9ksYZHwAO2EUjXCeCweP27TaG/gbH/8WaRqbcybyin2YaN1uRC5RFLLs28mnG2k930ywn19TxTvIBRqf68zz4Pi9iaO0sYWQmpbY99Zx6NN6/iZJkgjr/uu6cO2T1YnhSNNSi3Tn18BBA54d9PAXvhxhbwgF/gHvaCUr1oDkswAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "2",
+   "uuid": "091957aa-00a3-5b99-bfa7-4ddbf613b722",
+   "name": "teal.png",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "internal": true,
+   "mode": "bitmap",
+   "wrap_mode": "repeat",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADRklEQVR4nE2WUaolKwxF7RBEHNYb15tBz1eCiPTHqruu9VHU8cRkZ2cn+ue/v//fe/fevffW2r03M6uK7znnWisi7r28MYuIqppzttbWWmMMDc457efpvcc5B3ettb13RPDHvddtYwziRURmYvM+rFfV3jszxxi99957VeUXJ4L4996qYuXNjHdrDTRjDOBjzEYiAWXvDayICIADWTgYCY114mXmWuucAznnnIjgnZl77703QMcYsfcWGv/xc84JtHMO2yhJa+1lmZoB3/IAFIo+4EST8bVWVUXEnBNouKPg8BMRuCCMwcjvt2b4VTN4oQZSTFoCryrk5IoyO+ecc6S6tZZYZCZIBYtTTCEaG9CMMSRTS2iAADlMLFAVKFzhG9ckDtI5J0mMMSJircWKXFHCLzk2IBgriVTwwja4QuOs4B1fWFIYakN73XsTjFb4bTo7doxBErh+yUTNpgUN6ru19pHwuiY7gMAm/YlrhVtVKI1U7DUESsPfe9PqKWQUAkBFTSR+skWZYU8wGpgxhaLSTsEI+t6WcXJYagtI0gxEFqmWem2tpa2kfgCCdvmAIt4KhonWfqYpbzX92yLnHL0gVowgAX4pl70maf5EIFR7raUcWmsBKCUPcIVUVeoHG/wSGBwMMVmFanSVmQFraIDqvyeEHUsYtUsfYPl2BiipGU6+8noeya+pOEEdFYRxCx723riGMd5VFez57YufB0d7bwWKrzkn5NLwUI80AMokRmNjjE/m8GhLExI4JOsQdHjgSOVYavv/G7GmjOyos/MZSUgdUDgnTFS6WcGPNUvHiMW0ZdhjWvQnurL7aDES+g6ATDD9cs4e0hS7hXonMJyQZVV52GFMDV7v37i2IVmCFnlURfq1NhD70uiA4snM70rhQO29e9migNaWbjJLPpCmhzmz1mP4G9e2u+mTE6bvBQDX9ColUaOqgGwozL33uzfg3bElxfYnZwPfzGTHMlqinvKpk98jHiOuFO3nVOBfPqDOSqhaREX2ay02EmnOGR7le2/goDMHOC7sAGaGokDsnhAU35zWWkmJvGhiB0wmOVR4d3uPM9/O/HjuzmSctu6c00GPqO0s70Jqw0ngxdmx6NmJz39HM6Pf6nS3LgAAAABJRU5ErkJggg=="
+  }
+ ]
+}

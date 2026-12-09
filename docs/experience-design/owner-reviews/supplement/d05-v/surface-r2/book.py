@@ -72,10 +72,16 @@ def assemble(work,baseline,out):
                ('14–15','D02と共通の給水差、D01と共通の無流下地盤。16頁に火口の支持変更を別提案。')]
         for j,(n,caption) in enumerate(lines):
             y=411+j*44;text(p,32,y,n,19,RUST);text(p,119,y,caption,15)
+        text(p,32,568,'判定票の映像（14秒）　0–8秒は三時点・発光の有無、8–14秒は元の退路と横断候補。',14,RUST)
         text(p,32,596,'2–9頁は旧比較・旧判定条件。元のページ番号で参照できる。',14,SUB)
         doc.insert_pdf(original,from_page=1,to_page=8,links=True)
         for i in range(1,9):
             pp=doc[i];pp.insert_font(fontname='JR2',fontfile=font)
+            # The imported range excludes the old cover. Reinstate the original back-to-cover targets.
+            for old_link in original[i].get_links():
+                if old_link['kind'] == fitz.LINK_GOTO and old_link['page'] == 0:
+                    pp.insert_link({'kind':fitz.LINK_GOTO, 'from':old_link['from'], 'page':0,
+                                    'to':old_link['to'], 'zoom':old_link.get('zoom',0)})
             w=pp.rect.width;box(pp,(w-276,7,w-17,38),PAPER)
             text(pp,w-268,28,'比較履歴  3301c22    ／    改訂案 10–16頁',12,RUST)
         p=page(doc,font,10,'前縁の移動と外皮の輪郭','全景    ／    発光オフ',

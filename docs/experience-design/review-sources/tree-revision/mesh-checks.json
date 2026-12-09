@@ -1,0 +1,70 @@
+{
+  "T076-121": {
+    "native_sha256": "6ec5146ef6336d3ad7d476e3599bcfe11a8a607008ed2e5af34942141e4a444c",
+    "source_wood_SHA256_sorted_world_XYZ_f32": "3dc077e452800ac5b3f96879d73c108d88337f3550d035e16ce14c328c0828bb",
+    "saved_wood_SHA256_sorted_world_XYZ_f32": "3dc077e452800ac5b3f96879d73c108d88337f3550d035e16ce14c328c0828bb",
+    "triangles_matching_source": 1762,
+    "opaque_petiole_and_axis_checks": 977,
+    "UV_islands_used": 25,
+    "max_leaf_base_to_shoot_axis_m": 5.5184904788621784e-08,
+    "max_new_shoot_socket_outside_parent_hull_m": 0.0,
+    "max_quad_plane_error_m": 1.0356376920200133e-07,
+    "max_edge_density_error_px_at_16px_per_m": 1.3185351015465585e-06,
+    "degrees_leaf_plane_tilt_p10_p50_p90": [
+      15.8,
+      37.3,
+      56.6
+    ]
+  },
+  "T061-094": {
+    "native_sha256": "08340f5a16b0f776e94aa0a6419bfa463fc18a24e29a58373b81f3c3841d9672",
+    "source_wood_SHA256_sorted_world_XYZ_f32": "6ed139630f9064bca1d74b658abe532f2e2aac90843fe5c78dc5e256033ffcf7",
+    "saved_wood_SHA256_sorted_world_XYZ_f32": "6ed139630f9064bca1d74b658abe532f2e2aac90843fe5c78dc5e256033ffcf7",
+    "triangles_matching_source": 904,
+    "opaque_petiole_and_axis_checks": 535,
+    "UV_islands_used": 25,
+    "max_leaf_base_to_shoot_axis_m": 4.6780273022468783e-08,
+    "max_new_shoot_socket_outside_parent_hull_m": 0.0,
+    "max_quad_plane_error_m": 9.608006741841705e-08,
+    "max_edge_density_error_px_at_16px_per_m": 1.3072963085392075e-06,
+    "degrees_leaf_plane_tilt_p10_p50_p90": [
+      19.5,
+      41.7,
+      59.7
+    ]
+  },
+  "T043-010": {
+    "native_sha256": "d1e7aac85885d52085ae7bc51a37afb8a4d40a2552ceabd92e5317f89ea5d63b",
+    "source_wood_SHA256_sorted_world_XYZ_f32": "6707dd18de66cc26c9a9fa7e2c28dfbe627a7a591231a6a767a50a831e414595",
+    "saved_wood_SHA256_sorted_world_XYZ_f32": "6707dd18de66cc26c9a9fa7e2c28dfbe627a7a591231a6a767a50a831e414595",
+    "triangles_matching_source": 896,
+    "opaque_petiole_and_axis_checks": 657,
+    "UV_islands_used": 20,
+    "max_leaf_base_to_shoot_axis_m": 5.4970957149732535e-08,
+    "max_new_shoot_socket_outside_parent_hull_m": 0.0,
+    "max_quad_plane_error_m": 1.0823467284193888e-07,
+    "max_edge_density_error_px_at_16px_per_m": 1.3206777609298115e-06,
+    "degrees_leaf_plane_tilt_p10_p50_p90": [
+      16.2,
+      38.0,
+      56.6
+    ]
+  },
+  "R049-038": {
+    "native_sha256": "65fddf5d3c0b8105e1f23b0f0b5e23aa483590c4ce7031a16e4fb7963662e0a6",
+    "source_wood_SHA256_sorted_world_XYZ_f32": "c3dfb04d9607d6bf95b5eab656dcaca8787ee07c1f06f3487a9a120c97cc8aca",
+    "saved_wood_SHA256_sorted_world_XYZ_f32": "c3dfb04d9607d6bf95b5eab656dcaca8787ee07c1f06f3487a9a120c97cc8aca",
+    "triangles_matching_source": 104,
+    "opaque_petiole_and_axis_checks": 18,
+    "UV_islands_used": 4,
+    "max_leaf_base_to_shoot_axis_m": 3.096466229516699e-08,
+    "max_new_shoot_socket_outside_parent_hull_m": 0.0,
+    "max_quad_plane_error_m": 6.342363027935167e-08,
+    "max_edge_density_error_px_at_16px_per_m": 9.452732765424798e-07,
+    "degrees_leaf_plane_tilt_p10_p50_p90": [
+      20.2,
+      33.9,
+      55.8
+    ]
+  }
+}

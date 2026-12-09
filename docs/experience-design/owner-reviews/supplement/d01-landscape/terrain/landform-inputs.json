@@ -1,0 +1,46 @@
+{
+  "unit": "metres",
+  "coordinates": "X east, Y up, Z south; 1 block = 1 metre",
+  "source_commit": "a3666fbce4d9f1d0612d43ef12b9989d7c8271ca",
+  "extent_xz": [0, 112, 0, 128],
+  "futaiwa": {
+    "stations_z": [0, 14, 29, 43, 57, 72, 86, 101, 114, 128],
+    "west_divide_x": [16, 12, 21, 15, 21, 11, 18, 24, 29, 37],
+    "west_divide_above_water": [20, 19, 23, 17, 18, 16, 14, 15, 17, 13],
+    "east_divide_x": [98, 102, 94, 99, 92, 100, 94, 87, 82, 76],
+    "east_divide_above_water": [18, 21, 25, 20, 24, 17, 19, 21, 19, 17],
+    "east_rock_toe_offset": [15, 16, 13, 15, 11, 13, 10, 12, 10, 9],
+    "east_rock_height": [3.5, 5.5, 7.5, 4.0, 8.0, 5.5, 3.5, 6.5, 4.0, 7.0],
+    "west_soil_hollows": [[35, 30, 12, 7, 2.2], [44, 57, 10, 12, 3.4], [42, 98, 13, 8, 2.2]],
+    "east_scree_hollows": [[74, 43, 6, 9, 1.1], [80, 98, 5, 11, 1.2]],
+    "route_visual_core_radius": 1.7,
+    "route_transition_radius": 6.5,
+    "retained_anchors": [[76.5, 121.5, 2.6, 6.0], [77.792, 120.22357, 1.2, 3.5], [59.47515, 88.60533, 1.0, 2.5], [59.24725, 90.13315, 1.0, 2.5]],
+    "river_water_reference": "docs/progress/09.1-01/futaiwa/terrain/basin.npz/water",
+    "landform_labels": [
+      {"id": "F01", "name": "東の分水尾根と露岩壁", "xz": [87, 54]},
+      {"id": "F02", "name": "西の土斜面と浅い集水くぼみ", "xz": [43, 57]},
+      {"id": "F03", "name": "露岩の足元の礫だまり", "xz": [75, 44]},
+      {"id": "F04", "name": "外岸の侵食端と内岸の堆積棚", "xz": [68, 86]},
+      {"id": "F05", "name": "南の尾根の方向転換と根元J", "xz": [76.5, 121.5]}
+    ]
+  },
+  "estuary": {
+    "river_axis_knots_z": [0, 21, 43, 65, 83, 102, 128],
+    "river_axis_knots_x": [65, 58, 67, 60, 51, 55, 57],
+    "channel_halfwidth": [3.5, 4.5, 6, 7, 10, 19, 36],
+    "process": "上流から低勾配化。凹岸は切り立ち、凸岸は砂礫洲。河口の流路が開き、干潟と砂州がずれる。"
+  },
+  "coast": {
+    "shore_knots_x": [0, 16, 32, 51, 66, 82, 98, 112],
+    "shore_knots_z": [87, 84, 80, 70, 66, 58, 65, 69],
+    "process": "西の入り江は緩い浜と後浜、東の岩岬は急崖と斜交する岩盤。ポケット砂浜は岬の根で止まる。"
+  },
+  "volcano": {
+    "source_to_scene_translation_m": [56, 60, 28],
+    "crater_center": [52, 67],
+    "crater_radius": 8.5,
+    "process": "切れた火口縁、急な内壁、灰がたまる凹地、古い溶岩流の側縁と崩れた礫斜面。流動層・熱・固化判定はD05-V参照。",
+    "dynamic_lava_included": false
+  }
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "frame": 0,
+    "seconds": 0.0,
+    "phase": 0.014,
+    "sun_altitude_deg": 2.819899797439575,
+    "sun_east_south_deg": 85.82101440429688,
+    "angular_separation_AB_deg": 2.701218860507784,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          60,
+          180
+        ],
+        "cloud_transmission": 0.9403,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          62,
+          169
+        ],
+        "cloud_transmission": 0.6946,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          70,
+          165
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          69,
+          150
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          76,
+          133
+        ],
+        "cloud_transmission": 0.03,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          74,
+          116
+        ],
+        "cloud_transmission": 0.0336,
+        "sky_visibility": 0.0
+      }
+    ]
+  },
+  {
+    "frame": 48,
+    "seconds": 4.0,
+    "phase": 0.264,
+    "sun_altitude_deg": 33.906192779541016,
+    "sun_east_south_deg": -6.0761942863464355,
+    "angular_separation_AB_deg": 2.7011638024117572,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": false,
+        "xy": [
+          -231,
+          346
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "B",
+        "visible_position": false,
+        "xy": [
+          -223,
+          337
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "C",
+        "visible_position": false,
+        "xy": [
+          -214,
+          339
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "D",
+        "visible_position": false,
+        "xy": [
+          -209,
+          325
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "E",
+        "visible_position": false,
+        "xy": [
+          -197,
+          313
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "F",
+        "visible_position": false,
+        "xy": [
+          -193,
+          297
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      }
+    ]
+  },
+  {
+    "frame": 93,
+    "seconds": 7.75,
+    "phase": 0.498375,
+    "sun_altitude_deg": 0.3275960683822632,
+    "sun_east_south_deg": -89.51532745361328,
+    "angular_separation_AB_deg": 2.70122175760451,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": false,
+        "xy": [
+          689,
+          221
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      },
+      {
+        "star": "B",
+        "visible_position": false,
+        "xy": [
+          698,
+          220
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      },
+      {
+        "star": "C",
+        "visible_position": false,
+        "xy": [
+          704,
+          229
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      },
+      {
+        "star": "D",
+        "visible_position": false,
+        "xy": [
+          713,
+          221
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      },
+      {
+        "star": "E",
+        "visible_position": false,
+        "xy": [
+          727,
+          222
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      },
+      {
+        "star": "F",
+        "visible_position": false,
+        "xy": [
+          738,
+          213
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0073
+      }
+    ]
+  },
+  {
+    "frame": 125,
+    "seconds": 10.416666666666666,
+    "phase": 0.6650416666666666,
+    "sun_altitude_deg": -28.82200050354004,
+    "sun_east_south_deg": -144.49600219726562,
+    "angular_separation_AB_deg": 2.7011728415245435,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          511,
+          79
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          521,
+          76
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          528,
+          84
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          538,
+          75
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          554,
+          75
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          567,
+          65
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 134,
+    "seconds": 11.166666666666666,
+    "phase": 0.7119166666666666,
+    "sun_altitude_deg": -32.95938491821289,
+    "sun_east_south_deg": -163.5923614501953,
+    "angular_separation_AB_deg": 2.7011629843880613,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          449,
+          53
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          459,
+          48
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          468,
+          54
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          477,
+          44
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          495,
+          41
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          507,
+          30
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 143,
+    "seconds": 11.916666666666666,
+    "phase": 0.7587916666666666,
+    "sun_altitude_deg": -33.99674606323242,
+    "sun_east_south_deg": 176.18157958984375,
+    "angular_separation_AB_deg": 2.7011627643264307,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          381,
+          39
+        ],
+        "cloud_transmission": 0.35,
+        "sky_visibility": 0.35
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          391,
+          32
+        ],
+        "cloud_transmission": 0.35,
+        "sky_visibility": 0.35
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          401,
+          36
+        ],
+        "cloud_transmission": 0.361,
+        "sky_visibility": 0.361
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          409,
+          24
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          427,
+          18
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          438,
+          5
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 153,
+    "seconds": 12.75,
+    "phase": 0.810875,
+    "sun_altitude_deg": -31.30097198486328,
+    "sun_east_south_deg": 154.09959411621094,
+    "angular_separation_AB_deg": 2.701173734466028,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          304,
+          41
+        ],
+        "cloud_transmission": 0.03,
+        "sky_visibility": 0.03
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          311,
+          32
+        ],
+        "cloud_transmission": 0.03,
+        "sky_visibility": 0.03
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          322,
+          34
+        ],
+        "cloud_transmission": 0.0105,
+        "sky_visibility": 0.0105
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          327,
+          20
+        ],
+        "cloud_transmission": 0.3066,
+        "sky_visibility": 0.3066
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          344,
+          10
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "F",
+        "visible_position": false,
+        "xy": [
+          352,
+          -6
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 178,
+    "seconds": 14.833333333333334,
+    "phase": 0.9410833333333334,
+    "sun_altitude_deg": -11.689091682434082,
+    "sun_east_south_deg": 107.82350158691406,
+    "angular_separation_AB_deg": 2.7012162265380333,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          136,
+          116
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          139,
+          105
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          148,
+          101
+        ],
+        "cloud_transmission": 0.35,
+        "sky_visibility": 0.35
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          147,
+          87
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          156,
+          70
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          155,
+          53
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 1.0
+      }
+    ]
+  },
+  {
+    "frame": 186,
+    "seconds": 15.5,
+    "phase": 0.98275,
+    "sun_altitude_deg": -3.472921371459961,
+    "sun_east_south_deg": 95.15125274658203,
+    "angular_separation_AB_deg": 2.701220723418758,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          91,
+          152
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.3643
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          94,
+          140
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.3643
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          102,
+          137
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.3643
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          101,
+          122
+        ],
+        "cloud_transmission": 0.35,
+        "sky_visibility": 0.1275
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          109,
+          105
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.3643
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          107,
+          88
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.3643
+      }
+    ]
+  },
+  {
+    "frame": 192,
+    "seconds": 16.0,
+    "phase": 1.014,
+    "sun_altitude_deg": 2.819899797439575,
+    "sun_east_south_deg": 85.82101440429688,
+    "angular_separation_AB_deg": 2.701218860507784,
+    "stars": [
+      {
+        "star": "A",
+        "visible_position": true,
+        "xy": [
+          60,
+          180
+        ],
+        "cloud_transmission": 0.9621,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "B",
+        "visible_position": true,
+        "xy": [
+          62,
+          169
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "C",
+        "visible_position": true,
+        "xy": [
+          70,
+          165
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "D",
+        "visible_position": true,
+        "xy": [
+          69,
+          150
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "E",
+        "visible_position": true,
+        "xy": [
+          76,
+          133
+        ],
+        "cloud_transmission": 0.8834,
+        "sky_visibility": 0.0
+      },
+      {
+        "star": "F",
+        "visible_position": true,
+        "xy": [
+          74,
+          116
+        ],
+        "cloud_transmission": 1.0,
+        "sky_visibility": 0.0
+      }
+    ]
+  }
+]

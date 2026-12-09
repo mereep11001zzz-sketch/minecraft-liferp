@@ -1,10 +1,10 @@
 # LifeRP 単体版の体験と設計
 
-> **2026-12-10 設計01：P01-R2・64頁比較資料を検版中。** [原本・比較PDF・回収記録](design-01/README.md) ／ [全31設計・5実装の影響](design-01/phase-impact.md)。保存済みR1/R2、UV比較16画像・4断面、素材20原本・画像を継承。形・道・支持・C/Jは維持。採用未判定・実機未実施。後続26設計行・実装5セットの更新待ちは全体の完成に数えない。
+> **現行の進行順は[設計・実装の進行順](phase-sequence.md)。新しい設計01は人体・基本動作。** 前の設計01「地形・地表・歩行」は現行14に継承。[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf) ／ [原本・刊行記録](design-01/README.md)。設計採用・実機検証・他冊への反映の状態は変わらない。
 
 [全フェーズ再編・設計分冊の進捗と再開点](rebaseline/README.md)
 
-[設計フェーズ表](design-roadmap.md) ／ [実装フェーズ表](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)
+[現行の設計・実装順](phase-sequence.md) ／ [既存D別の詳細](design-roadmap.md) ／ [実装I別の詳細](implementation-roadmap.md) ／ [旧ID対応表](old-id-map.md)
 
 **詳細設計と比較PDFは[フェーズ別のレビュー一覧](phase-reviews.md)から開く。** [D01の既存証拠と採用待ちの部位](design-roadmap.md#resume)
 

@@ -1,5 +1,7 @@
 # フェーズごとの詳細設計と比較PDF
 
+> **現行の順番とPDFの扱い**：[フェーズ順](phase-sequence.md) ／ [更新・検版ルール](phase-publication.md)。下の資料は既存の採否をたどるための入口で、新構成全体の最新PDF一覧ではない。
+
 [再編後の分冊・検版と残件](rebaseline/README.md) ／ [旧担当からの移管](rebaseline/plan/README.md)
 
 **全体再編を開始する入口**：[全フェーズ再編の作業指示](phase-rebaseline-goal.md) ／ [着手時点の設計・実装対応](phase-rebaseline-audit.md)。現行の採用・未確認の区別は維持する。以下の既存冊子は再編後の新設計PDFではない。

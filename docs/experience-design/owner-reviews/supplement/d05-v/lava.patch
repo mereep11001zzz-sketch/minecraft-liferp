@@ -1,0 +1,104 @@
+--- study.py
++++ study.py
+@@ -2,7 +2,7 @@
+ from pathlib import Path
+ import numpy as np
+ from PIL import Image,ImageDraw,ImageFont
+-from scipy.ndimage import gaussian_filter
++from scipy.ndimage import gaussian_filter, distance_transform_edt
+ import subprocess,json
+ here=Path(__file__).parent
+ def smooth(t):return np.clip(t,0,1)**2*(3-2*np.clip(t,0,1))
+@@ -40,7 +40,7 @@
+ side=(x>=center(z)+1.05)&(x<23)
+ waterbed=floor+.55+.085*np.maximum(x-2,0)
+ land=np.where(side,np.minimum(land,waterbed + np.minimum(2.5,wd*1.5)-.31),land)
+-def build(stage,water,filename):
++def build(stage,water,filename,glow=True):
+  a,th=shape(stage)
+  X=np.floor(x*16)/16; Z=np.floor(z*16)/16
+  surf=land.copy()
+@@ -69,6 +69,39 @@
+  if stage==2:heat*=0
+  surf+=np.where(a,(1-crack)*(.08 if stage else .035)+.025*stripe,0)
+  if stage==2:surf=np.where(a,np.round(surf*9)/9,surf)
++ # Anchor the edited surface to the original tongue/bank contact. Existing land never moves.
++ # Inside distance (metres) and the height of the nearest external rock sample.
++ cells, nearest=distance_transform_edt(a,return_indices=True)
++ margin=np.maximum(cells-1,0)*step
++ old_edge=land[nearest[0], nearest[1]]
++ seam=smooth((1.65-np.abs(z-2.))/.36)
++ if stage==1:
++  # Lifts five broken rows into ragged rafts. A deeply recessed joint separates rafts and the bank.
++  # Darkness persists when emission is absent. Ruptured sections expose a small, raised lip.
++  broken=1-smooth((gap-.015)/.18)
++  border=1-smooth((margin-.04)/.25)
++  lip=smooth((margin-.14)/.10)*(1-smooth((margin-.31)/.22))
++  surf+=np.where(a,seam*(-.17*broken-.24*border+.12*lip*(.65+.35*np.cos(Z*9.1+X*3.1))),0)
++ elif stage==2:
++  # In the independently cooled area only, settled material fills the interface up to the shelf.
++  # The first occupied sample agrees with neighbouring old rock. Corrugations remain further in.
++  first=np.argmax(a,axis=1);last=a.shape[1]-1-np.argmax(a[:,::-1],axis=1)
++  row=np.arange(a.shape[0])
++  west=land[row,np.maximum(0,first-1)][:,None]
++  east=land[row,np.minimum(a.shape[1]-1,last+1)][:,None]
++  across=np.clip((x-x[row,first][:,None])/np.maximum((last-first)[:,None]*step,step),0,1)
++  arch=np.sin(np.pi*across)**2
++  ramp=(1-across)*west+across*east+arch*(.23+.020*stripe)
++  old_surface=surf
++  surf=np.where(a,np.maximum(land,(1-seam)*surf+seam*ramp),surf)
++  # Redistribute the displaced volume inside this tongue, away from the reviewed crossing.
++  shoulder=a*smooth((z-4.)/1.0)*smooth((13.-z)/1.0)*smooth(margin/.65)
++  surf+=shoulder*(np.sum(old_surface-surf)/np.sum(shoulder))
++  assert abs(np.sum(surf-old_surface)*step**2)<1e-6
++ # Persist a lab transect, sampled from both final height fields after the visual edit.
++ section=np.isclose(z,2.) & (x>=-1.5) & (x<=4.5)
++ np.savetxt(here/('stage%d-section.csv'%stage),np.column_stack((x[section],land[section],surf[section],a[section].astype(int))),fmt='%.5f',delimiter=',',header='x_m,original_ground_m,upper_surface_m,lava_footprint',comments='')
++ if not glow: heat=np.zeros_like(heat)
+  moisture=np.zeros_like(x,dtype=bool)
+  if water:
+   moisture=side&(wd<.46)&~a
+@@ -81,10 +114,17 @@
+  rock=np.stack([81+grit+rust*47,78+grit+rust*14,81+grit-rust*1],axis=2)
+  lin=np.clip((heat-.02)*1.6,0,1)
+  lava=np.stack([45+fleck*14+pixel*7+9*stripe+lin*200,45+fleck*12+pixel*6+6*stripe+np.maximum(0,heat-.20)*217,51+fleck*12+pixel*6+5*stripe-np.minimum(heat,.38)*58+np.maximum(0,heat-.64)*90],axis=2)
++ if stage==1:
++  # Shadowed undercuts and torn plates have body colour in zero-emission lighting.
++  recess=seam*np.maximum(1-smooth((gap-.015)/.18),1-smooth((margin-.03)/.16))
++  lava*=1-.42*recess[:,:,None]
+  if water:
+   chilled=np.stack([68+fleck*11+stripe*2,69+fleck*11+stripe*2,74+fleck*12+stripe*3],axis=2)
+   lava=np.where((edge&a)[:,:,None],chilled,lava)
+- if stage==2: lava=rock*.72+np.stack([stripe*4, stripe*4, stripe*5],axis=2)
++ if stage==2:
++  lava=rock*.72+np.stack([stripe*4, stripe*4, stripe*5],axis=2)
++  welded=seam*(1-smooth(margin/.70))
++  lava=lava*(1-.64*welded[:,:,None])+rock*(.64*welded[:,:,None])
+  col=np.where(a[:,:,None],lava,rock)
+  watercol=np.stack([45+5*stripe,102+9*stripe,118+12*stripe],axis=2)
+  col=np.where(moisture[:,:,None],watercol,col)
+@@ -96,7 +136,7 @@
+  col=(col*shade[:,:,None]).clip(0,255).astype('uint8')
+  surf.astype('float32').tofile(here/'field.tmp')
+  col.tofile(here/'color.tmp')
+- subprocess.run([str((here/'render').resolve()),str(here/'field.tmp'),str(here/'color.tmp'),str(here/filename),str(x.shape[1]),str(x.shape[0]),str(stage),'1' if filename.startswith('close') else '0'],check=True)
++ subprocess.run([str((here/'render').resolve()),str(here/'field.tmp'),str(here/'color.tmp'),str(here/filename),str(x.shape[1]),str(x.shape[0]),str(stage),'2' if filename.startswith('edge') else ('1' if filename.startswith('close') else '0')],check=True)
+ def renderall():
+  subprocess.run(['g++','-O3','-std=c++17',str(here/'view.cpp'),'-o',str(here/'render')],check=True)
+  for n in range(3):build(n,False,'basin%d.ppm'%n)
+--- view.cpp
++++ view.cpp
+@@ -7,7 +7,12 @@
+ int main(int argc,char**v){
+  int nx=atoi(v[4]),nz=atoi(v[5]);std::vector<float> h(nx*nz);std::vector<unsigned char> c(nx*nz*3);
+  FILE*f=fopen(v[1],"rb");fread(h.data(),4,h.size(),f);fclose(f);f=fopen(v[2],"rb");fread(c.data(),1,c.size(),f);fclose(f);
+- bool close=atoi(v[7]); Vec eye=close?Vec{6.9,4.67,4.8}:Vec{-5.9,3.68,-4.2};Vec aim=close?Vec{2.0,1.66,10.6}:Vec{1.6,1.48,10.2};
++ int close=atoi(v[7]); Vec eye=close?Vec{6.9,4.67,4.8}:Vec{-5.9,3.68,-4.2};Vec aim=close?Vec{2.0,1.66,10.6}:Vec{1.6,1.48,10.2};
++ if(close==2){
++  // Player height over the same fixed left shelf, tilted toward the original transect D.
++  int ix=floor((-2.625+44)*16), iz=floor((1.6875+20)*16);
++  eye={-2.625,h[iz*nx+ix]+1.62,1.6875}; aim={1.00,.76,2.125};
++ }
+  Vec forward=(aim-eye).norm(),right=Vec{0,1,0}.cross(forward).norm(),up=forward.cross(right);
+  int W=1060,H=574;std::vector<unsigned char> out(W*H*3);
+  for(int j=0;j<H;j++)for(int i=0;i<W;i++){

@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "fish-clearance-fixture",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "trunk-envelope",
+      "type": "cube",
+      "uuid": "abf4cfee-738a-5939-8853-35ffca278fb7",
+      "from": [
+        -1.1,
+        0,
+        -0.32
+      ],
+      "to": [
+        1.1,
+        1.28,
+        0.32
+      ],
+      "origin": [
+        0.0,
+        0.64,
+        0.0
+      ],
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "export": true,
+      "visibility": true
+    },
+    {
+      "name": "nose",
+      "type": "cube",
+      "uuid": "93bfee5b-b004-5d63-b340-27409ae165ad",
+      "from": [
+        1.1,
+        0.36,
+        -0.21
+      ],
+      "to": [
+        1.57,
+        0.84,
+        0.21
+      ],
+      "origin": [
+        1.335,
+        0.6,
+        0.0
+      ],
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "export": true,
+      "visibility": true
+    },
+    {
+      "name": "tail-stalk",
+      "type": "cube",
+      "uuid": "eae99ac1-e2cb-5a78-8389-874c61af3b4c",
+      "from": [
+        -1.52,
+        0.35,
+        -0.18
+      ],
+      "to": [
+        -1.1,
+        0.8,
+        0.18
+      ],
+      "origin": [
+        -1.31,
+        0.575,
+        0.0
+      ],
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "export": true,
+      "visibility": true
+    },
+    {
+      "name": "tail-fin",
+      "type": "cube",
+      "uuid": "95f749ce-4ae3-5366-8d7b-f615c8dd25c1",
+      "from": [
+        -1.91,
+        0.12,
+        -0.08
+      ],
+      "to": [
+        -1.52,
+        1.06,
+        0.08
+      ],
+      "origin": [
+        -1.7149999999999999,
+        0.5900000000000001,
+        0.0
+      ],
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "export": true,
+      "visibility": true
+    }
+  ],
+  "outliner": [
+    "abf4cfee-738a-5939-8853-35ffca278fb7",
+    "93bfee5b-b004-5d63-b340-27409ae165ad",
+    "eae99ac1-e2cb-5a78-8389-874c61af3b4c",
+    "95f749ce-4ae3-5366-8d7b-f615c8dd25c1"
+  ],
+  "textures": []
+}
